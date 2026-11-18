@@ -72,3 +72,39 @@ def test_every_probe_is_a_get_on_an_account_or_list_endpoint_with_a_header_and_n
     for p in keys.PROBES:
         assert p["url"].startswith("https://") and "key=" not in p["url"] and "token=" not in p["url"], p["service"]
         assert "{k}" in p["auth"][1] and p["vars"], p["service"]
+
+
+def test_an_account_owned_token_is_verified_at_account_level_before_it_is_called_rejected(monkeypatch):
+    """Cloudflare answers 401 on /user/tokens/verify for an account-owned token that is alive. With the account id set the same token is
+    asked at account level, and that answer is the one reported; the key itself never appears."""
+    monkeypatch.setenv("CLOUDFLARE_API_KEY", SECRET)
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "acct0123456789")
+    s = Session({
+        "https://api.cloudflare.com/client/v4/user/tokens/verify": Resp(401, {"success": False, "errors": [{"code": 1000, "message": "Invalid API Token"}]}),
+        "https://api.cloudflare.com/client/v4/accounts/acct0123456789/tokens/verify": Resp(200, {"success": True, "result": {"id": "x", "status": "active"}}),
+    })
+    row = next(r for r in keys.check(s, only="cloudflare") if r["var"] == "CLOUDFLARE_API_KEY")
+    assert row["state"] == "works" and row["detail"] == "token active (account)"
+    assert [u for u, _ in s.calls] == ["https://api.cloudflare.com/client/v4/user/tokens/verify",
+                                       "https://api.cloudflare.com/client/v4/accounts/acct0123456789/tokens/verify"]
+    assert SECRET not in json.dumps(row) and SECRET not in keys.render([row])
+
+
+def test_no_account_id_means_no_account_call_and_a_dead_token_is_still_rejected(monkeypatch):
+    monkeypatch.setenv("CLOUDFLARE_API_KEY", SECRET)
+    monkeypatch.delenv("CLOUDFLARE_ACCOUNT_ID", raising=False)
+    s = Session({"https://api.cloudflare.com/client/v4/user/tokens/verify": Resp(401, {"success": False})})
+    row = next(r for r in keys.check(s, only="cloudflare") if r["var"] == "CLOUDFLARE_API_KEY")
+    assert row["state"] == "rejected"
+    assert [u for u, _ in s.calls] == ["https://api.cloudflare.com/client/v4/user/tokens/verify"]
+
+
+def test_an_account_that_also_refuses_the_token_is_reported_from_the_first_answer(monkeypatch):
+    monkeypatch.setenv("CLOUDFLARE_API_KEY", SECRET)
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "acct0123456789")
+    s = Session({"https://api.cloudflare.com/client/v4/user/tokens/verify": Resp(401, {"success": False}),
+                 "https://api.cloudflare.com/client/v4/accounts/acct0123456789/tokens/verify": Resp(403, {"success": False})})
+    row = next(r for r in keys.check(s, only="cloudflare") if r["var"] == "CLOUDFLARE_API_KEY")
+    assert row["state"] == "rejected" and row["detail"]
+    assert len(s.calls) == 2
+

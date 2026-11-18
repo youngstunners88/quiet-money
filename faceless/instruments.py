@@ -422,20 +422,28 @@ def _key_value(spec: dict) -> tuple[str | None, str]:
 def _probe(spec: dict, key: str, session) -> dict:
     name = spec.get("probe")
     target = PROBES.get(name)
+    tries: list = []
     if not target:
         from faceless import keys as keysmod
         p = next((p for p in keysmod.PROBES if p["service"] == name), None)
         target = (p["url"], p["auth"][0], p["auth"][1]) if p else None
+        # the same table knows where a token scoped to an account has to be asked (Cloudflare refuses it on `/user/*`)
+        tries = [(u, p["auth"][0], p["auth"][1]) for u in keysmod.urls(p)] if p else []
     if not target:
         return {"state": "present", "detail": "set; no free read-only check is known for this service", "source": "read"}
     url, header, template = target
+    answered = url
     try:
-        r = session.get(url, headers={header: template.format(k=key)}, timeout=12)
-        code = r.status_code
-        try:
-            body = r.json()
-        except ValueError:
-            body = {}
+        for url, header, template in [target, *tries[1:]]:
+            r = session.get(url, headers={header: template.format(k=key)}, timeout=12)
+            code = r.status_code
+            try:
+                body = r.json()
+            except ValueError:
+                body = {}
+            answered = url
+            if code == 200 or code not in (400, 401, 403):
+                break
     except Exception as e:  # noqa: BLE001 - an unreachable service is a state, not a crash
         return {"state": "unknown", "detail": f"service unreachable ({type(e).__name__})", "source": "unknown"}
     text = json.dumps(body).lower() if body else ""

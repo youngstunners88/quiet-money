@@ -48,8 +48,11 @@ PROBES: list[dict] = [
      "fact": lambda j: f"credits left ${round((j.get('data') or {}).get('total_credits', 0) - (j.get('data') or {}).get('total_usage', 0), 2)}"},
     {"service": "gemini", "vars": ["GEMINI_API_KEY", "GEMINI"], "url": "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1", "auth": ("x-goog-api-key", "{k}"),
      "fact": None},
+    # An account-owned token is valid but Cloudflare refuses it on the user endpoint (`/user/*`), so a 401 there proves nothing on its own;
+    # with CLOUDFLARE_ACCOUNT_ID set the same token is asked at account level before the first answer is believed.
     {"service": "cloudflare", "vars": ["CLOUDFLARE_API_KEY", "CLOUDFLARE_API_KEY2", "CLOUDFLARE_API_TOKEN", "CLAUDECLOUDFLARE_API"],
-     "url": "https://api.cloudflare.com/client/v4/user/tokens/verify", "auth": ("Authorization", "Bearer {k}"), "fact": lambda j: f"token {(j.get('result') or {}).get('status')}"},
+     "url": "https://api.cloudflare.com/client/v4/user/tokens/verify", "auth": ("Authorization", "Bearer {k}"), "fact": lambda j: f"token {(j.get('result') or {}).get('status')}",
+     "alt": ["https://api.cloudflare.com/client/v4/accounts/{acct}/tokens/verify"], "acct_var": "CLOUDFLARE_ACCOUNT_ID"},
     {"service": "github", "vars": ["GITHUB_TOKEN", "GH_TOKEN", "GITHUB_API_KEY"], "url": "https://api.github.com/user", "auth": ("Authorization", "Bearer {k}"),
      "fact": lambda j: f"login {j.get('login')}"},
     {"service": "posthog", "vars": ["POSTHOG_PERSONAL_API_KEY"], "url": "https://us.posthog.com/api/users/@me/", "auth": ("Authorization", "Bearer {k}"), "fact": None},
@@ -61,23 +64,50 @@ PROBES: list[dict] = [
 ]
 
 
+def urls(probe: dict) -> list[str]:
+    """Where to ask this probe. A service that scopes a token to an account (Cloudflare) can refuse the token on its user endpoint while the
+    token is alive, so such a probe names `alt` paths to try before the first answer is believed; `{acct}` is filled from `acct_var` when that
+    variable is set, and an alt path that needs it is dropped rather than called with a hole in it."""
+    out = [probe["url"]]
+    acct = (os.environ.get(probe.get("acct_var") or "") or "").strip()
+    for alt in probe.get("alt") or ():
+        if "{acct}" in alt:
+            if acct:
+                out.append(alt.format(acct=acct))
+        else:
+            out.append(alt)
+    return out
+
+
 def _one(probe: dict, var: str, key: str, session) -> dict:
     header, template = probe["auth"]
-    try:
-        r = session.get(probe["url"], headers={header: template.format(k=key)}, timeout=20)
-        code = r.status_code
+    code, body, answered = 0, {}, probe["url"]
+    first = None                                   # the first answer, kept: the alternates only ever upgrade a refusal to a working token
+    for url in urls(probe):
         try:
-            body = r.json()
-        except ValueError:
-            body = {}
-    except Exception as e:  # noqa: BLE001 - one unreachable service must not hide the others
-        return {"service": probe["service"], "var": var, "status": 0, "state": "unreachable", "detail": type(e).__name__}
+            r = session.get(url, headers={header: template.format(k=key)}, timeout=20)
+            code = r.status_code
+            try:
+                body = r.json()
+            except ValueError:
+                body = {}
+        except Exception as e:  # noqa: BLE001 - one unreachable service must not hide the others
+            return {"service": probe["service"], "var": var, "status": 0, "state": "unreachable", "detail": type(e).__name__}
+        answered = url
+        first = first or (code, body, url)
+        # A 401/403 from the first path is the case the alternates exist for; any other answer, or a 200, is the last word.
+        if code == 200 or code not in (400, 401, 403):
+            break
+    if code != 200 and first and first[2] != answered:
+        code, body, answered = first          # nobody worked the token: say what the service's own endpoint said, not the alternate's
     fact = ""
     if code == 200 and probe.get("fact"):
         try:
             fact = str(probe["fact"](body))
         except (AttributeError, TypeError, ValueError):
             fact = ""
+    if code == 200 and answered != probe["url"]:
+        fact = f"{fact} (account)".strip()
     state = "works" if code == 200 else "no credit" if code in (402, 403) and "credit" in json.dumps(body).lower() else "rejected" if code in (400, 401) else "forbidden" if code == 403 else f"http {code}"
     detail = fact if code == 200 else redact(json.dumps(body)[:100] if body else "")
     return {"service": probe["service"], "var": var, "status": code, "state": state, "detail": detail.replace(key, "[key]")}
