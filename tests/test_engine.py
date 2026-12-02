@@ -1842,3 +1842,17 @@ def test_history_texts_can_leave_out_one_job(monkeypatch):
     monkeypatch.setattr(ideate, "all_jobs", lambda: jobs)
     assert ideate.history_texts() == ["Owning the dirt", "Why fast food owns land", "Rule of 100"]
     assert ideate.history_texts(exclude="a") == ["Rule of 100"]
+
+
+def test_edge_ssl_patch_sets_the_context_edge_tts_actually_reads(monkeypatch, tmp_path):
+    # edge-tts 7.x reads SSL_CTX; patching only the old _SSL_CTX left every Edge call failing behind a TLS proxy
+    import ssl
+    import edge_tts.communicate as comm
+    from faceless import config
+    from faceless.providers import tts
+    import certifi
+    monkeypatch.setattr(config, "ca_bundle", lambda: certifi.where())
+    monkeypatch.setattr(certifi, "where", certifi.where)
+    monkeypatch.setattr(comm, "SSL_CTX", None, raising=False)
+    tts._edge_ssl_patch()
+    assert isinstance(comm.SSL_CTX, ssl.SSLContext)

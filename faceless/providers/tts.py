@@ -60,7 +60,9 @@ def _edge_ssl_patch() -> None:
     import certifi
     import edge_tts.communicate as comm
     certifi.where = lambda: bundle
-    comm._SSL_CTX = ssl.create_default_context(cafile=bundle)
+    ctx = ssl.create_default_context(cafile=bundle)
+    comm._SSL_CTX = ctx      # edge-tts before 7.x
+    comm.SSL_CTX = ctx       # edge-tts 7.x renamed it; without this the proxy's CA is never trusted
 
 
 EDGE_ATTEMPTS = 5
