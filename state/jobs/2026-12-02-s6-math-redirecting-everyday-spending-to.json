@@ -4,21 +4,41 @@
   "topic": "Redirecting Everyday Spending to Cash-Back Auto-Investing",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "scripted",
+  "status": "visualized",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-02T03:50:12Z",
       "words": 185
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T03:52:07Z",
+      "seconds": 67.425,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T03:54:08Z"
     }
   ],
   "artifacts": {
     "angle": "Turning routine monthly household expenses into a six-figure automated asset.",
     "hook": "Redirecting standard 2% cash-back earnings into an automated index fund turns everyday bills into $43,000, but why do most people let that money sit unused?",
-    "title": "Turn Everyday Cash-Back Into A Six-Figure Asset"
+    "title": "Turn Everyday Cash-Back Into A Six-Figure Asset",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "tilt",
+      "grade": "gold"
+    }
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1059
+  },
   "notes": []
 }
