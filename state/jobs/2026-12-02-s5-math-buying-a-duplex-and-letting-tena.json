@@ -4,11 +4,19 @@
   "topic": "Buying a duplex and letting tenants pay the mortgage principal",
   "day": "2026-12-02",
   "slot": 5,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:03:13Z",
+      "words": 183
+    }
+  ],
   "artifacts": {
     "angle": "Breaking down how amortization works when someone else's rent builds your equity every single month.",
-    "hook": "Most people work thirty years to pay off a mortgage, but house hackers let strangers buy their retirement for free."
+    "hook": "Most people work thirty years to pay off a mortgage, but house hackers let strangers buy their retirement for free.",
+    "title": "The Duplex Math That Lets Tenants Pay Your Mortgage"
   },
   "scores": {},
   "cost": {},
