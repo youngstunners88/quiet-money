@@ -14263,3 +14263,5 @@
 {"ts": "2026-11-16T23:01:31Z", "t": 1794870091.549, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
 {"ts": "2026-11-24T01:12:09Z", "t": 1795482729.815, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
 {"ts": "2026-12-01T04:12:46Z", "t": 1796098366.91, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
+{"ts": "2026-12-02T01:24:06Z", "t": 1796174646.188, "actor": "engine", "type": "DAILY_PLAN", "slots": ["2026-12-02#1", "2026-12-02#2", "2026-12-02#3", "2026-12-02#4", "2026-12-02#5", "2026-12-03#1", "2026-12-03#2", "2026-12-03#3", "2026-12-03#4", "2026-12-03#5"], "extra": 10, "weights": {"story": 0.989, "math": 0.873, "psychology": 0.784, "myth": 1.0, "playbook": 0.618, "escape": 1.481}}
+{"ts": "2026-12-02T01:24:11Z", "t": 1796174651.583, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-02-s0-story-the-psychological-trap-that-make", "pillar": "story", "topic": "The Psychological Trap That Makes Us Overpay for Subscriptions We Never Use", "slot": 0}
