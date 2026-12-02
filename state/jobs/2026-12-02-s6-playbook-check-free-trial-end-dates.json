@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-s6-playbook-check-free-trial-end-dates",
+  "pillar": "playbook",
+  "topic": "Check Free Trial End Dates",
+  "day": "2026-12-02",
+  "slot": 6,
+  "status": "planned",
+  "history": [],
+  "artifacts": {
+    "angle": "Free trials often depend on timing that is easy to miss, so the task is to confirm the end date before the first conversion window closes, though trial terms can be vague.",
+    "hook": "You forgot to cancel before the trial quietly became a charge."
+  },
+  "scores": {},
+  "cost": {},
+  "notes": []
+}

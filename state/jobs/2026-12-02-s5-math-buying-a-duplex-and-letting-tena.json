@@ -4,21 +4,62 @@
   "topic": "Buying a duplex and letting tenants pay the mortgage principal",
   "day": "2026-12-02",
   "slot": 5,
-  "status": "scripted",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-02T02:03:13Z",
       "words": 183
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:04:22Z",
+      "seconds": 70.427,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:05:30Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:08:43Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:08:43Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:08:43Z"
     }
   ],
   "artifacts": {
     "angle": "Breaking down how amortization works when someone else's rent builds your equity every single month.",
     "hook": "Most people work thirty years to pay off a mortgage, but house hackers let strangers buy their retirement for free.",
-    "title": "The Duplex Math That Lets Tenants Pay Your Mortgage"
+    "title": "The Duplex Math That Lets Tenants Pay Your Mortgage",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "pan",
+      "grade": "gold"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s5-math-buying-a-duplex-and-letting-tena/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s5-math-buying-a-duplex-and-letting-tena/cover.jpg"
   },
-  "scores": {},
-  "cost": {},
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 1075
+  },
   "notes": []
 }
