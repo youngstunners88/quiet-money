@@ -14520,3 +14520,5 @@
 {"ts": "2026-12-02T01:53:50Z", "t": 1796176430.672, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-02-s3-escape-the-rule-of-100-how-focusing-on", "to": "held"}
 {"ts": "2026-12-02T01:53:50Z", "t": 1796176430.739, "actor": "engine", "type": "MIX_PILLAR_SWITCH", "planned": "myth", "used": "story"}
 {"ts": "2026-12-02T01:53:51Z", "t": 1796176431.27, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-02-s4-story-negotiating-royalties-how-a-toy", "pillar": "story", "topic": "Negotiating Royalties: How a Toy Inventor Turned One Deal into Lifetime Income", "slot": 4}
+{"ts": "2026-12-02T01:54:19Z", "t": 1796176459.264, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-02-s4-story-negotiating-royalties-how-a-toy", "ms": 27982}
+{"ts": "2026-12-02T01:54:19Z", "t": 1796176459.265, "actor": "engine", "type": "SCRIPT_DRAFTED", "job": "2026-12-02-s4-story-negotiating-royalties-how-a-toy", "words": 180, "beats": 12, "round": 0}

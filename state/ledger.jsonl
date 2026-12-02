@@ -8718,3 +8718,4 @@
 {"day": "2026-12-02", "t": "2026-12-02T01:50:31Z", "provider": "muapi", "unit": "usd", "amount": 0.0065, "usd": 0.0065, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T01:50:31Z", "provider": "muapi", "unit": "images", "amount": 1, "usd": 0.0, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T01:50:42Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s3-escape-the-rule-of-100-how-focusing-on"}
+{"day": "2026-12-02", "t": "2026-12-02T01:54:19Z", "provider": "gemini", "unit": "tokens", "amount": 8855, "usd": 0.0, "job": null}
