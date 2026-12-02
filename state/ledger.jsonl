@@ -9024,3 +9024,10 @@
 {"day": "2026-12-02", "t": "2026-12-02T02:59:18Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s6-escape-replacing-a-paycheck-through-the"}
 {"day": "2026-12-02", "t": "2026-12-02T03:01:48Z", "provider": "pollinations", "unit": "images", "amount": 1, "usd": 0.0, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T03:01:50Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s6-escape-replacing-a-paycheck-through-the"}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:02Z", "provider": "gemini", "unit": "tokens", "amount": 4836, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:03Z", "provider": "gemini", "unit": "tokens", "amount": 765, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:05Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-escape-upgrading-your-social-circle-to"}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:27Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-escape-upgrading-your-social-circle-to"}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:52Z", "provider": "gemini", "unit": "tokens", "amount": 5187, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:53Z", "provider": "gemini", "unit": "tokens", "amount": 726, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:07:54Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-escape-upgrading-your-social-circle-to"}

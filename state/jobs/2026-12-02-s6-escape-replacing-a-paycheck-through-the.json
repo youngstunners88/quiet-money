@@ -4,7 +4,7 @@
   "topic": "Replacing a Paycheck Through the Rule of 100 Output Model",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "visualized",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -23,6 +23,22 @@
       "from": "voiced",
       "to": "visualized",
       "ts": "2026-12-02T03:02:11Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T03:06:58Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T03:06:58Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T03:06:58Z"
     }
   ],
   "artifacts": {
@@ -34,9 +50,14 @@
       "composition": "wide",
       "camera": "pan",
       "grade": "night"
-    }
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-escape-replacing-a-paycheck-through-the/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-escape-replacing-a-paycheck-through-the/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 91,
+    "passed": true
+  },
   "cost": {
     "tts:gemini:chars": 2106
   },

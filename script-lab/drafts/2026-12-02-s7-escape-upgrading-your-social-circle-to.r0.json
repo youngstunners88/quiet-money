@@ -1,0 +1,95 @@
+{
+  "title": "The Hidden Ceiling Inside Your Social Circle",
+  "hook_text": "YOUR INCOME IS A MATHEMATICAL AVERAGE",
+  "beats": [
+    {
+      "say": "Your current income is an exact mathematical average of the five people you spend the most time with.",
+      "callout": "",
+      "visual": "Extreme wide shot of five dark silhouettes walking across a massive concrete bridge at dusk."
+    },
+    {
+      "say": "Why does your paycheck refuse to grow past a certain invisible line each year?",
+      "callout": "",
+      "visual": "Low angle shot of a solitary industrial crane tower cutting against a heavy fog sky."
+    },
+    {
+      "say": "Most people assume hard work alone breaks that ceiling.",
+      "callout": "HARD WORK VS CIRCLE",
+      "visual": "Close-up of weathered hands gripping a cold iron railing under a single sodium light."
+    },
+    {
+      "say": "That is wrong. The data shows your network dictates your financial trajectory.",
+      "callout": "",
+      "visual": "Wet asphalt reflecting pale neon signs on an empty downtown street at night."
+    },
+    {
+      "say": "Starting at 25 versus 35 changes your final number by $400,130 with $200 a month at 8%.",
+      "callout": "$698,000 VS $298,000",
+      "visual": "High angle shot of a massive concrete interchange with zero traffic at midnight."
+    },
+    {
+      "say": "How do you upgrade the five people pulling your financial average up?",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a person walking up a steep industrial staircase under cold fluorescent light."
+    },
+    {
+      "say": "You step into rooms where high earners solve problems.",
+      "callout": "STEP TWO",
+      "visual": "Extreme close-up of a brass door handle in a dark, empty corridor."
+    },
+    {
+      "say": "An extra $1,000 a month invested at 8% for 10 years reaches $182,946.",
+      "callout": "FROM → $182,946",
+      "visual": "Open water at night reflecting a distant, faint strip of city lights on the horizon."
+    },
+    {
+      "say": "What happens when your closest peers normalize building assets instead of debt?",
+      "callout": "",
+      "visual": "Low angle shot of heavy concrete bridge pillars disappearing into deep gray fog."
+    },
+    {
+      "say": "The ceiling shatters because your environment changed.",
+      "callout": "ASSET VS DEBT",
+      "visual": "A single practical light casting a long shadow down an empty brick alley."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark highway stretching straight toward a massive ridge line."
+    }
+  ],
+  "caption": "Your circle sets your financial ceiling whether you realize it or not. #money #personalfinance #wealth #networking #financialfreedom",
+  "description": "Discover how your social circle dictates your financial trajectory and how changing your environment breaks hidden income ceilings.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#networking",
+    "#financialfreedom"
+  ],
+  "first_comment": "Who is one person in your life pushing your financial average higher?",
+  "facts": [
+    {
+      "claim": "Starting at 25 vs 35 with $200/month at 8% until 65: $698,202 vs $298,072 (10 years late costs $400,130)",
+      "basis": "Starting at 25 vs 35 with $200/month at 8% until 65: $698,202 vs $298,072 (10 years late costs $400,130)"
+    },
+    {
+      "claim": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)",
+      "basis": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your income staying trapped beneath a hidden financial ceiling.",
+    "big_question": "Why does your paycheck refuse to grow past a certain line?",
+    "assume": "Hard work alone breaks income ceilings.",
+    "reveal": "Your network dictates your financial trajectory and sets your ceiling.",
+    "rehook_beats": [
+      5,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}
