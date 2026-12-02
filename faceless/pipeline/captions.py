@@ -77,8 +77,15 @@ def chunk_words(words: list[dict], max_words: int, max_chars: int) -> list[list[
     return merged
 
 
-def wrap_hook(text: str, width: int = 15) -> list[str]:
-    return textwrap.wrap(text.upper(), width=width)[:3]
+def wrap_hook(text: str, width: int = 15, widest: int = 19) -> list[str]:
+    """The hook box: three lines at most, widening the line a little before ever going to a fourth. Never drops a word
+    (a [:3] cut once shipped 'STOP TREATING YOUR SIDE HUSTLE LIKE A' without its last word)."""
+    text = text.upper()
+    for w in range(width, widest + 1):
+        lines = textwrap.wrap(text, width=w)
+        if len(lines) <= 3:
+            return lines
+    return textwrap.wrap(text, width=widest)
 
 
 def callout_text(text: str) -> tuple[str, int]:

@@ -1856,3 +1856,10 @@ def test_edge_ssl_patch_sets_the_context_edge_tts_actually_reads(monkeypatch, tm
     monkeypatch.setattr(comm, "SSL_CTX", None, raising=False)
     tts._edge_ssl_patch()
     assert isinstance(comm.SSL_CTX, ssl.SSLContext)
+
+
+def test_hook_box_never_drops_a_word():
+    from faceless.pipeline.captions import wrap_hook
+    lines = wrap_hook("STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY")
+    assert " ".join(lines) == "STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY" and len(lines) <= 3
+    assert wrap_hook("CASH BACK MAKES SIX FIGURES") == ["CASH BACK MAKES", "SIX FIGURES"]
