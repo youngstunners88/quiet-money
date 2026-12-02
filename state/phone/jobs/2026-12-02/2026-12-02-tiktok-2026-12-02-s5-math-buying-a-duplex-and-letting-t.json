@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s5-math-buying-a-duplex-and-letting-tena",
- "status": "queued",
+ "status": "held",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "How house hacking turns 5x leverage and tenant rent into long-term equity.\n\nThe Money Reset Kit: link in bio (paid).\n\n#money #personalfinance #realestate #wealth #investing #househacking #wealthbuilding\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T09:32:06+00:00",
+   "result": "held",
+   "note": "not posted: account strike on s2; waiting for the owner"
+  }
+ ]
 }

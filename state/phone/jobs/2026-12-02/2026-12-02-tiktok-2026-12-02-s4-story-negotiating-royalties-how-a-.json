@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s4-story-negotiating-royalties-how-a-toy",
- "status": "queued",
+ "status": "held",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Why sell an asset once when you can collect royalties for decades? Here is how backend ownership builds lifetime cash flow.\n\nThe Money Reset Kit: link in bio (paid).\n\n#money #royalties #personalfinance #wealth #passiveincome #negotiation\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T09:32:05+00:00",
+   "result": "held",
+   "note": "not posted: account strike on s2; waiting for the owner"
+  }
+ ]
 }

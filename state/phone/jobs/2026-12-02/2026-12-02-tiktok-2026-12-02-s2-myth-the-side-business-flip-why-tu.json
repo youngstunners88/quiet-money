@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s2-myth-the-side-business-flip-why-turni",
- "status": "queued",
+ "status": "held",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,17 @@
  ],
  "staged": true,
  "text": "Your side gig isn't just weekend cash. It's a tax strategy.\n\nFree reset checklist: link in bio.\n\n#money #personalfinance #sidehustle #taxtips #wealth\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T09:26:17+00:00",
+   "result": "posted",
+   "note": "posted 2026-12-02; AI label on"
+  },
+  {
+   "at": "2026-12-02T09:32:05+00:00",
+   "result": "held",
+   "note": "TikTok removed it for Community Guidelines (no policy named) and gave an account strike, posted 2026-12-02 18:25 phone time; do not repost"
+  }
+ ]
 }

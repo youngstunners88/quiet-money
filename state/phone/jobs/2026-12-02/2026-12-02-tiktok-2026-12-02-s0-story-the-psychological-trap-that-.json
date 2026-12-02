@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s0-story-the-psychological-trap-that-make",
- "status": "queued",
+ "status": "done",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Your subscriptions aren't charging for a service. They're charging for your ego.\n\nFree reset checklist: link in bio.\n\n#money #personalfinance #psychologyofmoney #subscriptiontrap #wealthbuilding #quietmoney\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T09:17:29+00:00",
+   "result": "posted",
+   "note": "posted 2026-12-02; AI label on; an earlier unlabeled upload of this video was set to Only you"
+  }
+ ]
 }
