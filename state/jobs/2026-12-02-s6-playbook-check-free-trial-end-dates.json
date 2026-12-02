@@ -4,7 +4,7 @@
   "topic": "Check Free Trial End Dates",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -18,14 +18,46 @@
       "ts": "2026-12-02T02:10:33Z",
       "seconds": 63.206,
       "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:11:31Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:14:21Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:14:21Z",
+      "score": 90
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:14:21Z"
     }
   ],
   "artifacts": {
     "angle": "Free trials often depend on timing that is easy to miss, so the task is to confirm the end date before the first conversion window closes, though trial terms can be vague.",
     "hook": "You forgot to cancel before the trial quietly became a charge.",
-    "title": "Stop Letting Free Trials Steal Your Paycheck"
+    "title": "Stop Letting Free Trials Steal Your Paycheck",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "punch",
+      "grade": "clean"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-playbook-check-free-trial-end-dates/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-playbook-check-free-trial-end-dates/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 90,
+    "passed": true
+  },
   "cost": {
     "tts:gemini:chars": 1102
   },
