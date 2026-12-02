@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s0-story-the-psychological-trap-that-make",
-  "score": 96,
+  "score": 94,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -149,86 +149,6 @@
       "fix": "script"
     },
     {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Line 1: Change to 'The average person spends over $200 every month on subscriptions—and burns a fortune on services they barely touch.'; Line 12: Fix grammar to 'Stop paying for who you hope to be tomorrow, and pay only for what you actually use today.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 8/10. Line 1: Change to 'The average person spends over $200 every month on subscriptions—and burns a fortune on services they barely touch.'; Line 12: Fix grammar to 'Stop paying for who you hope to be tomorrow, and pay only for what you actually use today.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 8/10. Line 1: Change to 'The average person spends over $200 every month on subscriptions—and burns a fortune on services they barely touch.'; Line 12: Fix grammar to 'Stop paying for who you hope to be tomorrow, and pay only for what you actually use today.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 3/10: Line 1 claims people pay $219/month specifically for unused subscriptions; $219 is the average total subscription spend, not exclusively the wasted portion.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 0/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.03, specific_advice 0.05, hype 0.08",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.03, specific_advice 0.05, hype 0.08",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.03, specific_advice 0.05, hype 0.08",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 4-s4-psychology-sunk-cost-fallacy-why-people-kee at 0.53 (soft 0.55, hard 0.72; @cf/google/embeddinggemma-300m)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 4-s4-psychology-sunk-cost-fallacy-why-people-kee at 0.53 (soft 0.55, hard 0.72; @cf/google/embeddinggemma-300m)",
-      "fix": "script"
-    },
-    {
       "name": "duration",
       "passed": true,
       "weight": 10,
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "133.8 MB",
+      "detail": "133.7 MB",
       "fix": "render"
     },
     {
@@ -397,20 +317,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 8,
-    "value": 8,
-    "clarity": 8,
-    "complete_ending": 10,
-    "factual_risk": 3,
-    "compliance_risk": 0,
-    "suspect_claims": [
-      "Line 1 claims people pay $219/month specifically for unused subscriptions; $219 is the average total subscription spend, not exclusively the wasted portion."
-    ],
-    "fixes": [
-      "Line 1: Change to 'The average person spends over $200 every month on subscriptions—and burns a fortune on services they barely touch.'",
-      "Line 12: Fix grammar to 'Stop paying for who you hope to be tomorrow, and pay only for what you actually use today.'"
-    ]
-  }
+  "judge": {}
 }

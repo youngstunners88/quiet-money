@@ -4,7 +4,7 @@
   "topic": "Retaining Distribution Rights: The Fight That Paid Out for Decades",
   "day": "2026-12-02",
   "slot": 9,
-  "status": "visualized",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -23,6 +23,22 @@
       "from": "voiced",
       "to": "visualized",
       "ts": "2026-12-02T02:37:37Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:40:36Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:40:36Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:40:36Z"
     }
   ],
   "artifacts": {
@@ -34,9 +50,14 @@
       "composition": "center",
       "camera": "tilt",
       "grade": "warm"
-    }
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 91,
+    "passed": true
+  },
   "cost": {
     "tts:gemini:chars": 991
   },

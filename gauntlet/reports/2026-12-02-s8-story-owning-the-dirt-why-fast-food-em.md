@@ -1,5 +1,5 @@
 # Gauntlet: 2026-12-02-s8-story-owning-the-dirt-why-fast-food-em
-Score **93/100**, PASS
+Score **91/100**, PASS
 
 | gate | result | weight | detail |
 |---|---|---|---|
@@ -21,16 +21,6 @@ Score **93/100**, PASS
 | loop_plan | FAIL | 5 | 5 beats (about 25 s) pass without a new open question; re-hook every 3-4 beats; the payoff shares no words with the big question: answer it plainly or change the question |
 | voice_quality | pass | 5 |  |
 | readability | pass | 3 |  |
-| judge_hook | pass | 8 |  |
-| judge_retention | pass | 6 |  |
-| judge_value | pass | 5 |  |
-| judge_facts (hard) | pass | 10 |  |
-| judge_compliance (hard) | pass | 10 |  |
-| no_promised_returns (hard) | pass | 6 |  |
-| no_specific_advice (hard) | pass | 6 |  |
-| no_hype | pass | 3 |  |
-| not_semantic_duplicate (hard) | pass | 6 |  |
-| distinct_topic | pass | 3 |  |
 | duration (hard) | pass | 10 |  |
 | word_timings (hard) | pass | 8 |  |
 | caption_sync | FAIL | 8 | captions use estimated word timings (voice gemini): they drift from the speech |

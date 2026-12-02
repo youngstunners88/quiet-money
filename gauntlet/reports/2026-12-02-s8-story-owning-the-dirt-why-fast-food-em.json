@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s8-story-owning-the-dirt-why-fast-food-em",
-  "score": 93,
+  "score": 91,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -149,86 +149,6 @@
       "fix": "script"
     },
     {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Change line 7 to specify the company (McDonald's) to anchor the impressive statistic.; Sharpen the hook text to create even more immediate curiosity about the real estate model.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 8/10. Change line 7 to specify the company (McDonald's) to anchor the impressive statistic.; Sharpen the hook text to create even more immediate curiosity about the real estate model.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 8/10. Change line 7 to specify the company (McDonald's) to anchor the impressive statistic.; Sharpen the hook text to create even more immediate curiosity about the real estate model.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 1/10: ",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 1/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 6-12-02-s4-story-negotiating-royalties-how-a-toy at 0.33 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 6-12-02-s4-story-negotiating-royalties-how-a-toy at 0.33 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
       "name": "duration",
       "passed": true,
       "weight": 10,
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "129.2 MB",
+      "detail": "129.0 MB",
       "fix": "render"
     },
     {
@@ -397,18 +317,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 8,
-    "value": 8,
-    "clarity": 9,
-    "complete_ending": 10,
-    "factual_risk": 1,
-    "compliance_risk": 1,
-    "suspect_claims": [],
-    "fixes": [
-      "Change line 7 to specify the company (McDonald's) to anchor the impressive statistic.",
-      "Sharpen the hook text to create even more immediate curiosity about the real estate model."
-    ]
-  }
+  "judge": {}
 }

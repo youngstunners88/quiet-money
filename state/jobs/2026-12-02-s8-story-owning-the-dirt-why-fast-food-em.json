@@ -39,6 +39,49 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T02:32:01Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:42:30Z",
+      "reason": "visual review: garbled sign text in the hook still; still regenerated"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T02:45:26Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:45:26Z",
+      "score": 88
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:45:26Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:45:26Z"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T02:54:14Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:54:14Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:54:14Z"
     }
   ],
   "artifacts": {
@@ -55,11 +98,14 @@
     "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s8-story-owning-the-dirt-why-fast-food-em/cover.jpg"
   },
   "scores": {
-    "gauntlet": 93,
+    "gauntlet": 91,
     "passed": true
   },
   "cost": {
     "tts:gemini:chars": 1897
   },
-  "notes": []
+  "notes": [
+    "visual review: garbled sign text in the hook still; still regenerated",
+    "held for review: originality"
+  ]
 }

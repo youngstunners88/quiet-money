@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-02-s3-escape-trading-hourly-wages-for-ownersh",
+  "pillar": "escape",
+  "topic": "Trading Hourly Wages for Ownership Stake in a Business",
+  "day": "2026-12-02",
+  "slot": 3,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:43:58Z",
+      "words": 175
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:45:10Z",
+      "seconds": 63.223,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:48:42Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:54:13Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:54:13Z",
+      "score": 92
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:54:13Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Explain the four ways to earn by contrasting linear wages with equity ownership using simple math.",
+    "hook": "Trading your hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+    "title": "Trading Hourly Wages for Equity Ownership",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "drift",
+      "grade": "night"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-trading-hourly-wages-for-ownersh/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-trading-hourly-wages-for-ownersh/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 92,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 970
+  },
+  "notes": []
+}

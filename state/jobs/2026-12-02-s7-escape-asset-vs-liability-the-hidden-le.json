@@ -4,7 +4,7 @@
   "topic": "Asset vs Liability: The Hidden Leak Draining Your Monthly Paycheck",
   "day": "2026-12-02",
   "slot": 7,
-  "status": "packaged",
+  "status": "held",
   "history": [
     {
       "from": "planned",
@@ -39,6 +39,12 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T02:21:29Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:41:06Z",
+      "reason": "owner asked for fresh and energetic: judge_hook 5/10 and judge_retention 5/10"
     }
   ],
   "artifacts": {
@@ -61,5 +67,7 @@
   "cost": {
     "tts:gemini:chars": 1113
   },
-  "notes": []
+  "notes": [
+    "held by review: owner asked for fresh and energetic: judge_hook 5/10 and judge_retention 5/10"
+  ]
 }

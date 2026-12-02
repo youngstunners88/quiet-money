@@ -1,0 +1,96 @@
+{
+  "title": "The Rule of 100 Math That Replaces Your Paycheck",
+  "hook_text": "WORKING HARDER AT A JOB FAILS",
+  "beats": [
+    {
+      "say": "Working harder at a single job will never match the exponential math of high-volume output.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary commuter walking down a rain-slick concrete underpass at blue hour."
+    },
+    {
+      "say": "You trade fifty hours a week for a fixed paycheck, but your income stays trapped by time.",
+      "callout": "TIME TRAP",
+      "visual": "Low angle shot of a massive commercial clock tower cutting into a cold, foggy night sky."
+    },
+    {
+      "say": "How do you break past that wage ceiling without working three full-time jobs?",
+      "callout": "WAGE CEILING",
+      "visual": "High angle close-up of a lone set of keys resting on wet, dark asphalt under sodium light."
+    },
+    {
+      "say": "Most people think scaling an income requires rare talent or massive startup capital.",
+      "callout": "TENTATIVE VS TRUE",
+      "visual": "Extreme close-up of worn leather gloves gripping a cold steel handrail on a dim subway platform."
+    },
+    {
+      "say": "The real engine is pure daily volume using the rule of 100 model.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a person walking past a towering concrete bridge pier against a dark horizon."
+    },
+    {
+      "say": "That is 100 reach-outs a day for 100 days, creating 10,000 total contacts.",
+      "callout": "",
+      "visual": "Extreme wide shot of empty freight containers stacked under harsh white industrial floodlights."
+    },
+    {
+      "say": "What happens when those 10,000 contacts hit a standard 1% conversion rate?",
+      "callout": "1% RATE",
+      "visual": "Low angle shot of heavy steel chain links stretching tight against a dark industrial ceiling."
+    },
+    {
+      "say": "That produces 100 customers from sheer persistence rather than luck.",
+      "callout": "100 CUSTOMERS",
+      "visual": "Single practical light cutting through thick fog inside an abandoned brick warehouse."
+    },
+    {
+      "say": "If each customer brings in $500, your volume just generated $50,000 in revenue.",
+      "callout": "$50,000 REVENUE",
+      "visual": "Extreme wide shot of a single glowing window in a massive brutalist concrete apartment block."
+    },
+    {
+      "say": "That output replaces a standard paycheck by substituting linear hours with systematic volume.",
+      "callout": "",
+      "visual": "Wet asphalt reflecting cold blue fluorescent lights in an empty multi-story parking garage."
+    },
+    {
+      "say": "The catch is the relentless rejection you must absorb during those first 100 days.",
+      "callout": "",
+      "visual": "Silhouette of a lone figure standing at the edge of a vast concrete rooftop at dusk."
+    },
+    {
+      "say": "Commit to the volume today. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark highway stretching into a distant fog-covered mountain ridge."
+    }
+  ],
+  "caption": "Working harder at a single job won't fix a broken model. High-volume output changes the math. #personalfinance #ratrace #wealth #moneytips #financialfreedom",
+  "description": "Learn how the rule of 100 output model replaces a traditional paycheck through high-volume daily action instead of trading hours for wages.",
+  "hashtags": [
+    "#personalfinance",
+    "#ratrace",
+    "#wealth",
+    "#moneytips",
+    "#financialfreedom"
+  ],
+  "first_comment": "What project are you going to apply the 100-day volume rule to this month?",
+  "facts": [
+    {
+      "claim": "100 reach-outs a day for 100 days = 10,000 contacts; at a 1% yes-rate that's 100 customers",
+      "basis": "Rule of 100 volume math from fact sheet"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Trading fifty hours a week for a fixed paycheck that stays trapped by time.",
+    "big_question": "How do you break past that wage ceiling without working three full-time jobs?",
+    "assume": "Scaling an income requires rare talent or massive startup capital.",
+    "reveal": "Income scales through pure daily volume using the rule of 100 model.",
+    "rehook_beats": [
+      7,
+      10
+    ],
+    "payoff_beat": 10
+  }
+}

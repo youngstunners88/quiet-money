@@ -39,6 +39,49 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T01:29:22Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:42:30Z",
+      "reason": "visual review: a face in beat 9; swapped for a card"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T02:48:31Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:48:31Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:48:31Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:48:31Z"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T02:57:11Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:57:11Z",
+      "score": 94
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:57:11Z"
     }
   ],
   "artifacts": {
@@ -55,11 +98,14 @@
     "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/cover.jpg"
   },
   "scores": {
-    "gauntlet": 96,
+    "gauntlet": 94,
     "passed": true
   },
   "cost": {
     "tts:elevenlabs:chars": 994
   },
-  "notes": []
+  "notes": [
+    "visual review: a face in beat 9; swapped for a card",
+    "held for review: originality"
+  ]
 }

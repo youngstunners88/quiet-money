@@ -4,7 +4,7 @@
   "topic": "Check Free Trial End Dates",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "packaged",
+  "status": "held",
   "history": [
     {
       "from": "planned",
@@ -39,6 +39,12 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T02:14:21Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:41:06Z",
+      "reason": "owner asked for no duplicates: distinct_topic 0.66 vs 2026-10-25 cancel forgotten iPhone and Android subscriptions"
     }
   ],
   "artifacts": {
@@ -61,5 +67,7 @@
   "cost": {
     "tts:gemini:chars": 1102
   },
-  "notes": []
+  "notes": [
+    "held by review: owner asked for no duplicates: distinct_topic 0.66 vs 2026-10-25 cancel forgotten iPhone and Android subscriptions"
+  ]
 }

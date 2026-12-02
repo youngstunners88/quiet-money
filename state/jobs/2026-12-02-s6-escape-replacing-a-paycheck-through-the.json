@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-s6-escape-replacing-a-paycheck-through-the",
+  "pillar": "escape",
+  "topic": "Replacing a Paycheck Through the Rule of 100 Output Model",
+  "day": "2026-12-02",
+  "slot": 6,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:55:34Z",
+      "words": 197
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:58:01Z",
+      "seconds": 63.228,
+      "provider": "gemini"
+    }
+  ],
+  "artifacts": {
+    "angle": "Show the rule of 100 in action by calculating how high-volume daily actions compound into replacement income.",
+    "hook": "Working harder at a single job will never match the exponential math of high-volume output.",
+    "title": "Escape the Rat Race With High-Volume Daily Action"
+  },
+  "scores": {},
+  "cost": {
+    "tts:gemini:chars": 2106
+  },
+  "notes": []
+}
