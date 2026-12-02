@@ -4,13 +4,41 @@
   "topic": "Audit Your Service Contracts for Loyalty Discounts",
   "day": "2026-12-02",
   "slot": 2,
-  "status": "planned",
-  "history": [],
+  "status": "visualized",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T01:41:39Z",
+      "words": 174
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T01:42:42Z",
+      "seconds": 63.227,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T01:43:46Z"
+    }
+  ],
   "artifacts": {
     "angle": "Call your service providers with a specific retention script to lower monthly bills by matching new customer rates in under ten minutes.",
-    "hook": "Most service providers reserve their lowest rates for new customers, but a 5-minute retention script forces them to match those prices today."
+    "hook": "Most service providers reserve their lowest rates for new customers, but a 5-minute retention script forces them to match those prices today.",
+    "title": "Audit Your Monthly Bills to Match New Customer Rates",
+    "style": "cinematic",
+    "look": {
+      "composition": "center",
+      "camera": "pan",
+      "grade": "clean"
+    }
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:gemini:chars": 1090
+  },
   "notes": []
 }
