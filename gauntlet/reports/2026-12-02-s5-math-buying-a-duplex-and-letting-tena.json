@@ -6,10 +6,10 @@
   "gates": [
     {
       "name": "word_count",
-      "passed": true,
+      "passed": false,
       "weight": 8,
       "hard": false,
-      "detail": "223 spoken words; need 180-225. Add about 21 words.",
+      "detail": "230 spoken words; need 180-225. Cut about 28 words.",
       "fix": "script"
     },
     {
@@ -129,7 +129,7 @@
       "passed": false,
       "weight": 5,
       "hard": false,
-      "detail": "5 beats (about 25 s) pass without a new open question; re-hook every 3-4 beats; beats [10] are marked as re-hooks but open nothing: end them on a question or a turn",
+      "detail": "5 beats (about 25 s) pass without a new open question; re-hook every 3-4 beats; beats [10] are marked as re-hooks but open nothing: end them on a question or a turn; the payoff shares no words with the big question: answer it plainly or change the question",
       "fix": "script"
     },
     {
@@ -145,87 +145,7 @@
       "passed": true,
       "weight": 3,
       "hard": false,
-      "detail": "average sentence is 12.3 words; aim for 8-14.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_hook",
-      "passed": false,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 6/10. Rewrite Line 1 & Hook: Change hook text to 'How A Duplex Cuts Your Housing Cost To Zero' and Line 1 to: 'Most people burn 30% of their income on rent or a single-family mortgage.'; Rewrite Line 12: Change to 'That’s $120,000 total funded entirely by your tenant's rent payments over a decade.'; Rewrite Line 13: Change to 'At an 8% return, $1,000 monthly reaches $600,000 in 20 years—which can provide $2,000 a month using a standard 4% withdrawal rate.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 7/10. Rewrite Line 1 & Hook: Change hook text to 'How A Duplex Cuts Your Housing Cost To Zero' and Line 1 to: 'Most people burn 30% of their income on rent or a single-family mortgage.'; Rewrite Line 12: Change to 'That’s $120,000 total funded entirely by your tenant's rent payments over a decade.'; Rewrite Line 13: Change to 'At an 8% return, $1,000 monthly reaches $600,000 in 20 years—which can provide $2,000 a month using a standard 4% withdrawal rate.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 8/10. Rewrite Line 1 & Hook: Change hook text to 'How A Duplex Cuts Your Housing Cost To Zero' and Line 1 to: 'Most people burn 30% of their income on rent or a single-family mortgage.'; Rewrite Line 12: Change to 'That’s $120,000 total funded entirely by your tenant's rent payments over a decade.'; Rewrite Line 13: Change to 'At an 8% return, $1,000 monthly reaches $600,000 in 20 years—which can provide $2,000 a month using a standard 4% withdrawal rate.'",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 2/10: Line 12 states 'You only put in $120,000 of your own money,' which contradicts Line 10's framing that the $1,000 monthly investment comes from tenant savings rather than your own paycheck.; Line 13 claims $600,000 generates $2,000 in monthly passive income without specifying the underlying 4% safe withdrawal rate assumption.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 2/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 6-10-01-s3-myth-myth-renting-is-throwing-money-a at 0.43 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 6-10-01-s3-myth-myth-renting-is-throwing-money-a at 0.43 (soft 0.55, hard 0.72; gemini-embedding-001)",
+      "detail": "average sentence is 12.7 words; aim for 8-14.",
       "fix": "script"
     },
     {
@@ -233,7 +153,7 @@
       "passed": true,
       "weight": 10,
       "hard": true,
-      "detail": "70.4s; need 61-72s (TikTok rewards need >60s).",
+      "detail": "71.1s; need 61-72s (TikTok rewards need >60s).",
       "fix": "script"
     },
     {
@@ -246,10 +166,10 @@
     },
     {
       "name": "caption_sync",
-      "passed": false,
+      "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "captions use estimated word timings (voice gemini): they drift from the speech",
+      "detail": "captions use native word timings (voice edge): they drift from the speech",
       "fix": "voice"
     },
     {
@@ -313,7 +233,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "video 70.43s vs voice 70.43s",
+      "detail": "video 71.08s vs voice 71.08s",
       "fix": "render"
     },
     {
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "143.5 MB",
+      "detail": "144.9 MB",
       "fix": "render"
     },
     {
@@ -345,7 +265,7 @@
       "passed": true,
       "weight": 5,
       "hard": false,
-      "detail": "avg shot 2.52s; target <= 3.2s",
+      "detail": "avg shot 2.73s; target <= 3.2s",
       "fix": "render"
     },
     {
@@ -353,7 +273,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "183/183 words captioned",
+      "detail": "182/182 words captioned",
       "fix": "render"
     },
     {
@@ -382,10 +302,10 @@
     },
     {
       "name": "platform_wording",
-      "passed": true,
+      "passed": false,
       "weight": 4,
       "hard": false,
-      "detail": "wording that can trip TikTok/YouTube policy: ",
+      "detail": "wording that can trip TikTok/YouTube policy: [warn] fraud and scams: \"free Money\" -> a free checklist, a free guide",
       "fix": "package"
     },
     {
@@ -397,22 +317,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 6,
-    "retention": 7,
-    "value": 8,
-    "clarity": 7,
-    "complete_ending": 10,
-    "factual_risk": 2,
-    "compliance_risk": 2,
-    "suspect_claims": [
-      "Line 12 states 'You only put in $120,000 of your own money,' which contradicts Line 10's framing that the $1,000 monthly investment comes from tenant savings rather than your own paycheck.",
-      "Line 13 claims $600,000 generates $2,000 in monthly passive income without specifying the underlying 4% safe withdrawal rate assumption."
-    ],
-    "fixes": [
-      "Rewrite Line 1 & Hook: Change hook text to 'How A Duplex Cuts Your Housing Cost To Zero' and Line 1 to: 'Most people burn 30% of their income on rent or a single-family mortgage.'",
-      "Rewrite Line 12: Change to 'That’s $120,000 total funded entirely by your tenant's rent payments over a decade.'",
-      "Rewrite Line 13: Change to 'At an 8% return, $1,000 monthly reaches $600,000 in 20 years—which can provide $2,000 a month using a standard 4% withdrawal rate.'"
-    ]
-  }
+  "judge": {}
 }

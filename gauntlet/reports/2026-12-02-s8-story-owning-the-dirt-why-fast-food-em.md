@@ -1,5 +1,5 @@
 # Gauntlet: 2026-12-02-s8-story-owning-the-dirt-why-fast-food-em
-Score **91/100**, PASS
+Score **93/100**, PASS
 
 | gate | result | weight | detail |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Score **91/100**, PASS
 | readability | pass | 3 |  |
 | duration (hard) | pass | 10 |  |
 | word_timings (hard) | pass | 8 |  |
-| caption_sync | FAIL | 8 | captions use estimated word timings (voice gemini): they drift from the speech |
+| caption_sync | pass | 8 |  |
 | image_count (hard) | pass | 10 |  |
 | no_placeholder_art | pass | 6 |  |
 | image_quality | pass | 3 |  |
@@ -40,5 +40,5 @@ Score **91/100**, PASS
 | disclosure (hard) | pass | 10 |  |
 | affiliate_disclosure (hard) | pass | 8 |  |
 | caption_tags | pass | 2 |  |
-| platform_wording | pass | 4 |  |
+| platform_wording | FAIL | 4 | wording that can trip TikTok/YouTube policy: [warn] fraud and scams: "free Money" -> a free checklist, a free guide |
 | offer_cta | pass | 3 |  |

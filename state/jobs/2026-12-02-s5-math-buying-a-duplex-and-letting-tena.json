@@ -4,7 +4,7 @@
   "topic": "Buying a duplex and letting tenants pay the mortgage principal",
   "day": "2026-12-02",
   "slot": 5,
-  "status": "held",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -45,6 +45,22 @@
       "to": "held",
       "ts": "2026-12-02T04:32:57Z",
       "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:36:24Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:36:24Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:36:24Z"
     }
   ],
   "artifacts": {
