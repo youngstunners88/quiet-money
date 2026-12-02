@@ -1,0 +1,105 @@
+{
+  "title": "Why One Money Mistake Becomes Your Permanent Label",
+  "hook_text": "STOP LABELING YOUR MONEY MISTAKES",
+  "beats": [
+    {
+      "say": "You didn't just overspend $3,000. You started seeing yourself as a bad saver.",
+      "callout": "",
+      "visual": "Extreme close shot of a matte black credit card lying on wet asphalt under a sodium streetlight at night, low angle."
+    },
+    {
+      "say": "One credit card mistake turns into a life story. Why's that narrative draining your bank account?",
+      "callout": "THE IDENTITY TAX",
+      "visual": "Silhouette of a person standing alone on a foggy pedestrian bridge overlooking a dimly lit city skyline at night, extreme wide."
+    },
+    {
+      "say": "You think it's a lack of discipline. But that's just your brain protecting your ego.",
+      "callout": "",
+      "visual": "Single practical desk lamp casting harsh shadows across an empty room, blue hour visible through tall windows."
+    },
+    {
+      "say": "Labeling yourself feels safer than fixing your monthly budget right now.",
+      "callout": "",
+      "visual": "Low angle shot of a solitary figure walking down an empty damp concrete underpass, cold fluorescent light."
+    },
+    {
+      "say": "That protection feels good, but it stops action. What's that quiet delay costing your paycheck?",
+      "callout": "",
+      "visual": "Extreme wide shot of a long, deserted coastal highway stretching into thick mist at dusk, wet asphalt."
+    },
+    {
+      "say": "On a $3,000 card at 24% APR, minimum payments drag out for 15 full years.",
+      "callout": "15 YEARS VS 12 MONTHS",
+      "visual": "Close up on a dark metallic calendar resting on a dark wooden desk, lit by sodium light from a window."
+    },
+    {
+      "say": "That identity story quietly hands the bank $4,887 in extra interest.",
+      "callout": "INTEREST: $4,887",
+      "visual": "High angle shot of a leather billfold resting on a cold marble slab, dramatic dark shadows."
+    },
+    {
+      "say": "So how do you break the label before it drains your future savings?",
+      "callout": "",
+      "visual": "Silhouette against a massive glass window overlooking a rain-slicked city highway at night."
+    },
+    {
+      "say": "You don't need a total overhaul. You just need to change your monthly payment.",
+      "callout": "",
+      "visual": "Extreme close up of heavy steel architectural cables under low blue hour light, stark contrast."
+    },
+    {
+      "say": "Paying $300 a month clears that same $3,000 card in just 12 months.",
+      "callout": "$25 MINIMUM → $300",
+      "visual": "Low angle view of a dark modern tower soaring into low hanging evening fog."
+    },
+    {
+      "say": "You pay $381 in interest, saving $4,506 and proving you're in control.",
+      "callout": "SAVINGS: $4,506",
+      "visual": "High angle view of a leather notebook resting beside a metal pen on a dark desk under warm lamp light."
+    },
+    {
+      "say": "A money mistake is just a single data point. It's not who you are.",
+      "callout": "",
+      "visual": "Extreme wide shot of a single figure standing at the edge of a rocky ridge line at dawn."
+    },
+    {
+      "say": "Don't let one slip become your label. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a person stepping out from a shadowed doorway onto rain-soaked asphalt lit by streetlights."
+    }
+  ],
+  "caption": "A setback isn't a sentence. Change the numbers, drop the label.\n\n#money #personalfinance #financialpsychology #moneyhabits #debttips",
+  "description": "When you turn a financial mistake into a personal identity, self-protection keeps you from making practical fixes. See how minimum payments turn a $3,000 balance into $4,887 in interest, and how simple math changes the story.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#financialpsychology",
+    "#moneyhabits",
+    "#debttips"
+  ],
+  "first_comment": "Have you ever let one bad financial decision convince you that you're just bad with money?",
+  "facts": [
+    {
+      "claim": "A $3,000 credit card balance at 24% APR paying minimums takes 15 years and costs $4,887 in interest.",
+      "basis": "Fact sheet calculation: $3,000 credit card at 24% APR paying minimum (1% + interest, min $25) takes 183 months (~15 years) and costs $4,887 interest."
+    },
+    {
+      "claim": "Paying $300 a month on a $3,000 credit card at 24% APR clears it in 12 months with $381 in interest.",
+      "basis": "Fact sheet calculation: Same $3,000 at 24% paying $300/month takes 12 months and costs $381 interest."
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "loop_map": {
+    "stakes": "A $3,000 overspend turning into a permanent belief.",
+    "big_question": "Why's that narrative draining your bank account?",
+    "assume": "Financial mistakes come from a lack of discipline.",
+    "reveal": "Ego protection creates delay, which locks in expensive debt.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}
