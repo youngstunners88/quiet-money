@@ -14638,3 +14638,5 @@
 {"ts": "2026-12-02T02:08:43Z", "t": 1796177323.717, "actor": "engine", "type": "DECISIONS", "job": "2026-12-02-s5-math-buying-a-duplex-and-letting-tena", "backend": "clef", "ms": 36, "dry_run": true}
 {"ts": "2026-12-02T02:08:43Z", "t": 1796177323.717, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-02-s5-math-buying-a-duplex-and-letting-tena", "to": "packaged"}
 {"ts": "2026-12-02T02:08:44Z", "t": 1796177324.379, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-02-s6-playbook-check-free-trial-end-dates", "pillar": "playbook", "topic": "Check Free Trial End Dates", "slot": 6}
+{"ts": "2026-12-02T02:09:08Z", "t": 1796177348.869, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-02-s6-playbook-check-free-trial-end-dates", "ms": 24478}
+{"ts": "2026-12-02T02:09:08Z", "t": 1796177348.871, "actor": "engine", "type": "SCRIPT_DRAFTED", "job": "2026-12-02-s6-playbook-check-free-trial-end-dates", "words": 186, "beats": 13, "round": 0}

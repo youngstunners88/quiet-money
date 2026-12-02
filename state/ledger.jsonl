@@ -8792,3 +8792,4 @@
 {"day": "2026-12-02", "t": "2026-12-02T02:05:06Z", "provider": "muapi", "unit": "images", "amount": 1, "usd": 0.0, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T02:05:10Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s5-math-buying-a-duplex-and-letting-tena"}
 {"day": "2026-12-02", "t": "2026-12-02T02:05:16Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s5-math-buying-a-duplex-and-letting-tena"}
+{"day": "2026-12-02", "t": "2026-12-02T02:09:08Z", "provider": "gemini", "unit": "tokens", "amount": 8569, "usd": 0.0, "job": null}
