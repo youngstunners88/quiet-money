@@ -4,13 +4,69 @@
   "topic": "The Rule of 100: How Focusing on One Output Compounds Results",
   "day": "2026-12-02",
   "slot": 3,
-  "status": "planned",
-  "history": [],
+  "status": "held",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T01:48:55Z",
+      "words": 185
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T01:50:01Z",
+      "seconds": 63.208,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T01:50:55Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T01:53:50Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T01:53:50Z",
+      "score": 89
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T01:53:50Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T01:53:50Z"
+    }
+  ],
   "artifacts": {
     "angle": "Applying volume and repetition to breakthrough normal financial ceilings.",
-    "hook": "Most people fail to build an asset because they quit after doing the hard work ten times instead of a hundred."
+    "hook": "Most people fail to build an asset because they quit after doing the hard work ten times instead of a hundred.",
+    "title": "The Rule of 100: How Pure Volume Breaks Financial Ceilings",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "drift",
+      "grade": "night"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-the-rule-of-100-how-focusing-on/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-the-rule-of-100-how-focusing-on/cover.jpg"
   },
-  "scores": {},
-  "cost": {},
-  "notes": []
+  "scores": {
+    "gauntlet": 89,
+    "passed": false
+  },
+  "cost": {
+    "tts:gemini:chars": 1041
+  },
+  "notes": [
+    "held for review: originality"
+  ]
 }
