@@ -4,11 +4,19 @@
   "topic": "Keep half the difference: what to do with a raise",
   "day": "2026-12-02",
   "slot": 7,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T03:57:38Z",
+      "words": 149
+    }
+  ],
   "artifacts": {
     "angle": "[format-test] out-execute the 'comfort or breathing room' raise format with a concrete split rule and a moneymath example",
-    "hook": "Spend half of your next raise. Keep the other half."
+    "hook": "Spend half of your next raise. Keep the other half.",
+    "title": "The Raise Split Rule That Keeps Your Wealth Growing"
   },
   "scores": {},
   "cost": {},

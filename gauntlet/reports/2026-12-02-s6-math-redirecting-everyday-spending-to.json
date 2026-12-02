@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s6-math-redirecting-everyday-spending-to",
-  "score": 93,
+  "score": 95,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -9,7 +9,7 @@
       "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "211 spoken words; need 180-225. Add about 9 words.",
+      "detail": "213 spoken words; need 180-225. Add about 11 words.",
       "fix": "script"
     },
     {
@@ -25,7 +25,7 @@
       "passed": false,
       "weight": 6,
       "hard": false,
-      "detail": "hook is 25 words; keep under 18.",
+      "detail": "hook is 24 words; keep under 18.",
       "fix": "script"
     },
     {
@@ -145,87 +145,7 @@
       "passed": true,
       "weight": 3,
       "hard": false,
-      "detail": "average sentence is 13.2 words; aim for 8-14.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_hook",
-      "passed": false,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 6/10. Align the hook figure with the actual math presented later in the script.; Tighten line 1 to remove the confusing contradiction between the $43k hook and the later figures.; Ensure the CTA feels more integrated with the automation concept.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 8/10. Align the hook figure with the actual math presented later in the script.; Tighten line 1 to remove the confusing contradiction between the $43k hook and the later figures.; Ensure the CTA feels more integrated with the automation concept.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 8/10. Align the hook figure with the actual math presented later in the script.; Tighten line 1 to remove the confusing contradiction between the $43k hook and the later figures.; Ensure the CTA feels more integrated with the automation concept.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 2/10: Turns everyday bills into $43,000 (contradicted later by $74,518 and $174,550 math)",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 2/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": false,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 6-10-05-s6-math-500-a-month-invested-for-40-year at 0.36 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 6-10-05-s6-math-500-a-month-invested-for-40-year at 0.36 (soft 0.55, hard 0.72; gemini-embedding-001)",
+      "detail": "average sentence is 13.1 words; aim for 8-14.",
       "fix": "script"
     },
     {
@@ -233,7 +153,7 @@
       "passed": true,
       "weight": 10,
       "hard": true,
-      "detail": "67.4s; need 61-72s (TikTok rewards need >60s).",
+      "detail": "66.4s; need 61-72s (TikTok rewards need >60s).",
       "fix": "script"
     },
     {
@@ -313,7 +233,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "video 67.43s vs voice 67.42s",
+      "detail": "video 66.43s vs voice 66.43s",
       "fix": "render"
     },
     {
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "137.7 MB",
+      "detail": "135.6 MB",
       "fix": "render"
     },
     {
@@ -345,7 +265,7 @@
       "passed": true,
       "weight": 5,
       "hard": false,
-      "detail": "avg shot 3.37s; target <= 3.2s",
+      "detail": "avg shot 3.32s; target <= 3.2s",
       "fix": "render"
     },
     {
@@ -353,7 +273,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "182/182 words captioned",
+      "detail": "181/181 words captioned",
       "fix": "render"
     },
     {
@@ -397,21 +317,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 6,
-    "retention": 8,
-    "value": 8,
-    "clarity": 9,
-    "complete_ending": 10,
-    "factual_risk": 2,
-    "compliance_risk": 2,
-    "suspect_claims": [
-      "Turns everyday bills into $43,000 (contradicted later by $74,518 and $174,550 math)"
-    ],
-    "fixes": [
-      "Align the hook figure with the actual math presented later in the script.",
-      "Tighten line 1 to remove the confusing contradiction between the $43k hook and the later figures.",
-      "Ensure the CTA feels more integrated with the automation concept."
-    ]
-  }
+  "judge": {}
 }

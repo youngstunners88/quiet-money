@@ -9123,3 +9123,15 @@
 {"day": "2026-12-02", "t": "2026-12-02T03:53:36Z", "provider": "muapi", "unit": "usd", "amount": 0.0065, "usd": 0.0065, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T03:53:36Z", "provider": "muapi", "unit": "images", "amount": 1, "usd": 0.0, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T03:53:47Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s6-math-redirecting-everyday-spending-to"}
+{"day": "2026-12-02", "t": "2026-12-02T03:57:32Z", "provider": "gemini", "unit": "tokens", "amount": 4646, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:57:33Z", "provider": "gemini", "unit": "tokens", "amount": 750, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:57:34Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-psychology-keep-half-the-difference-what-to"}
+{"day": "2026-12-02", "t": "2026-12-02T03:59:17Z", "provider": "edge", "unit": "chars", "amount": 1050, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T03:59:20Z", "provider": "edge", "unit": "chars", "amount": 816, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:24Z", "provider": "edge", "unit": "chars", "amount": 816, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:28Z", "provider": "gemini", "unit": "tokens", "amount": 4856, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:29Z", "provider": "gemini", "unit": "tokens", "amount": 676, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:30Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-psychology-keep-half-the-difference-what-to"}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:43Z", "provider": "gemini", "unit": "tokens", "amount": 4952, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:44Z", "provider": "gemini", "unit": "tokens", "amount": 798, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T04:01:45Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s7-psychology-keep-half-the-difference-what-to"}

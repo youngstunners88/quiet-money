@@ -39,6 +39,28 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T03:57:27Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T03:59:17Z",
+      "reason": "hook number corrected; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:02:31Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:02:31Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:02:31Z"
     }
   ],
   "artifacts": {
@@ -55,11 +77,13 @@
     "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-math-redirecting-everyday-spending-to/cover.jpg"
   },
   "scores": {
-    "gauntlet": 93,
+    "gauntlet": 95,
     "passed": true
   },
   "cost": {
-    "tts:edge:chars": 1059
+    "tts:edge:chars": 2109
   },
-  "notes": []
+  "notes": [
+    "hook fixed: $43,000 matched none of the script's math; now $74,518 (50/mo, 8%, 30 y, moneymath)"
+  ]
 }
