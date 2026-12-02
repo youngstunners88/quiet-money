@@ -39,6 +39,28 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T03:49:57Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:10:28Z",
+      "reason": "hook box truncated; renderer fixed"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:16:21Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:16:21Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:16:21Z"
     }
   ],
   "artifacts": {
@@ -52,14 +74,23 @@
       "grade": "contrast"
     },
     "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-myth-the-side-business-flip-why-turni/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-myth-the-side-business-flip-why-turni/cover.jpg"
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-myth-the-side-business-flip-why-turni/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-02/slot3-myth",
+        "post_at": "2026-12-02T15:00:00-05:00"
+      }
+    }
   },
   "scores": {
-    "gauntlet": 96,
+    "gauntlet": 95,
     "passed": true
   },
   "cost": {
     "tts:edge:chars": 1092
   },
-  "notes": []
+  "notes": [
+    "re-render: hook box had dropped its last word"
+  ]
 }

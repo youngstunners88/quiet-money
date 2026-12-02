@@ -52,7 +52,14 @@
       "grade": "cool"
     },
     "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s1-psychology-why-a-mistake-becomes-your-money/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s1-psychology-why-a-mistake-becomes-your-money/cover.jpg"
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s1-psychology-why-a-mistake-becomes-your-money/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-02/slot2-psychology",
+        "post_at": "2026-12-02T11:30:00-05:00"
+      }
+    }
   },
   "scores": {
     "gauntlet": 96,

@@ -82,6 +82,28 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T02:57:11Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:10:28Z",
+      "reason": "hook box truncated; renderer fixed"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:13:36Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:13:36Z",
+      "score": 94
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:13:36Z"
     }
   ],
   "artifacts": {
@@ -95,7 +117,14 @@
       "grade": "warm"
     },
     "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/cover.jpg"
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-02/slot1-story",
+        "post_at": "2026-12-02T07:30:00-05:00"
+      }
+    }
   },
   "scores": {
     "gauntlet": 94,
@@ -106,6 +135,7 @@
   },
   "notes": [
     "visual review: a face in beat 9; swapped for a card",
-    "held for review: originality"
+    "held for review: originality",
+    "re-render: hook box had dropped its last word"
   ]
 }

@@ -157,91 +157,11 @@
       "fix": "script"
     },
     {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Rewrite line 7 to 'Capital and equity can grow over time without requiring your direct physical labor, though they carry market risk.'; Make line 9 more practical by adding a concrete context, such as negotiating equity at a startup or joining a profit-sharing small business.; Sharpen the hook text to create a stronger contrast between linear wages and exponential asset growth.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 6/10. Rewrite line 7 to 'Capital and equity can grow over time without requiring your direct physical labor, though they carry market risk.'; Make line 9 more practical by adding a concrete context, such as negotiating equity at a startup or joining a profit-sharing small business.; Sharpen the hook text to create a stronger contrast between linear wages and exponential asset growth.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 7/10. Rewrite line 7 to 'Capital and equity can grow over time without requiring your direct physical labor, though they carry market risk.'; Make line 9 more practical by adding a concrete context, such as negotiating equity at a startup or joining a profit-sharing small business.; Sharpen the hook text to create a stronger contrast between linear wages and exponential asset growth.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 2/10: Capital and equity compound without you lifting a finger.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 2/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 11-13-s2-escape-the-four-ways-to-earn-why-active at 0.54 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 11-13-s2-escape-the-four-ways-to-earn-why-active at 0.54 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
       "name": "duration",
       "passed": true,
       "weight": 10,
       "hard": true,
-      "detail": "63.2s; need 61-72s (TikTok rewards need >60s).",
+      "detail": "63.1s; need 61-72s (TikTok rewards need >60s).",
       "fix": "script"
     },
     {
@@ -254,10 +174,10 @@
     },
     {
       "name": "caption_sync",
-      "passed": false,
+      "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "captions use estimated word timings (voice gemini): they drift from the speech",
+      "detail": "captions use native word timings (voice edge): they drift from the speech",
       "fix": "voice"
     },
     {
@@ -321,7 +241,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "video 63.23s vs voice 63.22s",
+      "detail": "video 63.11s vs voice 63.11s",
       "fix": "render"
     },
     {
@@ -337,7 +257,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "129.4 MB",
+      "detail": "129.2 MB",
       "fix": "render"
     },
     {
@@ -353,7 +273,7 @@
       "passed": true,
       "weight": 5,
       "hard": false,
-      "detail": "avg shot 2.63s; target <= 3.2s",
+      "detail": "avg shot 2.74s; target <= 3.2s",
       "fix": "render"
     },
     {
@@ -361,7 +281,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "175/175 words captioned",
+      "detail": "174/174 words captioned",
       "fix": "render"
     },
     {
@@ -390,10 +310,10 @@
     },
     {
       "name": "platform_wording",
-      "passed": true,
+      "passed": false,
       "weight": 4,
       "hard": false,
-      "detail": "wording that can trip TikTok/YouTube policy: ",
+      "detail": "wording that can trip TikTok/YouTube policy: [warn] fraud and scams: \"free Money\" -> a free checklist, a free guide",
       "fix": "package"
     },
     {
@@ -405,21 +325,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 6,
-    "value": 7,
-    "clarity": 8,
-    "complete_ending": 10,
-    "factual_risk": 2,
-    "compliance_risk": 2,
-    "suspect_claims": [
-      "Capital and equity compound without you lifting a finger."
-    ],
-    "fixes": [
-      "Rewrite line 7 to 'Capital and equity can grow over time without requiring your direct physical labor, though they carry market risk.'",
-      "Make line 9 more practical by adding a concrete context, such as negotiating equity at a startup or joining a profit-sharing small business.",
-      "Sharpen the hook text to create a stronger contrast between linear wages and exponential asset growth."
-    ]
-  }
+  "judge": {}
 }

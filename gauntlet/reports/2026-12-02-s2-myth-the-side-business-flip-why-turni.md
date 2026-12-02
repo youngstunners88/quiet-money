@@ -1,5 +1,5 @@
 # Gauntlet: 2026-12-02-s2-myth-the-side-business-flip-why-turni
-Score **96/100**, PASS
+Score **95/100**, PASS
 
 | gate | result | weight | detail |
 |---|---|---|---|
@@ -22,16 +22,6 @@ Score **96/100**, PASS
 | loop_plan | FAIL | 5 | the payoff (the answer to the big question) belongs in one of the last 3 beats |
 | voice_quality | pass | 5 |  |
 | readability | pass | 3 |  |
-| judge_hook | pass | 8 |  |
-| judge_retention | pass | 6 |  |
-| judge_value | pass | 5 |  |
-| judge_facts (hard) | pass | 10 |  |
-| judge_compliance (hard) | pass | 10 |  |
-| no_promised_returns (hard) | pass | 6 |  |
-| no_specific_advice (hard) | pass | 6 |  |
-| no_hype | pass | 3 |  |
-| not_semantic_duplicate (hard) | pass | 6 |  |
-| distinct_topic | pass | 3 |  |
 | duration (hard) | pass | 10 |  |
 | word_timings (hard) | pass | 8 |  |
 | caption_sync | pass | 8 |  |

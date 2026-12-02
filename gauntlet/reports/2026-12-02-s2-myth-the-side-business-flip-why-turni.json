@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s2-myth-the-side-business-flip-why-turni",
-  "score": 96,
+  "score": 95,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -157,86 +157,6 @@
       "fix": "script"
     },
     {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Clarify that businesses deduct *ordinary and necessary business expenses*, not just arbitrary living costs.; Streamline lines 3 through 6 to avoid confusing tax deductions with pre-tax revenue.; Add a brief disclaimer or framing that tax laws depend on jurisdiction and business structure.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 8/10. Clarify that businesses deduct *ordinary and necessary business expenses*, not just arbitrary living costs.; Streamline lines 3 through 6 to avoid confusing tax deductions with pre-tax revenue.; Add a brief disclaimer or framing that tax laws depend on jurisdiction and business structure.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 7/10. Clarify that businesses deduct *ordinary and necessary business expenses*, not just arbitrary living costs.; Streamline lines 3 through 6 to avoid confusing tax deductions with pre-tax revenue.; Add a brief disclaimer or framing that tax laws depend on jurisdiction and business structure.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 4/10: Companies deduct everything first; Registered businesses buy gear with pre-tax revenue",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 3/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 10-17-s4-escape-the-trap-of-earned-income-taxati at 0.34 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 10-17-s4-escape-the-trap-of-earned-income-taxati at 0.34 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
       "name": "duration",
       "passed": true,
       "weight": 10,
@@ -337,7 +257,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "130.2 MB",
+      "detail": "129.7 MB",
       "fix": "render"
     },
     {
@@ -405,22 +325,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 8,
-    "value": 7,
-    "clarity": 6,
-    "complete_ending": 10,
-    "factual_risk": 4,
-    "compliance_risk": 3,
-    "suspect_claims": [
-      "Companies deduct everything first",
-      "Registered businesses buy gear with pre-tax revenue"
-    ],
-    "fixes": [
-      "Clarify that businesses deduct *ordinary and necessary business expenses*, not just arbitrary living costs.",
-      "Streamline lines 3 through 6 to avoid confusing tax deductions with pre-tax revenue.",
-      "Add a brief disclaimer or framing that tax laws depend on jurisdiction and business structure."
-    ]
-  }
+  "judge": {}
 }

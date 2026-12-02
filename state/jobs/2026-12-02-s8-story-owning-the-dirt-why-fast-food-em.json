@@ -95,7 +95,14 @@
       "grade": "warm"
     },
     "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s8-story-owning-the-dirt-why-fast-food-em/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s8-story-owning-the-dirt-why-fast-food-em/cover.jpg"
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s8-story-owning-the-dirt-why-fast-food-em/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-03/slot4-story",
+        "post_at": "2026-12-03T18:30:00-05:00"
+      }
+    }
   },
   "scores": {
     "gauntlet": 91,

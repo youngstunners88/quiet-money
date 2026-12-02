@@ -52,7 +52,14 @@
       "grade": "warm"
     },
     "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/cover.jpg"
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-03/slot5-story",
+        "post_at": "2026-12-03T21:00:00-05:00"
+      }
+    }
   },
   "scores": {
     "gauntlet": 91,

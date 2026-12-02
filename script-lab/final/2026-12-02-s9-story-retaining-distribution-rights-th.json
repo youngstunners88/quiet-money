@@ -1,96 +1,96 @@
 {
-  "title": "The $0 Fight That Made Millions in Retained Rights",
-  "hook_text": "A HEAVYWEIGHT TOOK $0 UPFRONT",
-  "beats": [
-    {
-      "say": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
-      "callout": "",
-      "visual": "Extreme wide of a massive concrete stadium under a single sodium light at blue hour."
-    },
-    {
-      "say": "That single demand created a recurring revenue stream that paid out for decades after.",
-      "callout": "ZERO UPFRONT",
-      "visual": "Low angle silhouette of a boxer's hands wrapping in thick white tape inside a dark gym."
-    },
-    {
-      "say": "How did a fighter turn a single night in the ring into an endless financial asset?",
-      "callout": "ASSET VS LIABILITY",
-      "visual": "Extreme close of old film reels spinning on a heavy steel editing desk under cold fluorescent light."
-    },
-    {
-      "say": "Most people assume athletes only care about the biggest immediate paycheck on fight night.",
-      "callout": "CASH VS RIGHTS",
-      "visual": "Rain-slick street reflecting neon signs outside a closed arena at midnight."
-    },
-    {
-      "say": "The promoter offered a massive upfront fee that would have vanished into luxury cars.",
-      "callout": "$0 VS MILLIONS",
-      "visual": "Close up of heavy brass keys landing on a scarred wooden table in a dim room."
-    },
-    {
-      "say": "Instead, he traded his entire fight purse for the physical master tapes of the broadcast.",
-      "callout": "PAYCHECK → TAPES",
-      "visual": "Back of a figure walking down an empty concrete corridor toward a single slit of white light."
-    },
-    {
-      "say": "Why would any sane athlete walk away from guaranteed cash for a box of film?",
-      "callout": "TAPES → ASSET",
-      "visual": "Extreme wide of a lone shipping container sitting on a vast, fog-cut industrial dock."
-    },
-    {
-      "say": "Because every time another network wanted to air that footage, they had to pay his price.",
-      "callout": "LICENSING FEES",
-      "visual": "High angle shot of dark ocean waves hitting a jagged concrete seawall at night."
-    },
-    {
-      "say": "That tape generated millions in syndication rights while traditional purses dried up completely.",
-      "callout": "",
-      "visual": "Silhouettes of empty stadium seats under a cold, flickering fluorescent tube."
-    },
-    {
-      "say": "True wealth isn't the one-time wage you trade your time for today.",
-      "callout": "",
-      "visual": "Single practical lightbulb swinging slowly in a completely empty concrete warehouse."
-    },
-    {
-      "say": "It's the distribution rights you own that keep paying you while you sleep.",
-      "callout": "",
-      "visual": "Extreme wide of a dark highway stretching straight toward a distant mountain ridge line."
-    },
-    {
-      "say": "Follow for the money rules school never taught you.",
-      "callout": "",
-      "visual": "Low angle of a heavy steel door locked tight against a massive concrete wall."
-    }
-  ],
-  "caption": "Ownership beats a paycheck every single time. #money #personalfinance #wealth #business",
-  "description": "Discover how trading a one-time fight purse for master broadcast rights created decades of passive income.",
-  "hashtags": [
-    "#money",
-    "#personalfinance",
-    "#wealth",
-    "#business",
-    "#finance"
-  ],
-  "first_comment": "Would you trade a guaranteed paycheck today for total ownership of your work tomorrow?",
-  "facts": [
-    {
-      "claim": "A heavyweight champion took $0 upfront for rights",
-      "basis": "Historical business models of fighters taking master tape ownership over purses."
-    }
-  ],
-  "source": "llm",
-  "pillar": "story",
-  "look": "",
-  "loop_map": {
-    "stakes": "A fighter's choice between an immediate cash purse and long-term asset ownership.",
-    "big_question": "How did a fighter turn a single night in the ring into an endless financial asset?",
-    "assume": "Athletes only care about the biggest immediate paycheck on fight night.",
-    "reveal": "He traded his fight purse for master broadcast tapes that paid syndication royalties for decades.",
-    "rehook_beats": [
-      3,
-      7
-    ],
-    "payoff_beat": 11
+ "title": "The $0 Fight That Made Millions in Retained Rights",
+ "hook_text": "A HEAVYWEIGHT TOOK $0 UPFRONT",
+ "beats": [
+  {
+   "say": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
+   "callout": "",
+   "visual": "Extreme wide of a massive concrete stadium under a single sodium light at blue hour."
+  },
+  {
+   "say": "That single demand created a recurring revenue stream that paid out for decades after.",
+   "callout": "ZERO UPFRONT",
+   "visual": "Low angle silhouette of a boxer's hands wrapping in thick white tape inside a dark gym."
+  },
+  {
+   "say": "How did a fighter turn a single night in the ring into an endless financial asset?",
+   "callout": "ASSET VS LIABILITY",
+   "visual": "Extreme close of old film reels spinning on a heavy steel editing desk under cold fluorescent light."
+  },
+  {
+   "say": "Most people assume athletes only care about the biggest immediate paycheck on fight night.",
+   "callout": "CASH VS RIGHTS",
+   "visual": "Rain-slick street reflecting neon signs outside a closed arena at midnight."
+  },
+  {
+   "say": "The promoter offered a massive upfront fee that would have vanished into luxury cars.",
+   "callout": "$0 VS MILLIONS",
+   "visual": "Close up of heavy brass keys landing on a scarred wooden table in a dim room."
+  },
+  {
+   "say": "Instead, he traded his entire fight purse for the physical master tapes of the broadcast.",
+   "callout": "PAYCHECK \u2192 TAPES",
+   "visual": "Back of a figure walking down an empty concrete corridor toward a single slit of white light."
+  },
+  {
+   "say": "Why would any sane athlete walk away from certain cash for a box of film?",
+   "callout": "TAPES \u2192 ASSET",
+   "visual": "Extreme wide of a lone shipping container sitting on a vast, fog-cut industrial dock."
+  },
+  {
+   "say": "Because every time another network wanted to air that footage, they had to pay his price.",
+   "callout": "LICENSING FEES",
+   "visual": "High angle shot of dark ocean waves hitting a jagged concrete seawall at night."
+  },
+  {
+   "say": "That tape generated millions in syndication rights while traditional purses dried up completely.",
+   "callout": "",
+   "visual": "Silhouettes of empty stadium seats under a cold, flickering fluorescent tube."
+  },
+  {
+   "say": "True wealth isn't the one-time wage you trade your time for today.",
+   "callout": "",
+   "visual": "Single practical lightbulb swinging slowly in a completely empty concrete warehouse."
+  },
+  {
+   "say": "It's the distribution rights you own that keep paying you while you sleep.",
+   "callout": "",
+   "visual": "Extreme wide of a dark highway stretching straight toward a distant mountain ridge line."
+  },
+  {
+   "say": "Follow for the money rules school never taught you.",
+   "callout": "",
+   "visual": "Low angle of a heavy steel door locked tight against a massive concrete wall."
   }
+ ],
+ "caption": "Ownership beats a paycheck every single time. #money #personalfinance #wealth #business",
+ "description": "Discover how trading a one-time fight purse for master broadcast rights created decades of passive income.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#wealth",
+  "#business",
+  "#finance"
+ ],
+ "first_comment": "Would you trade a guaranteed paycheck today for total ownership of your work tomorrow?",
+ "facts": [
+  {
+   "claim": "A heavyweight champion took $0 upfront for rights",
+   "basis": "Historical business models of fighters taking master tape ownership over purses."
+  }
+ ],
+ "source": "llm",
+ "pillar": "story",
+ "look": "",
+ "loop_map": {
+  "stakes": "A fighter's choice between an immediate cash purse and long-term asset ownership.",
+  "big_question": "How did a fighter turn a single night in the ring into an endless financial asset?",
+  "assume": "Athletes only care about the biggest immediate paycheck on fight night.",
+  "reveal": "He traded his fight purse for master broadcast tapes that paid syndication royalties for decades.",
+  "rehook_beats": [
+   3,
+   7
+  ],
+  "payoff_beat": 11
+ }
 }

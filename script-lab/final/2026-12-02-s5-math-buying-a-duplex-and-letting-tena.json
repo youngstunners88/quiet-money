@@ -1,114 +1,114 @@
 {
-  "title": "The Duplex Math That Lets Tenants Pay Your Mortgage",
-  "hook_text": "THE DUPLEX MORTGAGE MULTIPLIER MATH",
-  "beats": [
-    {
-      "say": "Most workers spend 30 years paying off a home from their own paycheck.",
-      "callout": "",
-      "visual": "Extreme wide silhouette of a worker walking past suburban rooflines under blue hour dusk light."
-    },
-    {
-      "say": "When you buy a duplex, a tenant moves in next door and pays rent.",
-      "callout": "",
-      "visual": "Low angle shot of a dual-entry brick duplex facade under a cold sodium street lamp."
-    },
-    {
-      "say": "That rent covers your principal every month, building your equity while you live there.",
-      "callout": "RENT → MORTGAGE",
-      "visual": "Wet asphalt driveway leading to two stoops illuminated by cold fluorescent bulbs."
-    },
-    {
-      "say": "You might assume buying property requires saving hundreds of thousands in cash upfront.",
-      "callout": "",
-      "visual": "High angle close-up of brass house keys resting on rain-slicked concrete."
-    },
-    {
-      "say": "Here's the math: a $100,000 property takes just $20,000 down with 5x leverage.",
-      "callout": "$20,000 → $100,000",
-      "visual": "Extreme close silhouette of hands sliding a key across a metal table under single practical light."
-    },
-    {
-      "say": "A 20% price rise adds $20,000 in equity, effectively doubling your down payment.",
-      "callout": "+20% VALUE → 2X GAIN",
-      "visual": "Fog cutting across a suburban skyline at dawn from a low angle."
-    },
-    {
-      "say": "So what happens to your money if property values fall instead?",
-      "callout": "",
-      "visual": "Empty rain-soaked street at night with sodium light reflecting on wet asphalt."
-    },
-    {
-      "say": "That exact same 20% price drop completely wipes out your $20,000 down payment.",
-      "callout": "-20% VALUE → $0 EQUITY",
-      "visual": "Extreme wide shot of an empty concrete bridge stretching over open dark water."
-    },
-    {
-      "say": "That's why smart buyers focus on tenant rent covering the mortgage over market timing.",
-      "callout": "",
-      "visual": "Sodium-lit concrete underpass with a lone silhouette walking slowly into heavy mist."
-    },
-    {
-      "say": "If your tenant saves you $1,000 a month, investing that cash changes everything.",
-      "callout": "",
-      "visual": "Dark skyscraper edge looming over cold fluorescent streetlights at night."
-    },
-    {
-      "say": "An extra $1,000 a month invested at 8% grows to $182,946 in 10 years.",
-      "callout": "10 YEARS → $182,946",
-      "visual": "Ridge line overlooking a quiet misty neighborhood during blue hour."
-    },
-    {
-      "say": "You only put in $120,000 of your own money during those 10 years.",
-      "callout": "$120,000 → $182,946",
-      "visual": "Low angle of a tall brick apartment building under a single practical light in fog."
-    },
-    {
-      "say": "Investing $1,000 a month at 8% reaches $600,000 in 20.2 years, generating $2,000 monthly passive income.",
-      "callout": "$600,000 NEEDED",
-      "visual": "Extreme wide silhouette of a high-rise residential complex against a dark twilight sky."
-    },
-    {
-      "say": "Follow for the money rules school never taught you.",
-      "callout": "",
-      "visual": "Wet asphalt highway leading toward distant sodium lights under a midnight sky."
-    }
-  ],
-  "caption": "How house hacking turns 5x leverage and tenant rent into long-term equity. #money #personalfinance #realestate #wealth #investing",
-  "description": "Breaking down the exact math behind buying a duplex with 5x leverage. Learn how tenant-paid principal and invested savings accelerate passive retirement income.",
-  "hashtags": [
-    "#money",
-    "#personalfinance",
-    "#realestate",
-    "#househacking",
-    "#wealthbuilding"
-  ],
-  "first_comment": "Would you house hack a duplex to eliminate your monthly housing payment?",
-  "facts": [
-    {
-      "claim": "A $100,000 property bought with $20,000 down is 5x leverage where a 20% rise doubles the down payment and a 20% drop wipes it out.",
-      "basis": "Fact sheet leverage math (5x leverage model)."
-    },
-    {
-      "claim": "Investing $1,000/month at 8% for 10 years yields $182,946 on $120,000 deposited.",
-      "basis": "Fact sheet monthly compounding calculation."
-    },
-    {
-      "claim": "Reaching $600,000 for $2,000/month passive income at 8% takes 20.2 years at $1,000/month.",
-      "basis": "Fact sheet passive income 4% rule math."
-    }
-  ],
-  "source": "llm",
-  "pillar": "math",
-  "look": "",
-  "loop_map": {
-    "stakes": "Workers spending 30 years paying off a home entirely from their own paycheck.",
-    "big_question": "How does tenant rent leverage a duplex into passive retirement income?",
-    "assume": "Buying property requires saving the full purchase price upfront.",
-    "reveal": "A $100,000 property takes just $20,000 down using 5x leverage.",
-    "rehook_beats": [
-      7,
-      10
-    ],
-    "payoff_beat": 13
+ "title": "The Duplex Math That Lets Tenants Pay Your Mortgage",
+ "hook_text": "THE DUPLEX MORTGAGE MULTIPLIER MATH",
+ "beats": [
+  {
+   "say": "Most workers spend 30 years paying off a home from their own paycheck.",
+   "callout": "",
+   "visual": "Extreme wide silhouette of a worker walking past suburban rooflines under blue hour dusk light."
+  },
+  {
+   "say": "When you buy a duplex, a tenant moves in next door and pays rent.",
+   "callout": "",
+   "visual": "Low angle shot of a dual-entry brick duplex facade under a cold sodium street lamp."
+  },
+  {
+   "say": "That rent covers your principal every month, building your equity while you live there.",
+   "callout": "RENT \u2192 MORTGAGE",
+   "visual": "Wet asphalt driveway leading to two stoops illuminated by cold fluorescent bulbs."
+  },
+  {
+   "say": "You might assume buying property requires saving hundreds of thousands in cash upfront.",
+   "callout": "",
+   "visual": "High angle close-up of brass house keys resting on rain-slicked concrete."
+  },
+  {
+   "say": "Here's the math: a $100,000 property takes just $20,000 down with 5x leverage.",
+   "callout": "$20,000 \u2192 $100,000",
+   "visual": "Extreme close silhouette of hands sliding a key across a metal table under single practical light."
+  },
+  {
+   "say": "A 20% price rise adds $20,000 in equity, effectively doubling your down payment.",
+   "callout": "+20% VALUE \u2192 2X GAIN",
+   "visual": "Fog cutting across a suburban skyline at dawn from a low angle."
+  },
+  {
+   "say": "So what happens to your money if property values fall instead?",
+   "callout": "",
+   "visual": "Empty rain-soaked street at night with sodium light reflecting on wet asphalt."
+  },
+  {
+   "say": "That exact same 20% price drop completely wipes out your $20,000 down payment.",
+   "callout": "-20% VALUE \u2192 $0 EQUITY",
+   "visual": "Extreme wide shot of an empty concrete bridge stretching over open dark water."
+  },
+  {
+   "say": "That's why smart buyers focus on tenant rent covering the mortgage over market timing.",
+   "callout": "",
+   "visual": "Sodium-lit concrete underpass with a lone silhouette walking slowly into heavy mist."
+  },
+  {
+   "say": "If your tenant saves you $1,000 a month, investing that cash changes everything.",
+   "callout": "",
+   "visual": "Dark skyscraper edge looming over cold fluorescent streetlights at night."
+  },
+  {
+   "say": "An extra $1,000 a month invested at 8% grows to $182,946 in 10 years.",
+   "callout": "10 YEARS \u2192 $182,946",
+   "visual": "Ridge line overlooking a quiet misty neighborhood during blue hour."
+  },
+  {
+   "say": "You only put in $120,000 of your own money during those 10 years.",
+   "callout": "$120,000 \u2192 $182,946",
+   "visual": "Low angle of a tall brick apartment building under a single practical light in fog."
+  },
+  {
+   "say": "Investing $1,000 a month at 8% reaches $600,000 in 20.2 years, enough to draw $2,000 a month at a 4% withdrawal rate.",
+   "callout": "$600,000 NEEDED",
+   "visual": "Extreme wide silhouette of a high-rise residential complex against a dark twilight sky."
+  },
+  {
+   "say": "Follow for the money rules school never taught you.",
+   "callout": "",
+   "visual": "Wet asphalt highway leading toward distant sodium lights under a midnight sky."
   }
+ ],
+ "caption": "How house hacking turns 5x leverage and tenant rent into long-term equity. #money #personalfinance #realestate #wealth #investing",
+ "description": "Breaking down the exact math behind buying a duplex with 5x leverage. Learn how tenant-paid principal and invested savings accelerate passive retirement income.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#realestate",
+  "#househacking",
+  "#wealthbuilding"
+ ],
+ "first_comment": "Would you house hack a duplex to eliminate your monthly housing payment?",
+ "facts": [
+  {
+   "claim": "A $100,000 property bought with $20,000 down is 5x leverage where a 20% rise doubles the down payment and a 20% drop wipes it out.",
+   "basis": "Fact sheet leverage math (5x leverage model)."
+  },
+  {
+   "claim": "Investing $1,000/month at 8% for 10 years yields $182,946 on $120,000 deposited.",
+   "basis": "Fact sheet monthly compounding calculation."
+  },
+  {
+   "claim": "Reaching $600,000 for $2,000/month passive income at 8% takes 20.2 years at $1,000/month.",
+   "basis": "Fact sheet passive income 4% rule math."
+  }
+ ],
+ "source": "llm",
+ "pillar": "math",
+ "look": "",
+ "loop_map": {
+  "stakes": "Workers spending 30 years paying off a home entirely from their own paycheck.",
+  "big_question": "How does tenant rent leverage a duplex into passive retirement income?",
+  "assume": "Buying property requires saving the full purchase price upfront.",
+  "reveal": "A $100,000 property takes just $20,000 down using 5x leverage.",
+  "rehook_beats": [
+   7,
+   10
+  ],
+  "payoff_beat": 13
+ }
 }
