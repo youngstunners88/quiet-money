@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-s2-playbook-audit-your-service-contracts-for",
+  "pillar": "playbook",
+  "topic": "Audit Your Service Contracts for Loyalty Discounts",
+  "day": "2026-12-02",
+  "slot": 2,
+  "status": "planned",
+  "history": [],
+  "artifacts": {
+    "angle": "Call your service providers with a specific retention script to lower monthly bills by matching new customer rates in under ten minutes.",
+    "hook": "Most service providers reserve their lowest rates for new customers, but a 5-minute retention script forces them to match those prices today."
+  },
+  "scores": {},
+  "cost": {},
+  "notes": []
+}

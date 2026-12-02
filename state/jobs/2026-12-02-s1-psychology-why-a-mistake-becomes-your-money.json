@@ -4,21 +4,62 @@
   "topic": "Why a Mistake Becomes Your Money Label",
   "day": "2026-12-02",
   "slot": 1,
-  "status": "scripted",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-02T01:31:08Z",
       "words": 178
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T01:32:10Z",
+      "seconds": 63.206,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T01:33:32Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T01:36:17Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T01:36:17Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T01:36:17Z"
     }
   ],
   "artifacts": {
     "angle": "Attribution can turn a financial setback into an identity story, and the honest catch is that self-protection may delay practical adjustment.",
     "hook": "You didn't just overspend. You started seeing yourself as someone who overspends.",
-    "title": "Why One Money Mistake Becomes Your Permanent Label"
+    "title": "Why One Money Mistake Becomes Your Permanent Label",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "drift",
+      "grade": "cool"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s1-psychology-why-a-mistake-becomes-your-money/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s1-psychology-why-a-mistake-becomes-your-money/cover.jpg"
   },
-  "scores": {},
-  "cost": {},
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 1015
+  },
   "notes": []
 }
