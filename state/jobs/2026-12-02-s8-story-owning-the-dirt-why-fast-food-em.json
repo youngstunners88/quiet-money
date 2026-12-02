@@ -4,11 +4,19 @@
   "topic": "Owning the Dirt: Why Fast Food Empires Bet on Real Estate First",
   "day": "2026-12-02",
   "slot": 8,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:23:37Z",
+      "words": 167
+    }
+  ],
   "artifacts": {
     "angle": "True wealth in scalable businesses often comes from owning the underlying land, not the core product.",
-    "hook": "A world-famous fast-food company makes most of its money as a real estate landlord, not by selling burgers."
+    "hook": "A world-famous fast-food company makes most of its money as a real estate landlord, not by selling burgers.",
+    "title": "Why Fast Food Giants Own Real Estate First"
   },
   "scores": {},
   "cost": {},

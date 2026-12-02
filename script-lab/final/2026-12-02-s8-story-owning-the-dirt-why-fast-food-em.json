@@ -1,0 +1,91 @@
+{
+  "title": "Why Fast Food Giants Own Real Estate First",
+  "hook_text": "BURGERS DON'T PAY THE BILLS",
+  "beats": [
+    {
+      "say": "A world-famous fast-food company makes most of its money as a real estate landlord, not by selling burgers.",
+      "callout": "",
+      "visual": "Extreme wide angle of a massive highway interchange at dusk under heavy rain, sodium lights cutting wet asphalt."
+    },
+    {
+      "say": "That single fact hides a brutal truth about how scalable businesses actually build permanent wealth.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Low angle shot of a towering concrete commercial building edge against a cold gray sky."
+    },
+    {
+      "say": "How does a kitchen selling a $5 sandwich turn into a global property empire?",
+      "callout": "",
+      "visual": "Silhouette of a person walking alone across an empty rooftop at blue hour."
+    },
+    {
+      "say": "Most people assume these chains survive entirely on the margin between lettuce, buns, and beef.",
+      "callout": "BURDERS VS LAND",
+      "visual": "Close-up of cold fluorescent light reflecting off a rain-slicked metal dumpster behind a closed storefront."
+    },
+    {
+      "say": "That is completely backwards. They buy the dirt beneath the stores first, then lease it back.",
+      "callout": "RENT → PROFIT",
+      "visual": "High angle shot of a lone vehicle crossing a massive concrete bridge over dark water."
+    },
+    {
+      "say": "Where does the franchise fee go every single month when the doors open?",
+      "callout": "",
+      "visual": "Extreme close-up of heavy iron door hinges rusting in the cold air."
+    },
+    {
+      "say": "It flows straight into corporate property holdings, funding the next plot of land before a grill is even lit.",
+      "callout": "PROPERTY FIRST",
+      "visual": "Fog cutting through a dark industrial alleyway lit by a single practical overhead bulb."
+    },
+    {
+      "say": "Why does the product matter less than the land it sits on when economic pressure hits?",
+      "callout": "",
+      "visual": "Low angle silhouette of a massive steel crane tower against a grey winter dawn."
+    },
+    {
+      "say": "Because food trends fade in 5 years, but prime street corners collect rent for decades.",
+      "callout": "5 YEARS VS DECADES",
+      "visual": "Extreme wide shot of a desolate stretch of empty highway cutting through a dark ridge line."
+    },
+    {
+      "say": "The real business was never the food. It was owning the exact spot you parked your car.",
+      "callout": "",
+      "visual": "Wet asphalt reflecting pale sodium light in an empty concrete parking lot at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Single practical light burning in an otherwise pitch-black concrete stairwell."
+    }
+  ],
+  "caption": "The product is just the distraction. The real asset is the dirt beneath it. \n\n#money #realestate #business #wealth #finance",
+  "description": "Discover why the world's biggest fast-food chains treat real estate as their primary product and how they use property to secure permanent wealth.",
+  "hashtags": [
+    "#money",
+    "#realestate",
+    "#business",
+    "#wealth",
+    "#finance"
+  ],
+  "first_comment": "Would you rather own the brand or the land it sits on?",
+  "facts": [
+    {
+      "claim": "Fast-food giants make massive revenue through real estate leasing.",
+      "basis": "Corporate franchise and leasing disclosure documents from major fast-food conglomerates."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "loop_map": {
+    "stakes": "A world-famous fast-food company makes most of its money as a real estate landlord, not by selling burgers.",
+    "big_question": "How does a kitchen selling a $5 sandwich turn into a global property empire?",
+    "assume": "Most people assume these chains survive entirely on the margin between lettuce, buns, and beef.",
+    "reveal": "They buy the dirt beneath the stores first, then lease it back to franchisees.",
+    "rehook_beats": [
+      6,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}
