@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """TikTok post, steps 1-2 (verified-by-eye flow from 2026-11-04). usage: tt-phone-flow.py DAY NAME [prep|open|fill]
 prep: push the video under a fresh per-day name with a fresh creation time (so the picker shows it first).
-open: Create > gallery > '+' > newest tile > Done > first tile > Next > Next, stopping on the post page (check the cover by eye).
+open: Create > gallery > '+' > newest tile > Done > first tile > Next, stopping on the post page (check the cover by eye).
 fill: More options: brand disclosure, AI-generated content ON (checked), caption from tiktok.txt + closing line. Never presses Post.
 Wrong tiles post the wrong video: always screenshot the cover before pressing Post (801,2253)."""
 import os,subprocess,sys,time
@@ -21,9 +21,8 @@ elif step=="open":
     tap(540,2272,6); tap(113,2172,6); tap(185,808,7)      # create, gallery, '+'
     tap(150,1000,2); tap(896,2185,8)                       # newest tile in the system picker, Done
     tap(540,810,7)                                         # first tile in TikTok's grid
-    tap(797,2248,8)                                        # Next -> the editor (Add sound, volume)
-    if os.environ.get("TT_STOP_AT_EDITOR"): print("on the editor screen (add sound here, then tap Next at 801,2179)"); sys.exit(0)
-    tap(801,2179,14)                                       # Next -> post page
+    tap(797,2248,12)                                       # Next -> post page (2026-12-02: TikTok skips the editor; a second tap here hits Post)
+    if "Add description" not in subprocess.run("adb exec-out uiautomator dump /dev/tty",shell=True,capture_output=True,text=True).stdout: sys.exit("FAIL: not on the post page, look at the phone")
     print("on post page (check the cover)")
 elif step=="fill":
     import re,html
@@ -34,24 +33,25 @@ elif step=="fill":
         for _ in range(wait):
             for m in re.finditer(r'<node[^>]*?text="([^"]*)"[^>]*?content-desc="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',ui()):
                 t=html.unescape(m.group(1) or m.group(2))
-                if t.startswith(label): return (int(m.group(3))+int(m.group(5)))//2,(int(m.group(4))+int(m.group(6)))//2,int(m.group(5))
+                if (t==label if label=="More" else t.startswith(label)): return (int(m.group(3))+int(m.group(5)))//2,(int(m.group(4))+int(m.group(6)))//2,int(m.group(5))
             time.sleep(1.5)
         sys.exit(f"FAIL: '{label}' not on screen")
     want=open(f"{REPO}/distribution/queue/{day}/{name}/tiktok.txt").read().strip()+"\n\nEducation, not financial advice."
-    x,y,_=where("More options"); tap(540,y,5)
+    x,y,_=where("More"); tap(540,y,5)
     x,y,_=where("Content disclosure and ads"); tap(540,y,5)
     tap(948,472,4); tap(982,685,3); tap(541,2208,5); tap(740,1435,5)   # disclose commercial content, Your brand, Save, Continue
     x,y,r=where("AI-generated content"); tap(r-100,y,3)
     if 'AI-generated content,' in ui() and 'checked="true"' not in re.search(r'content-desc="AI-generated content,[^>]*',ui()).group(0): sys.exit("FAIL: AI label is not on")
+    open(f"{SC}/ai_{name}.png","wb").write(subprocess.run(["adb","exec-out","screencap","-p"],capture_output=True).stdout)
     tap(1004,748,3); tap(344,477,2)                                    # close the sheet, caption box
     want=want.replace("\u2019","'").replace("\u2018","'").replace("\u201c",'"').replace("\u201d",'"').replace("\u2014",", ").replace("\u2013","-")
     want=re.sub(r"[^\x00-\x7f]","",want)                         # adb input text cannot type emoji or accents
     want=re.sub(r"[ ]{2,}"," ",want).replace(" \n","\n")
     for li,line in enumerate(want.split("\n")):
         if li: adb("input keyevent 66"); time.sleep(0.2)
-        for pi,part in enumerate(line.split("'")):                  # an apostrophe breaks the shell quoting: type it as a key event (75)
-            if pi: adb("input keyevent 75"); time.sleep(0.2)
-            for i in range(0,len(part),8):
-                chunk=part[i:i+8].replace(" ","%s").replace('"','')
-                if chunk: adb("input text '"+chunk+"'"); time.sleep(0.4)
+        for tok in re.findall(r"#|'|[^#']{1,8}",line):              # '#' and apostrophes go as key events: input text drops them
+            if tok=="#": adb("input keyevent 18")
+            elif tok=="'": adb("input keyevent 75")
+            else: adb("input text '"+tok.replace(" ","%s").replace('"','')+"'")
+            time.sleep(0.4)
     time.sleep(2); tap(900,785,2); print("filled; verify cover, AI label and caption, then Post")
