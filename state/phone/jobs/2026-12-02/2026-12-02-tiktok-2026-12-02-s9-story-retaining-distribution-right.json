@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s9-story-retaining-distribution-rights-th",
- "status": "held",
+ "status": "done",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -20,6 +20,11 @@
    "at": "2026-12-02T09:32:06+00:00",
    "result": "held",
    "note": "not posted: account strike on s2; waiting for the owner"
+  },
+  {
+   "at": "2026-12-02T12:01:54+00:00",
+   "result": "posted",
+   "note": "original video, neutral caption, posted on the owner's order 2026-12-02"
   }
  ]
 }
