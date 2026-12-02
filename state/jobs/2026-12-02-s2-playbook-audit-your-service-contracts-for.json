@@ -4,7 +4,7 @@
   "topic": "Audit Your Service Contracts for Loyalty Discounts",
   "day": "2026-12-02",
   "slot": 2,
-  "status": "visualized",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -23,6 +23,22 @@
       "from": "voiced",
       "to": "visualized",
       "ts": "2026-12-02T01:43:46Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T01:46:19Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T01:46:19Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T01:46:19Z"
     }
   ],
   "artifacts": {
@@ -34,9 +50,14 @@
       "composition": "center",
       "camera": "pan",
       "grade": "clean"
-    }
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-playbook-audit-your-service-contracts-for/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-playbook-audit-your-service-contracts-for/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 95,
+    "passed": true
+  },
   "cost": {
     "tts:gemini:chars": 1090
   },
