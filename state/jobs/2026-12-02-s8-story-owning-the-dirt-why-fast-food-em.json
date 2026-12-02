@@ -4,13 +4,20 @@
   "topic": "Owning the Dirt: Why Fast Food Empires Bet on Real Estate First",
   "day": "2026-12-02",
   "slot": 8,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-02T02:23:37Z",
       "words": 167
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:26:41Z",
+      "seconds": 63.161,
+      "provider": "gemini"
     }
   ],
   "artifacts": {
@@ -19,6 +26,8 @@
     "title": "Why Fast Food Giants Own Real Estate First"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:gemini:chars": 1897
+  },
   "notes": []
 }
