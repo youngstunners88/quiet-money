@@ -38,8 +38,9 @@ elif step=="fill":
         sys.exit(f"FAIL: '{label}' not on screen")
     want=open(f"{REPO}/distribution/queue/{day}/{name}/tiktok.txt").read().strip()+"\n\nEducation, not financial advice."
     x,y,_=where("More"); tap(540,y,5)
-    x,y,_=where("Content disclosure and ads"); tap(540,y,5)
-    tap(948,472,4); tap(982,685,3); tap(541,2208,5); tap(740,1435,5)   # disclose commercial content, Your brand, Save, Continue
+    if not os.environ.get("TT_NO_PROMO"):                              # only a post that promotes our own offer is disclosed
+        x,y,_=where("Content disclosure and ads"); tap(540,y,5)
+        tap(948,472,4); tap(982,685,3); tap(541,2208,5); tap(740,1435,5)   # disclose commercial content, Your brand, Save, Continue
     x,y,r=where("AI-generated content"); tap(r-100,y,3)
     if 'AI-generated content,' in ui() and 'checked="true"' not in re.search(r'content-desc="AI-generated content,[^>]*',ui()).group(0): sys.exit("FAIL: AI label is not on")
     open(f"{SC}/ai_{name}.png","wb").write(subprocess.run(["adb","exec-out","screencap","-p"],capture_output=True).stdout)

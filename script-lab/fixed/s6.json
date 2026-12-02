@@ -1,0 +1,75 @@
+{
+ "title": "Give Your Cash Back A Job",
+ "hook_text": "GIVE YOUR CASH BACK A JOB",
+ "beats": [
+  {
+   "say": "Cash back is small, so it is easy to lose track of where it goes.",
+   "callout": "",
+   "visual": "Extreme close-up of a dark metallic credit card resting on wet asphalt under a sodium streetlamp, low angle."
+  },
+  {
+   "say": "Many cards return a little on everyday spending, like groceries or utility bills.",
+   "callout": "CASH BACK",
+   "visual": "Cinematic wide shot of a solitary figure walking across a vast concrete underpass at blue hour, rain glistening."
+  },
+  {
+   "say": "Check your own card terms, because rates, limits and fees are all different.",
+   "callout": "",
+   "visual": "Silhouette of a person standing at the edge of a high concrete bridge, looking down at a distant highway of light trails."
+  },
+  {
+   "say": "Here is simple math. Two percent of two thousand five hundred dollars is fifty dollars.",
+   "callout": "2% OF $2,500 = $50",
+   "visual": "Extreme close-up of heavy raindrops hitting a cold steel railing under flickering fluorescent light."
+  },
+  {
+   "say": "Fifty dollars a month adds up to six hundred dollars over a full year.",
+   "callout": "$600 A YEAR",
+   "visual": "Cinematic shot of dark water moving slowly under a heavy iron bridge, single practical light glinting off the surface."
+  },
+  {
+   "say": "So give it a job before it quietly disappears into everyday spending.",
+   "callout": "",
+   "visual": "Low angle shot of a massive concrete brutalist tower stretching up into a heavy fog-cut sky."
+  },
+  {
+   "say": "It could start an emergency cushion, or cover a bill that arrives once a year.",
+   "callout": "PICK ONE JOB",
+   "visual": "Extreme wide shot of an empty four-lane highway cutting through dark, flat ridges at night under sodium light."
+  },
+  {
+   "say": "Move it to a separate savings account as soon as it becomes available.",
+   "callout": "SEPARATE ACCOUNT",
+   "visual": "Cinematic close-up of a heavy industrial valve on a rusted pipe, cold blue light washing over the metal."
+  },
+  {
+   "say": "One warning. Card interest can easily cost more than the cash back is worth.",
+   "callout": "THE CATCH",
+   "visual": "Silhouette of a single person leaning against a concrete pillar in a shadowy parking garage under cold fluorescent tubes."
+  },
+  {
+   "say": "So chase rewards only if you pay in full. Follow for the money rules school never taught you.",
+   "callout": "PAY IN FULL",
+   "visual": "Extreme wide shot of a single glowing amber light on a vast radio tower against a dark, starless night sky."
+  }
+ ],
+ "caption": "Small rewards disappear when they have no job. Pick one for yours.\n\n#money #personalfinance #budgeting #savingmoney #moneytips",
+ "description": "A simple way to use card cash back: give it one job. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#budgeting",
+  "#savingmoney",
+  "#moneytips"
+ ],
+ "first_comment": "What job would you give yours?",
+ "facts": [
+  {
+   "claim": "2% of $2,500 is $50; $50 x 12 = $600",
+   "basis": "arithmetic"
+  }
+ ],
+ "source": "human",
+ "pillar": "math",
+ "look": ""
+}
