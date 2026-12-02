@@ -4,13 +4,30 @@
   "topic": "Check Free Trial End Dates",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "planned",
-  "history": [],
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:09:34Z",
+      "words": 186
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:10:33Z",
+      "seconds": 63.206,
+      "provider": "gemini"
+    }
+  ],
   "artifacts": {
     "angle": "Free trials often depend on timing that is easy to miss, so the task is to confirm the end date before the first conversion window closes, though trial terms can be vague.",
-    "hook": "You forgot to cancel before the trial quietly became a charge."
+    "hook": "You forgot to cancel before the trial quietly became a charge.",
+    "title": "Stop Letting Free Trials Steal Your Paycheck"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:gemini:chars": 1102
+  },
   "notes": []
 }
