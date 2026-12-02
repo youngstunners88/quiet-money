@@ -1,0 +1,105 @@
+{
+  "title": "Audit Your Monthly Bills to Match New Customer Rates",
+  "hook_text": "KILL YOUR HIDDEN LOYALTY PENALTY",
+  "beats": [
+    {
+      "say": "Your internet provider charges loyal accounts $15 a month more than new sign-ups.",
+      "callout": "",
+      "visual": "Silhouette of a lone walking figure on a rain-slick asphalt street under a solitary sodium lamp."
+    },
+    {
+      "say": "Why do major service providers reward newcomers while quietly taxing customers who stay loyal?",
+      "callout": "",
+      "visual": "Extreme low angle shot looking up at a massive glass tower disappearing into midnight fog."
+    },
+    {
+      "say": "Most people assume staying with a provider automatically earns them better long-term pricing.",
+      "callout": "",
+      "visual": "High angle view of an empty neon-lit underpass cutting through a quiet city center at night."
+    },
+    {
+      "say": "In reality, paying an extra $15 a month subscription fee wastes $1,800 across 10 years.",
+      "callout": "$15/MO → $1,800",
+      "visual": "Extreme close up of cold wet asphalt reflecting a distant red light on a deserted highway."
+    },
+    {
+      "say": "So how's it possible to force them to cut your bill today?",
+      "callout": "",
+      "visual": "Silhouette of a person standing at the edge of a rain-swept sky bridge above glowing city traffic."
+    },
+    {
+      "say": "Step one. Look up current new-customer promo rates from a competing provider in your city.",
+      "callout": "STEP ONE",
+      "visual": "Low angle shot of a solitary figure standing under cold fluorescent light in a concrete corridor."
+    },
+    {
+      "say": "Step two. Call support, navigate to account cancellation, and connect with retention specialists.",
+      "callout": "STEP TWO",
+      "visual": "Single practical light illuminating an vintage phone receiver body on a dark surface, extreme close up."
+    },
+    {
+      "say": "Retention departments hold unadvertised budgets specifically allocated to keep existing accounts from leaving.",
+      "callout": "",
+      "visual": "High angle wide view of a massive empty industrial warehouse floor bathed in blue hour daylight."
+    },
+    {
+      "say": "Step three. Ask for an instant match to that competitor promo rate or proceed with cancellation.",
+      "callout": "STEP THREE",
+      "visual": "Silhouette against a massive glass window overlooking a misty skyline at dawn."
+    },
+    {
+      "say": "Where does that saved cash go if you invest it every single month?",
+      "callout": "",
+      "visual": "Extreme wide view of a lonely figure walking along a wet coastal cliff edge under a dark storm sky."
+    },
+    {
+      "say": "$100 a month invested for 20 years at 8% a year compounds into $58,902.",
+      "callout": "$100/MO → $58,902",
+      "visual": "Low angle shot of a massive concrete bridge pier rising out of calm open water at dusk."
+    },
+    {
+      "say": "Stop paying loyalty penalties and channel your saved cash toward your own net worth.",
+      "callout": "",
+      "visual": "High angle wide shot of a rain-slicked highway disappearing into a distant sea of fog."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide silhouette of a tiny figure standing atop a mountain ridge beneath a glowing twilight horizon."
+    }
+  ],
+  "caption": "Loyalty in personal finance is often penalized. Here is how to lower your monthly bills in ten minutes.\n\n#money #personalfinance #wealthbuilding #personalfinancetips #frugalliving",
+  "description": "Service providers often reserve their lowest rates for new sign-ups while charging existing customers higher fees. By contacting retention departments with competitor pricing, you can negotiate your bills down and invest the savings.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealthbuilding",
+    "#personalfinancetips",
+    "#frugalliving"
+  ],
+  "first_comment": "When was the last time you called your internet or phone provider to lower your rate?",
+  "facts": [
+    {
+      "claim": "A $15/month subscription fee over 10 years equals $1,800.",
+      "basis": "Money Fact Sheet: A $15/month subscription for 10 years = $1,800"
+    },
+    {
+      "claim": "$100/month invested for 20 years at 8%/yr equals $58,902.",
+      "basis": "Money Fact Sheet: $100/month invested for 20 years at 8%/yr (monthly compounding) = $58,902"
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your internet provider charges loyal accounts $15 a month more than new sign-ups.",
+    "big_question": "Why do major service providers reward newcomers while quietly taxing customers who stay loyal?",
+    "assume": "Most people assume staying with a provider automatically earns them better long-term pricing.",
+    "reveal": "In reality, paying an extra $15 a month subscription fee wastes $1,800 across 10 years.",
+    "rehook_beats": [
+      5,
+      10
+    ],
+    "payoff_beat": 11
+  }
+}

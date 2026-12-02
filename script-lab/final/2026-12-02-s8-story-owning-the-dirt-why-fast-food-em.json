@@ -1,0 +1,95 @@
+{
+ "title": "Why Fast Food Giants Own Real Estate First",
+ "hook_text": "BURGERS DON'T PAY THE BILLS",
+ "beats": [
+  {
+   "say": "A world-famous fast-food company makes most of its money as a landlord, not by selling burgers.",
+   "callout": "",
+   "visual": "Extreme wide shot of a solitary glowing restaurant sign under heavy blue hour fog on an empty highway."
+  },
+  {
+   "say": "Ray Kroc didn't build a massive restaurant chain in 1955. He built a real estate empire.",
+   "callout": "1955",
+   "visual": "Low angle silhouette of a person walking past a towering monolith in cold sodium light."
+  },
+  {
+   "say": "How does a simple burger joint generate billions in passive rent every single year?",
+   "callout": "RENT VS BURGERS",
+   "visual": "High angle shot of rain-slick asphalt reflecting a single distant practical light."
+  },
+  {
+   "say": "Most people assume the corporation gets rich entirely from the 5% royalty on daily french fry sales.",
+   "callout": "ASSUMPTION VS TRUTH",
+   "visual": "Extreme close-up of wet metal hinges on a heavy industrial door."
+  },
+  {
+   "say": "That's wrong. The company buys the land first, then leases it back to the franchise owner.",
+   "callout": "LAND \u2192 LEASE",
+   "visual": "Silhouetted hands sliding a heavy document across a dark wooden table in a dimly lit room."
+  },
+  {
+   "say": "Why take a cut of the kitchen when you can own the dirt underneath it?",
+   "callout": "DIRT FIRST",
+   "visual": "Extreme wide shot of an empty concrete underpass cut by harsh fluorescent shadows."
+  },
+  {
+   "say": "By 2023, that parent company held over $40 billion in real estate on its balance sheet.",
+   "callout": "$40 BILLION",
+   "visual": "Low angle shot looking up a massive steel tower edge piercing a heavy gray fog."
+  },
+  {
+   "say": "Where does the monthly tenant rent go after the cash register closes tonight?",
+   "callout": "REGISTER \u2192 RENT",
+   "visual": "Extreme close-up of dark water rippling under a single overhead light."
+  },
+  {
+   "say": "It flows straight into corporate reserves as steady monthly rental income.",
+   "callout": "",
+   "visual": "Wet asphalt street reflecting neon signs in deep blue hour light."
+  },
+  {
+   "say": "True scalable wealth comes from owning the underlying bottleneck, not just the product you sell.",
+   "callout": "",
+   "visual": "A tiny human silhouette standing at the edge of a massive concrete dam wall."
+  },
+  {
+   "say": "Follow for the money rules school never taught you.",
+   "callout": "",
+   "visual": "Extreme wide shot of a dark winding road under a cold winter sky."
+  }
+ ],
+ "caption": "The product is just a distraction from the real asset. #realestate #wealthbuilding #moneyhacks #businessstrategy #finance",
+ "description": "Discover how fast-food giants bypass thin margins by owning the land underneath their franchises instead of just selling food.",
+ "hashtags": [
+  "#realestate",
+  "#wealthbuilding",
+  "#moneyhacks",
+  "#businessstrategy",
+  "#finance"
+ ],
+ "first_comment": "Would you rather own the brand or the land it sits on?",
+ "facts": [
+  {
+   "claim": "Ray Kroc built a real estate model through Franchise Realty Corporation.",
+   "basis": "McDonald's corporate history and founding business model documents."
+  },
+  {
+   "claim": "The company holds tens of billions in land and buildings.",
+   "basis": "McDonald's annual 10-K filings showing property and equipment assets."
+  }
+ ],
+ "source": "llm",
+ "pillar": "story",
+ "look": "",
+ "loop_map": {
+  "stakes": "A fast food giant makes most profit from real estate, not food.",
+  "big_question": "How does a simple burger joint generate billions in passive rent every single year?",
+  "assume": "Most people assume the corporation gets rich from royalties on food sales.",
+  "reveal": "The company actually buys the land first and acts as the primary landlord.",
+  "rehook_beats": [
+   3,
+   8
+  ],
+  "payoff_beat": 10
+ }
+}

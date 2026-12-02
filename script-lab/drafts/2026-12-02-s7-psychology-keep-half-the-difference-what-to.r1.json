@@ -1,0 +1,101 @@
+{
+  "title": "The Raise Split Rule That Keeps Your Wealth Growing",
+  "hook_text": "SPEND HALF OF YOUR NEXT RAISE",
+  "beats": [
+    {
+      "say": "Spend half of your next raise. Keep the other half.",
+      "callout": "",
+      "visual": "Extreme close-up of a fountain pen signing a clean white contract on a dark mahogany desk under a single warm desk lamp, cold blue shadows framing the edges."
+    },
+    {
+      "say": "When a promotion hits your bank account, lifestyle creep whispers in your ear.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Low angle shot of a massive concrete tower disappearing into heavy grey fog at dusk, wet asphalt reflecting faint red taillights far below."
+    },
+    {
+      "say": "It tells you to upgrade the car, rent the larger apartment, and spend every extra dollar.",
+      "callout": "RAISE → LIFESTYLE",
+      "visual": "Silhouette of a lone person walking past rain-streaked floor-to-ceiling windows of a high-rise office at night, deep blue hour lighting."
+    },
+    {
+      "say": "Most people assume a higher salary automatically builds long-term wealth over time.",
+      "callout": "SALARY VS WEALTH",
+      "visual": "High angle shot of a single empty highway lane stretching endlessly through dark mountains under a pale crescent moon."
+    },
+    {
+      "say": "Here is why that assumption quietly drains your potential.",
+      "callout": "",
+      "visual": "Extreme close-up of dark coffee rippling inside a plain white ceramic mug on a cold steel table, under harsh overhead fluorescent lights."
+    },
+    {
+      "say": "Every new fixed expense locks you into a permanent lifestyle tax.",
+      "callout": "FIXED TAX",
+      "visual": "Silhouette of a hand holding a sleek metal key against a heavy brass deadbolt on a dark wooden door in deep shadow."
+    },
+    {
+      "say": "Instead, treat the raise like money you never actually possessed.",
+      "callout": "",
+      "visual": "Wide shot of a massive empty concrete bridge arching over dark still water, lit only by distant amber sodium streetlights."
+    },
+    {
+      "say": "Send exactly half of the net increase straight into your index fund.",
+      "callout": "PAYCHECK → $400",
+      "visual": "Extreme close-up of a gloved hand sliding a heavy iron latch across a weathered wooden gate in cold morning mist."
+    },
+    {
+      "say": "Let us look at the moneymath of a modest habit.",
+      "callout": "",
+      "visual": "Low angle shot of a tall concrete pillar cutting through grey storm clouds, sharp shadows stretching across wet stone."
+    },
+    {
+      "say": "Investing $500 a month at 8% a year for 30 years reaches $745,180.",
+      "callout": "$745,180",
+      "visual": "Extreme close-up of weathered brass gears turning slowly inside an old mechanical clock under a single sharp spotlight."
+    },
+    {
+      "say": "You only put in $180,000 of your own earnings.",
+      "callout": "$180,000 INVESTED",
+      "visual": "Wide shot of dark crashing ocean waves hitting jagged black rocks under an overcast sky at twilight."
+    },
+    {
+      "say": "Keep half the difference, let compound interest do the rest.",
+      "callout": "",
+      "visual": "Silhouette of a person walking away down a long concrete underpass toward a distant pinpoint of bright white daylight."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close-up of a polished metal handrail curving away into deep shadows under cold blue fluorescent light."
+    }
+  ],
+  "caption": "Lifestyle creep takes every raise before you see it. Split the difference instead. #money #personalfinance #wealth #investing #finance",
+  "description": "When you get a raise, lifestyle creep usually takes all of it. Use the half-difference rule to secure your future.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#investing",
+    "#finance"
+  ],
+  "first_comment": "What is the biggest raise you ever received, and where did it go?",
+  "facts": [
+    {
+      "claim": "$500 a month at 8% for 30 years reaches $745,180",
+      "basis": "MONEY FACT SHEET: $500/month invested for 30 years at 8%/yr (monthly compounding) = $745,180 (you put in $180,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "loop_map": {
+    "stakes": "A paycheck raise disappearing into lifestyle creep.",
+    "big_question": "Where does all the extra salary actually go over time?",
+    "assume": "More income automatically equals more net wealth.",
+    "reveal": "Lifestyle creep absorbs the raise unless you split it.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

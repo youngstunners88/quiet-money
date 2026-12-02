@@ -27,9 +27,12 @@ def similarity(a: str, b: str) -> float:
     return len(ta & tb) / min(len(ta), len(tb))
 
 
-def history_texts() -> list[str]:
+def history_texts(exclude: str | None = None) -> list[str]:
+    """Topics and titles of every job, for the originality check. `exclude` leaves one job out (a retry is never compared with itself)."""
     out = []
     for j in all_jobs():
+        if j.id == exclude:
+            continue
         out.append(j.topic)
         title = j.artifacts.get("title")
         if title:

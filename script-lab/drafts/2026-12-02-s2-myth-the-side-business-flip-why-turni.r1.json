@@ -1,0 +1,91 @@
+{
+  "title": "Why a Side Business Beats a W-2 Paycheck",
+  "hook_text": "STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY",
+  "beats": [
+    {
+      "say": "Stop treating your side hustle like a hobby; the tax code rewards business owners in ways employees are legally blocked from seeing.",
+      "callout": "",
+      "visual": "Extreme close-up of a fountain pen signing a dark corporate registry form under harsh sodium light on a wet table."
+    },
+    {
+      "say": "Most people think weekend gigs are just for extra spending money. They pay tax on every single dollar.",
+      "callout": "HOBBY VS BUSINESS",
+      "visual": "Low angle silhouette of a person carrying a heavy cardboard box across a dimly lit industrial parking lot."
+    },
+    {
+      "say": "Why do W-2 workers pay taxes before writing off living costs while companies deduct everything first?",
+      "callout": "",
+      "visual": "A single practical light cutting through thick blue hour fog in an empty concrete loading dock."
+    },
+    {
+      "say": "The law draws a hard line. A hobby absorbs losses without tax relief. A registered business changes the math.",
+      "callout": "BEFORE → AFTER",
+      "visual": "Extreme wide shot of a lone car driving down a slick asphalt highway at night under heavy rain."
+    },
+    {
+      "say": "How much of your home office, internet, and equipment do you actually write off right now?",
+      "callout": "",
+      "visual": "Close-up of a heavy metal security door filmed from a low angle in a cold fluorescent corridor."
+    },
+    {
+      "say": "Employees buy gear with taxed income. Registered businesses buy gear with pre-tax revenue. That is the hidden lever.",
+      "callout": "TAXED VS PRE-TAX",
+      "visual": "Silhouette of a person walking past towering concrete bridge pylons under cold sodium street lamps."
+    },
+    {
+      "say": "Where does that extra cash go when your expenses turn into deductions?",
+      "callout": "",
+      "visual": "A single set of footprints walking away from the camera down a dark wet alley at night."
+    },
+    {
+      "say": "An extra $1,000 a month from a side income, invested at 8% for 10 years, reaches $182,946.",
+      "callout": "$1,000/MO → $182,946",
+      "visual": "Extreme wide shot of a massive steel bridge structure half-hidden in thick coastal fog."
+    },
+    {
+      "say": "You put in $120,000 of that total capital. The tax savings and compounding do the heavy lifting.",
+      "callout": "",
+      "visual": "Low angle shot of a heavy freight train passing under a dark overpass, motion blurred."
+    },
+    {
+      "say": "Structure your side income as a registered entity from day one. Keep your receipts clean.",
+      "callout": "STEP ONE",
+      "visual": "Close-up of a brass key turning inside a heavy iron deadbolt in a dark doorway."
+    },
+    {
+      "say": "That is how you keep your earnings. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Cinematic shot of a lone staircase ascending into dark shadows under a single overhead light."
+    }
+  ],
+  "caption": "Your side gig isn't just weekend cash. It's a tax strategy. #money #personalfinance #sidehustle #taxtips #wealth",
+  "description": "Why treating a side income like a registered business unlocks expense write-offs and tax advantages that W-2 employees cannot access.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#sidehustle",
+    "#taxtips",
+    "#wealth"
+  ],
+  "first_comment": "What is your biggest business expense write-off right now?",
+  "facts": [
+    {
+      "claim": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)",
+      "basis": "Fact sheet: An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "loop_map": {
+    "stakes": "The W-2 tax disadvantage on side income expenses.",
+    "big_question": "Why do registered businesses get write-offs employees cannot touch?",
+    "assume": "Side hustles are just fun ways to make weekend spending money.",
+    "reveal": "Running a legitimate entity changes the tax bracket and unlocks pre-tax deductions.",
+    "rehook_beats": [
+      5,
+      7
+    ],
+    "payoff_beat": 8
+  }
+}

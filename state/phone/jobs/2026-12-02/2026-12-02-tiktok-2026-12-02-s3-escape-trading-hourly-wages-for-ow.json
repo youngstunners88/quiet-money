@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02-tiktok-2026-12-02-s3-escape-trading-hourly-wages-for-ow",
+ "kind": "tiktok",
+ "day": "2026-12-02",
+ "key": "2026-12-02-s3-escape-trading-hourly-wages-for-ownersh",
+ "status": "queued",
+ "created": "2026-12-02T04:48:00+00:00",
+ "recipe": "TikTok upload",
+ "media": [
+  {
+   "source": "production/output/2026-12-02/2026-12-02-s3-escape-trading-hourly-wages-for-ownersh/final.mp4",
+   "name": "final.mp4"
+  }
+ ],
+ "staged": true,
+ "text": "Your hourly wage has a hard ceiling because time is finite. True wealth comes from ownership stakes.\n\nThe Money Reset Kit: link in bio (paid).\n\n#money #personalfinance #wealth #business #investing\n\nEducation, not financial advice.",
+ "ai_label": "AI-generated content: on"
+}

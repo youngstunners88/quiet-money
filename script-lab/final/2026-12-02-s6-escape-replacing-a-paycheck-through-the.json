@@ -1,0 +1,100 @@
+{
+  "title": "Escape the Rat Race With High-Volume Daily Action",
+  "hook_text": "WORKING HARDER AT ONE JOB FILS",
+  "beats": [
+    {
+      "say": "Working harder at a single job will never match the exponential math of high-volume output.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone commuter walking down a massive concrete underpass at dusk, blue hour, cold fluorescent lighting."
+    },
+    {
+      "say": "You trade your finite hours for a fixed paycheck, hitting a hard wall built by time.",
+      "callout": "TIME VS WALL",
+      "visual": "Low angle shot of a heavy steel clock face mounted on a dark, rain-slick brick wall, sodium light reflecting."
+    },
+    {
+      "say": "How do you break that earnings ceiling without burning out completely?",
+      "callout": "CEILING",
+      "visual": "High angle looking down at a person's hands holding a worn leather wallet, standing on a wet subway platform."
+    },
+    {
+      "say": "Most people assume income only grows when you raise your hourly rate.",
+      "callout": "HOURLY VS VOLUME",
+      "visual": "Extreme close-up of dark coffee rippling inside a plain ceramic mug on a damp concrete ledge, cold ambient light."
+    },
+    {
+      "say": "That is wrong. The rule of 100 changes the game through sheer daily volume.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a person against a massive foggy skyscraper edge at night, single practical light far below."
+    },
+    {
+      "say": "Consider the math. 100 reach-outs a day for 100 days creates 10,000 total contacts.",
+      "callout": "100 X 100",
+      "visual": "Extreme wide shot of an empty highway cutting through dark hills at night under heavy fog, taillights fading."
+    },
+    {
+      "say": "At a hypothetical 1% yes-rate, that operational volume brings you 100 paying customers.",
+      "callout": "1% YES",
+      "visual": "Low angle shot of a solitary metal staircase spiraling up a dark industrial tower under a sodium arc light."
+    },
+    {
+      "say": "What happens when those 100 customers turn into a steady stream of replacement income?",
+      "callout": "",
+      "visual": "Extreme close-up of dark water rushing fast over smooth river stones at night, illuminated by moonlight."
+    },
+    {
+      "say": "An extra $1,000 a month from a side income, invested at 8% for 10 years, reaches $182,946.",
+      "callout": "$1,000 → $182,946",
+      "visual": "High angle shot of a single set of car keys resting on a wet asphalt curb under sodium light."
+    },
+    {
+      "say": "The catch is the relentless execution required to hit 100 actions every single day.",
+      "callout": "",
+      "visual": "Extreme wide shot of a tiny human figure standing on a vast concrete rooftop facing a foggy city skyline."
+    },
+    {
+      "say": "Build your volume model this week and stop trading time for linear pay.",
+      "callout": "",
+      "visual": "Low angle silhouette of a person walking up a steep open-air concrete bridge against a grey morning sky."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark empty intersection with rain-slick pavement reflecting a single amber streetlamp."
+    }
+  ],
+  "caption": "Working harder at a single job keeps you trapped. Use the rule of 100 to scale your output. #money #personalfinance #financialfreedom #sidehustle #wealth",
+  "description": "Learn how the rule of 100 uses high-volume daily actions to compound into replacement income, bypassing the limits of a traditional hourly wage.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#financialfreedom",
+    "#sidehustle",
+    "#wealth"
+  ],
+  "first_comment": "What volume goal are you setting for your side income this week?",
+  "facts": [
+    {
+      "claim": "100 reach-outs a day for 100 days = 10,000 contacts; at a 1% yes-rate that is 100 customers",
+      "basis": "Rule of 100 volume math from fact sheet"
+    },
+    {
+      "claim": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946",
+      "basis": "Side income compounding math from fact sheet"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "The viewer's finite time trapped behind a fixed paycheck earnings ceiling.",
+    "big_question": "How do you break that earnings ceiling without burning out completely?",
+    "assume": "Income only grows when you raise your hourly rate.",
+    "reveal": "Income scales exponentially through high-volume daily output like the rule of 100.",
+    "rehook_beats": [
+      6,
+      8
+    ],
+    "payoff_beat": 9
+  }
+}

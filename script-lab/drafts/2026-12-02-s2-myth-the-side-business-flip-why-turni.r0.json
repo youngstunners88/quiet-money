@@ -1,0 +1,96 @@
+{
+  "title": "The Side Business Tax Shift Most Employees Miss",
+  "hook_text": "STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY",
+  "beats": [
+    {
+      "say": "Stop treating your side hustle like a hobby.",
+      "callout": "",
+      "visual": "Extreme close-up of a lone smartphone screen resting on dark wet asphalt under a single sodium streetlamp."
+    },
+    {
+      "say": "The tax code rewards business owners in ways employees are legally blocked from seeing.",
+      "callout": "W-2 VS LLC",
+      "visual": "Low angle shot of a massive concrete brutalist office tower cutting into a cold blue hour sky."
+    },
+    {
+      "say": "Most people think weekend earnings are just extra fun money for the month.",
+      "callout": "HOBBY INCOME",
+      "visual": "Silhouette of a person walking across an empty highway bridge against a heavy gray overcast sky."
+    },
+    {
+      "say": "They report every dollar on personal forms and pay standard income tax on the gross.",
+      "callout": "GROSS VS NET",
+      "visual": "High angle shot of rain falling onto a dark empty intersection with sharp white lane lines."
+    },
+    {
+      "say": "That choice leaves thousands of dollars on the table every single year.",
+      "callout": "$1,000 / MO",
+      "visual": "Extreme wide shot of a solitary freight train crossing a vast steel bridge over dark water."
+    },
+    {
+      "say": "An extra $1,000 a month from a side income invested at 8% for 10 years adds up to $182,946.",
+      "callout": "10 YEARS",
+      "visual": "Close-up of weathered steel rivets on a rusted bridge girder under harsh cold fluorescent light."
+    },
+    {
+      "say": "How do you capture those funds before the tax man takes his cut?",
+      "callout": "",
+      "visual": "Silhouette of a lone figure standing at the edge of a concrete parking deck at night."
+    },
+    {
+      "say": "The secret is structuring your side income as a registered business from day one.",
+      "callout": "STEP ONE",
+      "visual": "Low angle shot of heavy iron factory gates locked tight against a foggy industrial backdrop."
+    },
+    {
+      "say": "Legitimate business entities unlock expense write-offs that salaried workers can never touch.",
+      "callout": "TAX WRITE-OFFS",
+      "visual": "Extreme close-up of heavy water drops sliding down a cold dark glass windowpane."
+    },
+    {
+      "say": "Your gear, your internet, and your travel instantly become legitimate deductions.",
+      "callout": "",
+      "visual": "High angle shot of empty concrete steps leading down into a dark subway station."
+    },
+    {
+      "say": "Structure the entity first, keep clean records, and let the tax code work for you.",
+      "callout": "",
+      "visual": "Silhouette of a person walking alone down the middle of a wide empty city street at dusk."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a massive suspension bridge fading away into thick morning coastal fog."
+    }
+  ],
+  "caption": "The tax code rewards business owners in ways employees are legally blocked from seeing. Stop treating your side hustle like a hobby and structure it right.\n\n#personalfinance #moneytips #sidehustle #taxes #wealthbuilding",
+  "description": "Discover why treating a side hustle as a registered business unlocks massive tax write-offs that W-2 employees miss.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#sidehustle",
+    "#taxes",
+    "#wealthbuilding"
+  ],
+  "first_comment": "Are you currently running your side income as a registered business or a sole proprietorship?",
+  "facts": [
+    {
+      "claim": "An extra $1,000 a month from a side income invested at 8% for 10 years adds up to $182,946",
+      "basis": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "loop_map": {
+    "stakes": "Weekend side earnings left unprotected on personal tax returns.",
+    "big_question": "How do you capture those funds before taxes take their cut?",
+    "assume": "Side hustles are just fun ways to make weekend spending money.",
+    "reveal": "Running a legitimate business entity unlocks expense write-offs that W-2 employees can never touch.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

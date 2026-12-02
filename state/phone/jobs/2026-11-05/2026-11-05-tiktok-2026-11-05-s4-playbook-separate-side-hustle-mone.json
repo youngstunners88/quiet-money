@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-05",
  "key": "2026-11-05-s4-playbook-separate-side-hustle-money-from",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-05T10:25:15+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "The first dollar of your side hustle should NEVER hit your checking. Here’s how to fix it in 15 minutes.\n\nFree reset checklist: link in bio.\n\n#SideHustle #MoneyRules #TaxTips #PersonalFinance #MoneyPsychology #QuietMoney\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

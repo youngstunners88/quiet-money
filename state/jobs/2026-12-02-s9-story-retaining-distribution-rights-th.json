@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-02-s9-story-retaining-distribution-rights-th",
+  "pillar": "story",
+  "topic": "Retaining Distribution Rights: The Fight That Paid Out for Decades",
+  "day": "2026-12-02",
+  "slot": 9,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:34:10Z",
+      "words": 166
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:35:13Z",
+      "seconds": 63.213,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:37:37Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:40:36Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:40:36Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:40:36Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:44:52Z",
+      "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:47:43Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:47:43Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:47:43Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Taking zero upfront cash in exchange for total ownership of rights and distribution.",
+    "hook": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
+    "title": "The $0 Fight That Made Millions in Retained Rights",
+    "style": "cinematic",
+    "look": {
+      "composition": "center",
+      "camera": "tilt",
+      "grade": "warm"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-03/slot5-story",
+        "post_at": "2026-12-03T21:00:00-05:00"
+      }
+    }
+  },
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 991,
+    "tts:edge:chars": 988
+  },
+  "notes": [
+    "TikTok wording lint: flagged words reworded (meaning kept); re-voiced"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "The Rule of 100: How Pure Volume Compounds Results",
+  "hook_text": "THE RULE OF 100 FOR WEALTH",
+  "beats": [
+    {
+      "say": "Most people fail to build an asset because they quit after trying ten times instead of 100.",
+      "callout": "",
+      "visual": "High angle, silhouette of a solitary worker walking down a rain-slick street under cold blue hour sodium lights."
+    },
+    {
+      "say": "They send ten emails, get zero replies, and assume the strategy doesn't work.",
+      "callout": "10 VS 100",
+      "visual": "Cold fluorescent light spilling across an empty modern office building at night, extreme low angle."
+    },
+    {
+      "say": "But what actually happens when you scale that output by 100 times?",
+      "callout": "",
+      "visual": "Fog cutting across a massive city skyline at dusk, extreme wide shot of quiet steel bridges."
+    },
+    {
+      "say": "You think you need a brilliant idea to escape the nine-to-five grind.",
+      "callout": "IDEA VS VOLUME",
+      "visual": "Single practical lamp illuminating a dark wooden desk inside an empty concrete loft."
+    },
+    {
+      "say": "But raw volume beats talent when you're starting from absolute zero.",
+      "callout": "",
+      "visual": "Wet asphalt reflecting red taillights on a deserted highway under heavy midnight rain."
+    },
+    {
+      "say": "The Rule of 100 says if you do 100 reach-outs a day for 100 days, that's 10,000 contacts.",
+      "callout": "10,000 CONTACTS",
+      "visual": "Overhead wide angle of an empty industrial warehouse illuminated by one overhead beam."
+    },
+    {
+      "say": "At a simple 1% response rate, that single push creates 100 paying customers.",
+      "callout": "1% = 100",
+      "visual": "Silhouette standing at the edge of a high skyscraper roof looking over a foggy bay."
+    },
+    {
+      "say": "If that side income yields an extra $1,000 a month, look at what compounding does next.",
+      "callout": "",
+      "visual": "Extreme close-up of hands typing on a mechanical keyboard under a solitary warm desk light."
+    },
+    {
+      "say": "Invested at 8% a year, that extra $1,000 monthly turns into $182,946 after ten years.",
+      "callout": "FROM → $182,946",
+      "visual": "Dramatic low-angle view of massive glass skyscraper facades reaching into dark storm clouds."
+    },
+    {
+      "say": "Here's the honest catch: doing 100 daily actions takes massive effort, and most attempts get rejected.",
+      "callout": "THE HONEST CATCH",
+      "visual": "Rain hitting a dark window pane overlooking an empty city avenue illuminated by streetlights."
+    },
+    {
+      "say": "This week, pick one output—like 10 sales calls a day—and hit 100 without stopping.",
+      "callout": "STEP ONE",
+      "visual": "High angle silhouette walking across a vast, quiet concrete plaza at dawn."
+    },
+    {
+      "say": "That's how you break financial ceilings. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone runner on an open coastal highway under a dark morning sky."
+    }
+  ],
+  "caption": "Volume beats genius every single time. Here is how the Rule of 100 turns raw repetition into real passive growth.\n\n#money #personalfinance #ratrace #financialfreedom #compounding",
+  "description": "Learn how the Rule of 100 breaks through income ceilings. By committing to pure volume and investing the extra revenue at 8% a year, simple consistency compounds into major wealth.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#ratrace",
+    "#financialfreedom",
+    "#compounding"
+  ],
+  "first_comment": "What is one output you could commit to doing 100 times this month?",
+  "facts": [
+    {
+      "claim": "100 reach-outs a day for 100 days equals 10,000 contacts, yielding 100 customers at a 1% response rate.",
+      "basis": "Fact sheet volume math: 100 reach-outs/day x 100 days = 10,000 contacts; 1% yes-rate = 100 customers."
+    },
+    {
+      "claim": "An extra $1,000 a month invested at 8% a year turns into $182,946 after 10 years.",
+      "basis": "Fact sheet math: $1,000/month side income invested at 8% for 10 years = $182,946."
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Most people quit building assets after ten tries, capping their financial growth.",
+    "big_question": "What happens to your wealth when you scale one daily output by 100 times?",
+    "assume": "You need a brilliant idea or rare talent to escape the paycheck grind.",
+    "reveal": "Pure volume of 100 daily actions creates customers and cash flow that compound into $182,946.",
+    "rehook_beats": [
+      3,
+      8
+    ],
+    "payoff_beat": 9
+  }
+}

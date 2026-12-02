@@ -1,0 +1,96 @@
+{
+  "title": "Escape the Rat Race With the Rule of 100",
+  "hook_text": "WORKING HARDER AT A SINGLE JOB FAILS",
+  "beats": [
+    {
+      "say": "Working harder at a single job will never match the exponential math of high-volume output.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary commuter walking down a massive, rain-slick concrete underpass in the blue hour."
+    },
+    {
+      "say": "You grind forty hours a week, yet your savings barely move. Why does your paycheck hit a hard ceiling?",
+      "callout": "PAYCHECK → CEILING",
+      "visual": "Low angle of a heavy steel warehouse door partially shut under harsh sodium streetlights."
+    },
+    {
+      "say": "Most people assume working longer hours is the only way to earn more money.",
+      "callout": "HOURS VS OUTPUT",
+      "visual": "Close up of a hand sliding a metal latch into place on a dark, weathered wooden fence."
+    },
+    {
+      "say": "That assumption traps you in a linear trade where your time directly limits your income.",
+      "callout": "LINEAR VS EXPONENTIAL",
+      "visual": "Extreme close up of water droplets sliding down a cold, wet windowpane at night."
+    },
+    {
+      "say": "What if you measured daily actions instead of hours worked? How do top earners break past the ceiling?",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a person standing alone on a vast, windswept bridge pier at twilight."
+    },
+    {
+      "say": "Enter the rule of 100 volume model. You commit to executing one specific task one hundred times every single day.",
+      "callout": "STEP TWO",
+      "visual": "Overhead high angle of a plain wooden desk with a single unlit desk lamp in a dark room."
+    },
+    {
+      "say": "Let us look at the raw math. Doing 100 reach-outs a day for 100 days creates 10,000 total contacts.",
+      "callout": "100 × 100",
+      "visual": "Extreme wide shot of a massive empty freight yard under pale cold fluorescent security lights."
+    },
+    {
+      "say": "Even at a modest one percent conversion rate, that high volume yields 100 paying customers.",
+      "callout": "10,000 → 100",
+      "visual": "Low angle looking up at a towering concrete bridge structure cut by deep shadows."
+    },
+    {
+      "say": "Can high volume replace your paycheck faster than climbing a corporate ladder?",
+      "callout": "",
+      "visual": "Silhouette of a worker walking away down a long, empty industrial corridor."
+    },
+    {
+      "say": "The honest catch is the brutal execution required. Most people quit by day ten.",
+      "callout": "",
+      "visual": "Extreme close up of wet asphalt reflecting a single distant red tail light."
+    },
+    {
+      "say": "High-volume output breaks the ceiling because volume beats perfection every single time.",
+      "callout": "",
+      "visual": "Wide shot of a single figure standing at the edge of a massive concrete dam at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark highway stretching into a misty, fog-cut horizon."
+    }
+  ],
+  "caption": "Working harder at your job keeps you trapped in linear math. The rule of 100 flips the script through sheer volume. #ratrace #personalfinance #moneymakermoves #financialfreedom #wealthbuilding",
+  "description": "Discover how the rule of 100 replaces a traditional paycheck by swapping linear hourly work for exponential daily volume. Learn the math behind high-output systems.",
+  "hashtags": [
+    "#ratrace",
+    "#personalfinance",
+    "#moneymakermoves",
+    "#financialfreedom",
+    "#wealthbuilding"
+  ],
+  "first_comment": "What is one high-volume action you can commit to starting tomorrow?",
+  "facts": [
+    {
+      "claim": "100 reach-outs a day for 100 days = 10,000 contacts; at a 1% yes-rate that's 100 customers",
+      "basis": "Rule of 100 volume math from the fact sheet"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "The viewer's paycheck hitting a hard ceiling despite working forty hours a week",
+    "big_question": "How do top earners break past the ceiling?",
+    "assume": "Working longer hours is the only way to earn more money",
+    "reveal": "High-volume daily output creates exponential results instead of a linear trade",
+    "rehook_beats": [
+      5,
+      9
+    ],
+    "payoff_beat": 11
+  }
+}

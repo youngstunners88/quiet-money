@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-02-s3-escape-trading-hourly-wages-for-ownersh",
+  "pillar": "escape",
+  "topic": "Trading Hourly Wages for Ownership Stake in a Business",
+  "day": "2026-12-02",
+  "slot": 3,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:43:58Z",
+      "words": 175
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:45:10Z",
+      "seconds": 63.223,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:48:42Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:54:13Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:54:13Z",
+      "score": 92
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:54:13Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:24:52Z",
+      "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:27:55Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:27:55Z",
+      "score": 92
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:27:55Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Explain the four ways to earn by contrasting linear wages with equity ownership using simple math.",
+    "hook": "Trading your hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+    "title": "Trading Hourly Wages for Equity Ownership",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "drift",
+      "grade": "night"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-trading-hourly-wages-for-ownersh/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s3-escape-trading-hourly-wages-for-ownersh/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-02/slot4-escape",
+        "post_at": "2026-12-02T18:30:00-05:00"
+      }
+    }
+  },
+  "scores": {
+    "gauntlet": 92,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 970,
+    "tts:edge:chars": 962
+  },
+  "notes": [
+    "TikTok wording lint: flagged words reworded (meaning kept); re-voiced"
+  ]
+}

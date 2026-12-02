@@ -1,0 +1,96 @@
+{
+  "title": "Why Your Social Circle Dictates Your Financial Ceiling",
+  "hook_text": "YOUR INCOME MATCHES YOUR FIVE CLOSEST FRIENDS",
+  "beats": [
+    {
+      "say": "Psychologists note that your habits and income tend to mirror the five people you spend the most time with.",
+      "callout": "",
+      "visual": "Extreme low angle of a lone silhouette walking across a rain-slick concrete bridge at dusk."
+    },
+    {
+      "say": "So why do most people stay stuck in the exact same financial bracket for decades?",
+      "callout": "STUCK",
+      "visual": "Cinematic shot of a rusted iron gate slowly swinging shut in the cold blue hour."
+    },
+    {
+      "say": "You assume hard work alone breaks your financial ceiling.",
+      "callout": "EFFORT VS CIRCLE",
+      "visual": "Extreme close up of work-calloused hands gripping cold stone under a single sodium light."
+    },
+    {
+      "say": "The truth is your peer group sets an invisible limit on your ambition and risk tolerance.",
+      "callout": "THE CEILING",
+      "visual": "Low angle of a towering glass office facade fading into heavy fog at night."
+    },
+    {
+      "say": "If your circle treats debt as normal and saving as optional, you will adopt those exact rules.",
+      "callout": "DEBT VS SAVINGS",
+      "visual": "Silhouette of a person standing at the edge of a vast concrete parking garage rooftop."
+    },
+    {
+      "say": "How do you break this ceiling without burning every bridge you have?",
+      "callout": "STEP ONE",
+      "visual": "Extreme wide shot of a solitary figure walking down an empty highway at night under sodium light."
+    },
+    {
+      "say": "Most think you need to cut off everyone instantly to move up.",
+      "callout": "ASSUME VS FACT",
+      "visual": "Cold fluorescent light cutting across an empty subway car floor in stark shadows."
+    },
+    {
+      "say": "That fails because isolation destroys momentum.",
+      "callout": "STEP TWO",
+      "visual": "Sodium light reflecting off wet asphalt on a deserted downtown street corner."
+    },
+    {
+      "say": "Instead, you must consciously add one peer who operates at the level you want to reach.",
+      "callout": "",
+      "visual": "Low angle shot of a massive concrete bridge support cutting the frame in half."
+    },
+    {
+      "say": "The catch is the brutal friction of outgrowing old comfort zones and facing rejection.",
+      "callout": "",
+      "visual": "Single practical light casting a long, dark silhouette down an empty industrial corridor."
+    },
+    {
+      "say": "This week, audit your time and schedule one conversation with someone ahead of your financial mark.",
+      "callout": "",
+      "visual": "Extreme wide view of a skyline at blue hour with cold mist hugging the base of the towers."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a single figure standing firm against a massive concrete wall at dusk."
+    }
+  ],
+  "caption": "Your circle sets your financial ceiling whether you realize it or not. #PersonalFinance #MoneyMindset #WealthBuilding #FinancialFreedom #QuietMoney",
+  "description": "How your peer group dictates your financial trajectory, why isolation fails, and the exact move to make this week to break your ceiling.",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyMindset",
+    "#WealthBuilding",
+    "#FinancialFreedom",
+    "#QuietMoney"
+  ],
+  "first_comment": "What is one financial goal your current circle thinks is impossible?",
+  "facts": [
+    {
+      "claim": "Psychologists note that your habits and income tend to mirror the five people you spend the most time with.",
+      "basis": "Documented psychological principle regarding peer proximity and behavioral mimicry."
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your income and habits matching your five closest friends.",
+    "big_question": "Why do most people stay stuck in the exact same financial bracket for decades?",
+    "assume": "Hard work alone breaks your financial ceiling.",
+    "reveal": "Your peer group sets an invisible limit on your ambition and risk tolerance.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 11
+  }
+}

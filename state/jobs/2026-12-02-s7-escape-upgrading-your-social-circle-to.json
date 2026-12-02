@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-02-s7-escape-upgrading-your-social-circle-to",
+  "pillar": "escape",
+  "topic": "Upgrading Your Social Circle to Break Financial Ceilings",
+  "day": "2026-12-02",
+  "slot": 7,
+  "status": "held",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T03:37:30Z",
+      "words": 177
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T03:38:34Z",
+      "seconds": 63.204,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T03:40:32Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T03:43:42Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T03:43:42Z",
+      "score": 88
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T03:43:42Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T03:43:42Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Demonstrate how the framework of your circle setting your ceiling dictates your financial trajectory.",
+    "hook": "Your current income is an exact mathematical average of the five people you spend the most time with.",
+    "title": "Upgrade Your Circle, Break Your Financial Ceiling",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "punch",
+      "grade": "night"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-escape-upgrading-your-social-circle-to/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-escape-upgrading-your-social-circle-to/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 88,
+    "passed": false
+  },
+  "cost": {
+    "tts:gemini:chars": 1025
+  },
+  "notes": [
+    "held for review: originality, judge_facts"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "The Hidden Leak Draining Your Monthly Paycheck",
+  "hook_text": "YOUR CAR IS LEAKING CASH",
+  "beats": [
+    {
+      "say": "That car in your driveway isn't an asset just because you need it for work.",
+      "callout": "",
+      "visual": "Low angle shot of a parked sedan on wet asphalt at night under a flickering sodium streetlamp, atmospheric fog surrounding it."
+    },
+    {
+      "say": "Because it takes money out of your pocket every month, it's actually a liability.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Extreme close-up of dark gloved hands holding a leather steering wheel inside a dim car cabin, rain-slick windshield reflecting red lights."
+    },
+    {
+      "say": "Most people assume buying expensive items builds net worth. That's why paychecks constantly disappear.",
+      "callout": "",
+      "visual": "High angle view over a silent residential street during blue hour, long shadows stretching across concrete driveways."
+    },
+    {
+      "say": "So where is your hard-earned money secretly leaking away every single month?",
+      "callout": "",
+      "visual": "Wide view of an empty concrete underpass at night, dark puddles catching sodium glare on wet asphalt."
+    },
+    {
+      "say": "Take a simple $5 daily habit. It drains $1,825 out of your account every single year.",
+      "callout": "$5/DAY = $1,825/YR",
+      "visual": "Extreme close-up of steam rising from a single paper coffee cup sitting on a cold outdoor metal bench, morning fog background."
+    },
+    {
+      "say": "If invested monthly at 8% for 30 years, that exact $5 habit grows into $226,659.",
+      "callout": "$1,825 → $226,659",
+      "visual": "Silhouette of a lone person looking out from a high bridge at dawn, mist rising off open water below."
+    },
+    {
+      "say": "Even a small $15 monthly subscription silently pulls $1,800 out of your wallet over 10 years.",
+      "callout": "$15/MO → $1,800",
+      "visual": "Low angle wide shot of a glass corporate skyscraper towering into low-hanging clouds at night, single fluorescent window glowing."
+    },
+    {
+      "say": "How do you break out of this cycle and make your paycheck work for you?",
+      "callout": "",
+      "visual": "Dramatic perspective of an open, empty highway stretching into the foggy night, distant yellow streetlights casting orange beams."
+    },
+    {
+      "say": "Step one: audit every expense and tag anything that drains cash as a liability.",
+      "callout": "STEP ONE",
+      "visual": "High angle view of a simple metal key sitting on an icy, dark table under a single stark spotlight."
+    },
+    {
+      "say": "Step two: redirect just $200 a month into real assets compounding at 8% annually.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of dark cargo containers at an industrial shipping dock at twilight, cold blue light reflecting on damp ground."
+    },
+    {
+      "say": "In 30 years, you put in $72,000, but compound growth builds it into $298,072.",
+      "callout": "$72,000 → $298,072",
+      "visual": "Low angle view of a rugged mountain ridge line at dawn, golden light breaking through heavy gray mist."
+    },
+    {
+      "say": "The honest catch is staying patient over decades without touching the principal balance.",
+      "callout": "",
+      "visual": "High angle shot of a weathered clock face resting on a dark slate floor, cool morning shadow cutting across it."
+    },
+    {
+      "say": "Stop funding liabilities first so you can build real freedom. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a person walking across an open concrete plaza at blue hour toward city lights in the distance."
+    }
+  ],
+  "caption": "The difference between an asset and a liability isn't what it costs—it's which direction the money flows. Stop funding hidden leaks.\n\n#money #personalfinance #financialfreedom #wealthbuilding #quietmoney",
+  "description": "Learn the simple rule defining assets versus liabilities and how small daily expenses bleed monthly paychecks. Discover the compound math of redirecting $200 a month into wealth-building assets.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#financialfreedom",
+    "#wealthbuilding",
+    "#moneytips"
+  ],
+  "first_comment": "What's one hidden monthly liability you can cut this week?",
+  "facts": [
+    {
+      "claim": "$5/day habit equals $1,825/year, which becomes $226,659 if invested monthly at 8% for 30 years.",
+      "basis": "Money Fact Sheet calculation: $5/day habit = $1,825/year; invested monthly at 8% for 30 years = $226,659"
+    },
+    {
+      "claim": "A $15/month subscription costs $1,800 over 10 years.",
+      "basis": "Money Fact Sheet calculation: A $15/month subscription for 10 years = $1,800"
+    },
+    {
+      "claim": "$200/month invested for 30 years at 8%/yr monthly compounding yields $298,072 from $72,000 principal.",
+      "basis": "Money Fact Sheet calculation: $200/month invested for 30 years at 8%/yr (monthly compounding) = $298,072 (you put in $72,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your car and daily habits take cash out of your pocket every single month.",
+    "big_question": "Where is your monthly paycheck secretly leaking away, and how do you stop it?",
+    "assume": "Most people assume high-value purchases are assets that build net worth.",
+    "reveal": "Assets put money in your pocket, while liabilities continuously drain cash flow.",
+    "rehook_beats": [
+      4,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

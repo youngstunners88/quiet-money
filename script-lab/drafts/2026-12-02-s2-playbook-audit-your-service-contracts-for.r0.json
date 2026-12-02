@@ -1,0 +1,100 @@
+{
+  "title": "Lower Your Bills in 10 Minutes with This Retention Script",
+  "hook_text": "YOUR LOYALTY COSTS YOU $30/MONTH",
+  "beats": [
+    {
+      "say": "Your internet bill quietly steals $30 extra every month to reward your loyalty.",
+      "callout": "",
+      "visual": "Silhouette of a dark Wi-Fi router glowing with cold blue light on a rain-slick windowsill at night, blue hour lighting."
+    },
+    {
+      "say": "Service providers reserve their absolute lowest rates for total strangers who just signed up.",
+      "callout": "",
+      "visual": "Low angle extreme wide shot of tall glass corporate telecom headquarters reflecting on wet asphalt under cold fluorescent light."
+    },
+    {
+      "say": "Most people assume moving to a new company is the only way to lower it.",
+      "callout": "",
+      "visual": "Silhouette of a hand holding a glowing dark smartphone screen against a foggy city highway at night."
+    },
+    {
+      "say": "That's wrong. You can force your current provider to drop your rate right now.",
+      "callout": "NEW VS OLD",
+      "visual": "High angle shot down a stark concrete stairwell bathed in harsh yellow sodium streetlight, deep contrast shadows."
+    },
+    {
+      "say": "How does a simple 10 minute phone call recover hundreds in hidden annual savings?",
+      "callout": "",
+      "visual": "Extreme close up of an vintage telephone handset resting on a dark desk, lit by a single practical warm desk lamp."
+    },
+    {
+      "say": "Step one. Look up current new-customer promotions from competing service providers in your zip code.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of hands resting on a sleek laptop keyboard in a pitch-black room with cold monitor backlight."
+    },
+    {
+      "say": "Step two. Call support, ask for the retention department, and quote that exact competitor price.",
+      "callout": "STEP TWO",
+      "visual": "Low angle shot of thick industrial fiber optic cables hanging along a cavernous dark sodium-lit underpass."
+    },
+    {
+      "say": "What should you do if the customer service representative refuses to match the discount?",
+      "callout": "",
+      "visual": "A single lit window in a massive dark residential apartment complex tower at midnight during heavy rain."
+    },
+    {
+      "say": "Step three. Ask to schedule a full cancellation date to trigger their internal price match.",
+      "callout": "STEP THREE",
+      "visual": "Back of a figure in a dark coat standing on a high rooftop edge looking over a misty skyline at early blue hour."
+    },
+    {
+      "say": "Overpaying on a simple $15/month subscription wastes $1,800 over a 10 year period.",
+      "callout": "$15/MO → $1,800",
+      "visual": "Extreme close up of paper bank statement pages stacked on dark wood, illuminated by a low single candle beam."
+    },
+    {
+      "say": "Investing $100/month saved from bills at 8% monthly compounding yields $149,036 over 30 years.",
+      "callout": "$100/MO → $149,036",
+      "visual": "Extreme wide shot of a solitary silhouette standing at the end of a concrete pier reaching into foggy ocean water."
+    },
+    {
+      "say": "Reclaim your cash and stop paying the loyalty tax. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Low angle shot of glass skyscrapers extending into dark night sky with wet street pavement reflecting city lights."
+    }
+  ],
+  "caption": "Service providers quietly penalize existing customers. Here is how to lower your monthly bill in 10 minutes.\n\n#money #personalfinance #moneytips #financialliteracy #budgeting",
+  "description": "Learn the simple 3-step retention call script to match new customer rates on internet, phone, and utility bills. Reclaim your cash flow and compound your savings.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#moneytips",
+    "#financialliteracy",
+    "#budgeting"
+  ],
+  "first_comment": "When was the last time you negotiated your internet or cable bill?",
+  "facts": [
+    {
+      "claim": "A $15 monthly subscription fee costs $1,800 over 10 years.",
+      "basis": "MONEY FACT SHEET: A $15/month subscription for 10 years = $1,800"
+    },
+    {
+      "claim": "$100 monthly invested at 8% compounded monthly grows to $149,036 over 30 years.",
+      "basis": "MONEY FACT SHEET: $100/month invested for 30 years at 8%/yr (monthly compounding) = $149,036 (you put in $36,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your internet bill quietly steals $30 extra every month to reward your loyalty.",
+    "big_question": "How does a simple 10 minute phone call recover hundreds in hidden annual savings?",
+    "assume": "You must cancel your plan and switch to a new provider to get lower pricing.",
+    "reveal": "Requesting a formal cancellation date triggers unlisted retention discounts on your existing account.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

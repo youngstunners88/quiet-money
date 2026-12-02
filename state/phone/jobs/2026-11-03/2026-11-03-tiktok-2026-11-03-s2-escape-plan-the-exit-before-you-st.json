@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-03",
  "key": "2026-11-03-s2-escape-plan-the-exit-before-you-start",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-03T09:54:24+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Buyers pay for systems, not your personal hustle. Here is why you plan the exit before day one.\n\nFree reset checklist: link in bio.\n\n#money #business #wealth #financialfreedom #exitstrategy\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

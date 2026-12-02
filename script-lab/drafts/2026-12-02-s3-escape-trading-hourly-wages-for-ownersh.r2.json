@@ -1,0 +1,100 @@
+{
+  "title": "Trading Hourly Wages for Equity Ownership",
+  "hook_text": "YOUR HOURLY PAYCHECK HAS A HARD CEILING",
+  "beats": [
+    {
+      "say": "Trading your hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone commuter walking under a massive concrete highway overpass at blue hour."
+    },
+    {
+      "say": "How do you break past that limit when there are only 24 hours in a single day?",
+      "callout": "",
+      "visual": "Low angle close-up of a rusted industrial clock ticking in the cold fluorescent light of an empty warehouse."
+    },
+    {
+      "say": "Most people assume working harder at a hourly job is the only way to earn more cash.",
+      "callout": "WAGES VS EQUITY",
+      "visual": "Silhouette of a person hunched over a heavy wooden desk illuminated by a single practical brass lamp."
+    },
+    {
+      "say": "That is linear math. It pays for your time once, but never builds a lasting asset.",
+      "callout": "",
+      "visual": "Extreme close-up of heavy iron gears grinding together in dim sodium light on a wet asphalt floor."
+    },
+    {
+      "say": "What happens when your income detaches entirely from the hours you physically spend working?",
+      "callout": "",
+      "visual": "High angle shot of empty subway tracks cutting through fog under a cold concrete ridge line."
+    },
+    {
+      "say": "The four ways to earn are selling your time, owning a system, owning capital, or owning equity.",
+      "callout": "FOUR WAYS TO EARN",
+      "visual": "Cinematic wide shot of a dark shipping yard lit by harsh sodium floodlights against open water."
+    },
+    {
+      "say": "Time trading caps out fast. Capital and equity compound without you lifting a finger.",
+      "callout": "TIME VS OWNERSHIP",
+      "visual": "Single practical light casting sharp shadows across a towering stack of iron shipping containers at night."
+    },
+    {
+      "say": "How does an ordinary earner trade a linear wage for a real business stake?",
+      "callout": "",
+      "visual": "Low angle shot of a massive suspension bridge tower cutting through a heavy grey coastal fog."
+    },
+    {
+      "say": "You start by taking a fractional slice of profits or equity instead of a pure cash raise.",
+      "callout": "STEP ONE",
+      "visual": "Macro shot of a wet steel cable dripping rain under cold fluorescent highway lighting."
+    },
+    {
+      "say": "The honest catch is risk. Equity can drop to zero if the business fails to clear its debts.",
+      "callout": "THE HONEST CATCH",
+      "visual": "Extreme wide shot of a lonely rusted railway line vanishing into a dark mountain tunnel at dusk."
+    },
+    {
+      "say": "Trade the hourly trap for ownership stakes today.",
+      "callout": "",
+      "visual": "Silhouette of a lone figure standing on a wet concrete ledge overlooking a sprawling dark city."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary sodium street lamp glowing through heavy night fog on an empty highway."
+    }
+  ],
+  "caption": "Your hourly wage has a hard ceiling because time is finite. True wealth comes from ownership stakes. #money #personalfinance #wealth #business #investing",
+  "description": "Trading hourly wages for equity ownership is the key to breaking income ceilings. Learn the four ways to earn and how to transition from linear wages to business ownership.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#business",
+    "#investing"
+  ],
+  "first_comment": "Which of the four ways to earn are you relying on right now?",
+  "facts": [
+    {
+      "claim": "Linear wages hit a permanent ceiling because time is finite",
+      "basis": "Pillar framework on the four ways to earn and hourly wage limits"
+    },
+    {
+      "claim": "The four ways to earn are selling time, owning systems, capital, and equity",
+      "basis": "Established business ownership and wealth building framework"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Hourly wages have a permanent income ceiling",
+    "big_question": "How do you break past that limit when time is finite?",
+    "assume": "Most people think working harder at a job is the only way to earn more",
+    "reveal": "True wealth comes from owning equity and systems, not selling time",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

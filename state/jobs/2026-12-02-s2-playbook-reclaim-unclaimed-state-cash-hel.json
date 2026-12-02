@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-s2-playbook-reclaim-unclaimed-state-cash-hel",
+  "pillar": "playbook",
+  "topic": "Reclaim Unclaimed State Cash Held in Your Name",
+  "day": "2026-12-02",
+  "slot": 2,
+  "status": "failed",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:42:26Z",
+      "words": 173
+    },
+    {
+      "from": "scripted",
+      "to": "failed",
+      "ts": "2026-12-02T02:43:07Z",
+      "error": "all tts providers failed: edge: ProviderError: edge: ClientConnectorCertificateError: Cannot connect to host speech.platform.bing.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VER"
+    }
+  ],
+  "artifacts": {
+    "angle": "Search official government databases to locate and initiate recovery of forgotten utility deposits, tax refunds, or uncashed checks.",
+    "hook": "Billions of dollars sit in government unclaimed property databases right now, waiting for people to claim funds they forgot existed.",
+    "title": "How to Claim Forgotten State Cash in 15 Minutes"
+  },
+  "scores": {},
+  "cost": {},
+  "notes": [
+    "all tts providers failed: edge: ProviderError: edge: ClientConnectorCertificateError: Cannot connect to host speech.platform.bing.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-sig | elevenlabs: ProviderError: elevenlabs 401: {\"detai"
+  ]
+}

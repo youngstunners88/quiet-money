@@ -1,0 +1,96 @@
+{
+  "title": "How to Claim Forgotten State Cash in 15 Minutes",
+  "hook_text": "CLAIM YOUR FORGOTTEN STATE CASH TODAY",
+  "beats": [
+    {
+      "say": "A forgotten utility deposit from 2018 might sit in a state vault right now.",
+      "callout": "",
+      "visual": "Extreme close up of a dusty paper deposit receipt under cold fluorescent light on raw concrete."
+    },
+    {
+      "say": "Utility companies, past employers, and insurance firms hand uncashed checks directly over to state treasuries.",
+      "callout": "UNCASHED CHECKS",
+      "visual": "High angle wide shot of a dim state government archive room filled with metal filing cabinets under sodium light."
+    },
+    {
+      "say": "So why aren't state officials mailing that forgotten cash back to your doorstep automatically?",
+      "callout": "",
+      "visual": "Low angle silhouette of a solitary person standing outside a massive concrete state treasury building during blue hour."
+    },
+    {
+      "say": "Most people think state agencies aggressively track you down when they owe you money.",
+      "callout": "MYTH VS FACT",
+      "visual": "Silhouette of a figure standing in a long empty corridor with cold fluorescent light overhead."
+    },
+    {
+      "say": "But states just sit on it while $100 today drops to $55 after 20 years of 3% inflation.",
+      "callout": "$100 → $55",
+      "visual": "Extreme wide shot of an empty wet asphalt street at night reflecting amber streetlight glows under heavy rain."
+    },
+    {
+      "say": "How much of your cash is trapped in government database records right now?",
+      "callout": "",
+      "visual": "Fog cutting through a cold city skyline at dawn viewed from a high bridge structure."
+    },
+    {
+      "say": "Step one. Go to missingmoney.com, the official free search tool used by state administrators.",
+      "callout": "STEP ONE",
+      "visual": "Extreme close up of hands typing on a dark keyboard illuminated by a single practical light."
+    },
+    {
+      "say": "What if an old landlord or employer sent your check to the wrong state?",
+      "callout": "",
+      "visual": "Wide shot of an empty rain-slick highway stretching toward distant horizon lights during twilight."
+    },
+    {
+      "say": "Step two. Select matching claims for utility deposits, uncashed paychecks, or forgotten tax refunds.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of a person standing behind a glass portal inside a concrete underpass at night."
+    },
+    {
+      "say": "Step three. Upload your government identification to verify ownership and request your direct payout.",
+      "callout": "STEP THREE",
+      "visual": "Silhouette against foggy weather outside a massive concrete structure at night."
+    },
+    {
+      "say": "Billions sit unclaimed because states wait for you to ask, not the other way around.",
+      "callout": "BILLIONS UNCLAIMED",
+      "visual": "Extreme wide shot of a huge empty marble hall inside a municipal building under a single practical spotlight."
+    },
+    {
+      "say": "Follow for the money rules school never taught you, and check state vaults today.",
+      "callout": "",
+      "visual": "High angle view of wet asphalt reflecting red and yellow tail lights during blue hour."
+    }
+  ],
+  "caption": "Billions in forgotten cash sit in state databases. Here is how to find yours in 3 simple steps.\n\n#personalfinance #unclaimedproperty #moneyhacks #financialliteracy #quietmoney",
+  "description": "State government vaults hold billions in forgotten utility deposits, tax refunds, and uncashed paychecks. Learn how to search official databases and initiate recovery of your cash in under 15 minutes.",
+  "hashtags": [
+    "#personalfinance",
+    "#unclaimedproperty",
+    "#moneyhacks",
+    "#financialliteracy",
+    "#quietmoney"
+  ],
+  "first_comment": "Have you ever searched your state's unclaimed property database before?",
+  "facts": [
+    {
+      "claim": "$100 today is worth $55 in buying power after 20 years of 3% inflation",
+      "basis": "Money Fact Sheet benchmark on inflation calculation (3% annual over 20 years)."
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "loop_map": {
+    "stakes": "Unclaimed cash deposits sitting forgotten in state vaults lose real buying power over time.",
+    "big_question": "Why aren't state officials mailing forgotten cash back to owners automatically?",
+    "assume": "State agencies actively search for owners to return unclaimed cash.",
+    "reveal": "States hold funds passively while inflation reduces purchasing power until the owner files a claim.",
+    "rehook_beats": [
+      6,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

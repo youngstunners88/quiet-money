@@ -1,0 +1,96 @@
+{
+  "title": "How to Lower Your Monthly Bills in 10 Minutes",
+  "hook_text": "STOP OVERPAYING FOR YOUR MONTHLY BILLS",
+  "beats": [
+    {
+      "say": "Most service providers reserve their lowest rates for new customers, but one call changes that.",
+      "callout": "",
+      "visual": "Cinematic extreme wide shot of a lone person standing in a rain-slicked alley at night under cold fluorescent flickering light."
+    },
+    {
+      "say": "You pay $15 a month more than your neighbor for internet or phone service.",
+      "callout": "",
+      "visual": "Low angle close-up of a hand holding a glowing smartphone against a dark backdrop of wet urban pavement."
+    },
+    {
+      "say": "Why do companies reward new buyers while charging loyal customers extra every single month?",
+      "callout": "",
+      "visual": "Silhouette of a person sitting by a tall window overlooking a foggy city skyline during blue hour."
+    },
+    {
+      "say": "Most people assume loyal customers get rewards, but companies quietly inflate your rates over time.",
+      "callout": "ASSUMPTION VS REALITY",
+      "visual": "High angle shot of a solitary glass office tower cutting through thick midnight mist."
+    },
+    {
+      "say": "That's wrong. You can leverage competitor pricing to get your provider to match it right now.",
+      "callout": "",
+      "visual": "Extreme close-up of fingers typing on a sleek dark laptop keyboard lit only by a single desk light."
+    },
+    {
+      "say": "Here's the 3-step script to get that cash back today.",
+      "callout": "",
+      "visual": "Cinematic wide shot of an empty concrete highway stretching into the distance under sodium streetlights."
+    },
+    {
+      "say": "Step one. Pull up a competitor's current introductory offer for your exact internet or phone plan.",
+      "callout": "STEP ONE",
+      "visual": "Low angle view of a hand scrolling on a dark phone screen inside a dimly lit room."
+    },
+    {
+      "say": "Step two. Call support, reach retention, and say you want to switch unless they match that rate.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of a person wearing headphones standing on a wet rooftop edge looking over the city lights."
+    },
+    {
+      "say": "If the rep says no, ask to schedule a cancellation date for next week.",
+      "callout": "STEP THREE",
+      "visual": "Cinematic shot of dark water reflecting distant city neon lights on a quiet harbor."
+    },
+    {
+      "say": "This triggers their automated retention discount system and gets your lower rate approved instantly.",
+      "callout": "",
+      "visual": "Cold fluorescent light illuminating a dark metallic hallway with sharp shadows."
+    },
+    {
+      "say": "Companies charge loyal customers extra because most people never ask, but this script reclaims your cash.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone figure standing beneath a massive concrete bridge structure at dusk."
+    },
+    {
+      "say": "Saving $15 a month equals $1,800 over 10 years. Follow for the money rules school never taught you.",
+      "callout": "$15/MO → $1,800",
+      "visual": "Cinematic silhouette of a person walking away down a dark rain-slick street beneath sodium lamps."
+    }
+  ],
+  "caption": "Lower your monthly bills in under 10 minutes with this retention script. #QuietMoney #PersonalFinance #MoneyTips #SaveMoney #FinancialLiteracy",
+  "description": "Stop overpaying for internet and phone contracts. Use this simple 3-step retention script to force your service providers to match new customer rates.",
+  "hashtags": [
+    "#QuietMoney",
+    "#PersonalFinance",
+    "#MoneyTips",
+    "#SaveMoney",
+    "#FinancialLiteracy"
+  ],
+  "first_comment": "When was the last time you negotiated a monthly bill?",
+  "facts": [
+    {
+      "claim": "A $15/month subscription for 10 years equals $1,800.",
+      "basis": "Money Fact Sheet calculation: $15/month x 12 months x 10 years = $1,800."
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "loop_map": {
+    "stakes": "Paying $15 a month more than new customers on service bills.",
+    "big_question": "Why do companies reward new buyers while charging loyal customers extra every single month?",
+    "assume": "Loyal customers automatically get rewarded with better pricing.",
+    "reveal": "Companies quietly inflate rates, but matching competitor pricing forces instant retention discounts.",
+    "rehook_beats": [
+      5,
+      9
+    ],
+    "payoff_beat": 11
+  }
+}

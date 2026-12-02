@@ -1,0 +1,100 @@
+{
+  "title": "The Permanent Ceiling of Hourly Wages",
+  "hook_text": "TRADING HOURS GUARANTEES A CEILING",
+  "beats": [
+    {
+      "say": "Trading your hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+      "callout": "",
+      "visual": "Extreme close-up of a lone parking meter ticking under cold sodium light at night."
+    },
+    {
+      "say": "Linear wages tie every dollar you earn directly to your physical time.",
+      "callout": "WAGES VS EQUITY",
+      "visual": "Low angle of a massive iron bridge tower disappearing into a foggy grey sky."
+    },
+    {
+      "say": "How do you break past that hard limit without working eighty hours a week?",
+      "callout": "THE BIG QUESTION",
+      "visual": "Silhouette of a person walking across a rain-slick suspension bridge in blue hour."
+    },
+    {
+      "say": "Most people assume working harder at the same job is the only way up.",
+      "callout": "LINEAR VS LEVERAGE",
+      "visual": "Single practical lightbulb swinging slowly in a dark, empty industrial warehouse."
+    },
+    {
+      "say": "That is false. Real wealth requires four specific ways of earning money.",
+      "callout": "STEP ONE",
+      "visual": "Extreme close-up of heavy brass gears turning slowly inside an old machine."
+    },
+    {
+      "say": "You can earn through labor, capital, code, or media.",
+      "callout": "STEP TWO",
+      "visual": "Wet asphalt reflecting cold fluorescent lights from an empty urban underpass."
+    },
+    {
+      "say": "Labor and capital are linear, but code and media run while you sleep.",
+      "callout": "CODE VS MEDIA",
+      "visual": "High angle shot of distant highway taillights cutting through thick highway fog."
+    },
+    {
+      "say": "Why does ownership stake matter more than a higher hourly wage?",
+      "callout": "OWNERSHIP",
+      "visual": "Extreme wide shot of a tiny human figure standing on a cold concrete ridge line."
+    },
+    {
+      "say": "Because a business asset scales infinitely while human hours max out fast.",
+      "callout": "",
+      "visual": "Industrial crane silhouette against a dark, bruised sunset over open water."
+    },
+    {
+      "say": "This week, audit your income sources and pitch an equity stake instead of a raise.",
+      "callout": "",
+      "visual": "Close-up of a heavy metal door handle catching a single shard of morning light."
+    },
+    {
+      "say": "The catch is simple: equity takes years of risk, zero guarantees, and relentless patience.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty highway stretching into a dark, foggy mountain pass."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "A solitary tower edge cutting sharp against a cold winter dawn sky."
+    }
+  ],
+  "caption": "Linear wages have a hard ceiling. Switch to ownership. #money #personalfinance #wealth #escape #business",
+  "description": "Trading hours for wages limits your income. Learn the four ways to earn and why equity beats a paycheck.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#escape",
+    "#business"
+  ],
+  "first_comment": "What percentage of your income comes from equity right now?",
+  "facts": [
+    {
+      "claim": "Trading hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+      "basis": "Fundamental economic definition of linear versus leveraged income."
+    },
+    {
+      "claim": "You can earn through labor, capital, code, or media.",
+      "basis": "Naval Ravikant's widely cited wealth creation framework."
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Trading hours for a paycheck caps your income.",
+    "big_question": "How do you break past that hard limit without working eighty hours a week?",
+    "assume": "Working harder at the same job is the only way up.",
+    "reveal": "Real wealth requires four specific ways of earning, prioritizing ownership over labor.",
+    "rehook_beats": [
+      3,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}

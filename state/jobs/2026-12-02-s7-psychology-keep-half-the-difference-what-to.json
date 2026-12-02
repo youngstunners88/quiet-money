@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-02-s7-psychology-keep-half-the-difference-what-to",
+  "pillar": "psychology",
+  "topic": "Keep half the difference: what to do with a raise",
+  "day": "2026-12-02",
+  "slot": 7,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T03:57:38Z",
+      "words": 149
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T04:03:31Z",
+      "seconds": 65.37,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T04:06:22Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T04:09:38Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:09:38Z",
+      "score": 98
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:09:38Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "[format-test] out-execute the 'comfort or breathing room' raise format with a concrete split rule and a moneymath example",
+    "hook": "Spend half of your next raise. Keep the other half.",
+    "title": "The Raise Split Rule That Keeps Your Wealth Growing",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "punch",
+      "grade": "cool"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-psychology-keep-half-the-difference-what-to/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-psychology-keep-half-the-difference-what-to/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-03/slot3-psychology",
+        "post_at": "2026-12-03T15:00:00-05:00"
+      }
+    }
+  },
+  "scores": {
+    "gauntlet": 98,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 1861
+  },
+  "notes": []
+}

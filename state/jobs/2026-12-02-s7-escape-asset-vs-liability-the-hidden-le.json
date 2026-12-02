@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-02-s7-escape-asset-vs-liability-the-hidden-le",
+  "pillar": "escape",
+  "topic": "Asset vs Liability: The Hidden Leak Draining Your Monthly Paycheck",
+  "day": "2026-12-02",
+  "slot": 7,
+  "status": "held",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:16:12Z",
+      "words": 191
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:17:22Z",
+      "seconds": 70.438,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:18:02Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:21:29Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:21:29Z",
+      "score": 89
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:21:29Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T02:41:06Z",
+      "reason": "owner asked for fresh and energetic: judge_hook 5/10 and judge_retention 5/10"
+    }
+  ],
+  "artifacts": {
+    "angle": "Revealing how everyday purchases masquerade as investments while silently consuming cash.",
+    "hook": "That expensive object sitting in your driveway is not an asset just because you need it to get to work.",
+    "title": "The Hidden Leak Draining Your Monthly Paycheck",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "drift",
+      "grade": "night"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-escape-asset-vs-liability-the-hidden-le/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s7-escape-asset-vs-liability-the-hidden-le/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 89,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 1113
+  },
+  "notes": [
+    "held by review: owner asked for fresh and energetic: judge_hook 5/10 and judge_retention 5/10"
+  ]
+}

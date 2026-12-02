@@ -1,0 +1,91 @@
+{
+  "title": "Trading Hourly Wages for Equity Ownership",
+  "hook_text": "TRADING HOURS GUARANTEES A CEILING",
+  "beats": [
+    {
+      "say": "Trading your hours for a steady paycheck guarantees your income hits a permanent ceiling.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary commuter walking across a rain-slick suspension bridge at dawn."
+    },
+    {
+      "say": "Most people think working harder at a job is how you build real wealth.",
+      "callout": "JOB VS EQUITY",
+      "visual": "Low angle shot of a massive concrete office tower under heavy gray fog."
+    },
+    {
+      "say": "That is the linear trap. Why do workers stay broke while founders get rich?",
+      "callout": "",
+      "visual": "Close up of heavy brass gears turning inside an industrial machine under cold fluorescent light."
+    },
+    {
+      "say": "They trade time for money. Linear wages only grow when you add more hours.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a tired hand punching an old time clock on a weathered brick wall."
+    },
+    {
+      "say": "Ownership stakes scale without your time. How do you cross that invisible wall?",
+      "callout": "WAGE VS ASSET",
+      "visual": "Extreme close up of a fountain pen signing a dark leather contract in dim yellow light."
+    },
+    {
+      "say": "You stop selling your labor and start buying a piece of the machine.",
+      "callout": "STEP TWO",
+      "visual": "High angle shot of a lone shipping container on a vast, dark concrete lot."
+    },
+    {
+      "say": "Take an extra $1,000 a month from a side income and invest it.",
+      "callout": "$1,000 → INDEX FUND",
+      "visual": "Close up of weathered fingers dropping coins into a dark metal slot under sodium light."
+    },
+    {
+      "say": "At 8% a year, that habit turns into $182,946 in just 10 years.",
+      "callout": "$182,946 VS $0",
+      "visual": "Extreme wide shot of a vast empty highway stretching toward a distant dark ridge line."
+    },
+    {
+      "say": "You put in $120,000 of your own cash. The asset paid the rest.",
+      "callout": "INPUT VS TOTAL",
+      "visual": "Single practical desk lamp casting harsh shadows across an empty wooden table."
+    },
+    {
+      "say": "That is how equity replaces wages. Ownership lets money work while you sleep.",
+      "callout": "",
+      "visual": "Silhouette of a person standing at a towering glass window overlooking a silent city at blue hour."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close up of a heavy iron deadbolt clicking shut in cold shadow."
+    }
+  ],
+  "caption": "The math changes the second you swap hourly wages for ownership. #MoneyPsychology #PersonalFinance #WealthBuilding #FinancialFreedom #QuietMoney",
+  "description": "Trading hours for a paycheck creates a permanent income ceiling. Learn how equity ownership and asset building break that barrier using basic math.",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#PersonalFinance",
+    "#WealthBuilding",
+    "#FinancialFreedom",
+    "#QuietMoney"
+  ],
+  "first_comment": "What is one asset you own right now that isn't your primary job?",
+  "facts": [
+    {
+      "claim": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)",
+      "basis": "An extra $1,000/month from a side income, invested at 8% for 10 years = $182,946 (you put in $120,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Trading hours for a paycheck guarantees a permanent income ceiling.",
+    "big_question": "Why do workers stay broke while founders get rich?",
+    "assume": "Working harder at a job builds real wealth.",
+    "reveal": "Ownership stakes scale without your time while linear wages do not.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}

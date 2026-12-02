@@ -1,0 +1,105 @@
+{
+  "title": "The Rule of 100: How Pure Volume Breaks Financial Ceilings",
+  "hook_text": "THE RULE OF 100 FOR WEALTH",
+  "beats": [
+    {
+      "say": "Most people fail to build an asset because they quit after 10 tries instead of 100.",
+      "callout": "",
+      "visual": "Silhouette of a lone figure standing beside a dark wet highway at night under flickering sodium light."
+    },
+    {
+      "say": "You launch one offer, send 10 emails, get zero replies, and assume the math doesn't work.",
+      "callout": "10 TRIES → $0",
+      "visual": "Low angle shot of cold fluorescent lights reflecting off wet asphalt under a concrete overpass."
+    },
+    {
+      "say": "That's where people get trapped in a paycheck forever. But what actually happens when you scale output to 100?",
+      "callout": "THE 100 RULE",
+      "visual": "Extreme close up of a hand clutching a metal door handle on a dark, rainy city street."
+    },
+    {
+      "say": "Most people think you need special talent to break your financial ceiling.",
+      "callout": "TALENT VS VOLUME",
+      "visual": "High angle shot looking down an empty stairwell lit by single cold practical light."
+    },
+    {
+      "say": "The truth is simple math. Send 100 reach-outs a day for 100 days.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone pedestrian walking past a looming glass skyscraper in thick fog."
+    },
+    {
+      "say": "That's 10,000 total contacts. At a modest 1% yes-rate, you land 100 paying customers.",
+      "callout": "10,000 → 100",
+      "visual": "Low angle macro shot of rain dripping from heavy industrial steel piping at blue hour."
+    },
+    {
+      "say": "If that volume yields an extra $1,000 a month in side income, your ceiling completely disappears.",
+      "callout": "+$1,000 / MONTH",
+      "visual": "Back view of a person looking out at a dark harbor under mist and distant sodium dock lights."
+    },
+    {
+      "say": "But what happens if you take that extra $1,000 a month and put it to work?",
+      "callout": "",
+      "visual": "Wide shot of an empty suspension bridge swallowed by dark fog at midnight."
+    },
+    {
+      "say": "Investing $1,000 a month at 8% for 10 years turns into $182,946.",
+      "callout": "$1,000 / MO → $182,946",
+      "visual": "Cold fluorescent lighting casting long shadows inside a deserted concrete parking structure."
+    },
+    {
+      "say": "You put in $120,000, and market compounding creates the other $62,946 for free.",
+      "callout": "$120,000 VS $182,946",
+      "visual": "Extreme close up of a key turning in a dark rusted iron lock under single overhead light."
+    },
+    {
+      "say": "The Rule of 100 turns raw volume into cash flow, and cash flow into financial freedom.",
+      "callout": "",
+      "visual": "Low angle shot of wet asphalt stretching toward a distant city skyline in heavy fog."
+    },
+    {
+      "say": "Commit to 100 daily actions this week, and stop quitting after 10 tries.",
+      "callout": "",
+      "visual": "Silhouette of a figure standing at a high tower edge overlooking a rain-slicked city at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary headlight cutting through darkness on a deserted coastal highway."
+    }
+  ],
+  "caption": "Raw volume beats luck every single time. Here is how the Rule of 100 turns simple consistency into scalable wealth.",
+  "description": "Most financial failures come from stopping before volume takes effect. By pushing your daily output to 100 repetitions over 100 days, simple probabilities start compounding in your favor. Combine that cash flow with long-term investing to break your earnings cap.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#investing",
+    "#ratrace",
+    "#wealthbuilding"
+  ],
+  "first_comment": "What is one outreach habit you can do 100 times this month?",
+  "facts": [
+    {
+      "claim": "100 reach-outs a day for 100 days equals 10,000 contacts, yielding 100 customers at a 1% yes-rate.",
+      "basis": "Rule of 100 volume math from fact sheet."
+    },
+    {
+      "claim": "Investing $1,000 per month at 8% for 10 years equals $182,946 on $120,000 invested.",
+      "basis": "Side income investment math from fact sheet."
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Quitting income projects early keeps people reliant on a single paycheck forever.",
+    "big_question": "How does volume output break through normal financial limits?",
+    "assume": "Building new cash flow requires rare skill, luck, or massive startup money.",
+    "reveal": "Pure mathematical output creates predictable customers and scalable assets.",
+    "rehook_beats": [
+      3,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

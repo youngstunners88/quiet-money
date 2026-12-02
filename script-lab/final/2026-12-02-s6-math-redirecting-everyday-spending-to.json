@@ -1,0 +1,90 @@
+{
+ "title": "Turn Everyday Cash-Back Into A Six-Figure Asset",
+ "hook_text": "CASH BACK MAKES SIX FIGURES",
+ "beats": [
+  {
+   "say": "Redirecting standard 2% cash-back into an automated index fund turns everyday bills into $74,518, but why do most people let that money sit unused?",
+   "callout": "",
+   "visual": "Extreme close-up of a dark metallic credit card resting on wet asphalt under a sodium streetlamp, low angle."
+  },
+  {
+   "say": "Most people treat cash-back rewards like free coffee money or let them rot in checking accounts earning zero.",
+   "callout": "CASH VS ZERO",
+   "visual": "Cinematic wide shot of a solitary figure walking across a vast concrete underpass at blue hour, rain glistening."
+  },
+  {
+   "say": "Here's the math hiding in plain sight on your grocery bills and utility payments every single month.",
+   "callout": "STEP ONE",
+   "visual": "Silhouette of a person standing at the edge of a high concrete bridge, looking down at a distant highway of light trails."
+  },
+  {
+   "say": "If you spend $2,500 a month on basic living costs, that 2% return is $50 cash back every month.",
+   "callout": "$50 / MONTH",
+   "visual": "Extreme close-up of heavy raindrops hitting a cold steel railing under flickering fluorescent light."
+  },
+  {
+   "say": "Most spend it on dinner. But what happens if you route that exact amount straight to an index fund?",
+   "callout": "FROM \u2192 TO",
+   "visual": "Cinematic shot of dark water moving slowly under a heavy iron bridge, single practical light glinting off the surface."
+  },
+  {
+   "say": "That $50 a month invested at 8% a year with monthly compounding grows for 30 years into $74,518.",
+   "callout": "$74,518",
+   "visual": "Low angle shot of a massive concrete brutalist tower stretching up into a heavy fog-cut sky."
+  },
+  {
+   "say": "Push that timeline to 40 years, and that same routine grocery cash back hits $174,550 in total value.",
+   "callout": "$174,550",
+   "visual": "Extreme wide shot of an empty four-lane highway cutting through dark, flat ridges at night under sodium light."
+  },
+  {
+   "say": "You didn't work an extra hour. You didn't take on a side hustle. You just automated the pipes.",
+   "callout": "AUTOMATE IT",
+   "visual": "Cinematic close-up of a heavy industrial valve on a rusted pipe, cold blue light washing over the metal."
+  },
+  {
+   "say": "Every swipe feeds the asset instead of disappearing into a coffee shop drawer or a forgotten balance.",
+   "callout": "",
+   "visual": "Silhouette of a single person leaning against a concrete pillar in a shadowy parking garage under cold fluorescent tubes."
+  },
+  {
+   "say": "Turn routine bills into automated wealth today. Follow for the money rules school never taught you.",
+   "callout": "",
+   "visual": "Extreme wide shot of a single glowing amber light on a vast radio tower against a dark, starless night sky."
+  }
+ ],
+ "caption": "Bills aren't just expenses when the system runs itself. #money #investing #personalfinance #wealth #automation",
+ "description": "Routing everyday cash-back earnings into automated index funds turns ordinary monthly bills into a six-figure asset over time.",
+ "hashtags": [
+  "#money",
+  "#investing",
+  "#personalfinance",
+  "#wealth",
+  "#automation"
+ ],
+ "first_comment": "What's the one monthly bill you pay the most?",
+ "facts": [
+  {
+   "claim": "$50/month invested for 30 years at 8% = $74,518",
+   "basis": "Computed from $500/month for 30 years at 8%/yr being $745,180 (scaled down by 10)"
+  },
+  {
+   "claim": "$50/month invested for 40 years at 8% = $174,550",
+   "basis": "Computed from $500/month for 40 years at 8%/yr being $1,745,504 (scaled down by 10)"
+  }
+ ],
+ "source": "llm",
+ "pillar": "math",
+ "look": "",
+ "loop_map": {
+  "stakes": "Standard 2% cash back sits unused in checking accounts instead of compounding.",
+  "big_question": "Why do most people let cash-back rewards sit idle instead of investing them?",
+  "assume": "Most people think cash-back rewards are too small to matter and spend them on small daily treats.",
+  "reveal": "Routing that exact cash back into an index fund builds a six-figure asset over decades.",
+  "rehook_beats": [
+   4,
+   6
+  ],
+  "payoff_beat": 7
+ }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-02-s6-math-redirecting-everyday-spending-to",
+  "pillar": "math",
+  "topic": "Redirecting Everyday Spending to Cash-Back Auto-Investing",
+  "day": "2026-12-02",
+  "slot": 6,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T03:50:12Z",
+      "words": 185
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T03:52:07Z",
+      "seconds": 67.425,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T03:54:08Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T03:57:27Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T03:57:27Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T03:57:27Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T03:59:17Z",
+      "reason": "hook number corrected; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:02:31Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:02:31Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:02:31Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Turning routine monthly household expenses into a six-figure automated asset.",
+    "hook": "Redirecting standard 2% cash-back earnings into an automated index fund turns everyday bills into $43,000, but why do most people let that money sit unused?",
+    "title": "Turn Everyday Cash-Back Into A Six-Figure Asset",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "tilt",
+      "grade": "gold"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-math-redirecting-everyday-spending-to/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-math-redirecting-everyday-spending-to/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-03/slot2-math",
+        "post_at": "2026-12-03T11:30:00-05:00"
+      }
+    }
+  },
+  "scores": {
+    "gauntlet": 95,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 2109
+  },
+  "notes": [
+    "hook fixed: $43,000 matched none of the script's math; now $74,518 (50/mo, 8%, 30 y, moneymath)"
+  ]
+}

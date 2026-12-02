@@ -1,0 +1,101 @@
+{
+  "title": "Stop Letting Free Trials Steal Your Paycheck",
+  "hook_text": "STOP FORGOTTEN TRIAL CHARGES NOW",
+  "beats": [
+    {
+      "say": "You forgot to cancel before the trial quietly became an automatic charge on your card.",
+      "callout": "",
+      "visual": "Extreme close up of a dark smartphone lying face down on wet asphalt under sodium light."
+    },
+    {
+      "say": "That simple $0 trial offer quickly turns into a recurring monthly bill you don't even track.",
+      "callout": "$0 → AUTO CHARGE",
+      "visual": "Extreme low angle of a stark concrete tower silhouetted against a foggy blue hour sky."
+    },
+    {
+      "say": "How do companies turn a free single click into hundreds of dollars out of your pocket?",
+      "callout": "",
+      "visual": "Single practical light illuminating a long empty hallway inside a desolate parking garage."
+    },
+    {
+      "say": "You might assume they want you to love the app and stay a customer forever.",
+      "callout": "LOVE APP VS MEMORY FAIL",
+      "visual": "High angle view looking down a rain-slick street framed by dark brick buildings."
+    },
+    {
+      "say": "The real business model relies on human memory failing before the billing window locks in.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary figure walking past a giant glass skyscraper at night."
+    },
+    {
+      "say": "Just one forgotten $15/month subscription for 10 years quietly drains $1,800 from your wealth.",
+      "callout": "$15/MO VS $1,800",
+      "visual": "Silhouette of a person standing at the edge of a high rise balcony overlooking city fog."
+    },
+    {
+      "say": "How do you stop these hidden charges before the next conversion window closes today?",
+      "callout": "",
+      "visual": "Low angle of cold fluorescent lights reflecting off a wet industrial concrete floor."
+    },
+    {
+      "say": "Here's a quick 3-step audit you can run on your phone in under 5 minutes.",
+      "callout": "",
+      "visual": "Dark underpass lit by a single amber lamp with heavy shadows across the pavement."
+    },
+    {
+      "say": "Step one. Open your inbox and search keywords like free trial or subscription receipts.",
+      "callout": "STEP ONE",
+      "visual": "Extreme close up of a wristwatch reflecting blue light in a dim room."
+    },
+    {
+      "say": "Step two. Locate the exact billing date, since terms often hide early conversion cutoffs.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of hands holding a dark card at dusk along an empty highway."
+    },
+    {
+      "say": "Step three. Create a calendar alert for 48 hours before the deadline to cancel immediately.",
+      "callout": "STEP THREE",
+      "visual": "Extreme wide shot of a lonely pedestrian walking across a misty bridge at night."
+    },
+    {
+      "say": "Protecting your money starts with taking back control of every small automatic charge today.",
+      "callout": "",
+      "visual": "Low angle view of a massive concrete pillar under a grey storm sky."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Back of a person walking into a fog-covered alleyway toward a distant street lamp."
+    }
+  ],
+  "caption": "Free trials aren't free if you forget the deadline. Run this 5-minute audit today.",
+  "description": "Subscription companies rely on human forgetfulness to convert free trials into recurring charges. A simple $15 per month trial turns into $1,800 over 10 years. Use this 3-step system today to audit your active trials and stop unwanted fees.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#freetrial",
+    "#budgeting",
+    "#financialtips"
+  ],
+  "first_comment": "How many subscription trials are running on your card right now?",
+  "facts": [
+    {
+      "claim": "A $15/month subscription costs $1,800 over 10 years.",
+      "basis": "Fact sheet calculation: $15/month for 10 years = $1,800."
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "loop_map": {
+    "stakes": "Forgotten free trials quietly convert into recurring credit card charges.",
+    "big_question": "How do subscription companies turn free trials into hundreds of dollars out of your pocket?",
+    "assume": "Companies offer free trials so you fall in love with their product.",
+    "reveal": "They rely on human memory failing before the billing window closes.",
+    "rehook_beats": [
+      4,
+      7
+    ],
+    "payoff_beat": 11
+  }
+}

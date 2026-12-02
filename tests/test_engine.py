@@ -1831,3 +1831,35 @@ def test_the_fillable_printables_have_a_field_on_every_line_and_cell_and_none_in
             for x0, y0, x1, y1 in fields:
                 assert pp.MARGIN - 40 <= x0 < x1 <= size[0] - pp.MARGIN + 40 and 0 < y0 < y1 < size[1] - pp.MARGIN, (name, x0, y0, x1, y1)
     assert [pp.unsafe(im) for im in pp.pages(pp.SIZES["Letter"])] == [0] * 6       # the printed pages are unchanged
+
+
+def test_history_texts_can_leave_out_one_job(monkeypatch):
+    # a retried video was compared with its own saved title and held as a 1.00 duplicate of itself
+    from types import SimpleNamespace
+    from faceless.pipeline import ideate
+    jobs = [SimpleNamespace(id="a", topic="Owning the dirt", artifacts={"title": "Why fast food owns land"}),
+            SimpleNamespace(id="b", topic="Rule of 100", artifacts={})]
+    monkeypatch.setattr(ideate, "all_jobs", lambda: jobs)
+    assert ideate.history_texts() == ["Owning the dirt", "Why fast food owns land", "Rule of 100"]
+    assert ideate.history_texts(exclude="a") == ["Rule of 100"]
+
+
+def test_edge_ssl_patch_sets_the_context_edge_tts_actually_reads(monkeypatch, tmp_path):
+    # edge-tts 7.x reads SSL_CTX; patching only the old _SSL_CTX left every Edge call failing behind a TLS proxy
+    import ssl
+    import edge_tts.communicate as comm
+    from faceless import config
+    from faceless.providers import tts
+    import certifi
+    monkeypatch.setattr(config, "ca_bundle", lambda: certifi.where())
+    monkeypatch.setattr(certifi, "where", certifi.where)
+    monkeypatch.setattr(comm, "SSL_CTX", None, raising=False)
+    tts._edge_ssl_patch()
+    assert isinstance(comm.SSL_CTX, ssl.SSLContext)
+
+
+def test_hook_box_never_drops_a_word():
+    from faceless.pipeline.captions import wrap_hook
+    lines = wrap_hook("STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY")
+    assert " ".join(lines) == "STOP TREATING YOUR SIDE HUSTLE LIKE A HOBBY" and len(lines) <= 3
+    assert wrap_hook("CASH BACK MAKES SIX FIGURES") == ["CASH BACK MAKES", "SIX FIGURES"]

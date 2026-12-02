@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-02-s4-story-negotiating-royalties-how-a-toy",
+  "pillar": "story",
+  "topic": "Negotiating Royalties: How a Toy Inventor Turned One Deal into Lifetime Income",
+  "day": "2026-12-02",
+  "slot": 4,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T01:54:51Z",
+      "words": 180
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T01:55:49Z",
+      "seconds": 63.157,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T01:59:23Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T02:02:07Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T02:02:07Z",
+      "score": 94
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T02:02:07Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:28:56Z",
+      "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:31:45Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:31:45Z",
+      "score": 98
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:31:45Z"
+    }
+  ],
+  "artifacts": {
+    "angle": "Structuring deals for backend ownership and recurring revenue instead of taking one-off lump sums.",
+    "hook": "One simple contract change turned a $5,000 design fee into $40 million in passive income over thirty years.",
+    "title": "How One Contract Change Created $40 Million in Passive Income",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "tilt",
+      "grade": "warm"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s4-story-negotiating-royalties-how-a-toy/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s4-story-negotiating-royalties-how-a-toy/cover.jpg",
+    "publish": {
+      "local": {
+        "mode": "local",
+        "folder": "/home/user/quiet-money/distribution/queue/2026-12-02/slot5-story",
+        "post_at": "2026-12-02T21:00:00-05:00"
+      }
+    }
+  },
+  "scores": {
+    "gauntlet": 98,
+    "passed": true
+  },
+  "cost": {
+    "tts:gemini:chars": 1090,
+    "tts:edge:chars": 1077
+  },
+  "notes": [
+    "TikTok wording lint: flagged words reworded (meaning kept); re-voiced"
+  ]
+}
