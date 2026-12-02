@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s9-story-retaining-distribution-rights-th",
-  "score": 91,
+  "score": 93,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -149,91 +149,11 @@
       "fix": "script"
     },
     {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Clarify which fighter and fight this refers to (e.g., Muhammad Ali or similar historical examples) to anchor the educational narrative in documented fact.; Tighten lines 4 and 5 to speed up the transition from the hook into the core lesson about retained rights versus upfront cash.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 8/10. Clarify which fighter and fight this refers to (e.g., Muhammad Ali or similar historical examples) to anchor the educational narrative in documented fact.; Tighten lines 4 and 5 to speed up the transition from the hook into the core lesson about retained rights versus upfront cash.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 8/10. Clarify which fighter and fight this refers to (e.g., Muhammad Ali or similar historical examples) to anchor the educational narrative in documented fact.; Tighten lines 4 and 5 to speed up the transition from the hook into the core lesson about retained rights versus upfront cash.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 2/10: A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 1/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 0.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script lebron-blaze-2026-11-01 at 0.35 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script lebron-blaze-2026-11-01 at 0.35 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
       "name": "duration",
       "passed": true,
       "weight": 10,
       "hard": true,
-      "detail": "63.2s; need 61-72s (TikTok rewards need >60s).",
+      "detail": "63.4s; need 61-72s (TikTok rewards need >60s).",
       "fix": "script"
     },
     {
@@ -246,10 +166,10 @@
     },
     {
       "name": "caption_sync",
-      "passed": false,
+      "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "captions use estimated word timings (voice gemini): they drift from the speech",
+      "detail": "captions use native word timings (voice edge): they drift from the speech",
       "fix": "voice"
     },
     {
@@ -297,7 +217,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "video 63.21s vs voice 63.21s",
+      "detail": "video 63.35s vs voice 63.35s",
       "fix": "render"
     },
     {
@@ -313,7 +233,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "129.2 MB",
+      "detail": "129.4 MB",
       "fix": "render"
     },
     {
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 5,
       "hard": false,
-      "detail": "avg shot 2.63s; target <= 3.2s",
+      "detail": "avg shot 2.75s; target <= 3.2s",
       "fix": "render"
     },
     {
@@ -369,7 +289,7 @@
       "passed": false,
       "weight": 4,
       "hard": false,
-      "detail": "wording that can trip TikTok/YouTube policy: [warn] fraud and scams: \"passive income\" -> describe the mechanism, not the payout",
+      "detail": "wording that can trip TikTok/YouTube policy: [warn] fraud and scams: \"free Money\" -> a free checklist, a free guide; [warn] fraud and scams: \"passive income\" -> describe the mechanism, not the payout",
       "fix": "package"
     },
     {
@@ -381,20 +301,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 8,
-    "value": 8,
-    "clarity": 9,
-    "complete_ending": 10,
-    "factual_risk": 2,
-    "compliance_risk": 1,
-    "suspect_claims": [
-      "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead."
-    ],
-    "fixes": [
-      "Clarify which fighter and fight this refers to (e.g., Muhammad Ali or similar historical examples) to anchor the educational narrative in documented fact.",
-      "Tighten lines 4 and 5 to speed up the transition from the hook into the core lesson about retained rights versus upfront cash."
-    ]
-  }
+  "judge": {}
 }

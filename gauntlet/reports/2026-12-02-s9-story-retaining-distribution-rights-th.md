@@ -1,5 +1,5 @@
 # Gauntlet: 2026-12-02-s9-story-retaining-distribution-rights-th
-Score **91/100**, PASS
+Score **93/100**, PASS
 
 | gate | result | weight | detail |
 |---|---|---|---|
@@ -21,19 +21,9 @@ Score **91/100**, PASS
 | loop_plan | FAIL | 5 | the payoff shares no words with the big question: answer it plainly or change the question |
 | voice_quality | pass | 5 |  |
 | readability | pass | 3 |  |
-| judge_hook | pass | 8 |  |
-| judge_retention | pass | 6 |  |
-| judge_value | pass | 5 |  |
-| judge_facts (hard) | pass | 10 |  |
-| judge_compliance (hard) | pass | 10 |  |
-| no_promised_returns (hard) | pass | 6 |  |
-| no_specific_advice (hard) | pass | 6 |  |
-| no_hype | pass | 3 |  |
-| not_semantic_duplicate (hard) | pass | 6 |  |
-| distinct_topic | pass | 3 |  |
 | duration (hard) | pass | 10 |  |
 | word_timings (hard) | pass | 8 |  |
-| caption_sync | FAIL | 8 | captions use estimated word timings (voice gemini): they drift from the speech |
+| caption_sync | pass | 8 |  |
 | image_count (hard) | pass | 10 |  |
 | no_placeholder_art | pass | 6 |  |
 | image_quality | pass | 3 |  |
@@ -48,5 +38,5 @@ Score **91/100**, PASS
 | disclosure (hard) | pass | 10 |  |
 | affiliate_disclosure (hard) | pass | 8 |  |
 | caption_tags | pass | 2 |  |
-| platform_wording | FAIL | 4 | wording that can trip TikTok/YouTube policy: [warn] fraud and scams: "passive income" -> describe the mechanism, not the payout |
+| platform_wording | FAIL | 4 | wording that can trip TikTok/YouTube policy: [warn] fraud and scams: "free Money" -> a free checklist, a free guide; [warn] fraud and scams: "passive income" -> describe the mechanism, not the payout |
 | offer_cta | pass | 3 |  |

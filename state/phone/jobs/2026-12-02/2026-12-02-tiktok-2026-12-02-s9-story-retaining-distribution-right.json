@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02-tiktok-2026-12-02-s9-story-retaining-distribution-right",
+ "kind": "tiktok",
+ "day": "2026-12-02",
+ "key": "2026-12-02-s9-story-retaining-distribution-rights-th",
+ "status": "queued",
+ "created": "2026-12-02T04:48:00+00:00",
+ "recipe": "TikTok upload",
+ "media": [
+  {
+   "source": "production/output/2026-12-02/2026-12-02-s9-story-retaining-distribution-rights-th/final.mp4",
+   "name": "final.mp4"
+  }
+ ],
+ "staged": false,
+ "text": "Ownership beats a paycheck every single time.\n\nThe Money Reset Kit: link in bio (paid).\n\n#money #personalfinance #wealth #business #finance\n\nEducation, not financial advice.",
+ "ai_label": "AI-generated content: on"
+}

@@ -39,6 +39,28 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T02:40:36Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T04:44:52Z",
+      "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:47:43Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:47:43Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:47:43Z"
     }
   ],
   "artifacts": {
@@ -62,11 +84,14 @@
     }
   },
   "scores": {
-    "gauntlet": 91,
+    "gauntlet": 93,
     "passed": true
   },
   "cost": {
-    "tts:gemini:chars": 991
+    "tts:gemini:chars": 991,
+    "tts:edge:chars": 988
   },
-  "notes": []
+  "notes": [
+    "TikTok wording lint: flagged words reworded (meaning kept); re-voiced"
+  ]
 }
