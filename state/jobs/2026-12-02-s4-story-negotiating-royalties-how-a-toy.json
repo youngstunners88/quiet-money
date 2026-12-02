@@ -4,11 +4,19 @@
   "topic": "Negotiating Royalties: How a Toy Inventor Turned One Deal into Lifetime Income",
   "day": "2026-12-02",
   "slot": 4,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T01:54:51Z",
+      "words": 180
+    }
+  ],
   "artifacts": {
     "angle": "Structuring deals for backend ownership and recurring revenue instead of taking one-off lump sums.",
-    "hook": "One simple contract change turned a $5,000 design fee into $40 million in passive income over thirty years."
+    "hook": "One simple contract change turned a $5,000 design fee into $40 million in passive income over thirty years.",
+    "title": "How One Contract Change Created $40 Million in Passive Income"
   },
   "scores": {},
   "cost": {},
