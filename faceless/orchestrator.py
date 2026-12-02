@@ -100,7 +100,7 @@ def resume(job: Job, *, do_publish: bool = True) -> dict:
     vo = _load(job, "voice.json")
     imgs = _load(job, "images.json")
     own = script_stage.narration(scr)
-    history = [h for h in ideate.history_texts() if h != job.topic and h != own]     # the finished script is already in the history: never compare a video with itself
+    history = [h for h in ideate.history_texts(exclude=job.id) if h != job.topic and h != own]     # the job's own topic and title are already in the history: never compare a video with itself
     gates = gauntlet.check_script(scr, history) + gauntlet.check_voice(vo) + gauntlet.check_visuals(imgs, len(scr["beats"]))
     return _finish(job, scr, vo, imgs, gates, {}, do_publish)
 

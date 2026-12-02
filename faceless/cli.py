@@ -155,7 +155,7 @@ def cmd_gauntlet(args) -> int:
     vo = json.loads((job.dir / "voice.json").read_text(encoding="utf-8"))
     imgs = json.loads((job.dir / "images.json").read_text(encoding="utf-8"))
     info = json.loads((job.dir / "render.json").read_text(encoding="utf-8"))
-    history = [h for h in ideate.history_texts() if h not in (job.topic, scr.get("title"))]
+    history = [h for h in ideate.history_texts(exclude=job.id) if h not in (job.topic, scr.get("title"))]
     gates = gauntlet.check_script(scr, history)
     if not args.no_judge:
         from faceless import research

@@ -1831,3 +1831,14 @@ def test_the_fillable_printables_have_a_field_on_every_line_and_cell_and_none_in
             for x0, y0, x1, y1 in fields:
                 assert pp.MARGIN - 40 <= x0 < x1 <= size[0] - pp.MARGIN + 40 and 0 < y0 < y1 < size[1] - pp.MARGIN, (name, x0, y0, x1, y1)
     assert [pp.unsafe(im) for im in pp.pages(pp.SIZES["Letter"])] == [0] * 6       # the printed pages are unchanged
+
+
+def test_history_texts_can_leave_out_one_job(monkeypatch):
+    # a retried video was compared with its own saved title and held as a 1.00 duplicate of itself
+    from types import SimpleNamespace
+    from faceless.pipeline import ideate
+    jobs = [SimpleNamespace(id="a", topic="Owning the dirt", artifacts={"title": "Why fast food owns land"}),
+            SimpleNamespace(id="b", topic="Rule of 100", artifacts={})]
+    monkeypatch.setattr(ideate, "all_jobs", lambda: jobs)
+    assert ideate.history_texts() == ["Owning the dirt", "Why fast food owns land", "Rule of 100"]
+    assert ideate.history_texts(exclude="a") == ["Rule of 100"]
