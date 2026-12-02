@@ -4,13 +4,62 @@
   "topic": "The side business flip: why turning a hobby into a micro-corporation changes your tax bracket",
   "day": "2026-12-02",
   "slot": 2,
-  "status": "planned",
-  "history": [],
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T03:44:30Z",
+      "words": 186
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T03:46:07Z",
+      "seconds": 63.593,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T03:47:12Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T03:49:57Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T03:49:57Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T03:49:57Z"
+    }
+  ],
   "artifacts": {
     "angle": "People believe side hustles are just fun ways to make weekend spending money. The real wealth-builder secret is that running a legitimate business entity unlocks expense write-offs that W-2 employees can never touch. The rule is to structure any side income as a registered business from the very first dollar earned.",
-    "hook": "Stop treating your side hustle like a hobby; the tax code rewards business owners in ways employees are legally blocked from seeing."
+    "hook": "Stop treating your side hustle like a hobby; the tax code rewards business owners in ways employees are legally blocked from seeing.",
+    "title": "Why a Side Business Beats a W-2 Paycheck",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "drift",
+      "grade": "contrast"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-myth-the-side-business-flip-why-turni/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s2-myth-the-side-business-flip-why-turni/cover.jpg"
   },
-  "scores": {},
-  "cost": {},
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 1092
+  },
   "notes": []
 }
