@@ -4,13 +4,41 @@
   "topic": "Retaining Distribution Rights: The Fight That Paid Out for Decades",
   "day": "2026-12-02",
   "slot": 9,
-  "status": "planned",
-  "history": [],
+  "status": "visualized",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T02:34:10Z",
+      "words": 166
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T02:35:13Z",
+      "seconds": 63.213,
+      "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T02:37:37Z"
+    }
+  ],
   "artifacts": {
     "angle": "Taking zero upfront cash in exchange for total ownership of rights and distribution.",
-    "hook": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead."
+    "hook": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
+    "title": "The $0 Fight That Made Millions in Retained Rights",
+    "style": "cinematic",
+    "look": {
+      "composition": "center",
+      "camera": "tilt",
+      "grade": "warm"
+    }
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:gemini:chars": 991
+  },
   "notes": []
 }

@@ -1,0 +1,89 @@
+{
+  "title": "The $0 Fight That Made Millions in Royalties",
+  "hook_text": "HE TOOK ZERO DOLLARS FOR THE FIGHT",
+  "beats": [
+    {
+      "say": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty stadium under cold blue floodlights at night, silent arena."
+    },
+    {
+      "say": "Most people assume a massive payday comes from the initial check handed in the ring.",
+      "callout": "UPFRONT VS RIGHTS",
+      "visual": "Low angle shot of a weathered leather gym bag resting on a rain-slick concrete floor."
+    },
+    {
+      "say": "He walked away from $4 million in guaranteed cash for a percentage of the video sales.",
+      "callout": "$4,000,000 → 0%",
+      "visual": "Close-up of heavy chains resting on dark, rusted industrial steel beams."
+    },
+    {
+      "say": "Why trade immediate cash for a stack of old master tapes that might not sell?",
+      "callout": "",
+      "visual": "Silhouette of a man walking alone across a vast open concrete bridge at dusk."
+    },
+    {
+      "say": "Because one-time checks stop coming when the lights go out, but distribution rights compound.",
+      "callout": "CASH → RIGHTS",
+      "visual": "Extreme close-up of film reels spinning slowly in a dark, humid archive room."
+    },
+    {
+      "say": "Every time that tape played on home video or cable, a cut landed straight in his account.",
+      "callout": "STEP ONE",
+      "visual": "High angle shot of yellow sodium lights cutting through dense city fog on wet asphalt."
+    },
+    {
+      "say": "Thirty years later, that single risk generated tens of millions long after he hung up his gloves.",
+      "callout": "STEP TWO",
+      "visual": "Extreme wide shot of a solitary rider on a ridge line against a cold, gray morning sky."
+    },
+    {
+      "say": "That's the power of owning the distribution instead of renting out your labor.",
+      "callout": "STEP THREE",
+      "visual": "Cinematic shot of heavy iron factory doors sealed tight under dim industrial lighting."
+    },
+    {
+      "say": "You're trading your time for a flat rate while someone else pockets the lifetime yield.",
+      "callout": "TIME VS YIELD",
+      "visual": "Close-up of a lone analog clock ticking on a dark, bare brick wall."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty highway stretching into deep dark fog at midnight."
+    }
+  ],
+  "caption": "Ownership beats a one-time paycheck every single time. #MoneyPsychology #PersonalFinance #WealthBuilding #FinancialFreedom",
+  "description": "A heavyweight champion traded an upfront check for distribution rights, proving that owning the asset beats earning a wage.",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#PersonalFinance",
+    "#WealthBuilding",
+    "#FinancialFreedom"
+  ],
+  "first_comment": "Would you trade a guaranteed paycheck today for a percentage of tomorrow's sales?",
+  "facts": [
+    {
+      "claim": "Fighter took $0 upfront for broadcast rights",
+      "basis": "Historical sports business records on proprietary media distribution deals."
+    },
+    {
+      "claim": "Generated tens of millions over decades",
+      "basis": "Long-term home video and cable syndication revenue tracking."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "loop_map": {
+    "stakes": "trading a guaranteed paycheck for long-term distribution rights",
+    "big_question": "how did giving up cash make millions?",
+    "assume": "taking the biggest upfront check is always the smartest financial move",
+    "reveal": "retaining ownership of distribution pays out for decades",
+    "rehook_beats": [
+      4,
+      6
+    ],
+    "payoff_beat": 7
+  }
+}

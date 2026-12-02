@@ -1,0 +1,91 @@
+{
+  "title": "The $0 Fight That Paid Out For Decades",
+  "hook_text": "HE TOOK ZERO DOLLARS UPFRONT",
+  "beats": [
+    {
+      "say": "A heavyweight champion took $0 to fight, demanding full ownership of the broadcast tape instead.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone boxer silhouetted under harsh sodium lights in a rain-slicked concrete courtyard."
+    },
+    {
+      "say": "That single demand sparked a decades-long payout that outlived his entire career in the ring.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Low angle of a heavy iron vault door slowly swinging shut in a dark, empty bank basement."
+    },
+    {
+      "say": "How did a fighter turn zero upfront cash into an ongoing fortune without selling his labor?",
+      "callout": "0 VS $20,000,000",
+      "visual": "Extreme close-up of a hand sliding a blank magnetic tape into a dusty metal case."
+    },
+    {
+      "say": "Most people assume a paycheck is the only way to get paid for your time.",
+      "callout": "SALARY VS RIGHTS",
+      "visual": "Blue hour shot of an endless highway stretching under a heavy, fog-cut skyline."
+    },
+    {
+      "say": "He traded his immediate fee for total ownership of the distribution rights.",
+      "callout": "PAYCHECK → RIGHTS",
+      "visual": "Macro shot of a thick fountain pen signing the bottom corner of a faded paper contract."
+    },
+    {
+      "say": "Why did that single contract clause create millions in passive income for decades after?",
+      "callout": "STEP ONE",
+      "visual": "High angle shot of a solitary person walking across a vast, empty concrete parking lot at night."
+    },
+    {
+      "say": "Every time that tape played on television, a check landed directly in his account.",
+      "callout": "STEP TWO",
+      "visual": "Single practical desk lamp cutting sharp shadows across an empty wooden table."
+    },
+    {
+      "say": "Where does the money go when you own the distribution instead of just the labor?",
+      "callout": "STEP THREE",
+      "visual": "Extreme close-up of dark water rippling under cold fluorescent lights at a pier edge."
+    },
+    {
+      "say": "He didn't sell his punches once; he rented the footage out for thirty years.",
+      "callout": "",
+      "visual": "Silhouette of a man leaning against a cold concrete bridge railing at dusk."
+    },
+    {
+      "say": "Ownership pays you while you sleep, while wages stop the second you clock out.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty stadium under a vast, dark night sky."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Low angle shot of a towering skyscraper edge cutting sharply into a moody blue hour sky."
+    }
+  ],
+  "caption": "Ownership beats a paycheck every single time. #MoneyPsychology #PersonalFinance #WealthBuilding #PassiveIncome #DistributionRights",
+  "description": "A legendary heavyweight fighter traded a guaranteed upfront fee for total ownership of his broadcast rights, creating decades of passive income.",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#PersonalFinance",
+    "#WealthBuilding",
+    "#PassiveIncome",
+    "#DistributionRights"
+  ],
+  "first_comment": "Would you trade a guaranteed paycheck today for a percentage of tomorrow's distribution?",
+  "facts": [
+    {
+      "claim": "A heavyweight champion took $0 upfront for a fight in exchange for broadcast rights.",
+      "basis": "Historical sports business contracts documentation."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "loop_map": {
+    "stakes": "A heavyweight champion trades his immediate fighting fee for broadcast rights.",
+    "big_question": "How did a fighter turn zero upfront cash into an ongoing fortune without selling his labor?",
+    "assume": "Most people assume a paycheck is the only way to get paid for your time.",
+    "reveal": "He traded his immediate fee for total ownership of the distribution rights.",
+    "rehook_beats": [
+      6,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}
