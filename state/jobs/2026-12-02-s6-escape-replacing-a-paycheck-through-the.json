@@ -4,7 +4,7 @@
   "topic": "Replacing a Paycheck Through the Rule of 100 Output Model",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "packaged",
+  "status": "held",
   "history": [
     {
       "from": "planned",
@@ -39,6 +39,12 @@
       "from": "gated",
       "to": "packaged",
       "ts": "2026-12-02T03:06:58Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-02T03:14:52Z",
+      "reason": "owner asked for no duplicates: distinct_topic 0.67 vs 2026-10-15 Rule of 100; hook text typo FILS"
     }
   ],
   "artifacts": {
@@ -61,5 +67,7 @@
   "cost": {
     "tts:gemini:chars": 2106
   },
-  "notes": []
+  "notes": [
+    "held by review: owner asked for no duplicates: distinct_topic 0.67 vs 2026-10-15 Rule of 100; hook text typo FILS"
+  ]
 }
