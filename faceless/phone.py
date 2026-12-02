@@ -124,6 +124,17 @@ def add(kind: str, day: str, key: str, payload: dict, media: list[Path] | None =
 
 # ------------------------------------------------------------------ what may go out
 
+def _risky_wording(job: dict) -> list[str]:
+    """Wording that has got videos removed, in the caption and in the script behind the video (skill faceless-tiktok-keep-posting)."""
+    from faceless import ttpolicy
+    text, key = str(job.get("text", "")), str(job.get("key", ""))
+    drafts = sorted((Paths.root / "script-lab" / "drafts").glob(f"{key}.r*.json")) if key else []
+    if drafts:
+        text += "\n" + ttpolicy.spoken_text(json.loads(drafts[-1].read_text(encoding="utf-8")))
+    hits = sorted({f.text.lower() for f in ttpolicy.blockers(text)})
+    return [f"risky TikTok wording, rewrite first: {', '.join(hits)}"] if hits else []
+
+
 def problems(job: dict) -> list[str]:
     """What is wrong with the job itself; checked when it is queued and again before it runs."""
     out, kind, text = [], job["kind"], str(job.get("text", ""))
@@ -145,6 +156,7 @@ def problems(job: dict) -> list[str]:
     if kind == "tiktok":
         if re.search(r"https?://", text):
             out.append("a link in the caption (not tappable on TikTok; the bio carries it)")
+        out += _risky_wording(job)
     if kind == "flow_image" and not str(job.get("prompt", "")).strip():
         out.append("no prompt")
     if kind == "flow_image" and not _collect_ok(str(job.get("dest", ""))):

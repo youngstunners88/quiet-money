@@ -31,6 +31,7 @@ humans set strategy, connect accounts, and review held videos.
 | Find new topics / trends | `/script-lab/ideas` | `script-lab/CONTEXT.md` | `faceless-trends` |
 | Change look, voice, music, captions | `/production` | `production/CONTEXT.md` | n/a |
 | Post, schedule, platform settings (TikTok only; YouTube is on hold, rule 18) | `/distribution` | `distribution/CONTEXT.md` | `faceless-publish` |
+| Post TikToks to the end without stopping, and keep removed-video themes out | `/distribution` | `.claude/skills/faceless-tiktok-keep-posting` | `faceless-tiktok-keep-posting` |
 | Review performance, re-weight pillars | `/analytics` | `analytics/CONTEXT.md` | `faceless-analytics` |
 | Quality problems, failed gates | `/gauntlet` | `gauntlet/CONTEXT.md` | `faceless-gauntlet` |
 | Money: affiliates, products, rewards | `/channel` | `channel/monetization.md` | n/a |

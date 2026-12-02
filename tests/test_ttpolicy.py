@@ -21,3 +21,21 @@ def test_story_death_is_watch_only():
 
 def test_scam_phrases_block():
     assert ttpolicy.blockers("Guaranteed to double your money, no risk")
+
+
+def test_removed_themes_are_blocked():
+    for line in ("Your side gig isn't just weekend cash. It's a tax strategy.", "One nurse. $3K start. $150K/year.",
+                 "Everyone told her to keep the stable job. She gave notice anyway.", "Here is how asset ownership pays.",
+                 "Your hourly wage has a hard ceiling."):
+        assert ttpolicy.blockers(line), line
+
+
+def test_budgeting_rewrites_pass():
+    for line in ("Decide what your raise is for before it arrives.", "A royalty is a share that depends on how the work is later sold.",
+                 "Fifty dollars a month adds up to six hundred dollars over a year.", "Read the lease before you sign it."):
+        assert not ttpolicy.blockers(line), line
+
+
+def test_spoken_lines_are_read():
+    script = {"caption": "fine", "beats": [{"say": "This is a tax loophole.", "callout": ""}]}
+    assert ttpolicy.blockers(ttpolicy.spoken_text(script))
