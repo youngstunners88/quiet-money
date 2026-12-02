@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-11",
  "key": "2026-11-11-s5-story-the-counterintuitive-money-lesso",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-11T10:36:01+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Top-line revenue means nothing if your net wealth is zero. Learn how cash flow actually works.\n\nFree reset checklist: link in bio.\n\n#money #personalfinance #wealth #investing #financialliteracy\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

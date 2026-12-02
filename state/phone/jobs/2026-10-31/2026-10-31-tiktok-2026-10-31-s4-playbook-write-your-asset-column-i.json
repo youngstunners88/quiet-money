@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-10-31",
  "key": "2026-10-31-s4-playbook-write-your-asset-column-in-ten-m",
- "status": "queued",
+ "status": "held",
  "created": "2026-10-31T09:46:02+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Most people list what they spend, not what pays them. Here is how to fix your asset column today.\n\n#money #personalfinance #wealth #investing #asset column\n\nFree reset checklist: link in bio.\n\n#financialliteracy\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-10-26",
  "key": "2026-10-26-s12-playbook-remove-credit-card-protection-pl",
- "status": "queued",
+ "status": "held",
  "created": "2026-10-26T09:59:52+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Kill useless credit card protection fees today in 3 simple steps. Save your cash.\n\nFree money reset checklist: link in bio.\n\n#money #personalfinance #creditcard #financialfreedom #dothistoday\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

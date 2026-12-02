@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-13",
  "key": "2026-11-13-s1-playbook-check-your-backup-card-expiratio",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-13T09:59:53+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "An unused card sitting in your drawer isn't harmless. Here is how to verify your backup funds today.\n\nFree reset checklist: link in bio.\n\n#personalfinance #moneytips #financialliteracy #creditcards #quietmoney\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

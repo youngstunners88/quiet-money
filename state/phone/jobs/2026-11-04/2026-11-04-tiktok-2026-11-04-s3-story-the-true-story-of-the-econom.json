@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-04",
  "key": "2026-11-04-s3-story-the-true-story-of-the-economist",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-04T10:05:11+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Your savings rate matters infinitely more than your paycheck size. Here is the math behind fast financial freedom.\n\nFree reset checklist: link in bio.\n\n#money #personalfinance #financialfreedom #investing #wealth #savingsrate\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

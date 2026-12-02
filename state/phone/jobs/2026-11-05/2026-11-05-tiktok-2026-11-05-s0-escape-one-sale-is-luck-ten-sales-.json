@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-05",
  "key": "2026-11-05-s0-escape-one-sale-is-luck-ten-sales-are-a",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-05T10:25:15+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Selling to friends isn't validation. True cash flow starts when strangers buy your offer.\n\nThe Quiet Money Daily Planner: link in bio (paid).\n\n#money #personalfinance #business #sidehustle #quietmoney\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

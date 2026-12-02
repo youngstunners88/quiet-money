@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-04",
  "key": "2026-11-04-s1-escape-the-friction-dial-harder-can-mea",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-04T10:05:11+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Making something harder to buy can bring better buyers.\n\nThe Money Reset Kit: link in bio (paid).\n\n#MoneyPsychology #BusinessRules #QuietMoney #WealthBuilding #Entrepreneurship\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

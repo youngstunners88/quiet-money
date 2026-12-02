@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-11-01",
  "key": "2026-11-01-s2-psychology-moral-licensing-the-reward-spend",
- "status": "queued",
+ "status": "held",
  "created": "2026-11-01T10:32:49+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "The psychological loop that turns a small win into a net loss. Separate your savings from your rewards.\n\nFree reset checklist: link in bio.\n\n#moneypsychology #personalfinance #budgeting #savingmoney #mindset\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }

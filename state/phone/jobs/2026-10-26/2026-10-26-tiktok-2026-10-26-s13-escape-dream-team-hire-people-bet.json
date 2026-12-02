@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-10-26",
  "key": "2026-10-26-s13-escape-dream-team-hire-people-better-th",
- "status": "queued",
+ "status": "held",
  "created": "2026-10-26T09:59:52+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -14,5 +14,12 @@
  ],
  "staged": true,
  "text": "Stop trying to do every job yourself. Building a dream team is how real businesses scale past a salary.\n\nThe Money Reset Kit: link in bio (paid).\n\n#money #personalfinance #business #wealth #quietmoney\n\nEducation, not financial advice.",
- "ai_label": "AI-generated content: on"
+ "ai_label": "AI-generated content: on",
+ "history": [
+  {
+   "at": "2026-12-02T05:01:46+00:00",
+   "result": "held",
+   "note": "media gone from phone-media and this disk: final.mp4"
+  }
+ ]
 }
