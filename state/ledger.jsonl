@@ -8644,3 +8644,8 @@
 {"day": "2026-12-02", "t": "2026-12-02T01:33:10Z", "provider": "muapi", "unit": "images", "amount": 1, "usd": 0.0, "job": null}
 {"day": "2026-12-02", "t": "2026-12-02T01:33:13Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s1-psychology-why-a-mistake-becomes-your-money"}
 {"day": "2026-12-02", "t": "2026-12-02T01:33:16Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s1-psychology-why-a-mistake-becomes-your-money"}
+{"day": "2026-12-02", "t": "2026-12-02T01:36:53Z", "provider": "gemini", "unit": "tokens", "amount": 11354, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T01:37:13Z", "provider": "gemini", "unit": "tokens", "amount": 2025, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T01:37:14Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-02-s2-playbook-audit-your-service-contracts-for"}
+{"day": "2026-12-02", "t": "2026-12-02T01:37:45Z", "provider": "gemini", "unit": "tokens", "amount": 8203, "usd": 0.0, "job": null}
+{"day": "2026-12-02", "t": "2026-12-02T01:39:05Z", "provider": "gemini", "unit": "tokens", "amount": 1646, "usd": 0.0, "job": null}
