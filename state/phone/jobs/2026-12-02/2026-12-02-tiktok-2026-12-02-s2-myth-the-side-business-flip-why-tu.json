@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s2-myth-the-side-business-flip-why-turni",
- "status": "held",
+ "status": "done",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -25,6 +25,11 @@
    "at": "2026-12-02T09:32:05+00:00",
    "result": "held",
    "note": "TikTok removed it for Community Guidelines (no policy named) and gave an account strike, posted 2026-12-02 18:25 phone time; do not repost"
+  },
+  {
+   "at": "2026-12-02T11:17:19+00:00",
+   "result": "posted",
+   "note": "remade accurate hobby-vs-business version, no sales link, posted 2026-12-02 after the original was removed"
   }
  ]
 }

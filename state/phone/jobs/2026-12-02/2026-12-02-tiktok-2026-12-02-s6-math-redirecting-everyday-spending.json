@@ -3,7 +3,7 @@
  "kind": "tiktok",
  "day": "2026-12-02",
  "key": "2026-12-02-s6-math-redirecting-everyday-spending-to",
- "status": "held",
+ "status": "done",
  "created": "2026-12-02T04:48:00+00:00",
  "recipe": "TikTok upload",
  "media": [
@@ -20,6 +20,11 @@
    "at": "2026-12-02T09:32:06+00:00",
    "result": "held",
    "note": "not posted: account strike on s2; waiting for the owner"
+  },
+  {
+   "at": "2026-12-02T11:24:06+00:00",
+   "result": "posted",
+   "note": "rewritten version (no return figures, no sales link) posted 2026-12-02"
   }
  ]
 }
