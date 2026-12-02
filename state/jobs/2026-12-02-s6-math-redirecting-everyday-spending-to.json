@@ -4,7 +4,7 @@
   "topic": "Redirecting Everyday Spending to Cash-Back Auto-Investing",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "visualized",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -23,6 +23,22 @@
       "from": "voiced",
       "to": "visualized",
       "ts": "2026-12-02T03:54:08Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T03:57:27Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T03:57:27Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T03:57:27Z"
     }
   ],
   "artifacts": {
@@ -34,9 +50,14 @@
       "composition": "macro",
       "camera": "tilt",
       "grade": "gold"
-    }
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-math-redirecting-everyday-spending-to/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s6-math-redirecting-everyday-spending-to/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
   "cost": {
     "tts:edge:chars": 1059
   },
