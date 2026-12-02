@@ -4,7 +4,7 @@
   "topic": "Negotiating Royalties: How a Toy Inventor Turned One Deal into Lifetime Income",
   "day": "2026-12-02",
   "slot": 4,
-  "status": "held",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -45,6 +45,22 @@
       "to": "held",
       "ts": "2026-12-02T04:28:56Z",
       "reason": "wording lint fix; re-voiced"
+    },
+    {
+      "from": "held",
+      "to": "rendered",
+      "ts": "2026-12-02T04:31:45Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T04:31:45Z",
+      "score": 98
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T04:31:45Z"
     }
   ],
   "artifacts": {
@@ -68,7 +84,7 @@
     }
   },
   "scores": {
-    "gauntlet": 94,
+    "gauntlet": 98,
     "passed": true
   },
   "cost": {

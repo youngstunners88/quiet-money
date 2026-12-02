@@ -1,5 +1,5 @@
 # Gauntlet: 2026-12-02-s4-story-negotiating-royalties-how-a-toy
-Score **94/100**, PASS
+Score **98/100**, PASS
 
 | gate | result | weight | detail |
 |---|---|---|---|
@@ -15,25 +15,15 @@ Score **94/100**, PASS
 | compliance_phrases (hard) | pass | 10 |  |
 | no_ticker_picks (hard) | pass | 8 |  |
 | complete_ending | pass | 6 |  |
-| title | FAIL | 3 | title is 61 chars; 25-60 works best. |
+| title | pass | 3 |  |
 | hashtags | pass | 2 |  |
 | originality (hard) | pass | 8 |  |
 | loop_plan | pass | 5 |  |
 | voice_quality | pass | 5 |  |
 | readability | pass | 3 |  |
-| judge_hook | pass | 8 |  |
-| judge_retention | pass | 6 |  |
-| judge_value | pass | 5 |  |
-| judge_facts (hard) | pass | 10 |  |
-| judge_compliance (hard) | pass | 10 |  |
-| no_promised_returns (hard) | pass | 6 |  |
-| no_specific_advice (hard) | pass | 6 |  |
-| no_hype | FAIL | 3 | promises_returns 0.00, specific_advice 0.00, hype 1.00 |
-| not_semantic_duplicate (hard) | pass | 6 |  |
-| distinct_topic | pass | 3 |  |
 | duration (hard) | pass | 10 |  |
 | word_timings (hard) | pass | 8 |  |
-| caption_sync | FAIL | 8 | captions use estimated word timings (voice gemini): they drift from the speech |
+| caption_sync | pass | 8 |  |
 | image_count (hard) | pass | 10 |  |
 | no_placeholder_art | pass | 6 |  |
 | image_quality | pass | 3 |  |
@@ -50,5 +40,5 @@ Score **94/100**, PASS
 | disclosure (hard) | pass | 10 |  |
 | affiliate_disclosure (hard) | pass | 8 |  |
 | caption_tags | pass | 2 |  |
-| platform_wording | FAIL | 4 | wording that can trip TikTok/YouTube policy: [block] violent content: "gun" -> hit, jump, spike; [warn] fraud and scams: "Passive Income" -> describe the mechanism, not the payout |
+| platform_wording | FAIL | 4 | wording that can trip TikTok/YouTube policy: [block] violent content: "gun" -> hit, jump, spike; [warn] fraud and scams: "free Money" -> a free checklist, a free guide |
 | offer_cta | pass | 3 |  |

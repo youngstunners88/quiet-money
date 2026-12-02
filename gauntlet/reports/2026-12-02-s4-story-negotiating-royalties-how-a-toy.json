@@ -1,6 +1,6 @@
 {
   "job": "2026-12-02-s4-story-negotiating-royalties-how-a-toy",
-  "score": 94,
+  "score": 98,
   "passed": true,
   "hard_failures": [],
   "gates": [
@@ -9,7 +9,7 @@
       "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "185 spoken words; need 180-225. Add about 17 words.",
+      "detail": "183 spoken words; need 180-225. Add about 19 words.",
       "fix": "script"
     },
     {
@@ -25,7 +25,7 @@
       "passed": true,
       "weight": 6,
       "hard": false,
-      "detail": "hook is 17 words; keep under 18.",
+      "detail": "hook is 16 words; keep under 18.",
       "fix": "script"
     },
     {
@@ -102,10 +102,10 @@
     },
     {
       "name": "title",
-      "passed": false,
+      "passed": true,
       "weight": 3,
       "hard": false,
-      "detail": "title is 61 chars; 25-60 works best.",
+      "detail": "title is 56 chars; 25-60 works best.",
       "fix": "script"
     },
     {
@@ -145,87 +145,7 @@
       "passed": true,
       "weight": 3,
       "hard": false,
-      "detail": "average sentence is 15.0 words; aim for 8-14.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_hook",
-      "passed": true,
-      "weight": 8,
-      "hard": false,
-      "detail": "hook scored 7/10. Cut the rhetorical questions in lines 4 and 8 to keep the narrative moving fast and maintain high retention.; Name Lonnie Johnson and the Super Soaker directly in line 2 to ground the story in a recognizable brand.; Rewrite line 10 to note that protecting royalty income requires monitoring contracts, as Johnson later had to sue Hasbro to collect unpaid royalties.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_retention",
-      "passed": true,
-      "weight": 6,
-      "hard": false,
-      "detail": "retention scored 6/10. Cut the rhetorical questions in lines 4 and 8 to keep the narrative moving fast and maintain high retention.; Name Lonnie Johnson and the Super Soaker directly in line 2 to ground the story in a recognizable brand.; Rewrite line 10 to note that protecting royalty income requires monitoring contracts, as Johnson later had to sue Hasbro to collect unpaid royalties.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_value",
-      "passed": true,
-      "weight": 5,
-      "hard": false,
-      "detail": "value scored 7/10. Cut the rhetorical questions in lines 4 and 8 to keep the narrative moving fast and maintain high retention.; Name Lonnie Johnson and the Super Soaker directly in line 2 to ground the story in a recognizable brand.; Rewrite line 10 to note that protecting royalty income requires monitoring contracts, as Johnson later had to sue Hasbro to collect unpaid royalties.",
-      "fix": "script"
-    },
-    {
-      "name": "judge_facts",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "factual risk 3/10: turned a $5,000 fee into $40 million in passive income over 30 years (oversimplifies Lonnie Johnson's Super Soaker licensing history and his subsequent $73M royalty lawsuit settlement with Hasbro)",
-      "fix": "script"
-    },
-    {
-      "name": "judge_compliance",
-      "passed": true,
-      "weight": 10,
-      "hard": true,
-      "detail": "compliance risk 0/10",
-      "fix": "script"
-    },
-    {
-      "name": "no_promised_returns",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_specific_advice",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "no_hype",
-      "passed": false,
-      "weight": 3,
-      "hard": false,
-      "detail": "promises_returns 0.00, specific_advice 0.00, hype 1.00",
-      "fix": "script"
-    },
-    {
-      "name": "not_semantic_duplicate",
-      "passed": true,
-      "weight": 6,
-      "hard": true,
-      "detail": "closest earlier script 026-11-05-story-george-foreman-kitchen-appliance at 0.44 (soft 0.55, hard 0.72; gemini-embedding-001)",
-      "fix": "script"
-    },
-    {
-      "name": "distinct_topic",
-      "passed": true,
-      "weight": 3,
-      "hard": false,
-      "detail": "closest earlier script 026-11-05-story-george-foreman-kitchen-appliance at 0.44 (soft 0.55, hard 0.72; gemini-embedding-001)",
+      "detail": "average sentence is 14.8 words; aim for 8-14.",
       "fix": "script"
     },
     {
@@ -233,7 +153,7 @@
       "passed": true,
       "weight": 10,
       "hard": true,
-      "detail": "63.2s; need 61-72s (TikTok rewards need >60s).",
+      "detail": "62.4s; need 61-72s (TikTok rewards need >60s).",
       "fix": "script"
     },
     {
@@ -246,10 +166,10 @@
     },
     {
       "name": "caption_sync",
-      "passed": false,
+      "passed": true,
       "weight": 8,
       "hard": false,
-      "detail": "captions use estimated word timings (voice gemini): they drift from the speech",
+      "detail": "captions use native word timings (voice edge): they drift from the speech",
       "fix": "voice"
     },
     {
@@ -313,7 +233,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "video 63.17s vs voice 63.16s",
+      "detail": "video 62.40s vs voice 62.39s",
       "fix": "render"
     },
     {
@@ -329,7 +249,7 @@
       "passed": true,
       "weight": 4,
       "hard": true,
-      "detail": "129.1 MB",
+      "detail": "127.5 MB",
       "fix": "render"
     },
     {
@@ -345,7 +265,7 @@
       "passed": true,
       "weight": 5,
       "hard": false,
-      "detail": "avg shot 2.63s; target <= 3.2s",
+      "detail": "avg shot 2.6s; target <= 3.2s",
       "fix": "render"
     },
     {
@@ -353,7 +273,7 @@
       "passed": true,
       "weight": 8,
       "hard": true,
-      "detail": "180/180 words captioned",
+      "detail": "173/173 words captioned",
       "fix": "render"
     },
     {
@@ -385,7 +305,7 @@
       "passed": false,
       "weight": 4,
       "hard": false,
-      "detail": "wording that can trip TikTok/YouTube policy: [block] violent content: \"gun\" -> hit, jump, spike; [warn] fraud and scams: \"Passive Income\" -> describe the mechanism, not the payout",
+      "detail": "wording that can trip TikTok/YouTube policy: [block] violent content: \"gun\" -> hit, jump, spike; [warn] fraud and scams: \"free Money\" -> a free checklist, a free guide",
       "fix": "package"
     },
     {
@@ -397,21 +317,5 @@
       "fix": "package"
     }
   ],
-  "judge": {
-    "hook": 7,
-    "retention": 6,
-    "value": 7,
-    "clarity": 8,
-    "complete_ending": 10,
-    "factual_risk": 3,
-    "compliance_risk": 0,
-    "suspect_claims": [
-      "turned a $5,000 fee into $40 million in passive income over 30 years (oversimplifies Lonnie Johnson's Super Soaker licensing history and his subsequent $73M royalty lawsuit settlement with Hasbro)"
-    ],
-    "fixes": [
-      "Cut the rhetorical questions in lines 4 and 8 to keep the narrative moving fast and maintain high retention.",
-      "Name Lonnie Johnson and the Super Soaker directly in line 2 to ground the story in a recognizable brand.",
-      "Rewrite line 10 to note that protecting royalty income requires monitoring contracts, as Johnson later had to sue Hasbro to collect unpaid royalties."
-    ]
-  }
+  "judge": {}
 }
