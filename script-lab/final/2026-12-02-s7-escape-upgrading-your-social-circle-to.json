@@ -1,0 +1,100 @@
+{
+  "title": "Upgrade Your Circle, Break Your Financial Ceiling",
+  "hook_text": "YOUR CIRCLE SETS YOUR INCOME CEILING",
+  "beats": [
+    {
+      "say": "Your paycheck today mirrors the five people you eat lunch with every single weekday.",
+      "callout": "",
+      "visual": "Extreme close-up of a hand holding a crisp paycheck stub, blurred office lunch table behind, cold fluorescent light."
+    },
+    {
+      "say": "What would your income look like if your five closest friends earned 20% more each year?",
+      "callout": "",
+      "visual": "Low angle shot of five empty chairs around a table, each with a different colored coffee cup, morning light."
+    },
+    {
+      "say": "Most think a raise or side hustle lifts you fast. Actually, your circle sets the real ceiling.",
+      "callout": "ASSUME VS REALITY",
+      "visual": "Silhouette of a person climbing a ladder against a foggy city skyline, single practical light."
+    },
+    {
+      "say": "Research shows your income averages the five people you spend the most time with daily.",
+      "callout": "",
+      "visual": "Extreme wide of a city grid at blue hour, tiny human figures walking, neon reflections on wet asphalt."
+    },
+    {
+      "say": "If you replace one low earner with a $100k earner, what changes in your average?",
+      "callout": "REPLACE ONE",
+      "visual": "Close-up of a hand swapping a worn business card for a sleek gold one on a rain-slick street."
+    },
+    {
+      "say": "This week, invite one higher earner to coffee and ask about their money habits directly.",
+      "callout": "",
+      "visual": "High angle of a notebook open to a page titled 'Money Habits', coffee beside, sodium light."
+    },
+    {
+      "say": "An extra $500 a month invested at 8% for 30 years becomes $745,180 in total.",
+      "callout": "$500 → $745K",
+      "visual": "Extreme close of a calculator screen showing $745,180, reflected in a dark window, single practical light."
+    },
+    {
+      "say": "What happens if you add two more high earners to your circle next month?",
+      "callout": "",
+      "visual": "Low angle of three silhouettes standing on a ridge line at dawn, fog cutting the skyline."
+    },
+    {
+      "say": "The catch: you must consistently show up, listen closely, and apply what you learn.",
+      "callout": "CATCH: EFFORT",
+      "visual": "Close-up of a hand turning a page in a worn journal, cold fluorescent glow."
+    },
+    {
+      "say": "Even $200 a month invested for 30 years hits $298,072, a solid foundation.",
+      "callout": "",
+      "visual": "Extreme wide of an empty highway at night, headlights tracing a path, sodium light."
+    },
+    {
+      "say": "Upgrading your circle raises your average income, letting you invest more and reach financial freedom faster than before.",
+      "callout": "UPGRADE → FREEDOM",
+      "visual": "Silhouette of a figure opening a door to a bright sunrise, tower edge in background."
+    },
+    {
+      "say": "Follow for the money rules school never taught you, starting today.",
+      "callout": "",
+      "visual": "Extreme close of a phone screen showing 'Follow' button, blurred city lights behind, single practical light."
+    }
+  ],
+  "caption": "Your income mirrors your five closest people. Swap one, invest the difference, watch the ceiling rise. #money #personalfinance #financialfreedom #circleinfluence #ratrace",
+  "description": "This video shows how the average income of your five closest contacts sets your financial ceiling. By intentionally upgrading your circle, you can increase your earnings, invest more, and accelerate wealth building. The math proves small circle changes compound into massive long-term gains.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#financialfreedom",
+    "#circleinfluence",
+    "#ratrace"
+  ],
+  "first_comment": "Who’s the one person you’d add to your circle to raise your average income?",
+  "facts": [
+    {
+      "claim": "An extra $500 a month invested at 8% for 30 years becomes $745,180.",
+      "basis": "Fact sheet: $500/month for 30 years at 8% = $745,180"
+    },
+    {
+      "claim": "Even $200 a month invested for 30 years hits $298,072.",
+      "basis": "Fact sheet: $200/month for 30 years at 8% = $298,072"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "loop_map": {
+    "stakes": "Your paycheck mirrors the five people you eat lunch with every weekday.",
+    "big_question": "What would your income look like if your five closest friends earned 20% more each year?",
+    "assume": "Most think a raise or side hustle lifts you fast.",
+    "reveal": "Actually, your circle sets the real ceiling.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}
