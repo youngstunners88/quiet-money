@@ -4,7 +4,7 @@
   "topic": "Replacing a Paycheck Through the Rule of 100 Output Model",
   "day": "2026-12-02",
   "slot": 6,
-  "status": "voiced",
+  "status": "visualized",
   "history": [
     {
       "from": "planned",
@@ -18,12 +18,23 @@
       "ts": "2026-12-02T02:58:01Z",
       "seconds": 63.228,
       "provider": "gemini"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T03:02:11Z"
     }
   ],
   "artifacts": {
     "angle": "Show the rule of 100 in action by calculating how high-volume daily actions compound into replacement income.",
     "hook": "Working harder at a single job will never match the exponential math of high-volume output.",
-    "title": "Escape the Rat Race With High-Volume Daily Action"
+    "title": "Escape the Rat Race With High-Volume Daily Action",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "pan",
+      "grade": "night"
+    }
   },
   "scores": {},
   "cost": {
