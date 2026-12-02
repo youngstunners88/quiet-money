@@ -1,0 +1,105 @@
+{
+  "title": "Why You Pay for Things You Never Use",
+  "hook_text": "YOUR SUBSCRIPTIONS ARE COUNTING ON YOU",
+  "beats": [
+    {
+      "say": "Your bank card pays roughly $219 every single month for subscriptions you barely touch.",
+      "callout": "",
+      "visual": "Extreme close-up on a worn black debit card lying on rain-slick asphalt under cold sodium street lighting."
+    },
+    {
+      "say": "In 2006, two UC Berkeley economists proved that companies don't succeed despite your laziness.",
+      "callout": "BERKELEY STUDY 2006",
+      "visual": "Low angle of a massive brutalist concrete university tower rising into heavy fog cutting the skyline at dusk."
+    },
+    {
+      "say": "They build their entire revenue models counting on it.",
+      "callout": "",
+      "visual": "Silhouette of a solitary person walking through an echoing, empty underground concrete parking garage illuminated by fluorescent tubes."
+    },
+    {
+      "say": "How do billion-dollar corporations turn our good intentions into silent monthly tax?",
+      "callout": "",
+      "visual": "Extreme wide shot of a glass corporate skyscraper towering over an empty wet city avenue at blue hour."
+    },
+    {
+      "say": "You assume you forget to cancel simply because you are disorganized.",
+      "callout": "DISORGANIZED VS TRAPPED",
+      "visual": "High angle shot looking down on an unmade hotel bed with a single dark smartphone glowing on white sheets."
+    },
+    {
+      "say": "The data revealed something harsher.",
+      "callout": "",
+      "visual": "A lone silhouette standing behind frosted glass in an abandoned hallway under a single buzzing fluorescent strip."
+    },
+    {
+      "say": "Gym members voluntarily paid $70 a month, expecting to work out 10 times.",
+      "callout": "$70 / MONTH",
+      "visual": "Extreme wide shot of an empty indoor running track under harsh stadium spotlights with no runners in sight."
+    },
+    {
+      "say": "They showed up barely 4 times, paying $17 per visit instead of buying a $10 pass.",
+      "callout": "$17 VS $10",
+      "visual": "Close-up of a locked steel turnstile gate inside a dark industrial athletic facility under blue sodium light."
+    },
+    {
+      "say": "Why keep paying? Canceling requires you to admit your future self won't get in shape.",
+      "callout": "",
+      "visual": "Low angle shot of a solitary figure standing at the edge of a wet concrete rooftop facing dark clouds."
+    },
+    {
+      "say": "Economists call it optimism bias. You don't pay for the service; you pay to preserve your self-image.",
+      "callout": "THE OPTIMISM TRAP",
+      "visual": "Extreme close-up of a cracked rear-view mirror reflecting an empty wet highway disappearing into night fog."
+    },
+    {
+      "say": "Apps, gyms, and software charge your hopeful imagination, pocketing over $2,600 each year.",
+      "callout": "$2,600 / YEAR",
+      "visual": "Silhouette of hands resting on a cold steering wheel on an empty bridge under an amber streetlamp."
+    },
+    {
+      "say": "Stop paying for who you hope to be tomorrow, and buy only what you used today.",
+      "callout": "",
+      "visual": "A tiny human silhouette walking away along an endless concrete seawall against open water during blue hour."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty road cutting straight through a dark valley toward distant cold ridge line peaks."
+    }
+  ],
+  "caption": "Your subscriptions aren't charging for a service. They're charging for your ego.\n\n#money #personalfinance #psychologyofmoney #subscriptiontrap #wealthbuilding",
+  "description": "UC Berkeley researchers Stefano DellaVigna and Ulrike Malmendier documented how subscription businesses profit from 'optimism bias'—our tendency to overpay based on who we hope to become.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#psychologyofmoney",
+    "#subscriptiontrap",
+    "#quietmoney"
+  ],
+  "first_comment": "What is one subscription you keep paying for just hoping you will use it next week?",
+  "facts": [
+    {
+      "claim": "Consumers spend roughly $219 monthly on subscriptions, often drastically underestimating their total.",
+      "basis": "C+R Research 2022 subscription study finding average monthly spend of $219 versus consumers' estimated $86."
+    },
+    {
+      "claim": "Gym members paying $70/month averaged around 4 visits, making per-visit cost over $17 versus a $10 single pass.",
+      "basis": "Stefano DellaVigna & Ulrike Malmendier (2006), 'Paying Not to Go to the Gym', American Economic Review."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "loop_map": {
+    "stakes": "The average consumer spends $219 monthly on subscriptions they barely use.",
+    "big_question": "How do companies turn our personal aspirations into automated monthly profits?",
+    "assume": "People think they overpay because they simply forget to cancel recurring charges.",
+    "reveal": "People knowingly refuse to cancel because canceling means admitting their ideal future self failed.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

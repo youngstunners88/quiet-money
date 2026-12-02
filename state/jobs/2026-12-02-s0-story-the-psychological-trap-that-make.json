@@ -4,13 +4,62 @@
   "topic": "The Psychological Trap That Makes Us Overpay for Subscriptions We Never Use",
   "day": "2026-12-02",
   "slot": 0,
-  "status": "planned",
-  "history": [],
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-02T01:24:53Z",
+      "words": 164
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-02T01:25:49Z",
+      "seconds": 65.477,
+      "provider": "elevenlabs"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-02T01:26:34Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-02T01:29:22Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-02T01:29:22Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-02T01:29:22Z"
+    }
+  ],
   "artifacts": {
     "angle": "Unpacking the 'optimism bias' subscription model where companies profit entirely on our hopeful self-delusion about future habits.",
-    "hook": "Companies are legally stealing hundreds of dollars from you every year using a psychological trick called 'future-self optimism'."
+    "hook": "Companies are legally stealing hundreds of dollars from you every year using a psychological trick called 'future-self optimism'.",
+    "title": "Why You Pay for Things You Never Use",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "tilt",
+      "grade": "warm"
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-02/2026-12-02-s0-story-the-psychological-trap-that-make/cover.jpg"
   },
-  "scores": {},
-  "cost": {},
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {
+    "tts:elevenlabs:chars": 994
+  },
   "notes": []
 }
