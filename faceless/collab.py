@@ -277,10 +277,10 @@ def status() -> dict:
             "reply_rate": round(count["replied"] / s, 2) if s else None, "kill_check": "no reply from 30 sent notes" if s >= 30 and not count["replied"] else None}
 
 
-def run(limit: int | None = None, *, results=None, fetch=None, ask=None) -> dict:
+def run(limit: int | None = None, *, results=None, fetch=None, ask=None, now: datetime | None = None) -> dict:
     """Find, research, draft and gate up to `limit` notes (default [collab].per_run). Sends nothing."""
     limit = limit or cfg()["per_run"]
-    found = candidates(results)
+    found = candidates(results, now)
     notes, skipped = [], {"feed": 0}
     for cand in found:
         if len(notes) >= limit:
