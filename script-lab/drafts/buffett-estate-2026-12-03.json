@@ -1,0 +1,31 @@
+{
+ "source": "human",
+ "title": "Warren Buffett Left His Three Kids Under 1% | The $157 Billion They Can't Keep",
+ "hook_text": "HIS KIDS GOT UNDER 1%",
+ "beats": [
+  {"say": "Warren Buffett died with about one hundred fifty seven billion dollars. His three children get less than one percent.", "callout": "", "visual": "an empty leather chair at the head of a long boardroom table, cold morning light, dust in the air, no people"},
+  {"say": "That is not a mistake. It is a design.", "callout": "", "visual": "a single gold coin standing upright on a dark polished table, hard light, extreme close-up"},
+  {"say": "The rest goes to four family foundations. One for each child, and one for his first wife.", "callout": "99.5%", "visual": "four tall brass doors side by side in a long stone corridor, warm light under each door"},
+  {"say": "But they do not own that money. They control where it goes.", "callout": "", "visual": "a vault door seen from inside, a thin blade of light widening, no people"},
+  {"say": "And every grant needs all three to agree. One no is a final no.", "callout": "", "visual": "three brass keys turning in three locks set into one steel vault door, close-up"},
+  {"say": "Their share, split three ways, is roughly five hundred twenty six million each.", "callout": "$526M each", "visual": "three small gold coins set apart from an enormous mound of coins on black, one shaft of light"},
+  {"say": "At five percent, that is about twenty six million a year, without touching the principal.", "callout": "$26M a year", "visual": "a slow stream of gold coins falling into a glass jar, dark room, single light"},
+  {"say": "The deadline moved too. It used to be ten years after his death. In twenty twenty six he set a hard date. Twenty thirty four.", "callout": "31 Dec 2034", "visual": "a large hourglass on a dark desk, sand nearly gone, low winter sun through a tall window"},
+  {"say": "Eight years to move one hundred fifty seven billion. About fifty three million a day.", "callout": "$53M a day", "visual": "a wall of share certificates stacked in shadow, one spotlight, no readable text"},
+  {"say": "In two thousand four, his first wife left each child ten million. He called it the first big gift.", "callout": "$10M each", "visual": "a framed photograph turned face down on a wooden dresser beside white flowers, soft light"},
+  {"say": "His rule was simple. Enough to do anything, not enough to do nothing.", "callout": "", "visual": "a boy's cheap microphone on a stand beside a desk at night, warm lamp, no people"},
+  {"say": "The catch. They still run one of the largest charitable piles ever assembled. And the will is not public.", "callout": "", "visual": "a heavy door at the end of a long empty corridor, light under it, one-point perspective"},
+  {"say": "What you leave matters less than what you let it do.", "callout": "", "visual": "the same boardroom at sunset, empty chair, golden light across polished wood, dust motes"}
+ ],
+ "caption": "Buffett left his three children under 1% of a $157 billion estate, and control of the other 99.5%. The ten-year rule changed in July 2026. Education, not financial advice.",
+ "description": "Warren Buffett died on 1 December 2026 leaving about $157 billion. His three children inherit under 1% personally and control of the rest through four family foundations, with a 31 December 2034 deadline. Sources in the pinned comment.",
+ "hashtags": ["#money", "#personalfinance", "#warrenbuffett", "#inheritance", "#quietmoney"],
+ "first_comment": "Sources: Berkshire Hathaway release 2026-12-01; Fortune 2026-12-01; BBC 2026-12-02. Education, not financial advice.",
+ "facts": [
+  {"claim": "Died 1 December 2026, age 96, fortune about $157B", "basis": "Berkshire Hathaway release 2026-12-01; Fox Business 2026-12-02"},
+  {"claim": "Children inherit under 1% personally; 99.5% to four family foundations", "basis": "BBC 2026-12-02; Fortune 2026-12-01"},
+  {"claim": "Unanimous consent required for distributions", "basis": "Berkshire letter 2024-11-25; Fox Business 2026-12-02"},
+  {"claim": "Ten-year rule replaced by a fixed 31 December 2034 deadline", "basis": "AP 2026-07-14; Fortune 2026-12-01"},
+  {"claim": "Susan Thompson Buffett's 2004 estate left $10M to each child", "basis": "Berkshire letter 2024-11-25"}
+ ]
+}
