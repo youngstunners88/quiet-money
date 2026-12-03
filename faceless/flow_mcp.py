@@ -1,9 +1,11 @@
-"""quiet-flow: a small MCP server (stdio) that gives any agent Google Flow stills from the cloud (faceless/flow_cloud.py), no PC or phone needed.
+"""quiet-flow: a small MCP server (stdio) that gives any agent Google Flow stills driven by a script (faceless/flow_cloud.py): free on a machine
+with a signed-in browser (backend local, the default), or a paid TinyFish cloud browser (backend tinyfish, opt-in).
 
     python -m faceless.flow_mcp          # MCP (JSON-RPC 2.0, one message per line) on stdin/stdout; logs go to stderr
 
-Tools (nothing here posts or publishes; Flow Image mode is 0 credits, the TinyFish run is capped in studio.toml [flow_cloud] and stopped by state/PAUSE):
-  flow_status   key present (yes/no, never the key), the TinyFish profile, today's spend and runs left, paused or not
+Tools (nothing here posts or publishes; Flow Image mode is 0 credits; the local backend costs $0, the TinyFish one is capped in studio.toml [flow_cloud];
+state/PAUSE stops both):
+  flow_status   backend, whether the local browser is signed in (or the TinyFish key yes/no, never the key, and spend vs cap), paused or not
   flow_plan     start a background job that makes the missing stills of a tools/flow_stills_plan.py plan into production/cache/flow/<day>/<job>/
   flow_stills   start a background job for one-off stills (thumbnails, covers, tests) into production/cache/flow-adhoc/<name>/<key>.jpg
   flow_job      progress of a job (saved, missing, errors, done); a still takes about 30 s, so an MCP call never waits for a batch
@@ -62,7 +64,7 @@ def _schema(props: dict, required: list | None = None) -> dict:
 
 
 TOOLS = {
-    "flow_status": (t_status, "Can cloud Flow run now: TinyFish key yes/no, the signed-in profile id, today's spend vs cap, runs left, paused.", _schema({})),
+    "flow_status": (t_status, "Can Flow stills run now: backend (local = free, tinyfish = paid), whether the local browser is signed in, spend vs cap for tinyfish, paused.", _schema({})),
     "flow_plan": (t_plan, "Start a background job that makes the missing stills of a Flow stills plan (tools/flow_stills_plan.py) in Google Flow Image mode (0 credits) "
                           "through the cloud browser; files land where the render uses them. Resumes; capped. Returns a job id for flow_job.",
                   _schema({"plan": {"type": "string", "description": "channel/flow/stills/plan-<name>.json"},

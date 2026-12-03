@@ -12,7 +12,8 @@ from faceless import config, flow_cloud, flow_mcp, ledger, safety
 @pytest.fixture
 def desk(tmp_path, monkeypatch):
     monkeypatch.setenv("TINYFISH_API_KEY", "test-key-not-real")
-    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.2, "usd_per_minute": 0.002, "batch": 2})
+    monkeypatch.setitem(config.load(), "flow_cloud", {"backend": "tinyfish", "profile_id": "prof_test", "daily_usd": 0.2,
+                                                         "usd_per_minute": 0.002, "batch": 2})
     monkeypatch.setitem(config.load(), "safety", {"daily_usd_ceiling": 3.0})
     monkeypatch.setattr(safety, "paused", lambda: None)
     monkeypatch.setattr(flow_cloud, "JOBS", tmp_path / "jobs")
@@ -74,7 +75,8 @@ def test_sign_in_or_credit_problem_stops_the_job_and_still_cancels(desk, fatal):
 
 def test_cap_and_pause_stop_before_a_session_opens(desk, monkeypatch):
     _tmp, plan = desk
-    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.001, "usd_per_minute": 0.002, "batch": 2})
+    monkeypatch.setitem(config.load(), "flow_cloud", {"backend": "tinyfish", "profile_id": "prof_test", "daily_usd": 0.001,
+                                                         "usd_per_minute": 0.002, "batch": 2})
     log = []
     rep = flow_cloud.from_plan(str(plan), **_fakes(log))
     assert log == [] and "cap" in rep["errors"][0]
@@ -101,5 +103,53 @@ def test_driver_never_gets_a_key(desk, monkeypatch):
         return type("P", (), {"stdout": '{"done": true}\n'})()
     monkeypatch.setattr(flow_cloud.subprocess, "run", fake_run)
     monkeypatch.setenv("SOME_API_KEY", "nope")
-    flow_cloud._drive("wss://x", [("k", "p")], desk[0])
+    flow_cloud._drive({"CDP": "wss://x"}, [("k", "p")], desk[0])
     assert seen["CDP"] == "wss://x" and not any("KEY" in k.upper() for k in seen)
+
+
+@pytest.fixture
+def local(desk, monkeypatch, tmp_path_factory):
+    prof = tmp_path_factory.mktemp("home") / "flow-profile"
+    monkeypatch.setitem(config.load(), "flow_cloud", {"backend": "local", "profile_dir": str(prof), "daily_usd": 0.0, "batch": 2})
+    monkeypatch.delenv("FLOW_CDP", raising=False)
+    return desk[1], prof
+
+
+def test_local_backend_is_free_needs_no_key_and_ignores_the_cap(local, monkeypatch):
+    plan, prof = local
+    monkeypatch.delenv("TINYFISH_API_KEY", raising=False)
+    seen = []
+    fakes = _fakes([])
+
+    def driver(target, rows, out_dir):
+        seen.append(target)
+        return fakes["driver"](target, rows, out_dir)
+    rep = flow_cloud.from_plan(str(plan), driver=driver)                 # daily_usd is 0 and there is no key: the free lane still runs
+    assert rep["saved"] == ["s1b01", "s1b02", "s1b03"]
+    assert seen[0] == {"FLOW_PROFILE_DIR": str(prof)}
+    assert ledger.used_usd(flow_cloud.PROVIDER) == 0 and ledger.used(flow_cloud.PROVIDER_LOCAL, "stills") == 3
+    s = flow_cloud.status()
+    assert s["backend"] == "local" and s["cost_usd"] == 0.0 and s["signed_in_once"] is False and "login" in s["next"]
+
+
+def test_local_backend_uses_the_owners_chrome_only_on_a_local_address(local, monkeypatch):
+    monkeypatch.setenv("FLOW_CDP", "http://127.0.0.1:9222")
+    assert flow_cloud._local_target() == {"CDP": "http://127.0.0.1:9222", "FLOW_OWN_BROWSER": "1"}
+    monkeypatch.setenv("FLOW_CDP", "wss://somewhere.example/devtools")
+    with pytest.raises(Exception, match="local address"):
+        flow_cloud._local_target()
+
+
+def test_local_profile_never_lives_in_the_repo(local, monkeypatch):
+    monkeypatch.setitem(config.load(), "flow_cloud", {"backend": "local", "profile_dir": str(flow_cloud.STUDIO / "state" / "prof")})
+    with pytest.raises(Exception, match="outside the repo"):
+        flow_cloud._local_target()
+
+
+def test_local_backend_still_stops_on_pause_and_sign_in(local, monkeypatch):
+    plan, _ = local
+    rep = flow_cloud.from_plan(str(plan), driver=_fakes([], fatal="signed-out")["driver"])
+    assert rep["saved"] == [] and len(rep["missing"]) == 3 and "signed-out" in rep["errors"][0]
+    monkeypatch.setattr(safety, "paused", lambda: "owner said stop")
+    with pytest.raises(Exception, match="paused"):
+        flow_cloud.run([("s1b01", "x")], driver=_fakes([])["driver"])

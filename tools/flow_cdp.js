@@ -1,5 +1,11 @@
-// Drive Google Flow Image mode in a browser that already holds the owner's Google sign-in (a TinyFish profile session, reached over CDP).
-// usage: CDP=wss://... node tools/flow_cdp.js ROWS.json OUTDIR
+// Drive Google Flow Image mode in a browser that already holds the owner's Google sign-in.
+// usage: node tools/flow_cdp.js ROWS.json OUTDIR        make stills
+//        node tools/flow_cdp.js --login                  open a visible browser on FLOW_PROFILE_DIR so the owner signs in once (free lane)
+// Where the browser comes from (first match wins):
+//   CDP=wss://...           a TinyFish profile session (paid, $0.002 a browser minute); the driver may use its first tab
+//   CDP=http://127.0.0.1:9222 + FLOW_OWN_BROWSER=1   the owner's own Chrome started with --remote-debugging-port (free); the driver opens
+//                           its own tab, closes only that tab, and never closes the owner's browser
+//   FLOW_PROFILE_DIR=/path  a local Chromium profile signed in once with --login (free); FLOW_HEADLESS=0 shows the window
 // ROWS.json: [{"key": "s1b01", "prompt": "..."}]. One prompt at a time, so each new image belongs to exactly one key (no order guessing).
 // Prints one JSON line per key ({"key", "file"} or {"key", "error"}) and a final {"done": true}. Stops at once, writing {"fatal": ...},
 // when Google shows a sign-in page or the generate cost is anything but 0 credits. Never types a password, never opens a credits page.
@@ -9,27 +15,68 @@ const path = require('path');
 
 const FLOW = 'https://labs.google/fx/tools/flow';
 const out = (o) => console.log(JSON.stringify(o));
+const STEALTH = { args: ['--disable-blink-features=AutomationControlled'], ignoreDefaultArgs: ['--enable-automation'] };
 
-(async () => {
+async function openBrowser(visible) {
+  if (process.env.CDP) {
+    const b = await chromium.connectOverCDP(process.env.CDP, { timeout: 60000 });
+    const ctx = b.contexts()[0];
+    if (process.env.FLOW_OWN_BROWSER === '1') {                      // the owner's Chrome: our own tab only
+      const pg = await ctx.newPage();
+      return { ctx, pg, done: async () => { await pg.close().catch(() => {}); } };
+    }
+    const pg = ctx.pages()[0] || await ctx.newPage();
+    return { ctx, pg, done: async () => { await b.close().catch(() => {}); } };
+  }
+  const dir = process.env.FLOW_PROFILE_DIR;
+  if (!dir) throw new Error('no browser: set CDP or FLOW_PROFILE_DIR');
+  fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
+  const ctx = await chromium.launchPersistentContext(dir, {
+    ...STEALTH, headless: !visible && process.env.FLOW_HEADLESS !== '0', viewport: { width: 1400, height: 900 },
+    channel: process.env.FLOW_CHANNEL || undefined,                    // "chrome" if Google Chrome is installed: Google trusts it more
+  });
+  const pg = ctx.pages()[0] || await ctx.newPage();
+  return { ctx, pg, done: async () => { await ctx.close().catch(() => {}); } };
+}
+
+async function login() {
+  const { pg, done } = await openBrowser(true);
+  await pg.goto(FLOW, { timeout: 60000 });
+  out({ login: 'sign in to Google in the window that opened, then open Flow; this closes by itself once Flow shows "New project" (10 min max)' });
+  try {
+    await pg.getByText('New project', { exact: true }).first().waitFor({ timeout: 600000 });
+    out({ login: 'ok' });
+  } catch (e) {
+    out({ fatal: 'signed-out' });
+  }
+  await done();
+}
+
+async function stills() {
   const rows = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
   const dir = process.argv[3];
   fs.mkdirSync(dir, { recursive: true });
-  const b = await chromium.connectOverCDP(process.env.CDP, { timeout: 60000 });
-  const ctx = b.contexts()[0];
-  const pg = ctx.pages()[0] || await ctx.newPage();
+  const { ctx, pg, done } = await openBrowser(false);
+  try { await drive(rows, dir, ctx, pg); } finally { await done(); }   // the tab or browser this opened is always closed, even on an error
+}
+
+async function drive(rows, dir, ctx, pg) {
+  const stop = async (fatal) => { out({ fatal }); };
   await pg.setViewportSize({ width: 1400, height: 900 });
   await pg.goto(FLOW, { timeout: 60000 });
   await pg.waitForTimeout(4000);
-  if (/accounts\.google\.com/.test(pg.url())) { out({ fatal: 'signed-out' }); await b.close(); return; }
-  await pg.getByText('New project', { exact: true }).first().click({ timeout: 30000 });
+  if (/accounts\.google\.com/.test(pg.url())) return stop('signed-out');
+  const start = pg.getByText('New project', { exact: true }).first();
+  try { await start.waitFor({ timeout: 30000 }); } catch (e) { return stop('signed-out (no New project button)'); }
+  await start.click();
   await pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 30000 });
   const chip = (await pg.getByRole('button', { name: 'Settings trigger' }).innerText()).replace(/\s+/g, ' ');
-  if (!/crop_9_16/.test(chip) || !/x1\b/.test(chip) || /video|veo/i.test(chip)) { out({ fatal: `settings not Image 9:16 x1: ${chip.slice(0, 60)}` }); await b.close(); return; }
+  if (!/crop_9_16/.test(chip) || !/x1\b/.test(chip) || /video|veo/i.test(chip)) return stop(`settings not Image 9:16 x1: ${chip.slice(0, 60)}`);
   await pg.getByRole('button', { name: 'Settings trigger' }).click();
   await pg.waitForTimeout(1200);
   const free = /Generating will use 0 credits/i.test(await pg.innerText('body'));
   await pg.keyboard.press('Escape');
-  if (!free) { out({ fatal: 'not-free' }); await b.close(); return; }
+  if (!free) return stop('not-free');
 
   for (const { key, prompt } of rows) {
     try {
@@ -60,5 +107,7 @@ const out = (o) => console.log(JSON.stringify(o));
     }
   }
   out({ done: true });
-  await b.close();
-})().catch((e) => { out({ fatal: String(e.message || e).slice(0, 200) }); process.exit(1); });
+}
+
+(process.argv[2] === '--login' ? login() : stills())
+  .catch((e) => { out({ fatal: String(e.message || e).slice(0, 200) }); process.exit(1); });
