@@ -101,8 +101,22 @@ def normalize(script: dict) -> dict:
         "source": script.get("source", "llm"),
         "pillar": script.get("pillar", ""),
         "look": str(script.get("look") or "").strip(),        # an optional picture style of its own (paper collage); empty keeps the pillar's look
+        "cover": _cover(script.get("cover")),               # optional per-video cover design (render.designed_image); None keeps the template
         "loop_map": script["loop_map"] if isinstance(script.get("loop_map"), dict) else {},   # the writer's addiction-loop plan (gauntlet.check_loop)
     }
+
+
+def _cover(c) -> dict | None:
+    if not isinstance(c, dict) or not str(c.get("words", "")).strip():
+        return None
+    hexes = [str(x) for x in (c.get("palette") or []) if re.fullmatch(r"#[0-9A-Fa-f]{6}", str(x))][:3]
+    try:
+        beat = max(0, int(c.get("beat", 0)))
+    except (TypeError, ValueError):
+        beat = 0
+    return {"words": " ".join(str(c["words"]).split()[:6])[:48], "accent_word": str(c.get("accent_word", ""))[:20],
+            "style": str(c.get("style", "block")), "position": str(c.get("position", "middle")), "palette": hexes, "beat": beat,
+            "font": str(c.get("font", ""))[:12]}
 
 
 def final_path(job) -> object:

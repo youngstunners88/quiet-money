@@ -109,6 +109,8 @@ def _finish(job: Job, scr: dict, vo: dict, imgs: list, all_gates: list, judged: 
     # 4. render
     info = render.run(job, scr, vo, imgs)
     job.artifacts.update(video=info["video"], cover=info["cover"])
+    if info.get("thumbnail"):
+        job.artifacts["thumbnail"] = info["thumbnail"]
     all_gates += gauntlet.check_render(info, vo)
     job.advance("rendered")
 

@@ -1,0 +1,108 @@
+{
+ "title": "72% Say Tipping Is Expected in More Places Now",
+ "hook_text": "THE SCREEN ISN'T ASKING",
+ "beats": [
+  {
+   "say": "That tip screen at the counter isn't really a question. It's a test of how watched you feel.",
+   "callout": "",
+   "visual": "A glowing payment tablet on a dark counter, three tip buttons lit, extreme close-up, shallow focus."
+  },
+  {
+   "say": "In 2023, Pew Research surveyed nearly twelve thousand Americans about tipping.",
+   "callout": "11,945 ADULTS",
+   "visual": "Aerial night view of a city grid with thousands of lit windows, cold blue haze."
+  },
+  {
+   "say": "Seventy two percent said tipping is now expected in more places than five years ago.",
+   "callout": "72%: MORE PLACES",
+   "visual": "A row of identical payment tablets on stands stretching into darkness, one lit."
+  },
+  {
+   "say": "But only about a third said it's easy to know whether to tip at all.",
+   "callout": "34%: EASY TO KNOW",
+   "visual": "A finger hovering above a touchscreen, frozen, lit only by the screen's glow."
+  },
+  {
+   "say": "And people can't agree on what a tip even is. Twenty nine percent call it an obligation. Twenty one percent call it a choice.",
+   "callout": "OBLIGATION OR CHOICE?",
+   "visual": "A single paper receipt with an empty tip line, pinned under a pen, harsh overhead light."
+  },
+  {
+   "say": "Almost half said it depends.",
+   "callout": "49%: IT DEPENDS",
+   "visual": "A coffee cup on a counter split by a beam of window light, half bright, half in shadow."
+  },
+  {
+   "say": "So why do so many people press a button anyway? Because the screen turns around.",
+   "callout": "IT TURNS AROUND",
+   "visual": "A payment tablet rotating on its stand, motion blur, neon reflections on glass."
+  },
+  {
+   "say": "Think about that. Most of us don't know the rule, yet we feel judged for breaking it.",
+   "callout": "NO RULE, ALL JUDGMENT",
+   "visual": "A long queue line marked on a shop floor, empty, harsh overhead light."
+  },
+  {
+   "say": "The choice used to happen privately on a paper slip. Now it happens in public, in two seconds.",
+   "callout": "",
+   "visual": "A crumpled paper tip slip beside a sleek glowing tablet, side by side, dramatic contrast."
+  },
+  {
+   "say": "Here's the fix. Decide your tipping rules at home, not at the counter.",
+   "callout": "DECIDE AT HOME",
+   "visual": "A handwritten index card on a kitchen table at night, a single lamp, the words unreadable."
+  },
+  {
+   "say": "For example: full service always gets a tip, a grab-and-go counter only when you choose.",
+   "callout": "YOUR RULE",
+   "visual": "A takeaway bag on an empty counter under a single spotlight, rain on the window behind."
+  },
+  {
+   "say": "Write it down once, then stop renegotiating with yourself every time you buy a coffee.",
+   "callout": "WRITE IT ONCE",
+   "visual": "A pen resting on a small notebook beside a coffee cup at dawn."
+  },
+  {
+   "say": "Then the screen is only asking a question you've already answered.",
+   "callout": "",
+   "visual": "A finger tapping a button with calm confidence, macro, warm light."
+  },
+  {
+   "say": "So tell me, tip at the self-serve counter: yes or no? One word.",
+   "callout": "YES OR NO?",
+   "visual": "Two glowing buttons on a black screen, nothing else in frame."
+  }
+ ],
+ "caption": "That tip screen turns around and someone is standing right there. Yes or no at the self-serve counter?\n\n#money #tipping #personalfinance #moneyhabits #psychology",
+ "description": "Pew Research Center, November 2023, survey of 11,945 US adults on tipping. Sources in the research brief. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#tipping",
+  "#personalfinance",
+  "#moneyhabits",
+  "#psychology"
+ ],
+ "first_comment": "Tip at a self-serve counter: yes or no?",
+ "facts": [
+  {
+   "claim": "72% more places; 34% easy to know whether; 29% obligation, 21% choice, 49% depends",
+   "basis": "Pew Research Center, Nov 2023"
+  }
+ ],
+ "source": "human",
+ "pillar": "psychology",
+ "look": "",
+ "cover": {
+  "words": "THE SCREEN ISN'T ASKING",
+  "accent_word": "ASKING",
+  "style": "band",
+  "position": "lower",
+  "font": "montserrat",
+  "palette": [
+   "#00E5FF",
+   "#0A0A0A",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

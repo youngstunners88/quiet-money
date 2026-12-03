@@ -1,0 +1,108 @@
+{
+ "title": "Couples Who Merged All Their Money Stayed Happier",
+ "hook_text": "MERGE EVERYTHING?",
+ "beats": [
+  {
+   "say": "Keeping your money separate in a relationship sounds fair. A two year experiment says it may cost you.",
+   "callout": "",
+   "visual": "Two house keys on separate rings lying apart on a dark wooden table, cold side light."
+  },
+  {
+   "say": "Researchers recruited two hundred thirty engaged and newlywed couples who all kept separate accounts.",
+   "callout": "230 COUPLES",
+   "visual": "Two wedding rings resting on two different bank cards, extreme macro, shallow focus."
+  },
+  {
+   "say": "Then they randomly told some couples to merge everything into one joint account.",
+   "callout": "ONE ACCOUNT",
+   "visual": "Two streams of rain running down a window and joining into one, night, city lights blurred behind."
+  },
+  {
+   "say": "Others had to keep their money separate. A third group could do whatever they liked.",
+   "callout": "3 GROUPS",
+   "visual": "Three empty glass jars on a shelf under a single bulb, one large, two small."
+  },
+  {
+   "say": "They checked in on every couple for two years.",
+   "callout": "2 YEARS",
+   "visual": "A wall calendar with pages blowing in a draft, dim hallway light."
+  },
+  {
+   "say": "Same kind of couples, same starting point. The only thing that changed was where the money sat.",
+   "callout": "ONLY THE ACCOUNT CHANGED",
+   "visual": "Two identical glasses of water on a table, one being poured into the other, slow motion."
+  },
+  {
+   "say": "After a wedding, how happy couples feel usually slides slowly downhill.",
+   "callout": "THE USUAL SLIDE",
+   "visual": "A long empty road curving downhill into fog at dusk, a single streetlight."
+  },
+  {
+   "say": "The separate group slid. So did the do-what-you-like group.",
+   "callout": "",
+   "visual": "Two chairs facing away from each other in an empty, rain-lit room."
+  },
+  {
+   "say": "The joint account couples didn't. Their relationship held, and they felt more in sync about money.",
+   "callout": "MORE IN SYNC",
+   "visual": "Two coffee mugs pushed together on a windowsill at sunrise, warm gold light."
+  },
+  {
+   "say": "One researcher put it simply: if all money is everyone's money, nobody keeps score.",
+   "callout": "NO SCOREKEEPING",
+   "visual": "A torn paper scorecard drifting in the air above a kitchen table, motion frozen."
+  },
+  {
+   "say": "When every purchase is ours, people think about what the other person would want before they spend.",
+   "callout": "OURS, NOT MINE",
+   "visual": "Two hands resting on one shopping list on a kitchen counter, soft morning light."
+  },
+  {
+   "say": "To be fair, a joint account means giving up some independence, and it isn't right for everyone.",
+   "callout": "NOT FOR EVERYONE",
+   "visual": "A single padlock hanging open on a gate at night, light rain."
+  },
+  {
+   "say": "If you share a home, try one shared account just for the bills this month, and notice how money talks feel.",
+   "callout": "TRY IT FOR BILLS",
+   "visual": "A stack of utility envelopes on a doormat, morning light through a frosted door."
+  },
+  {
+   "say": "Joint or separate? Pick one, and tell me why in the comments.",
+   "callout": "JOINT OR SEPARATE?",
+   "visual": "Two bank cards laid edge to edge forming one shape, black background, rim light."
+  }
+ ],
+ "caption": "A two-year experiment put couples in joint or separate accounts. Joint or separate: which is yours?\n\n#money #couples #relationships #personalfinance #psychology",
+ "description": "Olson, Rick, Small and Finkel, Journal of Consumer Research, 2023: 230 couples randomly assigned to joint or separate accounts. Sources in the research brief. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#couples",
+  "#relationships",
+  "#personalfinance",
+  "#psychology"
+ ],
+ "first_comment": "Joint or separate? Tell me why.",
+ "facts": [
+  {
+   "claim": "230 couples, randomly assigned, two years; joint-account couples kept relationship quality",
+   "basis": "Olson et al. 2023, Journal of Consumer Research"
+  }
+ ],
+ "source": "human",
+ "pillar": "psychology",
+ "look": "",
+ "cover": {
+  "words": "MERGE EVERYTHING?",
+  "accent_word": "EVERYTHING?",
+  "style": "stack",
+  "position": "upper",
+  "font": "anton",
+  "palette": [
+   "#FF8FB1",
+   "#1A0F14",
+   "#FFFFFF"
+  ],
+  "beat": 1
+ }
+}
