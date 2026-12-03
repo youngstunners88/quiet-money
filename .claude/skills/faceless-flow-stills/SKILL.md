@@ -10,7 +10,16 @@ Owner rule (2026-11-01): stills for re-renders come from Flow, not Muapi; never 
 ## How the pipeline takes them
 `faceless/pipeline/visuals.py` uses `production/cache/flow/<day>/<job id>/beatNN.jpg` for a beat before calling any image generator. Job ids are `<UTC day>-s<slot>-<pillar>-<slug(title)>`, so plan and render on the same UTC day with the same slot.
 
-## Steps
+## Lane 0: the cloud (no PC, no phone) - try this first from a cloud session
+`quiet-flow` MCP server (`faceless/flow_mcp.py` over `faceless/flow_cloud.py`): a TinyFish cloud browser on profile `quiet-money-flow` (`[flow_cloud] profile_id`) that holds the owner's Google sign-in drives Flow Image mode, 9:16, x1, 0 credits.
+- `flow_status` first: key yes/no, profile, spend vs `[flow_cloud] daily_usd`, paused. CLI: `python -m faceless.flow_cloud status`.
+- `flow_plan {"plan": "channel/flow/stills/plan-<name>.json"}` makes the plan's missing beats (5 prompts per run), straight into `production/cache/flow/<day>/<job>/`; rerun resumes. CLI: `python -m faceless.flow_cloud plan PLAN.json`.
+- `flow_stills` for one-off backgrounds (thumbnails): `production/cache/flow-adhoc/<name>/<key>.jpg`.
+- A `signed-out` error means the Google sign-in on the profile expired: the owner signs in again on TinyFish's setup page (`start_profile_setup_session` with the profile id and https://accounts.google.com/). Never handle a password. `not-free` means Flow showed a credit cost: stop, never pay.
+- Still LOOK at a contact sheet (`tools/stills_sheet.py`) before rendering; a run can mis-pair a key and an image.
+- If the cloud lane fails, fall back to the browser pane or the phone below.
+
+## Steps (browser pane and phone)
 1. **Plan.** `PYTHONPATH=. .venv/bin/python tools/flow_stills_plan.py channel/flow/stills/plan-<name>.json SCRIPT.json:PILLAR:SLOT ...` writes every beat that needs a picture (card beats are skipped), its exact prompt and target file.
 2. **Lanes.** The owner opens Flow in the browser pane with two accounts (tabs `seed` and `tab-1`); the phone app is the third account. Split the videos: about half per browser tab, one video to the phone (a background agent drives it over adb; see the phone notes below).
 3. **Browser tabs.** New project in each tab, set Image, 9:16, x1 (check "0 credits"). Install a helper with `javascript_tool`: `window.__rows=[[key, prompt-without-suffix]...]`, `window.__SUF` (the shared style suffix), `window.__put(i)` (focus `.ProseMirror`, `execCommand('selectAll')`, `execCommand('insertText', ...)`, push key to `window.__sub`), and `window.__collect()` (when no "NN%" is on the page, pair the new `flow-content.google/image/` tiles, reversed DOM order, with the pending keys).
