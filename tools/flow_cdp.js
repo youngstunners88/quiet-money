@@ -33,7 +33,12 @@ async function openBrowser(visible) {
   fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
   const ctx = await chromium.launchPersistentContext(dir, {
     ...STEALTH, headless: !visible && process.env.FLOW_HEADLESS !== '0', viewport: { width: 1400, height: 900 },
-    channel: process.env.FLOW_CHANNEL || undefined,                    // "chrome" if Google Chrome is installed: Google trusts it more
+    // Google Chrome when installed (Google trusts it more, and a profile signed in with Chrome stays readable only by Chrome);
+    // FLOW_CHANNEL overrides, FLOW_CHANNEL=chromium forces Playwright's own browser.
+    channel: (() => { const c = process.env.FLOW_CHANNEL; if (c === 'chromium') return undefined; if (c) return c;
+      return ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable',
+        '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe']
+        .some((p) => fs.existsSync(p)) ? 'chrome' : undefined; })(),
   });
   const pg = ctx.pages()[0] || await ctx.newPage();
   return { ctx, pg, done: async () => { await ctx.close().catch(() => {}); } };
@@ -70,7 +75,20 @@ async function drive(rows, dir, ctx, pg) {
   try { await start.waitFor({ timeout: 30000 }); } catch (e) { return stop('signed-out (no New project button)'); }
   await start.click();
   await pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 30000 });
-  const chip = (await pg.getByRole('button', { name: 'Settings trigger' }).innerText()).replace(/\s+/g, ' ');
+  // The cookie banner covers the settings chip: decline it (no non-essential cookies).
+  const noThanks = pg.locator('#glue-cookie-notification-bar-1').getByRole('button', { name: 'No thanks' });
+  if (await noThanks.isVisible().catch(() => false)) { await noThanks.click().catch(() => {}); await pg.waitForTimeout(800); }
+  // Set Image, 9:16 and x1 here, so a fresh profile or another machine needs no hand setup; the check below still guards it.
+  await pg.getByRole('button', { name: 'Settings trigger' }).click();
+  await pg.waitForTimeout(1200);
+  const overlay = pg.locator('.cdk-overlay-container');
+  for (const label of ['Image', '9:16', 'x1']) {
+    const radio = overlay.getByRole('radio', { name: new RegExp(`(^|\\s)${label.replace(':', '\\:')}$`) }).first();
+    if ((await radio.getAttribute('aria-checked').catch(() => null)) !== 'true') { await radio.click().catch(() => {}); await pg.waitForTimeout(500); }
+  }
+  await pg.keyboard.press('Escape');
+  await pg.waitForTimeout(800);
+  const chip =(await pg.getByRole('button', { name: 'Settings trigger' }).innerText()).replace(/\s+/g, ' ');
   if (!/crop_9_16/.test(chip) || !/x1\b/.test(chip) || /video|veo/i.test(chip)) return stop(`settings not Image 9:16 x1: ${chip.slice(0, 60)}`);
   await pg.getByRole('button', { name: 'Settings trigger' }).click();
   await pg.waitForTimeout(1200);
