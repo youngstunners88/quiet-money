@@ -37,6 +37,13 @@
         "-m",
         "faceless.flow_mcp"
       ]
+    },
+    "quiet-tiktok": {
+      "command": "python",
+      "args": [
+        "-m",
+        "faceless.tiktok_mcp"
+      ]
     }
   }
 }
