@@ -465,9 +465,12 @@ post_tiktok = true       # owner's yes, 2026-10-25: every passed Short also goes
 media_branch = "phone-media"
 max_per_day = { yt_community = 5, yt_short = 5, tiktok = 5, flow_image = 30, fiverr_inbox = 3, fiverr_reply = 10 }
 
-[flow_cloud]                                 # Google Flow stills from a cloud session (faceless/flow_cloud.py + tools/flow_cdp.js, MCP quiet-flow)
+[flow_cloud]                                 # Google Flow stills driven by a script (faceless/flow_cloud.py + tools/flow_cdp.js, MCP quiet-flow)
+backend = "local"                            # local = $0: a Chromium profile on the home host / PC signed in once (`python -m faceless.flow_cloud login`),
+                                             # or the owner's Chrome via FLOW_CDP=http://127.0.0.1:9222. tinyfish = paid cloud browser, opt-in only
+profile_dir = "~/.quiet-money/flow-profile"  # local sign-in lives here, outside the repo; never committed
 profile_id = "prof_2ddd514a4bf54778"         # TinyFish profile "quiet-money-flow" holding the owner's Google sign-in (set on TinyFish's page, never in chat)
-daily_usd = 0.20                             # its own cap, below the studio ceiling; Flow Image mode is 0 credits, browser minutes are the cost
+daily_usd = 0.20                             # tinyfish only: its own cap, below the studio ceiling; Flow Image mode is 0 credits, browser minutes are the cost
 usd_per_minute = 0.002                       # TinyFish Browser rate (wallet, 2026-12-03); about 30 s of browser per still
 batch = 10                                   # stills per browser session
 session_seconds = 900

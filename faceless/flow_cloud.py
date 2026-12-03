@@ -1,11 +1,18 @@
-"""Google Flow stills from the cloud: a TinyFish browser session that holds the owner's Google sign-in, driven by a fixed Playwright script
-(tools/flow_cdp.js) over CDP, so a cloud session makes the day's stills without the owner's PC or phone.
+"""Google Flow stills without hands: a fixed Playwright script (tools/flow_cdp.js) drives Flow Image mode (0 credits) in a browser that holds
+the owner's Google sign-in. Two backends, `[flow_cloud] backend`:
+
+  local     (default, $0) a Chromium profile on the machine that runs this (the home host or the owner's PC), signed in once with
+            `python -m faceless.flow_cloud login`; or, when FLOW_CDP is set (http://127.0.0.1:9222), the owner's own Chrome started with
+            --remote-debugging-port, in a tab of its own. Nothing is paid, so no cap applies; each run is still ledgered at $0 and state/PAUSE stops it.
+  tinyfish  (paid, opt-in) a TinyFish profile session in the cloud, $0.002 a browser minute, capped by `[flow_cloud] daily_usd`. Only for a cloud
+            session with no machine of the owner's reachable.
 
     python -m faceless.flow_cloud status
+    python -m faceless.flow_cloud login                                              # local: sign in to Google once in the window that opens
     python -m faceless.flow_cloud plan PLAN.json [--keys s1b01,s1b02] [--limit 10]    # PLAN.json from tools/flow_stills_plan.py
     python -m faceless.flow_cloud stills NAME ROWS.json                             # one-off stills -> production/cache/flow-adhoc/NAME/
 
-How it works: POST /v1/profiles/<profile>/setup-session opens a cloud browser with the profile's saved cookies and returns a CDP address;
+TinyFish backend: POST /v1/profiles/<profile>/setup-session opens a cloud browser with the profile's saved cookies and returns a CDP address;
 tools/flow_cdp.js opens Flow, checks the panel says "Generating will use 0 credits" and the chip says 9:16 x1, then types one prompt at a time and
 downloads each original (768x1376) through the signed-in browser. The session is never saved (so the owner's sign-in is never overwritten) and is
 always cancelled at the end. Each still takes about 30 s. Flow costs nothing; the browser minutes are the cost ($0.002 a minute), ledgered and
@@ -34,11 +41,13 @@ DRIVER = STUDIO / "tools" / "flow_cdp.js"
 JOBS = STUDIO / "state" / "flow-jobs"
 ADHOC = STUDIO / "production" / "cache" / "flow-adhoc"
 PROVIDER = "tinyfish-flow"
+PROVIDER_LOCAL = "flow-local"
 FATAL = ("signed-out", "not-free", "settings not")
 
 
 def cfg() -> dict:
-    c = {"profile_id": "", "daily_usd": 0.2, "usd_per_minute": 0.002, "batch": 10, "session_seconds": 900}
+    c = {"backend": "local", "profile_dir": "~/.quiet-money/flow-profile", "profile_id": "", "daily_usd": 0.2, "usd_per_minute": 0.002,
+         "batch": 10, "session_seconds": 900}
     c.update(config.load().get("flow_cloud", {}))
     return c
 
@@ -47,8 +56,35 @@ def _key() -> str | None:
     return config.env("TINYFISH_API_kEY2", "TINYFISH_API_kEY", "TINYFISH_API_KEY")
 
 
+def _profile_dir() -> Path:
+    d = Path(os.path.expanduser(str(cfg()["profile_dir"])))
+    if d.resolve().is_relative_to(STUDIO.resolve()):
+        raise ProviderError("flow_cloud: profile_dir must be outside the repo (it holds the Google sign-in)")
+    return d
+
+
+def _local_target() -> dict:
+    """The browser the free lane drives: the owner's Chrome over FLOW_CDP, else the local signed-in profile."""
+    cdp = os.environ.get("FLOW_CDP", "")
+    if cdp:
+        if not cdp.startswith(("http://127.0.0.1:", "http://localhost:", "ws://127.0.0.1:", "ws://localhost:")):
+            raise ProviderError("flow_cloud: FLOW_CDP must be a local address (http://127.0.0.1:9222)")
+        return {"CDP": cdp, "FLOW_OWN_BROWSER": "1"}
+    return {"FLOW_PROFILE_DIR": str(_profile_dir())}
+
+
 def status() -> dict:
     c = cfg()
+    if c["backend"] == "local":
+        try:
+            target = _local_target()
+            ready = "CDP" in target or (Path(target["FLOW_PROFILE_DIR"]) / "Default").is_dir()
+            where = "owner's Chrome (FLOW_CDP)" if "CDP" in target else target["FLOW_PROFILE_DIR"]
+        except ProviderError as e:
+            ready, where = False, str(e)
+        return {"backend": "local", "cost_usd": 0.0, "browser": where, "signed_in_once": ready,
+                "next": None if ready else "run `python -m faceless.flow_cloud login` on the home host or the PC and sign in to Google once",
+                "stills_tried_today": int(ledger.used(PROVIDER_LOCAL, "stills")), "paused": safety.paused()}
     spent = ledger.used_usd(PROVIDER)
     per_still = c["usd_per_minute"] * 0.75                               # about 45 s of browser per still, setup included
     return {"tinyfish_key": bool(_key()), "profile_id": c["profile_id"] or None, "spent_today_usd": round(spent, 4), "daily_usd": c["daily_usd"],
@@ -73,12 +109,17 @@ def _cancel(profile: str, key: str, session_id: str) -> None:
         pass
 
 
-def _drive(cdp: str, rows: list[tuple[str, str]], out_dir: Path) -> list[dict]:
+def _env(target: dict) -> dict:
+    env = {k: v for k, v in os.environ.items()
+           if not any(m in k.upper() for m in ("KEY", "TOKEN", "SECRET")) and k not in ("CDP", "FLOW_CDP")}  # no keys in third-party code
+    env.update(target)
+    return env
+
+
+def _drive(target: dict, rows: list[tuple[str, str]], out_dir: Path) -> list[dict]:
     rows_file = out_dir / "rows.json"
     rows_file.write_text(json.dumps([{"key": k, "prompt": p} for k, p in rows]))
-    env = {k: v for k, v in os.environ.items() if not any(m in k.upper() for m in ("KEY", "TOKEN", "SECRET"))}  # no keys in third-party code
-    env["CDP"] = cdp
-    proc = subprocess.run(["node", str(DRIVER), str(rows_file), str(out_dir)], env=env, capture_output=True, text=True,
+    proc = subprocess.run(["node", str(DRIVER), str(rows_file), str(out_dir)], env=_env(target), capture_output=True, text=True,
                           timeout=120 + 200 * len(rows), cwd=STUDIO)
     events = []
     for line in proc.stdout.splitlines():
@@ -89,15 +130,42 @@ def _drive(cdp: str, rows: list[tuple[str, str]], out_dir: Path) -> list[dict]:
     return events
 
 
+def login() -> int:
+    """Free lane, once per machine: a visible browser on the local profile; the owner signs in to Google there (never in chat)."""
+    target = _local_target()
+    if "CDP" in target:
+        print("FLOW_CDP is set: the owner's own Chrome is used, and it is already signed in. Nothing to do.")
+        return 0
+    proc = subprocess.run(["node", str(DRIVER), "--login"], env=_env(target), timeout=700, cwd=STUDIO)
+    return proc.returncode
+
+
+def _run_local(rows: list[tuple[str, str]], driver=None) -> tuple[list[dict], Path]:
+    safety.guard("flow_cloud", 0.0)                                      # $0: no cap to check, but a pause still stops it
+    target = _local_target()
+    tmp = Path(tempfile.mkdtemp(prefix="flow-local-"))
+    t0 = time.monotonic()
+    try:
+        events = (driver or _drive)(target, rows, tmp)
+    finally:
+        ledger.spend(PROVIDER_LOCAL, "stills", len(rows), usd=0.0, job=f"flow:{len(rows)} stills, {(time.monotonic() - t0) / 60:.1f} min, free")
+    return events, tmp
+
+
 def run(rows: list[tuple[str, str]], *, opener=None, driver=None, canceller=None) -> tuple[dict[str, Path], list[str], Path]:
     """One browser session for up to [flow_cloud] batch prompts -> ({key: downloaded file}, errors, temp dir). Guarded and ledgered."""
     c = cfg()
+    rows = rows[: int(c["batch"])]
+    if c["backend"] == "local":
+        events, tmp = _run_local(rows, driver)
+        return _collect(events, rows, tmp)
+    if c["backend"] != "tinyfish":
+        raise ProviderError(f"flow_cloud: unknown backend {c['backend']!r} (local or tinyfish)")
     if not c["profile_id"]:
         raise ProviderError("flow_cloud: no profile_id in studio.toml [flow_cloud]; the owner signs in to Google on the TinyFish profile first")
     key = _key()
     if not key:
         raise ProviderError("flow_cloud: no TinyFish key in the environment")
-    rows = rows[: int(c["batch"])]
     estimate = c["usd_per_minute"] * (1 + 0.75 * len(rows))
     safety.guard("flow_cloud", estimate)
     if not ledger.allow_usd(PROVIDER, estimate, float(c["daily_usd"])):
@@ -106,11 +174,15 @@ def run(rows: list[tuple[str, str]], *, opener=None, driver=None, canceller=None
     t0 = time.monotonic()
     sess = (opener or _open)(c["profile_id"], key)
     try:
-        events = (driver or _drive)(sess["cdp_url"], rows, tmp)
+        events = (driver or _drive)({"CDP": sess["cdp_url"]}, rows, tmp)
     finally:
         (canceller or _cancel)(c["profile_id"], key, sess["session_id"])
         minutes = (time.monotonic() - t0) / 60
         ledger.spend_usd(PROVIDER, round(max(minutes, 1.0) * c["usd_per_minute"], 6), job=f"flow:{len(rows)} stills, {minutes:.1f} min")
+    return _collect(events, rows, tmp)
+
+
+def _collect(events: list[dict], rows: list[tuple[str, str]], tmp: Path) -> tuple[dict[str, Path], list[str], Path]:
     asked = {k for k, _ in rows}
     files, errors = {}, []
     for ev in events:
@@ -151,7 +223,7 @@ def make(todo: list[tuple[str, str, Path]], progress=None, **kw) -> dict:
         except ProviderError as e:
             errors.append(str(e))
             missing += [k for k, _, _ in chunk]
-            if any(w in str(e) for w in ("cap", "paused", "profile", *FATAL)):
+            if any(w in str(e) for w in ("cap", "paused", "profile", "backend", "FLOW_CDP", "no browser", *FATAL)):
                 missing += [k for k, _, _ in todo[i + per:]]
                 break
             continue
@@ -221,6 +293,8 @@ def main(argv: list[str]) -> int:
     if not argv or argv[0] == "status":
         print(json.dumps(status(), indent=1))
         return 0
+    if argv[0] == "login":
+        return login()
     try:
         if argv[0] == "plan" and len(argv) > 1:
             keys, limit = flag("--keys"), flag("--limit")
