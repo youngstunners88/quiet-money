@@ -229,6 +229,144 @@ def cover_image(first_image: str, hook: str, out: Path, accent: str) -> None:
     im.save(out, "JPEG", quality=92)
 
 
+# ------------------------------------------------------------------ designed covers and thumbnails (script["cover"], optional)
+COVER_STYLES = ("block", "outline", "band", "stack", "split", "frame")
+COVER_POSITIONS = ("upper", "middle", "lower")
+
+
+def _fit_lines(d, words: list[str], font_path: str, max_w: int, max_lines: int, start: int, floor: int = 60):
+    """Biggest type that fits: try sizes from `start` down, greedy-wrapping words into at most max_lines lines."""
+    for size in range(start, floor - 1, -6):
+        font = ImageFont.truetype(font_path, size)
+        lines, cur = [], []
+        for w in words:
+            trial = " ".join(cur + [w])
+            if cur and d.textlength(trial, font=font) > max_w:
+                lines.append(cur)
+                cur = [w]
+            else:
+                cur.append(w)
+        if cur:
+            lines.append(cur)
+        if len(lines) <= max_lines and all(d.textlength(" ".join(ln), font=font) <= max_w for ln in lines):
+            return font, lines
+    return ImageFont.truetype(font_path, floor), [[w] for w in words]
+
+
+def _fill(still: str, W: int, H: int) -> Image.Image:
+    im = Image.open(still).convert("RGB")
+    sc = max(W / im.width, H / im.height)
+    im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    left, top = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((left, top, left + W, top + H))
+
+
+def _shade(im: Image.Image, y0: int, y1: int, strength: int = 170) -> Image.Image:
+    """Darken a horizontal region with soft edges so light type reads on any picture."""
+    mask = Image.new("L", im.size, 0)
+    md = ImageDraw.Draw(mask)
+    pad = max(40, (y1 - y0) // 3)
+    for i in range(pad):
+        a = int(strength * (i + 1) / pad)
+        md.line([(0, y0 - pad + i), (im.width, y0 - pad + i)], fill=a)
+        md.line([(0, y1 + pad - i), (im.width, y1 + pad - i)], fill=a)
+    md.rectangle([0, y0, im.width, y1], fill=strength)
+    return Image.composite(Image.new("RGB", im.size, "black"), im, mask)
+
+
+def designed_image(still: str, design: dict, out: Path, size: tuple[int, int] = (1080, 1920), brand: bool = True) -> Path:
+    """A cover or thumbnail with its own palette, type treatment and position (owner, 2026-12-03: no more identical grid).
+    design: {"words": 2-5 words, "accent_word": one of them, "style": COVER_STYLES, "position": COVER_POSITIONS,
+             "palette": [accent, ink, paper], "font": anton|montserrat|bebas, "beat": which still}. The brand mark stays small and in one place so the grid reads as one channel."""
+    W, H = size
+    style = design.get("style") if design.get("style") in COVER_STYLES else "block"
+    pos = design.get("position") if design.get("position") in COVER_POSITIONS else "middle"
+    accent, ink, paper = (list(design.get("palette") or []) + ["#FFD400", "#101010", "#FFFFFF"])[:3]
+    words = str(design.get("words", "")).upper().split()[:6]
+    hot = str(design.get("accent_word", "")).upper().strip(".,!?")
+    im = _fill(still, W, H)
+    d = ImageDraw.Draw(im)
+    landscape = W > H
+    margin = int(W * (0.06 if landscape else 0.08))
+    fonts = {"anton": "Anton-Regular.ttf", "montserrat": "Montserrat-Black.ttf", "bebas": "BebasNeue-Regular.ttf"}
+    font_path = str(Paths.fonts / fonts.get(str(design.get("font", "")).lower(),
+                                            "Anton-Regular.ttf" if style in ("stack", "split") else "Montserrat-Black.ttf"))
+    tall = font_path.endswith(("Anton-Regular.ttf", "BebasNeue-Regular.ttf"))
+    max_lines = 2 if landscape else 3
+    font, lines = _fit_lines(d, words, font_path, W - 2 * margin - (40 if style == "block" else 0), max_lines,
+                             int(H * (0.30 if landscape else 0.12)))
+    asc, desc = font.getmetrics()
+    lh = int((asc + desc) * (0.98 if tall else 1.08))
+    block_h = lh * len(lines)
+    centre = {"upper": 0.30, "middle": 0.50, "lower": 0.68}[pos] if not landscape else 0.5
+    y0 = int(H * centre - block_h / 2)
+    floor_y = H - int(H * (0.14 if not landscape else 0.12)) - int(lh * 0.2)   # never run into the brand mark
+    y0 = max(int(H * 0.06), min(y0, floor_y - block_h))
+    if style in ("outline", "stack", "split"):
+        im = _shade(im, y0 - 20, y0 + block_h + 20, 150 if style != "split" else 200)
+        d = ImageDraw.Draw(im)
+    if style == "band":
+        d.rectangle([0, y0 - int(lh * 0.25), W, y0 + block_h + int(lh * 0.15)], fill=accent)
+    if style == "frame":
+        t = int(W * 0.035)
+        d.rectangle([t // 2, t // 2, W - t // 2, H - t // 2], outline=accent, width=t)
+    y = y0
+    for ln in lines:
+        text = " ".join(ln)
+        tw = d.textlength(text, font=font)
+        x = margin if style == "stack" else (W - tw) / 2
+        if style == "block":
+            bb = d.textbbox((x, y), text, font=font)
+            d.rectangle([bb[0] - 24, bb[1] - 16, bb[2] + 24, bb[3] + 22], fill=accent)
+        cx = x
+        for w in ln:
+            piece = w + " "
+            colour = {"block": ink, "band": ink}.get(style, paper)
+            if w.strip(".,!?") == hot and style not in ("block", "band"):
+                colour = accent
+            elif w.strip(".,!?") == hot and style == "band":     # inverted: accent type on an ink box, readable on any band colour
+                bb = d.textbbox((cx, y), w, font=font)
+                d.rectangle([bb[0] - 10, bb[1] - 8, bb[2] + 10, bb[3] + 10], fill=ink)
+                colour = accent
+            stroke = {"outline": max(4, font.size // 18), "frame": max(3, font.size // 22)}.get(style, 0)
+            d.text((cx, y), w, font=font, fill=colour, stroke_width=stroke, stroke_fill=ink if stroke else None)
+            cx += d.textlength(piece, font=font)
+        y += lh
+    if style == "stack":
+        d.rectangle([margin, y0 - int(lh * 0.35), margin + int(W * 0.18), y0 - int(lh * 0.35) + max(8, H // 160)], fill=accent)
+    if brand:
+        bf = ImageFont.truetype(str(Paths.fonts / "Montserrat-ExtraBold.ttf"), max(22, H // 56))
+        mark = "QUIET MONEY"
+        mw = d.textlength(mark, font=bf)
+        by = H - int(H * (0.11 if not landscape else 0.09))
+        d.text(((W - mw) / 2, by), mark, font=bf, fill="#FFFFFF", stroke_width=2, stroke_fill="#000000")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    quality = 92
+    while True:
+        im.save(out, "JPEG", quality=quality, optimize=True)
+        if out.stat().st_size < 2_000_000 or quality <= 60:
+            break
+        quality -= 8
+    return out
+
+
+def cover_design(script: dict) -> dict | None:
+    c = script.get("cover")
+    return c if isinstance(c, dict) and str(c.get("words", "")).strip() else None
+
+
+def cover_still(imgs: list[dict], design: dict | None) -> str | None:
+    """The still a designed cover is built from: the design's beat when it has a picture, else the first still."""
+    if design is not None:
+        try:
+            row = imgs[int(design.get("beat", 0))]
+            if row.get("path") and Path(row["path"]).exists():
+                return row["path"]
+        except (ValueError, IndexError, TypeError):
+            pass
+    return imgs[0]["path"] if imgs else None
+
+
 def run(job, script: dict, voice: dict, imgs: list[dict]) -> dict:
     cfg = config.load()["production"]
     pillar = config.pillar(job.pillar)
@@ -337,7 +475,14 @@ def run(job, script: dict, voice: dict, imgs: list[dict]) -> dict:
     cover = job.dir / "cover.jpg"
     page = night_page if (job.artifacts or {}).get("style") == "explainer" else paper_page
     first = imgs[0]["path"] or str(page(job.dir / "cover-paper.jpg"))     # a drawn video has no still: its cover is the hook on ledger paper (explainer: night navy)
-    cover_image(first, script.get("hook_text") or script["title"], cover, cfg["accent"])
+    design = cover_design(script)
+    thumb = None
+    if design and cover_still(imgs, design):       # this video's own cover and a 1280x720 thumbnail, from its own best still
+        still = cover_still(imgs, design)
+        designed_image(still, design, cover)
+        thumb = designed_image(still, design, job.dir / "thumbnail.jpg", size=(1280, 720))
+    else:
+        cover_image(first, script.get("hook_text") or script["title"], cover, cfg["accent"])
     (job.dir / "cover-paper.jpg").unlink(missing_ok=True)
     for t in tasks:  # shots are reproducible from cache; keep the job folder light
         Path(t[1]).unlink(missing_ok=True)
@@ -346,7 +491,7 @@ def run(job, script: dict, voice: dict, imgs: list[dict]) -> dict:
         Path(reel[0]).unlink(missing_ok=True)
         for f in (job.dir / "cards" / "assets").glob("*.ttf"):
             f.unlink(missing_ok=True)
-    info = {"video": str(out), "cover": str(cover), "shots": len(shots), "captioned_words": covered,
+    info = {"video": str(out), "cover": str(cover), **({"thumbnail": str(thumb)} if thumb else {}), "shots": len(shots), "captioned_words": covered,
             "avg_shot": round(total / max(1, len(shots)), 2),
             "cards": len(card_specs) if reel else 0, "clips": len(clip_tasks), "music": bed,
             "look": {**look_pick, "grade": pillar.grade} if look_pick else None}

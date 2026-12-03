@@ -1,0 +1,113 @@
+{
+ "title": "The 'Two Months' Salary' Ring Rule Came From an Ad",
+ "hook_text": "AN AD WROTE THIS RULE",
+ "beats": [
+  {
+   "say": "The rule that a ring should cost two months' salary didn't come from tradition. It came from an ad.",
+   "callout": "",
+   "visual": "A single diamond ring on black velvet, enormous in frame, one hard light, deep shadow."
+  },
+  {
+   "say": "In the Great Depression, diamond sales collapsed, and the De Beers cartel had stones it couldn't sell.",
+   "callout": "THE 1930s",
+   "visual": "A dusty jeweler's display case in a dark, empty shop, rain on the window."
+  },
+  {
+   "say": "In 1938, it turned to a New York ad agency called N. W. Ayer.",
+   "callout": "1938",
+   "visual": "A vintage office at night, one desk lamp on, papers spread across the desk."
+  },
+  {
+   "say": "In 1947, a copywriter there, Frances Gerety, wrote four words: A Diamond Is Forever.",
+   "callout": "1947",
+   "visual": "An old fountain pen resting on a blank sheet of paper under a desk lamp."
+  },
+  {
+   "say": "The agency's job was simple: make a diamond feel like the only way to say yes.",
+   "callout": "SELL THE FEELING",
+   "visual": "Spotlight on an empty theater stage with a single chair in the middle."
+  },
+  {
+   "say": "Before the Second World War, only about one in ten engagement rings had a diamond.",
+   "callout": "1 IN 10",
+   "visual": "A plain gold band on a worn wooden table, soft window light."
+  },
+  {
+   "say": "By the end of the century, about eight in ten did.",
+   "callout": "8 IN 10",
+   "visual": "Rows of glittering rings in a lit display case stretching into the dark."
+  },
+  {
+   "say": "And the price tag came with it. Early ads suggested one month's salary.",
+   "callout": "1 MONTH",
+   "visual": "A paycheck envelope beside a ring box on a dark table, macro."
+  },
+  {
+   "say": "In 1980s America, the ads said two months.",
+   "callout": "2 MONTHS",
+   "visual": "A 1980s-style magazine page with a ring on black, no readable text, shot at an angle."
+  },
+  {
+   "say": "In Japan, the ads said three.",
+   "callout": "3 MONTHS",
+   "visual": "A city street in Tokyo at night in the rain, neon reflections, no faces."
+  },
+  {
+   "say": "Same diamond, same marriage. The only thing that changed between countries was the ad.",
+   "callout": "SAME RING, NEW AD",
+   "visual": "A world map on a dark wall lit by a single desk lamp, pins scattered."
+  },
+  {
+   "say": "That's the move. Once something feels like tradition, a price can be written into it.",
+   "callout": "TRADITION, PRICED",
+   "visual": "A wax seal pressed onto an envelope, macro, candlelight."
+  },
+  {
+   "say": "If you're buying a ring, pick the number from your own budget, not from an old ad.",
+   "callout": "YOUR NUMBER",
+   "visual": "A calculator and a ring box on a kitchen table under a single pendant light."
+  },
+  {
+   "say": "The ring means what the two of you decide it means, not what a campaign decided in a boardroom.",
+   "callout": "",
+   "visual": "Two hands not touching on a table, a small ring box between them, warm light."
+  },
+  {
+   "say": "One month, two months, or your own number? Pick one.",
+   "callout": "WHAT'S YOUR NUMBER?",
+   "visual": "An open ring box, empty, on black velvet, rim light."
+  }
+ ],
+ "caption": "The ring-salary rule wasn't a tradition. It was a campaign. What would you spend?\n\n#money #engagement #marketing #personalfinance #moneystory",
+ "description": "BBC News Magazine, 2014; NPR, 2013; The Atlantic, 2015. History of the De Beers advertising campaigns. Sources in the research brief. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#engagement",
+  "#marketing",
+  "#personalfinance",
+  "#moneystory"
+ ],
+ "first_comment": "One month, two months, or your own number?",
+ "facts": [
+  {
+   "claim": "1938 N. W. Ayer; 1947 Frances Gerety; ~10% of rings had diamonds pre-WWII, ~80% by century's end; 1 month (1930s), 2 months (1980s US), 3 months (Japan)",
+   "basis": "BBC 2014, NPR 2013"
+  }
+ ],
+ "source": "human",
+ "pillar": "story",
+ "look": "",
+ "cover": {
+  "words": "AN AD WROTE THIS RULE",
+  "accent_word": "AD",
+  "style": "band",
+  "position": "upper",
+  "font": "bebas",
+  "palette": [
+   "#B9F2FF",
+   "#0A0F1A",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

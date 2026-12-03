@@ -79,6 +79,8 @@ def local_pack(job, meta: dict) -> dict:
     shutil.copy2(video, folder / "video.mp4")
     if job.artifacts.get("cover"):
         shutil.copy2(job.artifacts["cover"], folder / "cover.jpg")
+    if job.artifacts.get("thumbnail") and Path(job.artifacts["thumbnail"]).exists():   # 1280x720, only for videos with a designed cover
+        shutil.copy2(job.artifacts["thumbnail"], folder / "thumbnail.jpg")
     (folder / "POST.md").write_text(render_post(k, when.strftime('%Y-%m-%d %H:%M %Z'), meta), encoding="utf-8")
     write_atomic(folder / "meta.json", json.dumps({**meta, "post_at": when.isoformat()}, indent=2))
     return {"mode": "local", "folder": str(folder), "post_at": when.isoformat()}

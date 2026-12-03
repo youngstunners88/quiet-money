@@ -1,0 +1,108 @@
+{
+ "title": "Paying for Groceries in Four Installments Is a Warning Light",
+ "hook_text": "GROCERIES IN 4 PAYMENTS",
+ "beats": [
+  {
+   "say": "Paying for groceries in four installments isn't a payment plan. It's a warning light.",
+   "callout": "",
+   "visual": "A single orange warning light glowing on a dark car dashboard, rain on the windshield."
+  },
+  {
+   "say": "In an April 2025 LendingTree survey, a quarter of buy now, pay later users had used it for groceries.",
+   "callout": "25% FOR GROCERIES",
+   "visual": "A shopping cart alone in a supermarket aisle at night, fluorescent light, empty store."
+  },
+  {
+   "say": "A year earlier, it was fourteen percent.",
+   "callout": "UP FROM 14%",
+   "visual": "A steep staircase in a parking garage rising into darkness, one light at the top."
+  },
+  {
+   "say": "And forty one percent of users said they'd paid one late in the past year.",
+   "callout": "41% PAID LATE",
+   "visual": "A wall clock over a dim kitchen, the hands blurred by a long exposure."
+  },
+  {
+   "say": "Here's the problem. Groceries get eaten long before the last payment is due.",
+   "callout": "EATEN BEFORE PAID",
+   "visual": "An empty fridge shelf lit by the fridge bulb, one jar left."
+  },
+  {
+   "say": "Most late payers said they were late by about a week or less. That's how it starts.",
+   "callout": "A WEEK LATE",
+   "visual": "A calendar page with one day circled, pinned to a corkboard in a dark kitchen."
+  },
+  {
+   "say": "So next week's food gets paid with money already promised to last week's food.",
+   "callout": "STACKING",
+   "visual": "Paper bills stacked in a leaning tower on a counter, about to tip, macro."
+  },
+  {
+   "say": "Sixty percent of users said they'd held more than one of these loans at once.",
+   "callout": "60% STACKED",
+   "visual": "Several phone screens laid in a row on a dark table, each glowing, nothing readable."
+  },
+  {
+   "say": "If that sounds familiar, here's a three step reset for this week.",
+   "callout": "3-STEP RESET",
+   "visual": "A kitchen table at night with a notebook and pen under a single pendant lamp."
+  },
+  {
+   "say": "Step one: list every open installment and its due dates in one place.",
+   "callout": "1. LIST THEM ALL",
+   "visual": "A hand writing a list in a notebook, macro, warm light."
+  },
+  {
+   "say": "Step two: no new installments on anything you'll eat or use up before it's paid off.",
+   "callout": "2. THE EAT-IT RULE",
+   "visual": "A grocery bag on a counter with a red stop light reflected in the window behind."
+  },
+  {
+   "say": "Step three: when one plan ends, keep that payment amount for next month's groceries.",
+   "callout": "3. KEEP THE PAYMENT",
+   "visual": "A jar with folded bills on a windowsill at sunrise."
+  },
+  {
+   "say": "Pay later for groceries: smart or scary? One word.",
+   "callout": "SMART OR SCARY?",
+   "visual": "A single grocery receipt curling on a black surface, rim light."
+  },
+  {
+   "say": "Groceries are the last thing that should outlast your paycheck.",
+   "callout": "",
+   "visual": "A paper grocery bag on an empty counter under a single pendant light."
+  }
+ ],
+ "caption": "A quarter of buy now, pay later users have used it for groceries. Smart or scary?\n\n#money #budgeting #buynowpaylater #personalfinance #moneyhabits",
+ "description": "LendingTree survey of 2,000 US consumers, April 2025, on buy now, pay later. Sources in the research brief. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#budgeting",
+  "#buynowpaylater",
+  "#personalfinance",
+  "#moneyhabits"
+ ],
+ "first_comment": "Pay later for groceries: smart or scary?",
+ "facts": [
+  {
+   "claim": "25% of BNPL users used it for groceries, up from 14%; 41% paid late; 60% held more than one loan",
+   "basis": "LendingTree, April 2025"
+  }
+ ],
+ "source": "human",
+ "pillar": "playbook",
+ "look": "",
+ "cover": {
+  "words": "GROCERIES IN 4 PAYMENTS",
+  "accent_word": "4",
+  "style": "block",
+  "position": "upper",
+  "font": "anton",
+  "palette": [
+   "#9D7CFF",
+   "#0E0A1A",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}
