@@ -60,7 +60,7 @@ def test_research_reads_the_feed_and_removes_addresses(desk):
 
 def test_a_good_note_passes_and_state_holds_no_names(desk, monkeypatch):
     monkeypatch.setattr(decide, "ask", _jev(4, 0))
-    r = collab.run(5, results=[_result("Small Money Show")], fetch=lambda url: FEED, ask=_ask())
+    r = collab.run(5, results=[_result("Small Money Show")], fetch=lambda url: FEED, ask=_ask(), now=NOW)
     assert r["verdicts"] == {"pass": 1, "review": 0, "hold": 0}
     assert (desk / "drafts" / "small-money-show.md").exists()
     collab.record("small-money-show", "sent")
