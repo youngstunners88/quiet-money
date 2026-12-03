@@ -465,6 +465,17 @@ post_tiktok = true       # owner's yes, 2026-10-25: every passed Short also goes
 media_branch = "phone-media"
 max_per_day = { yt_community = 5, yt_short = 5, tiktok = 5, flow_image = 30, fiverr_inbox = 3, fiverr_reply = 10 }
 
+[tiktok_cloud]                               # post passed packs to TikTok without the phone (faceless/tiktok_cloud.py, MCP quiet-tiktok, skill faceless-tiktok-cloud)
+route = "composio"                           # composio = $0: TikTok Content Posting API through Composio (owner's own TikTok app; private-only until TikTok audits it)
+                                             # upload_post = paid opt-in ($16-24 a month), public now; needs UPLOAD_POST_API_KEY and the owner's yes on the plan
+account = "quiet.money28"                    # the only account a post may go to (checked before every post)
+daily_cap = 5                                # shared with the phone lane's TikTok count; never above [phone] max_per_day.tiktok
+max_hashtags = 5
+daily_usd = 1.0                              # upload_post only: its own cap, below the [safety] ceiling
+usd_per_post = 0.16                          # upload_post only: about $24 a month over ~150 posts
+upload_post_user = ""                        # upload_post only: the Upload-Post profile name (not secret)
+poll_seconds = 90                            # how long a post call waits for TikTok to finish processing before tiktok_result takes over
+
 [flow_cloud]                                 # Google Flow stills driven by a script (faceless/flow_cloud.py + tools/flow_cdp.js, MCP quiet-flow)
 backend = "local"                            # local = $0: a Chromium profile on the home host / PC signed in once (`python -m faceless.flow_cloud login`),
                                              # or the owner's Chrome via FLOW_CDP=http://127.0.0.1:9222. tinyfish = paid cloud browser, opt-in only

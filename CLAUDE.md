@@ -130,6 +130,7 @@ humans set strategy, connect accounts, and review held videos.
 | Run the lanes in parallel: PC renders while the phone does one task at a time; the twice-weekly Breathe film cadence | `/faceless/phone.py` | `.claude/skills/faceless-multitask` | `faceless-multitask` |
 | Make a motion-graphics explainer in the explainer look (one drawn world, diagrams timed to the words, no characters) | `/faceless/pipeline` | `.claude/skills/faceless-explainer` | `faceless-explainer` |
 | Make every still for one or more Shorts in Google Flow (Image mode, 0 credits) before any paid image model | `/faceless/flow.py` | `.claude/skills/faceless-flow-stills` | `faceless-flow-stills` |
+| Post passed packs to TikTok without the phone, from a cloud session too, MCP `quiet-tiktok` (Composio + TikTok's Content Posting API; Upload-Post as a paid opt-in) | `/faceless/tiktok_cloud.py`, `tiktok_mcp.py` | `python -m faceless.tiktok_cloud status` | `faceless-tiktok-cloud` |
 | Flow stills by script, MCP `quiet-flow`: free on the home host or PC with a browser signed in once (`flow_cloud login`); TinyFish cloud browser only as a paid opt-in | `/faceless/flow_cloud.py`, `flow_mcp.py` | `python -m faceless.flow_cloud status` | `faceless-flow-stills` |
 | Money now: every revenue rail's state and the owner's next 30 minutes, ranked by how soon it pays | `/faceless/cash.py` | `python -m faceless cash` | `faceless-cash` |
 | Partner Program progress and the website funnel (PostHog, cookieless) | `/faceless/ypp.py`, `sitestats.py` | `python -m faceless ypp` | `faceless-measure` |

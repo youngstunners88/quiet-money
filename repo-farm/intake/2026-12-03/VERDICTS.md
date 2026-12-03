@@ -21,3 +21,21 @@ OpenMontage (AGPL, mine its ideas: reference-video analysis, storyboard board), 
 
 ## Kill
 G0DM0D3 (jailbreak tooling), QuantAgent (trading signals, rule 2), geo-satellite-trader (Polymarket war bets, rule 2), TRIBE v2 (CC-BY-NC; predicts brain activity, not retention), TRELLIS.2 (24 GB GPU, no fit), letta claude-subconscious (sends full transcripts to a third party), inference-sh image skills (a paid image route with no cap), claude-deep-research-skill (no licence, duplicates what we have), worldbuildlabs.com (a World-chain accelerator, not a tool), gitagent (same pattern we already run), camel-ai/owl and huginn (rejected before), SocratiCode, codedb, Agent-Reach (adds nothing over Exa, Firecrawl and TinyFish; `faceless-trends` should stop citing it).
+
+## For quiet-tiktok (same day, same list): what each tool did for the TikTok posting MCP
+Every listed repo had a verdict earlier today; none was re-reviewed. Nothing was cloned, installed or run. This is what each meant for this job.
+
+| Tool | For this job | Why |
+|---|---|---|
+| jlowin/fastmcp | Not used (TRIAL stands) | `tiktok_mcp.py` copies `flow_mcp.py`'s 60-line stdio server so both MCPs stay identical; a FastMCP port is the separate trial above |
+| xdevplatform/xmcp | Steal the shape only | One tool per platform action, read-only status first, auth held outside the server. No code taken |
+| Composio (already in use) | USE | Its TikTok toolkit wraps TikTok's Content Posting API (`TIKTOK_UPLOAD_VIDEO` with `is_aigc`, `brand_organic_toggle`, `privacy_level`; creator info; publish status) and holds the tokens. It needs the owner's own TikTok app |
+| Upload-Post (already in `faceless-publish`) | USE as the paid fallback | Public posting today with `is_aigc`; $16-24 a month, so it waits on the owner's yes |
+| hyperbrowser, Scrapling, site2cli | KILL for posting | The browser route breaks TikTok's terms and risks the account; Scrapling's selling point is bot-block bypass |
+| firecrawl, tavily-mcp, Agent-Reach | Not needed | TikTok's, Composio's and Upload-Post's docs were read directly (developers.tiktok.com, docs.composio.dev, docs.upload-post.com) |
+| CDSecurity skills | Park (unchanged) | Its checks were applied by hand instead: no token stored by us, keys kept out of git/ffprobe, caption text never reaches a shell, ref arguments allowlisted |
+| superpowers, karpathy-skills, claude-md, context-engineering | Not installed | Working discipline only: tests first on the gate, verify on a real pack before claiming done |
+| anthropics/skills skill-creator | USE (as before) | Shape of `.claude/skills/faceless-tiktok-cloud`; `python -m faceless skills` passes |
+| SocratiCode, graphify | Not used | grep over a known module set was enough |
+| n8n, huginn | Park / Kill (unchanged) | A cloud Claude session plus the MCP covers scheduling; no second workflow engine |
+| The rest of the "probably not" list, and G0DM0D3 | Verdicts above stand | Unrelated to posting. G0DM0D3: kill, never used |
