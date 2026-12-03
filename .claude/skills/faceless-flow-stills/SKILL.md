@@ -11,12 +11,12 @@ Owner rule (2026-11-01): stills for re-renders come from Flow, not Muapi; never 
 `faceless/pipeline/visuals.py` uses `production/cache/flow/<day>/<job id>/beatNN.jpg` for a beat before calling any image generator. Job ids are `<UTC day>-s<slot>-<pillar>-<slug(title)>`, so plan and render on the same UTC day with the same slot.
 
 ## Lane 0: the cloud (no PC, no phone) - try this first from a cloud session
-`quiet-flow` MCP server (`faceless/flow_mcp.py` over `faceless/flow_cloud.py`): a TinyFish cloud browser on profile `quiet-money-flow` (`[flow_cloud] profile_id`) that holds the owner's Google sign-in drives Flow Image mode, 9:16, x1, 0 credits.
+`quiet-flow` MCP server (`faceless/flow_mcp.py` over `faceless/flow_cloud.py` and `tools/flow_cdp.js`). A TinyFish *profile setup session* on profile `quiet-money-flow` (`[flow_cloud] profile_id`) opens a cloud browser with the owner's saved Google sign-in and hands back a CDP address; a fixed Playwright script drives Flow: New project, checks the chip says 9:16 x1 and the panel says "Generating will use 0 credits", one prompt at a time, downloads each original (768x1376, `=s0`) through the signed-in browser. The session is never saved and always cancelled. About 30 s and $0.001 a still.
 - `flow_status` first: key yes/no, profile, spend vs `[flow_cloud] daily_usd`, paused. CLI: `python -m faceless.flow_cloud status`.
-- `flow_plan {"plan": "channel/flow/stills/plan-<name>.json"}` makes the plan's missing beats (5 prompts per run), straight into `production/cache/flow/<day>/<job>/`; rerun resumes. CLI: `python -m faceless.flow_cloud plan PLAN.json`.
-- `flow_stills` for one-off backgrounds (thumbnails): `production/cache/flow-adhoc/<name>/<key>.jpg`.
-- A `signed-out` error means the Google sign-in on the profile expired: the owner signs in again on TinyFish's setup page (`start_profile_setup_session` with the profile id and https://accounts.google.com/). Never handle a password. `not-free` means Flow showed a credit cost: stop, never pay.
-- Still LOOK at a contact sheet (`tools/stills_sheet.py`) before rendering; a run can mis-pair a key and an image.
+- `flow_plan {"plan": "channel/flow/stills/plan-<name>.json"}` or `flow_stills {"name", "prompts"}` start a background job and return its id at once (MCP calls time out at 60 s; a batch takes minutes). Poll `flow_job {"job"}`. Plan stills land in `production/cache/flow/<day>/<job>/`, one-offs in `production/cache/flow-adhoc/<name>/`. A rerun resumes.
+- Errors: `signed-out` means the Google sign-in on the profile expired: the owner signs in again on TinyFish's setup page (`start_profile_setup_session`, the profile id, https://accounts.google.com/). Never handle a password. `not-free` or `settings not Image 9:16 x1`: stop, never pay, look at Flow's settings.
+- Do NOT use the TinyFish *agent* (`run_web_automation`) for Flow. Measured 2026-12-03: 46 steps, about $0.75 for one still, 5 minutes, and it returned a share link that needs a login.
+- Still LOOK at a contact sheet (`tools/stills_sheet.py`) before rendering.
 - If the cloud lane fails, fall back to the browser pane or the phone below.
 
 ## Steps (browser pane and phone)

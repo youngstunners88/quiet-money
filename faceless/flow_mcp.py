@@ -4,8 +4,9 @@
 
 Tools (nothing here posts or publishes; Flow Image mode is 0 credits, the TinyFish run is capped in studio.toml [flow_cloud] and stopped by state/PAUSE):
   flow_status   key present (yes/no, never the key), the TinyFish profile, today's spend and runs left, paused or not
-  flow_plan     make the missing stills of a tools/flow_stills_plan.py plan into production/cache/flow/<day>/<job>/beatNN.jpg (resumes)
-  flow_stills   make a few one-off stills (thumbnails, covers, tests) into production/cache/flow-adhoc/<name>/<key>.jpg
+  flow_plan     start a background job that makes the missing stills of a tools/flow_stills_plan.py plan into production/cache/flow/<day>/<job>/
+  flow_stills   start a background job for one-off stills (thumbnails, covers, tests) into production/cache/flow-adhoc/<name>/<key>.jpg
+  flow_job      progress of a job (saved, missing, errors, done); a still takes about 30 s, so an MCP call never waits for a batch
 """
 
 from __future__ import annotations
@@ -31,7 +32,12 @@ def t_plan(a: dict) -> dict:
     plan = (STUDIO / a["plan"]).resolve()
     if not plan.is_relative_to(STUDIO / "channel" / "flow") or not plan.is_file():
         raise ValueError("plan must be a file under channel/flow/ (tools/flow_stills_plan.py writes channel/flow/stills/plan-<name>.json)")
-    return flow_cloud.from_plan(str(plan), a.get("keys"), a.get("limit"))
+    argv = ["plan", str(plan)]
+    if a.get("keys"):
+        argv += ["--keys", ",".join(str(k) for k in a["keys"])]
+    if a.get("limit"):
+        argv += ["--limit", str(int(a["limit"]))]
+    return flow_cloud.start_job(argv)
 
 
 def t_stills(a: dict) -> dict:
@@ -41,10 +47,14 @@ def t_stills(a: dict) -> dict:
     rows = [(str(r["key"]), str(r["prompt"])) for r in a["prompts"]]
     if not rows or any(not SAFE.match(k) for k, _ in rows):
         raise ValueError("each key: lowercase letters, digits and dashes")
-    urls = flow_cloud.run(rows)
-    out_dir = STUDIO / "production" / "cache" / "flow-adhoc" / name
-    saved = {k: str(flow_cloud.save(u, out_dir / f"{k}.jpg").relative_to(STUDIO)) for k, u in urls.items()}
-    return {"saved": saved, "missing": [k for k, _ in rows if k not in urls], "status": flow_cloud.status()}
+    rows_file = flow_cloud.JOBS / f"rows-{name}.json"
+    rows_file.parent.mkdir(parents=True, exist_ok=True)
+    rows_file.write_text(json.dumps([{"key": k, "prompt": p} for k, p in rows]))
+    return flow_cloud.start_job(["stills", name, str(rows_file)])
+
+
+def t_job(a: dict) -> dict:
+    return flow_cloud.job_status(str(a["job"]))
 
 
 def _schema(props: dict, required: list | None = None) -> dict:
@@ -53,15 +63,17 @@ def _schema(props: dict, required: list | None = None) -> dict:
 
 TOOLS = {
     "flow_status": (t_status, "Can cloud Flow run now: TinyFish key yes/no, the signed-in profile id, today's spend vs cap, runs left, paused.", _schema({})),
-    "flow_plan": (t_plan, "Make the missing stills of a Flow stills plan (tools/flow_stills_plan.py) in Google Flow Image mode (0 credits) through the cloud browser; "
-                          "files land where the render uses them. Resumes; capped.",
+    "flow_plan": (t_plan, "Start a background job that makes the missing stills of a Flow stills plan (tools/flow_stills_plan.py) in Google Flow Image mode (0 credits) "
+                          "through the cloud browser; files land where the render uses them. Resumes; capped. Returns a job id for flow_job.",
                   _schema({"plan": {"type": "string", "description": "channel/flow/stills/plan-<name>.json"},
                            "keys": {"type": "array", "items": {"type": "string"}, "description": "Only these keys, s<slot>b<NN>"},
                            "limit": {"type": "integer", "description": "At most this many stills this call"}}, ["plan"])),
-    "flow_stills": (t_stills, "Make up to prompts_per_run one-off stills (9:16) in Google Flow through the cloud browser, e.g. thumbnail backgrounds. No text in prompts: titles are typeset in code.",
+    "flow_stills": (t_stills, "Start a background job for one-off stills (9:16) in Google Flow through the cloud browser, e.g. thumbnail backgrounds. No text in prompts: titles are typeset in code. Returns a job id for flow_job.",
                     _schema({"name": {"type": "string", "description": "Folder name under production/cache/flow-adhoc/"},
                              "prompts": {"type": "array", "items": {"type": "object", "properties": {"key": {"type": "string"}, "prompt": {"type": "string"}},
                                                                     "required": ["key", "prompt"]}}}, ["name", "prompts"])),
+    "flow_job": (t_job, "Progress of a Flow job started by flow_plan or flow_stills: state (running, done, failed), saved, missing, errors.",
+                 _schema({"job": {"type": "string"}}, ["job"])),
 }
 
 
