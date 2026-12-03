@@ -59,6 +59,21 @@ limit_window = "day"
 reset = "unknown"
 usage = "hermes-db"
 
+[agents.freebuff]
+name = "Freebuff"
+kind = "freebuff"         # herdr 0.9.5 has no freebuff kind: start it by hand in a pane (`freebuff`), it reports through `agent beat`
+bin = "freebuff"
+jobs = ["bulk", "research"]   # bulk sweeps, refactors, doc work, dependency bumps, research. Not code/review/hard (Claude Code holds those), not phone
+cost = 0
+plan = "free"
+limit = "unknown"         # 5 hours a day free (4 through a VPN or proxy); the unit is hours, which this file cannot express, so unknown
+limit_unit = "tokens"
+limit_window = "day"
+reset = "unknown"
+usage = "beats"           # no token store of its own: it reports with `agent beat --tokens-in/--tokens-out`
+# Data use: Freebuff is ad-funded and says agent traces, messages and files may train ad models; it may evaluate repositories
+# connected to Freebuff Cloud. Keep it on engine/boilerplate work, never on client-confidential material or unpublished client assets.
+
 [agents.claude]
 name = "Claude Code"
 kind = "claude"
