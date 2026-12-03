@@ -102,10 +102,11 @@ def _git(*args: str, timeout: int = 600) -> subprocess.CompletedProcess:
 
 def media_branch_video(key: str, out_dir: Path, fetch: bool = True) -> Path | None:
     """A cloud checkout has no rendered video (media is gitignored); the phone lane stages each TikTok video on the media branch
-    (out/<day>/<day>-tiktok-<key>/). Fetch that branch and copy the file out. None when it was never staged."""
+    (out/<day>/<day>-tiktok-<key>/). Fetch that branch without its files (--filter=blob:none: the tip holds ~650 MB of videos, and a fresh
+    cloud clone would download all of it) and let `git show` pull only this one video. None when it was never staged."""
     branch = phone.cfg()["branch"]
     if fetch:
-        _git("fetch", "--depth", "1", "origin", f"{branch}:refs/remotes/origin/{branch}")
+        _git("fetch", "--filter=blob:none", "--depth", "1", "origin", f"{branch}:refs/remotes/origin/{branch}")
     ls = _git("ls-tree", "-r", "--name-only", f"origin/{branch}", "out/", timeout=120)
     if ls.returncode:
         return None

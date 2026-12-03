@@ -221,10 +221,11 @@ def test_status_and_mcp_never_show_a_key(desk, monkeypatch):
 
 def test_git_and_ffprobe_get_no_key(desk, monkeypatch):
     monkeypatch.setenv("SOME_API_KEY", "nope")
-    seen = []
-    monkeypatch.setattr(tc.subprocess, "run", lambda cmd, **kw: seen.append(kw) or subprocess.CompletedProcess(cmd, 1, b"", b""))
+    seen, cmds = [], []
+    monkeypatch.setattr(tc.subprocess, "run", lambda cmd, **kw: seen.append(kw) or cmds.append(cmd) or subprocess.CompletedProcess(cmd, 1, b"", b""))
     assert tc.media_branch_video("k", desk[2]) is None
     assert seen and all(kw["timeout"] and not any("KEY" in k for k in kw["env"]) for kw in seen)
+    assert "--filter=blob:none" in cmds[0]                                   # a cloud clone fetches one video, not the whole media branch
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")

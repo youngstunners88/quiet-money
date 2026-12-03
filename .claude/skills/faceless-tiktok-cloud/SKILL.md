@@ -51,6 +51,17 @@ Composio route (free):
 Upload-Post route (paid, public at once): sign up at upload-post.com, buy a plan that includes TikTok (Basic $16/mo yearly, $24 monthly),
 create a profile, connect TikTok as quiet.money28, put `UPLOAD_POST_API_KEY` in the environment, set `upload_post_user` and `route = "upload_post"`.
 
+## From a cloud Claude Code session
+A cloud environment starts with network access "Limited": GitHub and PyPI are allowed, but `open.tiktokapis.com`, `backend.composio.dev` and
+`api.upload-post.com` are not, so posting fails there exactly as the Flow lane did until the owner changes the environment (claude.ai/code,
+environment settings, code.claude.com/docs/en/cloud-environments):
+1. Network access: Limited, and add to Allowed domains: `backend.composio.dev`, `open.tiktokapis.com`, `*.tiktokapis.com`, `api.upload-post.com`
+   (only the route in use is needed). If a run then names another blocked host (Composio's file storage), add that one too.
+2. Environment variables: `COMPOSIO_API_KEY=...` (the SDK reads it from the environment; anyone who uses the environment can read it), or
+   `UPLOAD_POST_API_KEY` for the paid route.
+3. Start a new session and run `python -m faceless.tiktok_cloud status`: every `reach` entry must show an HTTP code, not "unreachable".
+The video comes from the `phone-media` branch with a blob-less fetch, so a fresh clone downloads only the one video (about 60 MB), not the branch.
+
 ## Troubleshooting
 - `account_error: TikTok is not connected in Composio`: setup steps 1-3.
 - `TikTok offers this app only ['SELF_ONLY']`: the audit has not passed; post `--private-test` or use the phone or Upload-Post.
