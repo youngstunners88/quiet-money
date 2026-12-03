@@ -1,87 +1,105 @@
-"""Cloud Flow stills: only Flow CDN URLs for keys we asked for are kept, a run is capped and ledgered, the pause stops it, and the plan resumes."""
+"""Cloud Flow stills: one browser session per batch, never saved and always cancelled, minutes ledgered, the cap and pause stop it, a sign-in
+or credit problem stops the whole job, only files the driver wrote into its own folder are used, and a plan resumes."""
 
-import io
 import json
-from types import SimpleNamespace
 
 import pytest
 from PIL import Image
 
 from faceless import config, flow_cloud, flow_mcp, ledger, safety
 
-CDN = "https://flow-content.google/image/abc"
-
-
-def _jpeg():
-    buf = io.BytesIO()
-    Image.new("RGB", (768, 1376), "navy").save(buf, "JPEG")
-    return buf.getvalue()
-
-
-def _post(images, status="COMPLETED", calls=None):
-    def post(body):
-        if calls is not None:
-            calls.append(body)
-        return SimpleNamespace(status_code=200, json=lambda: {"status": status, "result": {"images": images}, "error": None})
-    return post
-
 
 @pytest.fixture
 def desk(tmp_path, monkeypatch):
     monkeypatch.setenv("TINYFISH_API_KEY", "test-key-not-real")
-    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.3, "usd_per_run": 0.15, "prompts_per_run": 2})
+    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.2, "usd_per_minute": 0.002, "batch": 2})
     monkeypatch.setitem(config.load(), "safety", {"daily_usd_ceiling": 3.0})
     monkeypatch.setattr(safety, "paused", lambda: None)
+    monkeypatch.setattr(flow_cloud, "JOBS", tmp_path / "jobs")
     plan = tmp_path / "plan.json"
     beats = [{"beat": i, "prompt": f"scene {i}", "file": str(tmp_path / "flow" / f"beat{i:02d}.jpg")} for i in (1, 2, 3)]
     plan.write_text(json.dumps({"videos": [{"slot": 1, "beats": beats}]}))
     return tmp_path, plan
 
 
-def test_parse_keeps_only_flow_urls_for_asked_keys():
-    got = flow_cloud.parse({"images": [{"key": "s1b01", "url": CDN}, {"key": "s1b02", "url": "https://evil.example/x"},
-                                       {"key": "zz", "url": CDN}, {"key": "s1b01", "url": CDN + "2"}]}, ["s1b01", "s1b02"])
-    assert got == {"s1b01": CDN}
-    with pytest.raises(flow_cloud.ProviderError):
-        flow_cloud.parse({"error": "signed-out"}, ["s1b01"])
+def _fakes(log, fatal=None, skip=()):
+    def opener(profile, key):
+        log.append(("open", profile))
+        return {"cdp_url": "wss://x", "session_id": "sess"}
+
+    def driver(cdp, rows, out_dir):
+        if fatal:
+            return [{"fatal": fatal}]
+        evs = []
+        for k, _p in rows:
+            if k in skip:
+                evs.append({"key": k, "error": "no image within 180 s"})
+                continue
+            f = out_dir / f"{k}.img"
+            Image.new("RGB", (768, 1376), "navy").save(f, "JPEG")
+            evs.append({"key": k, "file": str(f)})
+        evs.append({"key": "zz", "file": "/etc/passwd"})                 # a key nobody asked for is ignored
+        return evs + [{"done": True}]
+
+    def canceller(profile, key, sid):
+        log.append(("cancel", sid))
+    return {"opener": opener, "driver": driver, "canceller": canceller}
 
 
-def test_goal_asks_for_image_mode_zero_credits_and_never_a_password():
-    g = flow_cloud.goal([("s1b01", "a lighthouse at night")])
-    assert "Image (never Video)" in g and "0 credits" in g and "Never type a password" in g and "s1b01: a lighthouse at night" in g
-
-
-def test_plan_runs_in_chunks_saves_1080x1920_charges_and_resumes(desk):
+def test_plan_batches_saves_1080x1920_cancels_every_session_ledgers_and_resumes(desk):
     tmp, plan = desk
-    calls = []
-    post = _post([{"key": "s1b01", "url": CDN}, {"key": "s1b02", "url": CDN}, {"key": "s1b03", "url": CDN}], calls=calls)
-    rep = flow_cloud.from_plan(str(plan), post=post, fetch=lambda u: (_jpeg(), "image/jpeg"))
+    log = []
+    rep = flow_cloud.from_plan(str(plan), **_fakes(log))
     assert rep["saved"] == ["s1b01", "s1b02", "s1b03"] and not rep["missing"]
-    assert len(calls) == 2 and calls[0]["profile_id"] == "prof_test" and calls[0]["use_profile"] is True
+    assert [e[0] for e in log] == ["open", "cancel", "open", "cancel"]  # batch 2 -> two sessions, each cancelled, never saved
     assert Image.open(tmp / "flow" / "beat01.jpg").size == (1080, 1920)
-    assert ledger.used_usd(flow_cloud.PROVIDER) == pytest.approx(0.30)
-    again = flow_cloud.from_plan(str(plan), post=post, fetch=lambda u: (_jpeg(), "image/jpeg"))
-    assert again["asked"] == 0                                           # every beat has its file: nothing is run or charged twice
+    assert ledger.used_usd(flow_cloud.PROVIDER) > 0
+    assert flow_cloud.from_plan(str(plan), **_fakes(log))["asked"] == 0  # every beat has its file: nothing is made twice
 
 
-def test_cap_stops_runs_before_any_call(desk, monkeypatch):
+def test_a_failed_still_is_missing_not_guessed(desk):
     _tmp, plan = desk
-    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.1, "usd_per_run": 0.15, "prompts_per_run": 2})
-    calls = []
-    rep = flow_cloud.from_plan(str(plan), post=_post([], calls=calls), fetch=lambda u: (_jpeg(), "image/jpeg"))
-    assert calls == [] and rep["saved"] == [] and len(rep["missing"]) == 3 and "cap" in rep["errors"][0]
+    rep = flow_cloud.from_plan(str(plan), **_fakes([], skip={"s1b02"}))
+    assert rep["saved"] == ["s1b01", "s1b03"] and rep["missing"] == ["s1b02"] and "s1b02" in rep["errors"][0]
 
 
-def test_pause_stops_runs(desk, monkeypatch):
+@pytest.mark.parametrize("fatal", ["signed-out", "not-free"])
+def test_sign_in_or_credit_problem_stops_the_job_and_still_cancels(desk, fatal):
+    _tmp, plan = desk
+    log = []
+    rep = flow_cloud.from_plan(str(plan), **_fakes(log, fatal=fatal))
+    assert rep["saved"] == [] and len(rep["missing"]) == 3 and fatal in rep["errors"][0]
+    assert log == [("open", "prof_test"), ("cancel", "sess")]            # stopped after the first session
+
+
+def test_cap_and_pause_stop_before_a_session_opens(desk, monkeypatch):
+    _tmp, plan = desk
+    monkeypatch.setitem(config.load(), "flow_cloud", {"profile_id": "prof_test", "daily_usd": 0.001, "usd_per_minute": 0.002, "batch": 2})
+    log = []
+    rep = flow_cloud.from_plan(str(plan), **_fakes(log))
+    assert log == [] and "cap" in rep["errors"][0]
     monkeypatch.setattr(safety, "paused", lambda: "owner said stop")
     with pytest.raises(Exception, match="paused"):
-        flow_cloud.run([("s1b01", "x")], post=_post([]))
+        flow_cloud.run([("s1b01", "x")], **_fakes(log))
 
 
-def test_mcp_lists_three_tools_and_refuses_a_plan_outside_channel_flow(desk):
+def test_mcp_tools_and_guards(desk):
     tools = flow_mcp.handle({"jsonrpc": "2.0", "id": 1, "method": "tools/list"})["result"]["tools"]
-    assert [t["name"] for t in tools] == ["flow_status", "flow_plan", "flow_stills"]
-    r = flow_mcp.call("flow_plan", {"plan": "../etc/passwd"})
-    assert r["isError"]
+    assert [t["name"] for t in tools] == ["flow_status", "flow_plan", "flow_stills", "flow_job"]
+    assert flow_mcp.call("flow_plan", {"plan": "../etc/passwd"})["isError"]
+    assert flow_mcp.call("flow_job", {"job": "../x"})["isError"]
+    assert flow_mcp.call("flow_stills", {"name": "Bad Name", "prompts": [{"key": "a", "prompt": "x"}]})["isError"]
     s = json.loads(flow_mcp.call("flow_status", {})["content"][0]["text"])
     assert s["tinyfish_key"] is True and "test-key" not in json.dumps(s)
+
+
+def test_driver_never_gets_a_key(desk, monkeypatch):
+    seen = {}
+
+    def fake_run(cmd, env, **kw):
+        seen.update(env)
+        return type("P", (), {"stdout": '{"done": true}\n'})()
+    monkeypatch.setattr(flow_cloud.subprocess, "run", fake_run)
+    monkeypatch.setenv("SOME_API_KEY", "nope")
+    flow_cloud._drive("wss://x", [("k", "p")], desk[0])
+    assert seen["CDP"] == "wss://x" and not any("KEY" in k.upper() for k in seen)
