@@ -112,7 +112,18 @@ def local(desk, monkeypatch, tmp_path_factory):
     prof = tmp_path_factory.mktemp("home") / "flow-profile"
     monkeypatch.setitem(config.load(), "flow_cloud", {"backend": "local", "profile_dir": str(prof), "daily_usd": 0.0, "batch": 2})
     monkeypatch.delenv("FLOW_CDP", raising=False)
+    monkeypatch.setattr(flow_cloud, "driver_ready", lambda: (True, "ok"))
     return desk[1], prof
+
+
+def test_a_missing_playwright_is_named_with_its_fix_and_stops_the_job(local, monkeypatch):
+    plan, _ = local
+    monkeypatch.setattr(flow_cloud, "driver_ready", lambda: (False, f"the playwright npm package is missing: {flow_cloud.PLAYWRIGHT_FIX}"))
+    s = flow_cloud.status()
+    assert "npm i playwright" in s["next"] and "normal Chrome window" in s["warning"]
+    called = []
+    rep = flow_cloud.from_plan(str(plan), driver=lambda *a: called.append(a) or [])
+    assert called == [] and len(rep["missing"]) == 3 and "playwright" in rep["errors"][0] and len(rep["errors"]) == 1
 
 
 def test_local_backend_is_free_needs_no_key_and_ignores_the_cap(local, monkeypatch):

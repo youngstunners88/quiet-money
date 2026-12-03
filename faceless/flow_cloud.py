@@ -9,6 +9,9 @@ the owner's Google sign-in. Two backends, `[flow_cloud] backend`:
 
     python -m faceless.flow_cloud status
     python -m faceless.flow_cloud login                                              # local: sign in to Google once in the window that opens
+
+Local setup, once per machine: Node 18+ and `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright` (the repo has no package.json; Node also finds
+~/node_modules), then `login`. Never open profile_dir in a normal Chrome window: it rewrites the cookies and signs the script out.
     python -m faceless.flow_cloud plan PLAN.json [--keys s1b01,s1b02] [--limit 10]    # PLAN.json from tools/flow_stills_plan.py
     python -m faceless.flow_cloud stills NAME ROWS.json                             # one-off stills -> production/cache/flow-adhoc/NAME/
 
@@ -73,17 +76,37 @@ def _local_target() -> dict:
     return {"FLOW_PROFILE_DIR": str(_profile_dir())}
 
 
+PLAYWRIGHT_FIX = "install it once where the repo can find it: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright (in the repo or your home folder)"
+
+
+def driver_ready() -> tuple[bool, str]:
+    """Can tools/flow_cdp.js start here: node on PATH and the playwright npm package resolvable from the repo (Node also looks in ~/node_modules)."""
+    try:
+        proc = subprocess.run(["node", "-e", "require.resolve('playwright')"], cwd=STUDIO, capture_output=True, text=True, timeout=30)
+    except FileNotFoundError:
+        return False, "node is not installed (Node.js 18+ is needed for tools/flow_cdp.js)"
+    except subprocess.TimeoutExpired:
+        return False, "node did not answer within 30 s"
+    if proc.returncode != 0:
+        return False, f"the playwright npm package is missing: {PLAYWRIGHT_FIX}"
+    return True, "ok"
+
+
 def status() -> dict:
     c = cfg()
     if c["backend"] == "local":
+        driver_ok, driver_note = driver_ready()
         try:
             target = _local_target()
             ready = "CDP" in target or (Path(target["FLOW_PROFILE_DIR"]) / "Default").is_dir()
             where = "owner's Chrome (FLOW_CDP)" if "CDP" in target else target["FLOW_PROFILE_DIR"]
         except ProviderError as e:
             ready, where = False, str(e)
-        return {"backend": "local", "cost_usd": 0.0, "browser": where, "signed_in_once": ready,
-                "next": None if ready else "run `python -m faceless.flow_cloud login` on the home host or the PC and sign in to Google once",
+        nxt = None if driver_ok else driver_note
+        if driver_ok and not ready:
+            nxt = "run `python -m faceless.flow_cloud login` on the home host or the PC and sign in to Google once"
+        return {"backend": "local", "cost_usd": 0.0, "browser": where, "driver": driver_note, "signed_in_once": ready, "next": nxt,
+                "warning": "never open the profile folder in a normal Chrome window: it rewrites the cookies and signs the script out until `login` is run again",
                 "stills_tried_today": int(ledger.used(PROVIDER_LOCAL, "stills")), "paused": safety.paused()}
     spent = ledger.used_usd(PROVIDER)
     per_still = c["usd_per_minute"] * 0.75                               # about 45 s of browser per still, setup included
@@ -143,6 +166,9 @@ def login() -> int:
 def _run_local(rows: list[tuple[str, str]], driver=None) -> tuple[list[dict], Path]:
     safety.guard("flow_cloud", 0.0)                                      # $0: no cap to check, but a pause still stops it
     target = _local_target()
+    ok, note = driver_ready()
+    if not ok:
+        raise ProviderError(f"flow_cloud: no browser driver: {note}")
     tmp = Path(tempfile.mkdtemp(prefix="flow-local-"))
     t0 = time.monotonic()
     try:
