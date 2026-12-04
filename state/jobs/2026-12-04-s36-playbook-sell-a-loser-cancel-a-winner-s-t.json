@@ -4,9 +4,17 @@
   "topic": "Sell a Loser, Cancel a Winner's Tax Bill",
   "day": "2026-12-04",
   "slot": 36,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:23:46Z"
+    }
+  ],
+  "artifacts": {
+    "title": "Sell a Loser, Cancel a Winner's Tax Bill"
+  },
   "scores": {},
   "cost": {},
   "notes": []

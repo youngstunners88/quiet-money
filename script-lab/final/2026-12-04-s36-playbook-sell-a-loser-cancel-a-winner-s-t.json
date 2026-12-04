@@ -102,5 +102,7 @@
   ],
   "source": "human",
   "pillar": "playbook",
-  "look": ""
+  "look": "",
+  "cover": null,
+  "loop_map": {}
 }
