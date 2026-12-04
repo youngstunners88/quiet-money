@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10-s7b10",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10-s7b10",
+ "status": "queued",
+ "created": "2026-12-04T00:19:41+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "A city street in Tokyo at night in the rain, neon reflections, no faces. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s7-story-the-two-months-salary-ring-rule/beat10.jpg",
+ "aspect": "9:16"
+}

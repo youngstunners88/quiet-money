@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10-s5b14",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10-s5b14",
+ "status": "queued",
+ "created": "2026-12-04T00:19:41+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "A long supermarket receipt unrolling down a counter onto the floor. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s5-myth-the-pink-tax-women-s-versions-co/beat14.jpg",
+ "aspect": "9:16"
+}

@@ -4,13 +4,20 @@
   "topic": "Why Small Treats Beat Future You",
   "day": "2026-12-04",
   "slot": 0,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T00:16:12Z",
       "words": 142
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:18:16Z",
+      "seconds": 61.725,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -19,6 +26,8 @@
     "title": "Why Small Treats Beat Future You"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 794
+  },
   "notes": []
 }
