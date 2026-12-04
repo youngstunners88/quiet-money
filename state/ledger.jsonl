@@ -9317,3 +9317,13 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:16:20Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i"}
 {"day": "2026-12-04", "t": "2026-12-04T01:16:21Z", "provider": "gemini", "unit": "tokens", "amount": 4941, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:16:22Z", "provider": "gemini", "unit": "tokens", "amount": 715, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:23Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s20-ledger-the-true-cost-of-brand-loyalty-a"}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:45Z", "provider": "openrouter", "unit": "tokens", "amount": 9224, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 4092, "tokens_out": 5132}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:48Z", "provider": "gemini", "unit": "tokens", "amount": 756, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:49Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s14-playbook-file-an-insurance-premium-recalc"}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:17Z", "provider": "openrouter", "unit": "tokens", "amount": 11042, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 3904, "tokens_out": 7138}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:18Z", "provider": "gemini", "unit": "tokens", "amount": 790, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:19Z", "provider": "edge", "unit": "chars", "amount": 945, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:19Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s12-math-the-hidden-drag-of-high-fee-mutu"}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:48Z", "provider": "edge", "unit": "chars", "amount": 945, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:17:49Z", "provider": "edge", "unit": "chars", "amount": 1287, "usd": 0.0, "job": null}

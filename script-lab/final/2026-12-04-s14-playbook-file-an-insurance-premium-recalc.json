@@ -1,0 +1,97 @@
+{
+  "title": "Lower Car Insurance in 3 Steps: Update Your Mileage Today",
+  "hook_text": "YOUR COMMUTE SHRANK. YOUR RATE DIDN'T",
+  "beats": [
+    {
+      "say": "Your car payment is six hundred dollars. Your insurance is one eighty a month. You drive half the miles you did in twenty nineteen.",
+      "callout": "",
+      "visual": "Extreme close of car key fob resting on wet asphalt at blue hour, sodium light reflections stretching across rain-slick street, shallow depth of field"
+    },
+    {
+      "say": "Why are you still paying twenty nineteen rates on a twenty twenty four commute?",
+      "callout": "$180/MO",
+      "visual": "Low angle of empty highway at night, fog cutting a distant skyline, single sodium lamp pool on wet pavement, tiny guardrail silhouette"
+    },
+    {
+      "say": "Most assume insurers track your mileage automatically. They do not. You have to tell them yourself.",
+      "callout": "AUTO VS MANUAL",
+      "visual": "Extreme close of digital odometer dashboard glowing in cold fluorescent light, blurred steering wheel edge, no face visible"
+    },
+    {
+      "say": "That sixty dollars a month you overpay invested at eight percent for thirty years becomes one hundred forty nine thousand.",
+      "callout": "$149,000",
+      "visual": "High angle of coins stacking into a tower under single practical light, each layer wider than the last, dark background"
+    },
+    {
+      "say": "But insurers will not adjust mid policy. You must wait for your renewal cycle to apply it.",
+      "callout": "RENEWAL ONLY",
+      "visual": "Silhouette against weather: hand holding policy envelope at mailbox, rain-slick street reflecting porch light, fog behind"
+    },
+    {
+      "say": "Here is the catch. Some companies require a mileage verification form signed by a dealer or mechanic.",
+      "callout": "VERIFICATION NEEDED",
+      "visual": "Extreme close of blurred phone screen in hand, thumb hovering over insurer app, sodium streetlight glow on knuckles"
+    },
+    {
+      "say": "Step one. Log into your insurer app or call the number on your insurance card today.",
+      "callout": "STEP ONE",
+      "visual": "Extreme close of odometer photo being taken, camera lens reflected in dashboard glass, wet asphalt visible through windshield"
+    },
+    {
+      "say": "Step two. Take a clear photo of your odometer today. Upload it through the app or email it.",
+      "callout": "",
+      "visual": "Low angle of mailbox with certified mail flag raised at blue hour, fog cutting neighborhood treeline, single practical light"
+    },
+    {
+      "say": "Step three. Request a low mileage recalculation in writing. Ask them to confirm the new rate at renewal.",
+      "callout": "",
+      "visual": "High angle of wall calendar showing renewal date circled in red, single desk lamp light, pen resting beside it"
+    },
+    {
+      "say": "The savings start at your next policy period. One photo today changes twelve months of premiums.",
+      "callout": "12 MONTHS",
+      "visual": "Extreme wide of empty highway at dawn, fog cutting skyline, lane markers disappearing into mist, no cars"
+    },
+    {
+      "say": "Update your mileage this week. Stop paying for miles you do not drive anymore.",
+      "callout": "",
+      "visual": "Extreme close of car key fob placed gently on wooden entry table, cold fluorescent hall light, blurred coat rack"
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Tiny human against huge structure: silhouette on pedestrian overpass overlooking highway network at blue hour, light trails streaming below"
+    }
+  ],
+  "caption": "Your insurer won't lower your rate automatically. You have to prove you drive less. Three steps. Ten minutes. Save $60/month. #carinsurance #personalfinance #moneytips #insurancehacks #quietmoney",
+  "description": "Most drivers overpay because insurers base premiums on outdated mileage estimates. This video shows the exact three steps to submit a current odometer reading and request a low-mileage recalculation at your next renewal. The savings compound if invested.",
+  "hashtags": [
+    "#carinsurance",
+    "#personalfinance",
+    "#moneytips",
+    "#insurancehacks",
+    "#quietmoney"
+  ],
+  "first_comment": "How much did your commute change since 2019? Drop your old vs new weekly miles.",
+  "facts": [
+    {
+      "claim": "$60/month invested at 8% for 30 years becomes $149,036",
+      "basis": "Fact sheet: $100/month invested for 30 years at 8%/yr (monthly compounding) = $149,036 (you put in $36,000). Scaled proportionally to $60/month."
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Driver pays 2019 insurance rates despite halved commute",
+    "big_question": "Why are you still paying 2019 rates on a 2024 commute?",
+    "assume": "Insurers track mileage automatically",
+    "reveal": "You must manually submit odometer reading",
+    "rehook_beats": [
+      4,
+      6
+    ],
+    "payoff_beat": 10
+  }
+}

@@ -4,11 +4,18 @@
   "topic": "File an Insurance Premium Recalculation Based on Annual Mileage",
   "day": "2026-12-04",
   "slot": 14,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:17:03Z"
+    }
+  ],
   "artifacts": {
     "angle": "Submit an updated odometer reading to your auto insurer to drop premiums if your commute distance decreased.",
-    "hook": "Drivers who cut their weekly commute often keep paying rates based on 12,000 miles until they manually update their odometer reading."
+    "hook": "Drivers who cut their weekly commute often keep paying rates based on 12,000 miles until they manually update their odometer reading.",
+    "title": "Lower Car Insurance in 3 Steps: Update Your Mileage Today"
   },
   "scores": {},
   "cost": {},

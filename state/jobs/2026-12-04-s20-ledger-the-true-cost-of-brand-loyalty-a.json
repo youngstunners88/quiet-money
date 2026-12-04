@@ -4,13 +4,29 @@
   "topic": "The True Cost of Brand Loyalty at the Pump",
   "day": "2026-12-04",
   "slot": 20,
-  "status": "planned",
-  "history": [],
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:16:32Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:17:49Z",
+      "seconds": 63.396,
+      "provider": "edge"
+    }
+  ],
   "artifacts": {
     "angle": "Calculating the yearly financial difference between premium and regular fuel across standard driving distances.",
-    "hook": "$0.50 EXTRA VS $650 LOST"
+    "hook": "$0.50 EXTRA VS $650 LOST",
+    "title": "The True Cost of Brand Loyalty at the Pump"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 945
+  },
   "notes": []
 }
