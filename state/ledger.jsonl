@@ -9190,3 +9190,11 @@
 {"day": "2026-12-03", "t": "2026-12-03T11:46:25Z", "provider": "tinyfish-flow", "unit": "microusd", "amount": 750000.0, "usd": 0.75, "job": "flow:1 test run 2a2f4540 (46 steps x $0.016 + browser)"}
 {"day": "2026-12-03", "t": "2026-12-03T11:52:01Z", "provider": "tinyfish-flow", "unit": "microusd", "amount": 12000.0, "usd": 0.012, "job": "flow: 4 CDP probe sessions (~6 min browser at $0.002/min)"}
 {"day": "2026-12-04", "t": "2026-12-04T00:11:55Z", "provider": "gemini", "unit": "tokens", "amount": 4602, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T00:13:55Z", "provider": "openrouter", "unit": "tokens", "amount": 2029, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 547, "tokens_out": 1482}
+{"day": "2026-12-04", "t": "2026-12-04T00:13:56Z", "provider": "cloudflare", "unit": "neurons", "amount": 14.8582, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T00:13:57Z", "provider": "cloudflare", "unit": "neurons", "amount": 10.8, "usd": 0.0, "job": "2026-12-04-s0-psychology-why-small-treats-beat-future-you"}
+{"day": "2026-12-04", "t": "2026-12-04T00:15:44Z", "provider": "gemini", "unit": "tokens", "amount": 5401, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T00:16:09Z", "provider": "openrouter", "unit": "tokens", "amount": 1707, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 574, "tokens_out": 1133}
+{"day": "2026-12-04", "t": "2026-12-04T00:16:09Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.0655, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T00:16:10Z", "provider": "cloudflare", "unit": "neurons", "amount": 11.3236, "usd": 0.0, "job": "2026-12-04-s0-psychology-why-small-treats-beat-future-you"}
+{"day": "2026-12-04", "t": "2026-12-04T00:17:05Z", "provider": "edge", "unit": "chars", "amount": 794, "usd": 0.0, "job": null}

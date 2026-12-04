@@ -1,0 +1,102 @@
+{
+  "title": "Why Small Treats Beat Future You",
+  "hook_text": "FUTURE YOU DOES NOT EXIST YET",
+  "beats": [
+    {
+      "say": "You chose the small treat today because the future you were still hypothetical.",
+      "callout": "",
+      "visual": "Extreme close-up of a lone paper cup on a wet metal table under cold sodium light, blurred grey asphalt in the deep background."
+    },
+    {
+      "say": "That daily $5 habit feels harmless.",
+      "callout": "$5 / DAY",
+      "visual": "Low angle silhouette of a single hand dropping coins onto a dark, rain-slick stone ledge."
+    },
+    {
+      "say": "It adds up to $1,825 a year.",
+      "callout": "$1,825 / YEAR",
+      "visual": "Extreme wide shot of a solitary person walking across a vast, empty concrete bridge at blue hour."
+    },
+    {
+      "say": "Most people assume it is just spare change disappearing into thin air.",
+      "callout": "SPARE CHANGE?",
+      "visual": "Cold fluorescent lighting over an empty, rain-washed subway platform at night."
+    },
+    {
+      "say": "Here is what actually happens when you invest that same amount monthly at 8% for 30 years.",
+      "callout": "$226,659",
+      "visual": "High angle shot of dark ocean water crashing against jagged rocks under heavy fog."
+    },
+    {
+      "say": "It turns into $226,659.",
+      "callout": "$1,825 → $226,659",
+      "visual": "Single practical light casting a long, sharp shadow down an empty brick corridor."
+    },
+    {
+      "say": "Why does the brain trade a quarter million dollars for a morning pastry?",
+      "callout": "THE BRAIN'S TRAP",
+      "visual": "Silhouetted figure standing at the edge of a high concrete parking deck overlooking a dark city."
+    },
+    {
+      "say": "Because psychologists call this present bias.",
+      "callout": "PRESENT BIAS",
+      "visual": "Extreme close-up of rusted iron bolts on a damp industrial beam under sodium light."
+    },
+    {
+      "say": "Your mind treats your future self like a total stranger.",
+      "callout": "",
+      "visual": "Wide shot of a single empty highway lane stretching into deep fog under a grey sky."
+    },
+    {
+      "say": "So you spend the wealth today and leave the empty bank account for tomorrow's ghost.",
+      "callout": "",
+      "visual": "Low angle view of a massive steel overpass cutting through cold blue dusk."
+    },
+    {
+      "say": "When you invest that daily $5 monthly at 8% for 30 years, you are not denying yourself.",
+      "callout": "",
+      "visual": "Wet asphalt reflecting a single amber streetlamp in an empty alleyway."
+    },
+    {
+      "say": "You are paying the only person who will ever take care of you.",
+      "callout": "",
+      "visual": "Extreme close-up of heavy iron chain links resting on damp concrete."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a person walking away down a long, dimly lit underpass into deep shadows."
+    }
+  ],
+  "caption": "Future you isn't real to your brain yet. That's why small treats win. #money #personalfinance #psychology #wealth",
+  "description": "Present bias makes us trade massive future wealth for tiny immediate comforts. Here is how the math actually works.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#psychology",
+    "#wealth",
+    "#investing"
+  ],
+  "first_comment": "What is one small daily treat you are willing to trade for a quarter million dollars?",
+  "facts": [
+    {
+      "claim": "$5/day habit = $1,825/year; invested monthly at 8% for 30 years = $226,659",
+      "basis": "MONEY FACT SHEET: $5/day habit = $1,825/year; invested monthly at 8% for 30 years = $226,659"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Daily $5 spending habits quietly steal future wealth.",
+    "big_question": "Why does the brain trade a quarter million dollars for a morning pastry?",
+    "assume": "Most people assume small daily expenses are just spare change disappearing.",
+    "reveal": "That same money invested at 8% for 30 years becomes $226,659.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 12
+  }
+}

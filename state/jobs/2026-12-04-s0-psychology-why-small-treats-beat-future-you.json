@@ -4,11 +4,19 @@
   "topic": "Why Small Treats Beat Future You",
   "day": "2026-12-04",
   "slot": 0,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:16:12Z",
+      "words": 142
+    }
+  ],
   "artifacts": {
     "angle": "Present bias can make immediate comfort outweigh distant rewards, and the honest catch is that good intentions often lose to the moment.",
-    "hook": "You chose the small treat today because the future you were still hypothetical."
+    "hook": "You chose the small treat today because the future you were still hypothetical.",
+    "title": "Why Small Treats Beat Future You"
   },
   "scores": {},
   "cost": {},
