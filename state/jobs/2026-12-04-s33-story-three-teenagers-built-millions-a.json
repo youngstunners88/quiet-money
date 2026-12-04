@@ -4,19 +4,39 @@
   "topic": "Three Teenagers Built Millions and Machines",
   "day": "2026-12-04",
   "slot": 33,
-  "status": "scripted",
+  "status": "visualized",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T13:00:51Z",
       "words": 183
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:04:16Z",
+      "seconds": 64.086,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-04T13:07:12Z"
     }
   ],
   "artifacts": {
-    "title": "Three Teenagers Built Millions and Machines"
+    "title": "Three Teenagers Built Millions and Machines",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "punch",
+      "grade": "warm"
+    }
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1011
+  },
   "notes": []
 }
