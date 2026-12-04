@@ -15610,3 +15610,6 @@
 {"ts": "2026-12-04T00:40:06Z", "t": 1796344806.97, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s5-myth-the-pink-tax-women-s-versions-co", "to": "voiced", "seconds": 62.326, "provider": "edge"}
 {"ts": "2026-12-04T00:40:06Z", "t": 1796344806.972, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-04-s6-story-the-economist-who-said-christmas", "pillar": "story", "topic": "The Economist Who Said Christmas Gifts Waste Value", "slot": 6}
 {"ts": "2026-12-04T00:40:06Z", "t": 1796344806.98, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-04-s6-story-the-economist-who-said-christmas", "source": "human"}
+{"ts": "2026-12-04T00:40:24Z", "t": 1796344824.985, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins", "ms": 94861}
+{"ts": "2026-12-04T00:40:25Z", "t": 1796344825.029, "actor": "engine", "type": "VOICE_REFIT", "job": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins", "speed": 1.059, "seconds": 61.79}
+{"ts": "2026-12-04T00:40:25Z", "t": 1796344825.276, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins", "to": "voiced", "seconds": 62.392, "provider": "edge"}
