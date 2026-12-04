@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-05-flow_image-s39-b10",
+ "kind": "flow_image",
+ "day": "2026-12-05",
+ "key": "s39-b10",
+ "status": "queued",
+ "created": "2026-12-04T13:19:54+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "A ruler laid across a dark desk with a thin shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat10.jpg",
+ "aspect": "9:16"
+}

@@ -4,58 +4,25 @@
   "topic": "The Airline That Borrowed Billions Against Its Miles",
   "day": "2026-12-04",
   "slot": 32,
-  "status": "packaged",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
-      "ts": "2026-12-04T12:48:58Z",
-      "words": 185
+      "ts": "2026-12-04T13:21:49Z"
     },
     {
       "from": "scripted",
       "to": "voiced",
-      "ts": "2026-12-04T12:50:27Z",
+      "ts": "2026-12-04T13:21:53Z",
       "seconds": 62.614,
       "provider": "edge"
-    },
-    {
-      "from": "voiced",
-      "to": "visualized",
-      "ts": "2026-12-04T12:53:51Z"
-    },
-    {
-      "from": "visualized",
-      "to": "rendered",
-      "ts": "2026-12-04T12:59:49Z"
-    },
-    {
-      "from": "rendered",
-      "to": "gated",
-      "ts": "2026-12-04T12:59:49Z",
-      "score": 93
-    },
-    {
-      "from": "gated",
-      "to": "packaged",
-      "ts": "2026-12-04T12:59:50Z"
     }
   ],
   "artifacts": {
-    "title": "The Airline That Borrowed Billions Against Its Miles",
-    "style": "cinematic",
-    "look": {
-      "composition": "wide",
-      "camera": "pan",
-      "grade": "warm"
-    },
-    "video": "/home/user/quiet-money/production/output/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/final.mp4",
-    "cover": "/home/user/quiet-money/production/output/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/cover.jpg"
+    "title": "The Airline That Borrowed Billions Against Its Miles"
   },
-  "scores": {
-    "gauntlet": 93,
-    "passed": true
-  },
+  "scores": {},
   "cost": {
     "tts:edge:chars": 1055
   },

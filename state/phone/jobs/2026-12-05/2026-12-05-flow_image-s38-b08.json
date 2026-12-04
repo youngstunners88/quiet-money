@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-05-flow_image-s38-b08",
+ "kind": "flow_image",
+ "day": "2026-12-05",
+ "key": "s38-b08",
+ "status": "queued",
+ "created": "2026-12-04T13:19:54+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "A dark living room under renovation, one work light, dust in the air, no people. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat08.jpg",
+ "aspect": "9:16"
+}

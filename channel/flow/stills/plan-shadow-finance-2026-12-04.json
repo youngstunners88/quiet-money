@@ -424,62 +424,57 @@
    "script": "script-lab/final/_seed-shadow-07-land-act-to-title-deed.json",
    "pillar": "story",
    "slot": 37,
-   "job": "2026-12-04-s37-story-from-the-1913-land-act-to-owning",
-   "title": "From the 1913 Land Act to Owning a Title Deed",
+   "job": "2026-12-04-s37-story-from-the-1913-land-act-to-who-ow",
+   "title": "From the 1913 Land Act to Who Owns Homes Now",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat01.jpg",
      "prompt": "A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat02.jpg",
      "prompt": "A dry cracked field under a hard midday sun, one fence line cutting across it, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat03.jpg",
-     "prompt": "A heavy old iron gate standing open in a stone wall at dawn, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat03.jpg",
      "prompt": "A wide aerial of a South African suburb at dawn, rows of rooftops, long shadows. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat05.jpg",
-     "prompt": "A packed minibus taxi rank at dawn seen from above, blurred motion, no faces. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat06.jpg",
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat04.jpg",
      "prompt": "A brand new house frame being built at sunrise, steel and brick, golden light, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat05.jpg",
+     "prompt": "Two rows of house keys on a dark table, one row growing longer, hard side light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat06.jpg",
+     "prompt": "A tall stack of coins beside a tiny one on black stone, hard top light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat07.jpg",
-     "prompt": "A set of house keys held up against a bright sunrise, hand silhouette only. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat07.jpg",
+     "prompt": "A row of small homes at golden hour with lit windows, long shadows, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat08.jpg",
-     "prompt": "A sealed document with a thin ribbon on a dark table, one beam of warm light, no readable text. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat08.jpg",
+     "prompt": "A sealed document with a ribbon on a dark table, one beam of warm light, no readable text. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat09.jpg",
-     "prompt": "A single key glowing in a dark lock, warm light spilling around it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat09.jpg",
+     "prompt": "A single key glowing in an old brass lock, warm light spilling around it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat10.jpg",
-     "prompt": "A tidy folder of papers under a desk lamp, hands out of frame, calm light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-who-ow/beat10.jpg",
      "prompt": "A suburban house at dusk with a single window lit, wet street, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]

@@ -87,7 +87,7 @@ gemini_voice = "Charon"
 gemini_model = "gemini-2.5-flash-preview-tts"
 
 [images]
-chain = ["cloudflare", "muapi", "pollinations", "procedural"]   # never openrouter: the owner banned paid OpenRouter images (2026-10-11)
+chain = ["cloudflare", "pollinations", "procedural"]   # NO MUAPI (owner, 2026-12-04: "we are not using muapi"); never openrouter (banned 2026-10-11). Stills come from Flow first (skill faceless-shadow-batch)
 cloudflare_model = "@cf/black-forest-labs/flux-2-klein-9b"   # owner rule 2026-10-31: never the 4B model (soft, smeared faces); the free pool covers fewer stills, Muapi 9b takes the rest
 cloudflare_hero_model = "@cf/black-forest-labs/flux-2-klein-9b"
 cloudflare_daily_neurons = 9500              # free tier is 10,000 neurons/day; keep a margin
@@ -181,7 +181,7 @@ video_75s_usd = 120
 # Semantic gates answered by Cloudflare Clef (a decision model on Workers AI; about 28 neurons per still, about 6 per script).
 # A still over a threshold becomes a designed motion card (the hook beat is regenerated once); a script that promises returns is held.
 enabled = true
-fallback_judge = true                        # when Clef cannot answer (free pool spent, outage), Gemini through the Muapi desk answers the same questions (about $0.0002 a call)
+fallback_judge = false                        # when Clef cannot answer (free pool spent, outage), Gemini through the Muapi desk answers the same questions (about $0.0002 a call)
 text_max = 0.7
 face_max = 0.6
 logo_max = 0.6

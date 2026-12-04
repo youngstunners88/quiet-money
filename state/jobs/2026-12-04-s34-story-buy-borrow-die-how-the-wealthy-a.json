@@ -4,35 +4,23 @@
   "topic": "Buy, Borrow, Die: How the Wealthy Avoid Selling",
   "day": "2026-12-04",
   "slot": 34,
-  "status": "visualized",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
-      "ts": "2026-12-04T13:01:57Z",
-      "words": 195
+      "ts": "2026-12-04T13:22:38Z"
     },
     {
       "from": "scripted",
       "to": "voiced",
-      "ts": "2026-12-04T13:06:14Z",
+      "ts": "2026-12-04T13:22:42Z",
       "seconds": 63.713,
       "provider": "edge"
-    },
-    {
-      "from": "voiced",
-      "to": "visualized",
-      "ts": "2026-12-04T13:10:05Z"
     }
   ],
   "artifacts": {
-    "title": "Buy, Borrow, Die: How the Wealthy Avoid Selling",
-    "style": "cinematic",
-    "look": {
-      "composition": "center",
-      "camera": "drift",
-      "grade": "warm"
-    }
+    "title": "Buy, Borrow, Die: How the Wealthy Avoid Selling"
   },
   "scores": {},
   "cost": {
