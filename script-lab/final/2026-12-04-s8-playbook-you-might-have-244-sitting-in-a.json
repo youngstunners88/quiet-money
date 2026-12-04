@@ -29,7 +29,7 @@
     },
     {
       "say": "Here's the uncomfortable part. Until you spend it, the store is holding your money.",
-      "callout": "THE STORE HOLDS IT",
+      "callout": "",
       "visual": "A shop shutter half closed at night, light spilling out underneath."
     },
     {
@@ -49,12 +49,12 @@
     },
     {
       "say": "Step two: check each balance on the store's website and write it on the card.",
-      "callout": "2. CHECK BALANCES",
+      "callout": "",
       "visual": "A marker writing a number on the back of a card, macro."
     },
     {
       "say": "Step three: keep them in your wallet and use them on things you were already going to buy.",
-      "callout": "3. SPEND THEM FIRST",
+      "callout": "",
       "visual": "A grocery bag on a car seat at night, a card resting on top."
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "say": "Gift cards: thoughtful gift or lazy gift? Pick one.",
-      "callout": "THOUGHTFUL OR LAZY?",
+      "callout": "",
       "visual": "One gift card standing upright on black, rim light."
     }
   ],
@@ -97,12 +97,13 @@
     "accent_word": "$244",
     "style": "stack",
     "position": "lower",
-    "font": "bebas",
     "palette": [
       "#FF9F1C",
       "#101010",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "bebas"
+  },
+  "loop_map": {}
 }

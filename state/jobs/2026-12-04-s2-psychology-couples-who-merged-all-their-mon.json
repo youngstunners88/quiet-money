@@ -4,10 +4,27 @@
   "topic": "Couples Who Merged All Their Money Stayed Happier",
   "day": "2026-12-04",
   "slot": 2,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:34:11Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:35:32Z",
+      "seconds": 63.714,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Couples Who Merged All Their Money Stayed Happier"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1194
+  },
   "notes": []
 }

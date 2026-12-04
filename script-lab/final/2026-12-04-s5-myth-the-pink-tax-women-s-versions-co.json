@@ -44,7 +44,7 @@
     },
     {
       "say": "The study did say some gaps may have real causes, like different materials.",
-      "callout": "SOME GAPS ARE REAL",
+      "callout": "",
       "visual": "Two fabric swatches, pink and grey, under a magnifying glass."
     },
     {
@@ -59,17 +59,17 @@
     },
     {
       "say": "Next time you shop, check the price per ounce on both versions, and buy the cheaper one if it does the job.",
-      "callout": "CHECK PRICE PER OUNCE",
+      "callout": "",
       "visual": "A finger pointing at a shelf price label, macro, cool light."
     },
     {
       "say": "Would you buy the men's version to save money? Yes or no?",
-      "callout": "YES OR NO?",
+      "callout": "",
       "visual": "A pink bottle and a grey bottle on a scale, perfectly balanced, black background."
     },
     {
       "say": "Over a lifetime of shopping, a few percent on everyday items is not small.",
-      "callout": "IT ADDS UP",
+      "callout": "",
       "visual": "A long supermarket receipt unrolling down a counter onto the floor."
     }
   ],
@@ -97,12 +97,13 @@
     "accent_word": "PINK",
     "style": "frame",
     "position": "middle",
-    "font": "montserrat",
     "palette": [
       "#FF3EA5",
       "#120812",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

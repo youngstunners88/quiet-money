@@ -1,0 +1,103 @@
+{
+  "title": "Lending to Family Can Cost You the Money and the Relationship",
+  "hook_text": "THAT LOAN IS A GIFT",
+  "beats": [
+    {
+      "say": "Lending money to family is a fast way to lose the money and the relationship at the same time.",
+      "callout": "",
+      "visual": "A single folded banknote on a holiday dinner table, candles blurred behind, deep shadows."
+    },
+    {
+      "say": "In a Bankrate survey, more than two thirds of American adults had helped a friend or relative with money.",
+      "callout": "69% HAVE HELPED",
+      "visual": "Many hands reaching toward one envelope on a table, shot from above, only hands visible."
+    },
+    {
+      "say": "Of the people who lent cash expecting it back, thirty eight percent lost money at least once.",
+      "callout": "38% LOST MONEY",
+      "visual": "An empty envelope torn open on a wet doorstep at night, porch light above."
+    },
+    {
+      "say": "And twenty three percent of people who helped said the relationship got damaged.",
+      "callout": "23% HURT RELATIONSHIP",
+      "visual": "A cracked ceramic mug on a kitchen counter, a thin line of light across the crack."
+    },
+    {
+      "say": "In fact, forty four percent of people who helped said something bad came out of it at least once.",
+      "callout": "44% REGRETTED IT",
+      "visual": "A broken ribbon lying on a dark floor beside an empty gift box."
+    },
+    {
+      "say": "Here's why it goes wrong. The loan turns a relative into a borrower and you into the collector.",
+      "callout": "FAMILY TO DEBTOR",
+      "visual": "A long dark hallway with one door ajar and light spilling out, nobody in sight."
+    },
+    {
+      "say": "The lender keeps quiet and gets resentful. The borrower avoids them and feels judged.",
+      "callout": "",
+      "visual": "Two empty chairs at opposite ends of a long table, a single candle in the middle."
+    },
+    {
+      "say": "And then it shows up at the holiday table.",
+      "callout": "THE HOLIDAY TABLE",
+      "visual": "A festive table seen from outside a snowy window at night, warm glow, no faces."
+    },
+    {
+      "say": "So try a different rule. Only lend an amount you could give away and never mention again.",
+      "callout": "GIFT IT OR SKIP IT",
+      "visual": "A gift box with a plain ribbon in a pool of light on a dark floor."
+    },
+    {
+      "say": "If that amount is zero, say no kindly, and help in another way.",
+      "callout": "NO, KINDLY",
+      "visual": "A hand closing a wallet slowly, macro, soft warm light."
+    },
+    {
+      "say": "Offer a ride, a meal, or an hour to help them sort out their bills.",
+      "callout": "HELP ANOTHER WAY",
+      "visual": "Car headlights cutting through snow on an empty suburban street at night."
+    },
+    {
+      "say": "Sometimes the no that protects the relationship is the most generous thing you can say.",
+      "callout": "",
+      "visual": "Two cups of tea steaming side by side on a windowsill in falling snow."
+    },
+    {
+      "say": "Would you lend to family? Yes or no. One word.",
+      "callout": "YES OR NO?",
+      "visual": "A single key on a red string hanging in darkness, rim light."
+    }
+  ],
+  "caption": "38% of people who lent cash to friends or family lost money. Would you lend to family?\n\n#money #family #personalfinance #moneyhabits #psychology",
+  "description": "Bankrate survey of 2,225 US adults, December 2021, on lending to friends and family. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#family",
+    "#personalfinance",
+    "#moneyhabits",
+    "#psychology"
+  ],
+  "first_comment": "Lend to family: yes or no?",
+  "facts": [
+    {
+      "claim": "69% helped; 38% of cash lenders lost money; 23% damaged relationship",
+      "basis": "Bankrate/YouGov, Dec 2021"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "",
+  "cover": {
+    "words": "THAT LOAN IS A GIFT",
+    "accent_word": "GIFT",
+    "style": "block",
+    "position": "middle",
+    "font": "montserrat",
+    "palette": [
+      "#7CFF6B",
+      "#0B140A",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  }
+}
