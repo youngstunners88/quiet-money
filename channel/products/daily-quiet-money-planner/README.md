@@ -62,6 +62,6 @@ decisions), framed that way on the page. Thirty-two are the owner's artwork (eig
 
 ## Covers (skill `faceless-cover`)
 `python -m faceless planner cover` writes `cover.png` (default: Quinton seated with steepled hands, rim-lit, glowing Q pin, title typeset in code) plus the alternates `cover-desk.png` (Quinton looking at the open planner) and
-`cover-coin.png` (the brand coin, no person) for A/B. Scenes are made with Muapi from his reference photo (about $0.03 each, $0.02 to upscale) and live in `assets/planner/cover/`. A deep dive by Claude Haiku
+`cover-coin.png` (the brand coin, no person) for A/B. Scenes are made from his reference photo and live in `assets/planner/cover/`. A deep dive by Claude Haiku
 (`.claude/skills/faceless-cover/references/haiku-cover-research.md`) found no evidence that a man, steepled hands or a silhouette raises sales; the one cue with some support is a visible face looking at the product. So the face stays readable
 (rim light, not shadow) and the covers should be rotated and measured, not assumed. The cover character is disclosed as a virtual AI-generated host on the About page and in both listings.

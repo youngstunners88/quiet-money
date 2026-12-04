@@ -32,7 +32,7 @@ Black-and-gold, quiet-luxury coin aesthetic that matches the logo (`channel/bran
 ### If the owner wants AI-made pictures for the missing days
 The drawn pictures are free and identical on every run, so they are the default. To swap in AI-generated stills for specific days, generate them in this
 locked language and drop them in as `assets/planner/source/day-NNN.jpg`; the build uses them automatically. Prompt (untested here, price it first with
-`python -m faceless muapi estimate`; the studio's spend caps apply):
+the studio's spend caps apply):
 `quiet luxury still life, stacked antique gold coins and a single larger coin with a bold black letter Q, near-black background, one warm key light from the upper left, soft gold glow, shallow depth of field, cinematic, minimal, wide 2.2:1 frame, no text, no people`
 
 ## Where the pictures come from (priority order)

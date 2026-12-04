@@ -1,0 +1,106 @@
+{
+  "title": "Sell a Loser, Cancel a Winner's Tax Bill",
+  "hook_text": "LOSSES CAN PAY YOU",
+  "beats": [
+    {
+      "say": "The wealthy sell their losing stocks on purpose. Here is why that saves them money.",
+      "callout": "",
+      "visual": "A single red candlestick shaped shadow on a dark wall, hard light."
+    },
+    {
+      "say": "It is called tax loss harvesting. A loss can cancel a gain, dollar for dollar.",
+      "callout": "TAX LOSS HARVESTING",
+      "visual": "A pair of scales balanced in a dark room, one coin on each side."
+    },
+    {
+      "say": "Say you sold one stock for a ten thousand dollar profit.",
+      "callout": "+$10,000",
+      "visual": "A tall gold coin stack catching light in a dark room."
+    },
+    {
+      "say": "At a fifteen percent rate, you owe fifteen hundred dollars.",
+      "callout": "$1,500 TAX",
+      "visual": "A thin red line across black paper, extreme close-up."
+    },
+    {
+      "say": "Now say another stock sits ten thousand below what you paid.",
+      "callout": "-$10,000",
+      "visual": "A shorter coin stack toppled on a black table."
+    },
+    {
+      "say": "Sell that one too. The loss cancels the gain, and the tax drops to zero.",
+      "callout": "$0 TAX",
+      "visual": "A candle snuffed out, thin smoke curling in a dark room."
+    },
+    {
+      "say": "If your losses beat your gains, you can deduct up to three thousand dollars from wages.",
+      "callout": "$3,000 AGAINST WAGES",
+      "visual": "A paycheck shaped shadow shrinking on a wall, dark room."
+    },
+    {
+      "say": "Extra losses carry forward into later years, until they are used.",
+      "callout": "",
+      "visual": "A staircase of lit steps going up into darkness."
+    },
+    {
+      "say": "You still own an investment. You can buy something similar the same day.",
+      "callout": "",
+      "visual": "Two nearly identical doors side by side in a dark corridor."
+    },
+    {
+      "say": "The rule to know is the wash sale. Buy the same security within thirty days, and the loss is denied.",
+      "callout": "30 DAYS",
+      "visual": "A calendar page flipping in macro, no readable text, dark."
+    },
+    {
+      "say": "This only works in a regular taxable account. Retirement accounts have no such gain or loss.",
+      "callout": "",
+      "visual": "A locked box inside a larger locked box on a dark table."
+    },
+    {
+      "say": "Do not sell something just for the tax. Sell it because you were already ready to.",
+      "callout": "",
+      "visual": "A hand hovering over a switch in the dark, no face."
+    },
+    {
+      "say": "Check your statements this month for losses you can use before the year ends.",
+      "callout": "",
+      "visual": "A calendar on a black wall showing only a lit corner, no text."
+    },
+    {
+      "say": "Part seven: the 1913 law that capped Black land ownership at seven percent, and who is buying now.",
+      "callout": "",
+      "visual": "Three doors in a dark hall, each with a thin light line under it."
+    }
+  ],
+  "caption": "Tax loss harvesting with real numbers. Part 6. Not tax advice. Part 6 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Tax loss harvesting with real numbers. Part 6. Not tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Do you check for losses before year end?",
+  "facts": [
+    {
+      "claim": "Capital losses offset capital gains dollar for dollar",
+      "basis": "IRS Topic 409"
+    },
+    {
+      "claim": "Up to $3,000 of net losses can offset ordinary income per year",
+      "basis": "IRS Topic 409"
+    },
+    {
+      "claim": "15% x $10,000 = $1,500",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Wash sale rule: 30 days",
+      "basis": "IRC section 1091"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": ""
+}

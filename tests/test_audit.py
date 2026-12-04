@@ -386,14 +386,6 @@ def test_a_failed_status_is_an_error_not_an_empty_file():
         fetch_bytes("https://cdn.example/a.png", session=_Session(_Stream(0, status=404)))
 
 
-def test_a_request_id_or_label_cannot_steer_where_a_file_is_written():
-    from faceless import muapi
-    for evil in ("../../etc/cron.d/x", "..\\..\\x", "a/b/c/d/e/f", "\x00\x01", "%2e%2e%2f"):
-        part = muapi._part(evil)
-        assert re.fullmatch(r"[A-Za-z0-9_-]+", part), part
-    assert muapi._part("") == "x" and muapi._part("abcdef123456") == "abcdef12"
-
-
 def test_every_vendor_url_download_goes_through_the_bounded_helper():
     """No `.get(url).content` on an address a vendor sent: it would read an unbounded body and accept plain http."""
     offenders = []

@@ -1,7 +1,7 @@
 """Typeset wellness posters for weeks 41 to 52, in the look of the owner's "DID YOU KNOW" posters.
 
 The owner made 44 posters; 4 repeat another, which fills weeks 1 to 40. Weeks 41 to 52 need twelve more. They are made here, never as AI-drawn lettering (image models misspell):
-  - the scene (white framed poster on the colour-block wall, no text) and the twelve illustrations come from Muapi, once, and are kept in assets/planner/wellness/made/;
+  - the scene (white framed poster on the colour-block wall, no text) and the twelve illustrations come from Flow, once, and are kept in assets/planner/wellness/made/;
   - the owner's own light bulb is lifted from poster 1;
   - every letter is typeset in code (Montserrat Black, Anton, Carlito), so the words are exactly the words written below.
 

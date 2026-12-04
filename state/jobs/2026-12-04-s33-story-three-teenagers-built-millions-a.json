@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s33-story-three-teenagers-built-millions-a",
+  "pillar": "story",
+  "topic": "Three Teenagers Built Millions and Machines",
+  "day": "2026-12-04",
+  "slot": 33,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:21:46Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:21:50Z",
+      "seconds": 64.086,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Three Teenagers Built Millions and Machines"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1011
+  },
+  "notes": []
+}

@@ -59,8 +59,18 @@ def fetch_bytes(url: str, *, session=None, timeout: float = 120, limit: int = MA
     return body, str(r.headers.get("content-type", ""))
 
 
+class _NoMuapiSession(requests.Session):
+    """Muapi is removed completely (owner, 2026-12-04: "we are not using muapi"): no request to *.muapi.ai leaves this process,
+    whichever module asks. The refusal is a ProviderUnavailable, so every provider chain simply moves on."""
+
+    def request(self, method, url, *args, **kwargs):
+        if "muapi.ai" in str(url).lower():
+            raise ProviderUnavailable("muapi is removed (owner order 2026-12-04); use Flow or the free providers")
+        return super().request(method, url, *args, **kwargs)
+
+
 def http() -> requests.Session:
-    s = requests.Session()
+    s = _NoMuapiSession()
     bundle = ca_bundle()
     if bundle:
         s.verify = bundle

@@ -1,6 +1,6 @@
 ---
 name: faceless-brain
-description: Build and use Quiet Money's Brain, the knowledge base distilled from outside videos, posts and talks. Gets a transcript the terms-respecting way (owner paste, Exa for YouTube, TokConnect for TikTok, the TranscriptX connector, a capped Muapi fallback), writes one note per source in our own words with claims, tactics, uses and rejects, keeps topic pages and the index current, searches what we learned, and runs the weekly capped watchlist routine. Use when the owner shares a video, transcript or channel to learn from, says brain, transcribe or study this, or before writing scripts, offers or marketing plans a past source may cover.
+description: Build and use Quiet Money's Brain, the knowledge base distilled from outside videos, posts and talks. Gets a transcript the terms-respecting way (owner paste, Exa for YouTube, TokConnect for TikTok, the TranscriptX connector), writes one note per source in our own words with claims, tactics, uses and rejects, keeps topic pages and the index current, searches what we learned, and runs the weekly capped watchlist routine. Use when the owner shares a video, transcript or channel to learn from, says brain, transcribe or study this, or before writing scripts, offers or marketing plans a past source may cover.
 metadata:
   author: quiet-money
   version: 1.0.0
@@ -29,7 +29,6 @@ can use, and what we refuse, so the next script, listing or plan starts from it.
 | YouTube video or Short | Exa `web_fetch_exa` on `https://youtu.be/VIDEO_ID`, maxCharacters 100000. On CRAWL_LIVECRAWL_TIMEOUT retry once with the `watch?v=` URL, then queue it for next week | connector |
 | TikTok | TokConnect `video_transcript` | connector |
 | X, Instagram, Facebook, other | TranscriptX connector `transcribe` if the owner connected it; else ask for a TranscriptX paste | free tier |
-| YouTube after Exa failed twice | `python -m faceless brain fetch VIDEO_ID --paid` (Muapi subtitles, about $0.01, priced first) | `[brain]` cap |
 
 ## 2. Ingest
 `python -m faceless brain ingest URL --file PATH --method exa` stores the raw text in `state/brain/raw/`,

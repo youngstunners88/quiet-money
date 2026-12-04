@@ -29,7 +29,7 @@ STEP_TIMEOUT = 3600   # seconds per CI step
 STEPS = [
     ("tests", "python -m pytest -q tests"),
     ("skills", "python -m faceless skills"),
-    ("imports", 'python -c "import faceless.cli, faceless.orchestrator, faceless.site, faceless.aeo, faceless.brand, faceless.muapi, faceless.preflight, faceless.watchdog, faceless.shop, faceless.listing, faceless.offer, faceless.distribute, faceless.pipeline.sketch"'),
+    ("imports", 'python -c "import faceless.cli, faceless.orchestrator, faceless.site, faceless.aeo, faceless.brand, faceless.preflight, faceless.watchdog, faceless.shop, faceless.listing, faceless.offer, faceless.distribute, faceless.pipeline.sketch"'),
     ("site", "python -m faceless site build"),
 ]
 

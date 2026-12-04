@@ -1,0 +1,90 @@
+{
+  "title": "There Is a Tax Bracket That Charges You Zero",
+  "hook_text": "A 0% BRACKET EXISTS",
+  "beats": [
+    {
+      "say": "There is a tax bracket where your investment profit is taxed at exactly zero.",
+      "callout": "",
+      "visual": "A black door with a single bright rectangle of light around its edge."
+    },
+    {
+      "say": "It is the zero percent long term capital gains rate. It is real, and it is in the tax code.",
+      "callout": "",
+      "visual": "A heavy law book open to a blank page under one lamp, no readable text."
+    },
+    {
+      "say": "In 2026, a single filer pays zero on long term gains, up to forty nine thousand four hundred fifty dollars of taxable income.",
+      "callout": "$49,450",
+      "visual": "A bright staircase going up into white light, dark walls."
+    },
+    {
+      "say": "Married couples get roughly double that, around ninety eight thousand nine hundred.",
+      "callout": "~$98,900",
+      "visual": "Two parallel staircases rising in the dark, both lit."
+    },
+    {
+      "say": "The key is that gains stack on top of your other income, then the lines are drawn.",
+      "callout": "",
+      "visual": "A stack of translucent glass layers in a dark room, light passing through."
+    },
+    {
+      "say": "Say you sell a ten thousand dollar profit while you are still under the line.",
+      "callout": "+$10,000",
+      "visual": "A single coin stack under a hard white spotlight."
+    },
+    {
+      "say": "In the fifteen percent bracket, you would owe fifteen hundred dollars.",
+      "callout": "$1,500",
+      "visual": "A thin red line across a black ledger page."
+    },
+    {
+      "say": "In the zero bracket, you owe nothing at all.",
+      "callout": "$0",
+      "visual": "An empty bowl catching one beam of light on a black table."
+    },
+    {
+      "say": "You can sell, then buy the same investment back. The gain is realized, and your cost basis resets higher.",
+      "callout": "",
+      "visual": "Two identical doors, one closed, one open, bright light inside."
+    },
+    {
+      "say": "Careful. Extra gains can push you into the next bracket, and the line is taxable income, not salary.",
+      "callout": "",
+      "visual": "A ruler laid across a dark desk with a thin shadow."
+    },
+    {
+      "say": "It is a tool for the years your income dips. It is not something to plan a life around.",
+      "callout": "",
+      "visual": "A single path cutting through dark hills at dusk."
+    },
+    {
+      "say": "Part ten: the continent that skipped the bank, and built a money system on a phone.",
+      "callout": "",
+      "visual": "A wide shot of a lone tower, every window dark but one."
+    }
+  ],
+  "caption": "The 0% long-term capital gains bracket, 2026 figures. Part 9. Not tax advice. Part 9 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "The 0% long-term capital gains bracket, 2026 figures. Part 9. Not tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Did you know this bracket existed?",
+  "facts": [
+    {
+      "claim": "2026 0% long-term capital gains: single up to $49,450 taxable income; joint up to $98,900",
+      "basis": "IRS Rev. Proc. 2025-32"
+    },
+    {
+      "claim": "15% x $10,000 = $1,500",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {}
+}

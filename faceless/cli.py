@@ -42,10 +42,7 @@ def cmd_doctor(_args) -> int:
     n_tracks = len(musiclib.tracks())
     print(f"  {'OK ' if n_tracks else '..  '}music library: {n_tracks} tracks ({'real instrumental beds' if n_tracks else 'procedural bed only; `music --build`'}); "
           f"production.music = {config.load()['production'].get('music')}")
-    from faceless.providers import images as _img
-    bal = _img.muapi_balance()
-    print(f"  {'OK ' if bal else '..  '}Muapi image fallback: " + (f"wallet ${bal:.2f}" if bal is not None else "no key or unreachable (falls back to OpenRouter)"))
-    print(f"  {'OK ' if qa.enabled() else '..  '}semantic QA (Clef, else the Muapi judge): {'on' if qa.enabled() else 'off (needs the Cloudflare keys or a Muapi key, and [qa] enabled)'}")
+    print(f"  {'OK ' if qa.enabled() else '..  '}semantic QA (Clef): {'on' if qa.enabled() else 'off (needs the Cloudflare keys and [qa] enabled)'}")
     keys = {
         "llm": ["GEMINI_API_KEY", "LONGCAT_API_KEY", "OPENROUTER_API_KEY"],
         "images": ["CLOUDFLARE_API_KEY", "CLOUDFLARE_ACCOUNT_ID", "OPENROUTER_API_KEY"],
@@ -272,30 +269,6 @@ def cmd_publish(args) -> int:
         job.advance("published", manual=True, forced=bool(args.force and not job.scores.get("passed")))
     job.save()   # a job that was already published still keeps what this run added (the YouTube upload)
     print(json.dumps(res, indent=2, default=str))
-    return 0
-
-
-def cmd_host(args) -> int:
-    """The recurring host: status | voice | character | line | clip [--apply] | anchor VIDEO."""
-    from faceless import host
-    a = args.action
-    if a == "status":
-        print(json.dumps(host.status(), indent=1))
-    elif a == "voice":
-        print("voice profile:", host.design_voice(force=args.force))
-    elif a == "character":
-        print("character:", host.create_character())
-    elif a == "line":
-        key, text, backend = host.choose_line()
-        print(f"chosen by {backend}: [{key}] {text}")
-    elif a == "clip":
-        line = args.text or host.choose_line()[1]
-        res = host.make_clip(line, apply=args.apply, max_usd=args.max_usd)
-        print(json.dumps(res, indent=1, default=str))
-        if not args.apply:
-            print("priced only; add --apply to generate (spends the price above)")
-    elif a == "anchor":
-        print("voice anchor:", host.keep_voice_anchor(args.text))
     return 0
 
 
@@ -628,117 +601,6 @@ def cmd_mix(_args) -> int:
     return 0
 
 
-def _muapi_payload(args, upload: bool) -> dict:
-    """--json FILE and --set key=value (values parse as JSON when they can; @file reads text). A local media file for an input
-    becomes a hosted URL when `upload` is true (free); for an estimate it becomes a placeholder so nothing is uploaded."""
-    from faceless import muapi
-    payload = {}
-    if args.json:
-        payload.update(json.loads(Path(args.json).read_text(encoding="utf-8")))
-    for item in args.set or []:
-        k, eq, v = item.partition("=")
-        if not eq:
-            raise SystemExit(f"--set expects key=value, got {item!r}")
-        if v.startswith("@") and Path(v[1:]).is_file() and Path(v[1:]).suffix.lower() in (".txt", ".md", ".json", ""):
-            v = Path(v[1:]).read_text(encoding="utf-8").strip()
-        else:
-            try:
-                v = json.loads(v)
-            except ValueError:
-                pass
-        payload[k] = v
-    media = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".mov", ".webm", ".mp3", ".wav")
-
-    def lift(v):
-        if isinstance(v, str) and v.lower().endswith(media) and Path(v).is_file():
-            return muapi.upload(v) if upload else "https://example.com/" + Path(v).name
-        if isinstance(v, list):
-            return [lift(x) for x in v]
-        return v
-    return {k: lift(v) for k, v in payload.items()}
-
-
-def cmd_muapi(args) -> int:
-    """The Muapi desk: find, inspect, price and run any model under the studio's spend limits."""
-    from faceless import muapi, safety
-    act, rest = args.action, args.rest
-    if act == "catalog":
-        rows = muapi.catalog(refresh=args.refresh)
-        if args.category:
-            rows = [m for m in rows if (m["category"] or "").lower() == args.category.lower()]
-            for m in sorted(rows, key=lambda m: (m["cost"] if m["cost"] is not None else 9e9))[:args.limit]:
-                print(f"{'~' if m['dynamic'] else ' '}${(m['cost'] if m['cost'] is not None else -1):8.4f}  {m['name']:46} {m['desc'][:70]}")
-        else:
-            from collections import Counter
-            print(f"{len(rows)} enabled models")
-            for cat, n in Counter(m["category"] for m in rows).most_common():
-                print(f"  {n:4}  {cat}")
-        return 0
-    if act == "find":
-        for m in muapi.find(" ".join(rest), category=args.category, family=args.family, max_usd=args.max_usd, limit=args.limit):
-            print(f"{'~' if m['dynamic'] else ' '}${(m['cost'] if m['cost'] is not None else -1):8.4f}  {m['name']:44} [{m['category']}] needs {', '.join(m['required'][:4])}\n            {m['desc'][:100]}")
-        return 0
-    if act == "inspect" and rest:
-        m = muapi.get(rest[0])
-        if not m:
-            print(f"unknown model {rest[0]!r}")
-            return 1
-        print(f"{m['name']}  [{m['category']}]  ${m['cost']} {'(varies with the request)' if m['dynamic'] else ''}\n{m['desc']}\n")
-        for f in muapi.params(m["name"]):
-            print(f"  {'*' if f['required'] else ' '} {f['name']:22} {str(f['type']):9} default={f['default']!r:12} {('options ' + str(f['enum'])[:60]) if f['enum'] else ''} {f['description'][:60]}")
-        print("\n  * = required")
-        return 0
-    if act == "estimate" and rest:
-        e = muapi.estimate(rest[0], _muapi_payload(args, upload=False))
-        print("no price available" if e is None else f"${e:.4f}")
-        return 0 if e is not None else 1
-    if act == "run" and rest:
-        name = rest[0]
-        payload = _muapi_payload(args, upload=bool(args.yes))
-        est = muapi.estimate(name, payload)
-        print(f"{name}: estimated {'unknown' if est is None else f'${est:.4f}'}; spent today ${ledger.usd_total():.2f} of the ${safety.ceiling():.2f} ceiling")
-        if not args.yes:
-            print("dry run: nothing was spent. Add --yes to run it.")
-            return 0
-        out = muapi.run(name, payload, args.out, max_usd=args.max_usd, label=args.label)
-        print(f"done: ${out['usd']:.4f}, wallet {out['balance']}, {out['seconds']} s")
-        for f in out["files"]:
-            print("  file:", f)
-        for t in out["text"]:
-            print("  text:", t[:2000])
-        for d in out["data"]:
-            print("  data:", json.dumps(d)[:800])
-        return 0
-    if act == "result" and rest:
-        out = muapi.result(rest[0], args.out)
-        print(json.dumps({k: v for k, v in out.items() if v}, indent=1)[:3000])
-        return 0
-    if act == "balance":
-        bal = muapi.balance()
-        print("no key or unreachable" if bal is None else f"wallet ${bal:.2f}")
-        print(f"spent today ${ledger.usd_total():.2f} of the ${safety.ceiling():.2f} daily ceiling; desk used ${ledger.used('muapi', muapi.UNIT):.2f} of ${float(muapi.cfg()['daily_usd']):.2f}")
-        return 0
-    if act == "snapshot":
-        rows = muapi.catalog(refresh=True)
-        n = muapi.write_snapshot(rows)
-        ref = Path(config.STUDIO) / ".claude" / "skills" / "muapi" / "references" / "catalog.md"
-        ref.parent.mkdir(parents=True, exist_ok=True)
-        ref.write_text(muapi.digest(rows), encoding="utf-8")
-        print(f"snapshot: {n} models -> {muapi.SNAPSHOT.relative_to(config.STUDIO)} and {ref.relative_to(config.STUDIO)}")
-        return 0
-    if act == "doctor":
-        bal = muapi.balance()
-        rows = muapi.catalog()
-        print(f"  {'OK ' if muapi.available() else 'ERR'} MUAPI_API_KEY {'set' if muapi.available() else 'missing'}")
-        print(f"  {'OK ' if bal is not None else '..  '} wallet {'$%.2f' % bal if bal is not None else 'unknown'}")
-        print(f"  {'OK ' if rows else 'ERR'} catalog {len(rows)} models; snapshot {'present' if muapi.SNAPSHOT.exists() else 'MISSING (run `muapi snapshot`)'}")
-        print(f"  {'OK ' if not safety.paused() else 'ERR'} {'running' if not safety.paused() else 'PAUSED: ' + str(safety.paused())}")
-        print(f"  ..  limits: desk ${float(muapi.cfg()['daily_usd']):.2f}/day, ${float(muapi.cfg()['per_call_usd']):.2f}/call; studio ceiling ${safety.ceiling():.2f}/day")
-        return 0 if muapi.available() and rows else 1
-    print("usage: muapi catalog|find <words>|inspect <model>|estimate <model>|run <model>|result <id>|balance|snapshot|doctor")
-    return 2
-
-
 def cmd_pause(args) -> int:
     from faceless import safety
     if args.resume:
@@ -828,17 +690,7 @@ def cmd_brain(args) -> int:
         for v in brain.watch():
             print(v["url"], v["channel"], v["title"][:80])
         return 0
-    if a == "fetch" and rest and args.paid:
-        text = brain.fetch_paid(rest[0])
-        out = Path(config.STUDIO) / "state" / "brain" / "raw" / f"{rest[0]}.txt"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(text, encoding="utf-8")
-        print(out)
-        return 0
-    if a == "status":
-        print(json.dumps(brain.status(), indent=1))
-        return 0
-    print("usage: brain ingest URL --file PATH --method exa|owner|tokconnect|transcriptx|muapi | check | index | search WORDS | watch | fetch VIDEO_ID --paid | status")
+    print("usage: brain ingest URL --file PATH --method exa|owner|tokconnect|transcriptx | check | index | search WORDS | watch | status")
     return 1
 
 
@@ -1522,7 +1374,7 @@ def cmd_concepts(args) -> int:
             for r in concepts.samples():
                 print(f"{r['folder']}: {r['directions']} directions via {', '.join(r['providers'])}")
             return 0
-        r = concepts.make(args.brief, args.kind, args.n, client=args.client, hq=args.hq)
+        r = concepts.make(args.brief, args.kind, args.n, client=args.client)
     except concepts.Refused as e:
         print("refused:", e)
         return 1
@@ -1733,14 +1585,13 @@ def main(argv: list[str] | None = None) -> int:
     fl.add_argument("--pillar", default="escape")
     fl.add_argument("--dry-run", action="store_true")
     fl.set_defaults(fn=cmd_flint)
-    br = sub.add_parser("brain", help="the Brain: ingest URL --file PATH --method M | check | index | search WORDS | watch | fetch VIDEO_ID --paid | status")
+    br = sub.add_parser("brain", help="the Brain: ingest URL --file PATH --method M | check | index | search WORDS | watch | status")
     br.add_argument("action", choices=["ingest", "check", "index", "search", "watch", "fetch", "status"])
     br.add_argument("rest", nargs="*")
     br.add_argument("--file")
-    br.add_argument("--method", default="owner", choices=["exa", "owner", "tokconnect", "transcriptx", "muapi"])
+    br.add_argument("--method", default="owner", choices=["exa", "owner", "tokconnect", "transcriptx"])
     br.add_argument("--speaker")
     br.add_argument("--title")
-    br.add_argument("--paid", action="store_true")
     br.set_defaults(fn=cmd_brain)
     pc = sub.add_parser("podcast", help="the weekly audio edition: build [--week YYYY-MM-DD] [--no-music] | status")
     pc.add_argument("action", nargs="?", default="status", choices=["build", "status"])
@@ -1824,7 +1675,6 @@ def main(argv: list[str] | None = None) -> int:
     cs.add_argument("--n", type=int, default=8)
     cs.add_argument("--client", default="")
     cs.add_argument("--samples", action="store_true", help="rebuild the gig gallery sheets")
-    cs.add_argument("--hq", action="store_true", help="paid tiers: draw with Muapi first (about half a cent a picture, under its daily cap)")
     cs.set_defaults(fn=cmd_concepts)
     lf = sub.add_parser("longform", help="the weekly 16:9 episode (Money Rules Weekly): build [--week YYYY-MM-DD] [--max 7] [--no-music] | "
                                          "post [--week D] [--apply] [--at ISO] (builds if needed, uploads once per week) | status")
@@ -1865,20 +1715,6 @@ def main(argv: list[str] | None = None) -> int:
     mo.add_argument("--label", help="name for the saved result")
     mo.add_argument("--yes", action="store_true", help="actually run and spend")
     mo.set_defaults(fn=cmd_monid)
-    mp = sub.add_parser("muapi", help="Muapi desk: catalog | find <words> | inspect <model> | estimate <model> | run <model> [--yes] | result <id> | balance | snapshot | doctor")
-    mp.add_argument("action")
-    mp.add_argument("rest", nargs="*")
-    mp.add_argument("--set", action="append", metavar="KEY=VALUE", help="a request field; a local image or video path is uploaded for you")
-    mp.add_argument("--json", help="a JSON file with the request fields")
-    mp.add_argument("--out", help="folder for downloaded results (default production/cache/muapi)")
-    mp.add_argument("--yes", action="store_true", help="actually spend (run is a dry run without it)")
-    mp.add_argument("--max-usd", type=float, help="raise the per-call limit for this one call")
-    mp.add_argument("--category")
-    mp.add_argument("--family")
-    mp.add_argument("--label")
-    mp.add_argument("--limit", type=int, default=15)
-    mp.add_argument("--refresh", action="store_true")
-    mp.set_defaults(fn=cmd_muapi)
     pz = sub.add_parser("pause", help="kill switch: `pause <reason>` stops paid calls and publishing, `pause --resume` continues, bare `pause` shows the state")
     pz.add_argument("reason", nargs="*")
     pz.add_argument("--resume", action="store_true")
@@ -1997,13 +1833,6 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("job")
     g.add_argument("--no-judge", action="store_true")
     g.set_defaults(fn=cmd_gauntlet)
-    ho = sub.add_parser("host", help="the recurring host (one face, one voice, once a week): status | voice | character | line | clip | anchor")
-    ho.add_argument("action", choices=["status", "voice", "character", "line", "clip", "anchor"])
-    ho.add_argument("text", nargs="?", help="clip: the spoken line (default: the decision layer's pick); anchor: the video to take the voice from")
-    ho.add_argument("--apply", action="store_true", help="clip: actually generate (spends money)")
-    ho.add_argument("--force", action="store_true", help="voice: make a new profile even if one exists")
-    ho.add_argument("--max-usd", type=float, default=2.5)
-    ho.set_defaults(fn=cmd_host)
     pbl = sub.add_parser("post-backlog", help="schedule made, passed videos that never reached YouTube on today's remaining slots (dry run unless --apply)")
     pbl.add_argument("--n", type=int, default=5)
     pbl.add_argument("--apply", action="store_true")

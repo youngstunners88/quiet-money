@@ -1,0 +1,102 @@
+{
+  "title": "Buy, Borrow, Die: How the Wealthy Avoid Selling",
+  "hook_text": "THEY NEVER SELL",
+  "beats": [
+    {
+      "say": "Some founders take a one dollar salary, and still live like billionaires. Here is how.",
+      "callout": "$1 SALARY",
+      "visual": "A dark mansion window at night with one room lit, rain on the glass, no people."
+    },
+    {
+      "say": "They own stock that keeps growing. Selling it creates a tax bill, so they don't sell.",
+      "callout": "",
+      "visual": "A stock exchange floor after close, empty chairs, dim lights."
+    },
+    {
+      "say": "Say they hold a million dollars of stock that cost them two hundred thousand.",
+      "callout": "$1M STOCK",
+      "visual": "A glass tower of poker chips on a dark table, one side catching light."
+    },
+    {
+      "say": "Sell it, and eight hundred thousand dollars is taxable gain.",
+      "callout": "$800K GAIN",
+      "visual": "A thick red line drawn across a black ledger page, macro."
+    },
+    {
+      "say": "At a twenty percent federal rate, that is one hundred sixty thousand dollars of tax.",
+      "callout": "$160,000",
+      "visual": "A heavy iron gate closing in a stone alley at night, long shadow."
+    },
+    {
+      "say": "So they borrow against the stock instead. A loan is not income.",
+      "callout": "LOAN IS NOT INCOME",
+      "visual": "A key turning slowly in an old brass lock, amber glow."
+    },
+    {
+      "say": "They spend the loan, the stock keeps growing, and no sale ever happens.",
+      "callout": "",
+      "visual": "A long black car parked under a bridge in the rain, empty."
+    },
+    {
+      "say": "When the owner dies, the cost basis can reset to the value that day.",
+      "callout": "BASIS RESETS",
+      "visual": "A single candle on a dark wooden table, smoke curling up."
+    },
+    {
+      "say": "The heirs can often sell with little or no tax on decades of growth.",
+      "callout": "",
+      "visual": "An old wooden box opening on black velvet, soft light inside."
+    },
+    {
+      "say": "It is legal, and it has risks. Loans have interest, and a falling stock can force a sale.",
+      "callout": "",
+      "visual": "A tightrope over a dark gorge, thick fog, tiny anonymous figure."
+    },
+    {
+      "say": "The lesson is not to copy it. It is to see how the system was built.",
+      "callout": "",
+      "visual": "An empty boardroom table seen from its end, city lights behind glass."
+    },
+    {
+      "say": "Ordinary savers sell and pay. Owners borrow and wait.",
+      "callout": "",
+      "visual": "Two doors at the end of a corridor, one lit, one dark."
+    },
+    {
+      "say": "But the tax code has a quieter trick for people who own buildings.",
+      "callout": "",
+      "visual": "A single lit window high on a dark apartment block, rain."
+    },
+    {
+      "say": "Part five: how a rental can lose money on paper and still make its owner richer.",
+      "callout": "",
+      "visual": "A dark apartment block at dusk, rows of windows, a few glowing."
+    }
+  ],
+  "caption": "Buy, borrow, die explained with real math. Part 4. Education only. Part 4 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Buy, borrow, die explained with real math. Part 4. Education only. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Did anyone ever explain this at school?",
+  "facts": [
+    {
+      "claim": "$1,000,000 - $200,000 basis = $800,000 gain",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "20% top federal long-term rate x $800,000 = $160,000 (3.8% surtax may also apply)",
+      "basis": "IRS capital gains rates"
+    },
+    {
+      "claim": "Step-up in basis at death",
+      "basis": "IRC section 1014"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": ""
+}

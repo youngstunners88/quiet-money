@@ -14,7 +14,6 @@ The owner's 44 "DID YOU KNOW" wellness posters carry `@youngstunnersss` on the f
 ## Rules
 1. **Originals are never changed.** the repo folder assets/planner/wellness/original/ is as received; results go to `cropped/`; `report.json` records what was done to each and why.
 2. **The pixels say where, the model must agree.** A disagreement is `needs_human`; it is never cropped on a guess. Position must agree within 5% of the height.
-3. **Never use AI to edit a picture whose words matter** (muapi skill rule 8). Cropping and repainting a few dark text pixels on plain white are the only edits.
 4. **Look at the result.** A gate passing is not a clean picture: make a contact sheet of the bottoms and read it (`references/ground-truth-method.md`).
 5. Pictures with health claims keep the owner's words; the page adds the disclaimer (skill `faceless-planner`).
 

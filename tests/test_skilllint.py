@@ -22,7 +22,7 @@ def fails(folder):
 def test_every_skill_in_the_repo_passes():
     res = skilllint.lint_all()
     assert skilllint.failures(res) == 0, skilllint.report(res)
-    assert "muapi" in res and "faceless-daily" in res
+    assert "faceless-daily" in res
 
 
 def test_a_good_skill_passes(tmp_path):

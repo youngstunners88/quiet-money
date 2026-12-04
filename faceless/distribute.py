@@ -66,9 +66,6 @@ def status(live: bool = False, connected: dict | None = None) -> list[dict]:
     rows.append(_row("auto-post: YouTube through Composio", "planned",
                      ("connected, used for metrics; " if yt else (why or "not connected; ") ) + "the engine has no upload code for it yet",
                      "" if yt else "`python -m faceless composio connect youtube`; an upload rail would also have to send the altered-or-synthetic label"))
-    rows.append(_row("auto-post: Muapi publishers (tiktok-publish, youtube-publish)", "planned",
-                     "listed in the Muapi catalog; tiktok-publish takes is_ai_generated, youtube-publish has no synthetic-content flag",
-                     "the owner connects the accounts at muapi.ai first; YouTube would still need the label set by hand, so Upload-Post is the better rail"))
     st = offer.status()
     pinned = st["pinned"] > 0
     rows.append(_row("profile links (the hub page, tagged per platform)", "ready" if pinned else "needs owner",

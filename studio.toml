@@ -70,13 +70,6 @@ per_call_usd = 0.01
 [production.flow]                            # owner-made Google Flow clips replace the hook still (see faceless/flow.py); empty inbox = no change
 enabled = true
 
-[production.hookclip]                        # animate the hook still with Muapi image-to-video when no owner-made Flow clip is waiting
-enabled = false                              # OFF: about $0.10-0.15 a clip (catalog price). max_per_day x that is the daily cost; frames are QA-checked first
-model = "seedance-pro-i2v-fast"
-resolution = "720p"
-max_per_day = 2
-daily_usd = 0.5
-
 [voice]
 chain = ["edge", "elevenlabs", "gemini"]     # first healthy provider wins
 edge_voice = "en-US-AndrewMultilingualNeural"
@@ -87,14 +80,11 @@ gemini_voice = "Charon"
 gemini_model = "gemini-2.5-flash-preview-tts"
 
 [images]
-chain = ["cloudflare", "muapi", "pollinations", "procedural"]   # never openrouter: the owner banned paid OpenRouter images (2026-10-11)
-cloudflare_model = "@cf/black-forest-labs/flux-2-klein-9b"   # owner rule 2026-10-31: never the 4B model (soft, smeared faces); the free pool covers fewer stills, Muapi 9b takes the rest
+chain = ["cloudflare", "pollinations", "procedural"]   # never openrouter (banned 2026-10-11). Stills come from Flow first (skill faceless-shadow-batch)
+cloudflare_model = "@cf/black-forest-labs/flux-2-klein-9b"   # owner rule 2026-10-31: never the 4B model (soft, smeared faces)
 cloudflare_hero_model = "@cf/black-forest-labs/flux-2-klein-9b"
 cloudflare_daily_neurons = 9500              # free tier is 10,000 neurons/day; keep a margin
 cloudflare_qa_reserve = 2500                # of those, neurons kept for semantic QA (about 28 per still): generation stops at 7,000 so the checks never starve (day 1 of the live run lost them)
-muapi_model = "flux-2-klein-9b-turbo"        # $0.0065 an image (FLUX.2 klein 9B turbo; never 4B, owner rule 2026-10-31); the free Cloudflare budget is used first
-muapi_hero_model = "flux-2-klein-9b"         # $0.013, the hook still
-muapi_daily_usd = 1.5                        # spend cap per UTC day (about 290 images); the wallet itself is the hard limit
 width = 864                                  # 2x3 Cloudflare tiles: same 156 neurons as 768x1344, exact 9:16
 height = 1536
 concurrency = 4
@@ -117,27 +107,15 @@ daily_usd_ceiling = 3.0                      # every paid call refuses once the 
 max_clef_calls_per_job = 40                  # Clef calls under one job id (or one process when there is none) before the second judge takes over (audit: one batch made 413)
 paused = false                               # or create state/PAUSE ("python -m faceless pause <reason>"): stops paid calls, posting, daily and make
 
-[muapi]                                      # the general desk (faceless/muapi.py); per-image and hook-clip spend have their own caps below
-daily_usd = 2.0                              # all desk runs together per UTC day
-per_call_usd = 0.5                           # one run above this is refused unless the caller raises it for that call
-
 [brain]                                      # the Brain (faceless/brain.py): transcripts in, notes out; proposals only
 weekly_new_max = 6
 max_words = 8000
-paid_weekly_usd = 0.10                       # Muapi subtitles only after Exa failed twice
 per_call_usd = 0.02
 quote_max_words = 25
 
 [monid]                                      # the data desk (faceless/monid.py): social, search and product data to find what wins; owner approved 2026-10-13
 daily_usd = 1.0                              # all desk runs together per UTC day
 per_call_usd = 0.25                          # one run whose worst case is above this is refused unless the caller raises it for that call
-
-[host]                                       # the recurring front man (faceless/host.py): one face, one voice, once a week
-enabled = true                               # ON since 2026-10-16: the owner asked for the weekly drop from Quinton; one clip a week, Monday
-weekday = 0                                  # Monday
-model = "seedance-2-i2v"                     # image-to-video with native speech and lip-sync; later clips switch to the reference-audio model so the voice carries over
-seconds = 10
-per_clip_usd = 2.5                           # one clip may cost up to this (Seedance 2 about $0.75 to $1.50); the desk's daily budget and the studio ceiling still apply
 
 [decide]
 # Jev (TypeSafe System One) answers typed questions; it never writes content.
@@ -181,7 +159,6 @@ video_75s_usd = 120
 # Semantic gates answered by Cloudflare Clef (a decision model on Workers AI; about 28 neurons per still, about 6 per script).
 # A still over a threshold becomes a designed motion card (the hook beat is regenerated once); a script that promises returns is held.
 enabled = true
-fallback_judge = true                        # when Clef cannot answer (free pool spent, outage), Gemini through the Muapi desk answers the same questions (about $0.0002 a call)
 text_max = 0.7
 face_max = 0.6
 logo_max = 0.6
@@ -328,7 +305,7 @@ id = "ledger"
 name = "Penny's Money Lab"
 weight = 1.0
 enabled = false                              # OFF (2026-10-31): the owner retired the Penny / Fee Gremlin look; its one measured video got 2 views (median 15.5). Code kept; set true to bring it back
-drawn = true                                 # no generated picture anywhere: every beat is acted out by the cast (Penny and the Fee Gremlin) in code (free, and independent of Muapi and OpenRouter)
+drawn = true                                 # no generated picture anywhere: every beat is acted out by the cast (Penny and the Fee Gremlin) in code (free, and independent of any image provider)
 format = "One calculation or comparison drawn on ledger paper. Every beat has a drawable callout: a counting number ('$698,202'), a face-off ('$500 VS $2,000'), a numbered move ('STEP ONE'), or a rule in four words ('RULE OF 72'). Open on the number that surprises, show how it is computed in plain steps with exact numbers the viewer can check, end on the one move to make today. About money mechanics, not people: no stories about real individuals, nothing that needs a photograph."
 style = ""
 grade = "clean"

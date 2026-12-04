@@ -1,0 +1,87 @@
+{
+  "title": "Three Teenagers Built Millions and Machines",
+  "hook_text": "TEENS BUILT THIS FIRST",
+  "beats": [
+    {
+      "say": "At seventeen, a London teenager sold his news app to Yahoo for a reported thirty million dollars.",
+      "callout": "$30 MILLION AT 17",
+      "visual": "A teenager's bedroom desk at night, a laptop glowing, a lone figure's back in silhouette, rain on the window, no face."
+    },
+    {
+      "say": "His name is Nick D'Aloisio. The app was Summly, and he built the first version himself.",
+      "callout": "SUMMLY",
+      "visual": "A phone screen glowing in a dark room, blank white text lines only, shadow of a hand."
+    },
+    {
+      "say": "In Malawi, fourteen year old William Kamkwamba had no money for school fees.",
+      "callout": "AGE 14",
+      "visual": "A dusty red dirt road at dusk in rural Africa, a lone tall tower silhouette in the distance, no people."
+    },
+    {
+      "say": "He found a library book, scrap metal and a bicycle frame, and built a windmill that made electricity.",
+      "callout": "SCRAP WINDMILL",
+      "visual": "A homemade windmill of scrap metal and a bicycle frame against a burning orange African sunset, silhouette."
+    },
+    {
+      "say": "In Texas, a four year old named Mikaila Ulmer got stung by bees, then turned a family lemonade recipe into a business.",
+      "callout": "AGE 4",
+      "visual": "A jar of golden honey catching one beam of light on a dark wood table, a bee in extreme macro."
+    },
+    {
+      "say": "Me and the Bees Lemonade later took a sixty thousand dollar Shark Tank deal and reached store shelves.",
+      "callout": "$60,000 DEAL",
+      "visual": "A row of lemonade bottles on a dark shelf, one lit from behind, no labels visible."
+    },
+    {
+      "say": "Three kids, three countries. None waited for a job offer before they started.",
+      "callout": "",
+      "visual": "Three separate doors in a dark corridor, each lit from a different side, no people."
+    },
+    {
+      "say": "I am not claiming every teenager gets rich. Most ideas fail, and these are the ones we remember.",
+      "callout": "",
+      "visual": "A single lit lightbulb among many dark ones in a long row."
+    },
+    {
+      "say": "The lesson is to own the idea, not just sell your hours. Start from a problem you already have.",
+      "callout": "",
+      "visual": "A pencil and a blank notebook under a single desk lamp, dark room."
+    },
+    {
+      "say": "And once an idea works, the wealthy have a trick for keeping what it earns.",
+      "callout": "",
+      "visual": "A tall dark glass tower with one lit floor, rain streaking the glass."
+    },
+    {
+      "say": "Part four: why founders take a one dollar salary and never sell their shares.",
+      "callout": "",
+      "visual": "A dark mansion window at night with a single room lit, no people."
+    }
+  ],
+  "caption": "Three teen builders: a $30M app sale at 17, a Malawian windmill at 14, a $60,000 Shark Tank deal. Part 3. Part 3 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Three teen builders: a $30M app sale at 17, a Malawian windmill at 14, a $60,000 Shark Tank deal. Part 3. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "What would you build if you started this month?",
+  "facts": [
+    {
+      "claim": "Yahoo bought Summly in 2013 for a reported $30 million; D'Aloisio was 17",
+      "basis": "Press reports, March 2013 (price reported, not confirmed by parties)"
+    },
+    {
+      "claim": "Kamkwamba built a windmill at 14 from scrap and a library book",
+      "basis": "TED speaker profile; research brief"
+    },
+    {
+      "claim": "Mikaila Ulmer started at age 4; $60,000 Shark Tank deal in 2015",
+      "basis": "Forbes; research brief"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": ""
+}

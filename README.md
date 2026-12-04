@@ -65,7 +65,7 @@ python -m faceless watchdog      # the repo-only dead-man's switch (GitHub runs 
 python -m faceless pause "why"   # kill switch: stops paid calls, posting, daily and make (--resume to undo)
 python -m faceless ci            # CI as GitHub sees it (clean export, no keys): before every push of code
 ```
-Spend is capped three ways (per provider, the Muapi desk, a $3 studio-wide daily ceiling), posting is local until you say go,
+Spend is capped three ways (per provider, a $3 studio-wide daily ceiling), posting is local until you say go,
 AI labels are on, and nothing stores a key in git. [`OPERATIONS.md`](OPERATIONS.md) is the runbook; the failure table lives in
 `.claude/skills/faceless-daily/references/failure-playbook.md`; what the environment holds is in
 [`channel/empire/ENVIRONMENT.md`](channel/empire/ENVIRONMENT.md).
@@ -99,7 +99,6 @@ Required: `GEMINI_API_KEY` (or `OPENROUTER_API_KEY`), `CLOUDFLARE_API_KEY`, `CLO
 | `script-lab/` | Topic backlog, drafts, final scripts |
 | `faceless/` | The engine: pipeline, providers (LLM/TTS/images/publish/Composio), gauntlet, site, AEO, brand |
 | `gauntlet/`, `analytics/`, `state/` | Reports, metrics, journal, ledger, decision records |
-| `.claude/skills/` | Claude Code skills: daily, script, gauntlet, trends, publish, analytics, composio, channel-setup, seo, aeo, growth, muapi, intake, offer |
 | `channel/shop/` | Etsy and Gumroad listing packs (copy and a click-by-click checklist per product; pictures and video rebuild with `python -m faceless listing build all`) |
 | `repo-farm/` | Outside tools: the registry and one dossier per tool looked at (`python -m faceless intake`) |
 | `OPERATIONS.md` | The runbook: what runs when, the safety layers, what to do when something breaks |

@@ -645,7 +645,6 @@ def test_scout_act_only_tops_up_backlogs(tmp_path, monkeypatch):
     monkeypatch.setattr(scout, "health", lambda days=7: _health(publish_mode="local", backlog_unused={"story": 2, "math": 20}))
     monkeypatch.setattr(scout, "watch_policies", lambda: [])
     monkeypatch.setattr(scout, "watch_variety", lambda: [])
-    monkeypatch.setattr(scout, "watch_wallet", lambda: [])
     called = []
     monkeypatch.setattr(scout, "topup", lambda pillar, n=6: called.append(pillar) or [{"topic": "t"}])
     res = scout.run(act=True, extra=[{"id": "x", "title": "Find a sponsor", "category": "money", "impact": 5, "effort": 5,
@@ -1401,162 +1400,10 @@ def test_qa_never_raises_into_production(monkeypatch, tmp_path):
     assert qa.duplicate_gates({"title": "t", "beats": []}) == []
 
 
-# ---- Muapi image provider ----------------------------------------------------------------------
-
-class _MuResp:
-    def __init__(self, code=200, body=None, content=b"", text=""):
-        self.status_code, self._b, self.content, self.text = code, body, content, text or json.dumps(body or {})
-        self.headers = {"content-type": "image/jpeg"}
-
-    def json(self):
-        return self._b
-
-
-def _jpeg_bytes(size=(720, 1280)):
-    import io
-    from PIL import Image
-    buf = io.BytesIO()
-    Image.new("RGB", size, (30, 40, 50)).save(buf, "JPEG")
-    return buf.getvalue()
-
-
-def _mu_env(monkeypatch, tmp_path, session):
-    from faceless import ledger
-    from faceless.providers import images
-    monkeypatch.setattr(ledger, "LEDGER", tmp_path / "ledger.jsonl")
-    monkeypatch.setenv("MUAPI_API_KEY", "test-key")
-    monkeypatch.setattr(images, "http", lambda: session)
-    monkeypatch.setattr(images.time, "sleep", lambda s: None)
-    monkeypatch.setattr(images, "_mu_inflight", 0.0)
-    return images, ledger
-
-
-class _MuSession:
-    def __init__(self, submit, polls, download=None):
-        self.submit, self.polls, self.download, self.posted = submit, list(polls), download or _MuResp(content=_jpeg_bytes()), []
-
-    def post(self, url, **kw):
-        self.posted.append((url, kw["json"], kw["headers"]))
-        return self.submit
-
-    def get(self, url, **kw):
-        return self.polls.pop(0) if "predictions" in url else self.download
-
-
-def test_muapi_generates_records_spend_and_sends_the_key_only_as_a_header(tmp_path, monkeypatch):
-    sess = _MuSession(_MuResp(200, {"request_id": "r1", "status": "processing", "cost": {"amount_usd": 0.0065}}),
-                      [_MuResp(200, {"status": "processing"}), _MuResp(200, {"status": "completed", "outputs": ["https://cdn.example/x.png"], "has_nsfw_contents": [False]})])
-    images, ledger = _mu_env(monkeypatch, tmp_path, sess)
-    out = tmp_path / "a.jpg"
-    images.muapi("a coin on a desk", 864, 1536, 7, out)
-    assert out.exists() and ledger.used("muapi", "usd") == pytest.approx(0.0065) and ledger.used("muapi", "images") == 1
-    url, body, headers = sess.posted[0]
-    assert url.endswith("/flux-2-klein-9b-turbo") and body["aspect_ratio"] == "9:16" and headers == {"x-api-key": "test-key"} and "test-key" not in url
-
-
-def test_muapi_respects_the_daily_cap_and_blocks_itself_when_credit_runs_out(tmp_path, monkeypatch):
-    from faceless.providers import ProviderError, ProviderUnavailable
-    images, ledger = _mu_env(monkeypatch, tmp_path, _MuSession(_MuResp(402, text='{"detail":"Insufficient credits"}'), []))
-    with pytest.raises(ProviderUnavailable, match="credit"):
-        images.muapi("p", 864, 1536, 1, tmp_path / "a.jpg")
-    assert ledger.used("muapi", "blocked") == 1
-    with pytest.raises(ProviderUnavailable, match="cap"):                      # blocked for the rest of the day: no more requests are sent
-        images.muapi("p", 864, 1536, 1, tmp_path / "a.jpg")
-    monkeypatch.setattr(ledger, "LEDGER", tmp_path / "other.jsonl")
-    monkeypatch.setitem(config.load()["images"], "muapi_daily_usd", 0.004)      # below one image: cap reached before any request
-    with pytest.raises(ProviderUnavailable, match="cap"):
-        images.muapi("p", 864, 1536, 1, tmp_path / "a.jpg")
-    monkeypatch.setitem(config.load()["images"], "muapi_daily_usd", 1.5)
-    monkeypatch.setattr(images, "http", lambda: _MuSession(_MuResp(200, {"request_id": "r", "cost": {"amount_usd": 0.0052}}), [_MuResp(200, {"status": "completed", "outputs": ["u"], "has_nsfw_contents": [True]})]))
-    with pytest.raises(ProviderError, match="flagged"):
-        images.muapi("p", 864, 1536, 1, tmp_path / "a.jpg")
-    monkeypatch.delenv("MUAPI_API_KEY")
-    with pytest.raises(ProviderUnavailable, match="not set"):
-        images.muapi("p", 864, 1536, 1, tmp_path / "a.jpg")
-
-
-def test_image_chain_tries_cloudflare_then_muapi_and_never_openrouter():
+def test_image_chain_has_no_paid_muapi_and_never_openrouter():
     chain = config.load()["images"]["chain"]
-    assert chain.index("cloudflare") < chain.index("procedural") and "openrouter" not in chain
-    if "muapi" in chain:                                 # CLAUDE.md rule 20 takes Muapi out of the image chain until the owner lifts it
-        assert chain.index("cloudflare") < chain.index("muapi") < chain.index("procedural")
-
-
-# ---- Muapi hook clips --------------------------------------------------------------------------
-
-def _hook_env(monkeypatch, tmp_path, session, *, enabled=True, frames_bad=False):
-    from faceless import hookclip, ledger, qa
-    monkeypatch.setattr(ledger, "LEDGER", tmp_path / "ledger.jsonl")
-    monkeypatch.setenv("MUAPI_API_KEY", "k")
-    monkeypatch.setitem(config.load()["production"].setdefault("hookclip", {}), "enabled", enabled)
-    monkeypatch.setattr(hookclip, "http", lambda: session)
-    monkeypatch.setattr(hookclip.time, "sleep", lambda s: None)
-    monkeypatch.setattr(hookclip.shutil, "which", lambda name, *a, **k: f"/usr/bin/{name}")      # CI runners have no ffmpeg
-    monkeypatch.setattr(hookclip, "estimate", lambda *a: 0.15)
-    monkeypatch.setattr(hookclip.flow, "probe", lambda p: {"duration": 6.0, "width": 720, "height": 1280})
-    monkeypatch.setattr(hookclip, "_frames", lambda clip, d, secs: [d / "f0.jpg", d / "f1.jpg", d / "f2.jpg"])
-    monkeypatch.setattr(qa, "check_frames", lambda paths, job=None: frames_bad)
-    monkeypatch.setattr(Job, "dir", property(lambda self: tmp_path / "job"))
-    return hookclip, ledger
-
-
-class _ClipSession:
-    def __init__(self, status="completed"):
-        self.status, self.calls = status, []
-
-    def post(self, url, **kw):
-        self.calls.append(url)
-        if url.endswith("/upload_file"):
-            return _MuResp(200, {"url": "https://s3/x.jpg"})
-        return _MuResp(200, {"request_id": "q1", "cost": {"amount_usd": 0.15}})
-
-    def get(self, url, **kw):
-        if "predictions" in url:
-            return _MuResp(200, {"status": self.status, "outputs": ["https://cdn/x.mp4"] if self.status == "completed" else []})
-        return _MuResp(content=b"mp4bytes")
-
-
-def test_hookclip_is_off_by_default_and_never_calls_out_when_off(tmp_path, monkeypatch):
-    hookclip, _ = _hook_env(monkeypatch, tmp_path, _ClipSession(), enabled=False)
-    assert hookclip.cfg()["enabled"] is False and hookclip.make(Job(id="j", pillar="story", topic="t", day="2026-10-08"), str(tmp_path / "s.jpg"), 3.0) is None
-    assert config.load()["production"]["hookclip"].get("max_per_day", 2) <= 3        # the daily spend stays small by design
-
-
-def test_hookclip_makes_a_clip_meters_spend_and_respects_the_daily_count(tmp_path, monkeypatch):
-    sess = _ClipSession()
-    hookclip, ledger = _hook_env(monkeypatch, tmp_path, sess)
-    still = tmp_path / "s.jpg"
-    still.write_bytes(_jpeg_bytes())
-    job = Job(id="j", pillar="story", topic="t", day="2026-10-08")
-    got = hookclip.make(job, str(still), 3.2)
-    assert got and got["source"].startswith("muapi:") and Path(got["clip"]).read_bytes() == b"mp4bytes" and sess.calls[0].endswith("/upload_file")
-    assert ledger.used("muapi", "clip_usd") == pytest.approx(0.15) and ledger.used("muapi", "clips") == 1
-    assert hookclip.make(job, str(still), 3.2) is not None and hookclip.make(job, str(still), 3.2) is None     # max_per_day = 2
-
-
-def test_hookclip_falls_back_to_the_still_on_failure_or_flagged_frames(tmp_path, monkeypatch):
-    still = tmp_path / "s.jpg"
-    still.write_bytes(_jpeg_bytes())
-    job = Job(id="j", pillar="story", topic="t", day="2026-10-08")
-    hookclip, _ = _hook_env(monkeypatch, tmp_path, _ClipSession(status="failed"))
-    assert hookclip.make(job, str(still), 3.2) is None
-    hookclip, _ = _hook_env(monkeypatch, tmp_path / "b", _ClipSession(), frames_bad=True)
-    assert hookclip.make(job, str(still), 3.2) is None and not (tmp_path / "b" / "job" / "hook-clip.mp4").exists()
-    hookclip, _ = _hook_env(monkeypatch, tmp_path / "c", _ClipSession(), frames_bad=None)           # no QA opinion: unchecked motion is not shipped
-    assert hookclip.make(job, str(still), 3.2) is None
-
-
-def test_wallet_watch_warns_only_when_runway_is_short(monkeypatch):
-    from faceless import forecast, scout
-    from faceless.providers import images
-    monkeypatch.setattr(forecast, "monthly_cost", lambda *a: {"muapi": 6.0})          # $0.20 a day
-    monkeypatch.setattr(images, "muapi_balance", lambda: 21.0)
-    assert scout.watch_wallet() == []                                                  # 105 days
-    monkeypatch.setattr(images, "muapi_balance", lambda: 2.0)
-    got = scout.watch_wallet()
-    assert got and got[0]["id"] == "muapi-topup" and got[0]["autonomy"] == "owner" and "10 days" in got[0]["title"]
-    monkeypatch.setattr(images, "muapi_balance", lambda: None)
-    assert scout.watch_wallet() == []
+    assert chain.index("cloudflare") < chain.index("procedural")
+    assert "openrouter" not in chain and "muapi" not in chain
 
 
 def test_step_card_gist_stays_clear_of_the_caption_band():

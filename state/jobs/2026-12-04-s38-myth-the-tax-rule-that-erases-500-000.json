@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s38-myth-the-tax-rule-that-erases-500-000",
+  "pillar": "myth",
+  "topic": "The Tax Rule That Erases $500,000 of Home Profit",
+  "day": "2026-12-04",
+  "slot": 38,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:26:12Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:30:20Z",
+      "seconds": 62.399,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "The Tax Rule That Erases $500,000 of Home Profit"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1050
+  },
+  "notes": []
+}

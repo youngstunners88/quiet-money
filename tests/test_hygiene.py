@@ -19,7 +19,7 @@ from faceless.config import STUDIO
 OWNER_APPROVED_LIVE_POSTING = True
 OWNER_APPROVED_HOOK_CLIPS = False
 OWNER_APPROVED_SKETCHES = False                        # motion scenes written by a model: on only after the owner has looked at a sample
-LIVE_PUBLISH_MODES = {"upload_post", "composio", "muapi", "youtube"}
+LIVE_PUBLISH_MODES = {"upload_post", "composio", "youtube"}
 
 SECRET_SHAPES = {
     "OpenAI/OpenRouter style key": r"\bsk-[A-Za-z0-9_-]{32,}",
@@ -82,15 +82,11 @@ def test_spend_caps_add_up():
     cfg = config.load()
     ceiling = cfg["safety"]["daily_usd_ceiling"]
     assert 0 < ceiling <= 10, "the studio-wide ceiling should be small, and above zero"
-    caps = {"[muapi] daily_usd": cfg["muapi"]["daily_usd"],
-            "[images] muapi_daily_usd": cfg["images"]["muapi_daily_usd"],
-            "[production.hookclip] daily_usd": cfg["production"]["hookclip"]["daily_usd"],
-            "[production.sketch] daily_usd": cfg["production"]["sketch"]["daily_usd"],
+    caps = {"[production.sketch] daily_usd": cfg["production"]["sketch"]["daily_usd"],
             "[planner] daily_usd": cfg["planner"]["daily_usd"],
             "[panel] daily_usd": cfg["panel"]["daily_usd"]}
     over = {k: v for k, v in caps.items() if v > ceiling}
     assert not over, f"a provider cap above the studio ceiling is a cap that can never bind: {over}"
-    assert cfg["muapi"]["per_call_usd"] <= cfg["muapi"]["daily_usd"]
     images = cfg["images"]
     assert 0 <= images["cloudflare_qa_reserve"] < images["cloudflare_daily_neurons"] <= 10_000, "Cloudflare's free tier is 10,000 neurons a day"
 
@@ -100,7 +96,6 @@ def test_nothing_goes_public_without_the_owners_go():
     mode = cfg["publish"]["mode"]
     assert OWNER_APPROVED_LIVE_POSTING or mode not in LIVE_PUBLISH_MODES, f"publish mode {mode!r} posts for real; the owner has not said go"
     assert OWNER_APPROVED_LIVE_POSTING or mode == "local"
-    assert OWNER_APPROVED_HOOK_CLIPS or not cfg["production"]["hookclip"]["enabled"], "hook clips cost money per video and need the owner's yes"
     assert OWNER_APPROVED_SKETCHES or cfg["production"]["sketch"]["mode"] == "off", "model-written motion scenes change how every video looks and need the owner's yes"
     assert cfg["channel"].get("has_affiliate_links") is False or "has_affiliate_links" in cfg["channel"]
 

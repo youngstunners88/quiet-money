@@ -1,6 +1,6 @@
 ---
 name: faceless-phone
-description: Quiet Money's phone lane. The owner's own Android phone, driven by Claude Code on the owner's computer through OpenDeviceMCP (free, local, adb), posts comics to the YouTube Posts tab, uploads Shorts the API quota refused, posts Shorts to TikTok, makes Google Flow pictures instead of paid Muapi stills, and reads the Fiverr inbox. Use when the owner says phone, PhoneUse, OpenDeviceMCP, post from my phone, Posts tab or community post, TikTok posting, Flow images on the phone, Fiverr inbox, or when YouTube uploads hit HTTP 429.
+description: Quiet Money's phone lane. The owner's own Android phone, driven by Claude Code on the owner's computer through OpenDeviceMCP (free, local, adb), posts comics to the YouTube Posts tab, uploads Shorts the API quota refused, posts Shorts to TikTok, makes Google Flow pictures instead of paid stills, and reads the Fiverr inbox. Use when the owner says phone, PhoneUse, OpenDeviceMCP, post from my phone, Posts tab or community post, TikTok posting, Flow images on the phone, Fiverr inbox, or when YouTube uploads hit HTTP 429.
 metadata:
   author: quiet-money
   version: 1.0.0
@@ -13,7 +13,6 @@ metadata:
 The engine runs in the cloud and the phone is on the owner's desk, so the two meet in git:
 1. **Cloud** (end of the daily run, the comics run, a vibe plan): `python -m faceless phone queue --stage` writes one job per action to `state/phone/jobs/<day>/`, checks each one, and puts the media on the `phone-media` branch (`out/<day>/<id>/`).
 2. **Owner's computer** (Claude Code with the `open-device` MCP server, phone plugged in or on Wi-Fi debugging): loop `phone next --push` → follow the job's recipe in `references/recipes.md` with the MCP tools → `phone done`.
-3. **Cloud**: `phone collect` copies the Flow pictures the phone made to where the engine looks first, so no Muapi call is made for them.
 
 ## Commands
 | Where | Command | What |
@@ -47,7 +46,6 @@ The engine runs in the cloud and the phone is on the owner's desk, so the two me
 - Comics on the Posts tab: no API exists, so this is the only automatic route.
 - Shorts: the YouTube app uses the channel's own upload allowance, not Composio's shared project that returns HTTP 429.
 - TikTok: a new platform for every passed Short, no paid posting service.
-- Flow pictures: a vibe video's 14 stills cost $1.26 on Muapi (seedream $0.09 each); from Flow they cost the owner's free Flow credits. Daily Short stills already cost about $0.005 each after the free Cloudflare tier, so Flow is used for the premium sets (vibe videos, covers, host stills), not the daily stills.
 
 ## Troubleshooting
 - `phone next` says nothing is due: run `phone status` and read `blocked`.

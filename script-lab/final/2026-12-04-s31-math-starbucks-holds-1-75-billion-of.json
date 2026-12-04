@@ -1,0 +1,90 @@
+{
+  "title": "Starbucks Holds $1.75 Billion of Your Money",
+  "hook_text": "STARBUCKS IS A BANK",
+  "beats": [
+    {
+      "say": "Starbucks is holding about one point seven five billion dollars of other people's money.",
+      "callout": "",
+      "visual": "A glowing green neon circle sign seen through rain-streaked glass at night, no people, extreme close-up."
+    },
+    {
+      "say": "That is the balance sitting on its cards and in its app, in the company's own annual report.",
+      "callout": "",
+      "visual": "A phone lying face up on a dark wet counter, screen a blank warm glow, steam drifting past."
+    },
+    {
+      "say": "You loaded it. They have it. And you cannot take it out like a bank account.",
+      "callout": "",
+      "visual": "A cash drawer closed and locked in a dark cafe, one brass key hanging just out of frame."
+    },
+    {
+      "say": "A bank would pay you interest for that deposit. Starbucks pays you nothing.",
+      "callout": "$0 INTEREST",
+      "visual": "A dripping tap over an empty white cup in a dark kitchen, macro, hard side light."
+    },
+    {
+      "say": "Meanwhile the company keeps the money to run its business until you spend it.",
+      "callout": "",
+      "visual": "A single espresso machine lit like a furnace in a dark empty cafe, long shadow across the floor."
+    },
+    {
+      "say": "Finance people call this float. It is a loan from customers that costs the company nothing.",
+      "callout": "THE FLOAT",
+      "visual": "A river of tail lights on a night highway, long exposure, no people."
+    },
+    {
+      "say": "Park that much money in a four percent account and it would earn about seventy million dollars.",
+      "callout": "~$70 MILLION",
+      "visual": "A huge stack of cash wrapped in paper bands on black stone, one beam of light from above."
+    },
+    {
+      "say": "Some cards are never spent. The industry calls that breakage, and the company books it as profit.",
+      "callout": "BREAKAGE",
+      "visual": "A drawer full of forgotten plastic cards in a dark closet, a thin line of light across them."
+    },
+    {
+      "say": "Your move: stop topping up cards you will not finish. Spend the balance down, then stop.",
+      "callout": "",
+      "visual": "A glass of water draining slowly beside a clock, dark background, cold light."
+    },
+    {
+      "say": "Pay for coffee at the register with a card you already own, and you keep your cash.",
+      "callout": "",
+      "visual": "A single coin standing on its edge on a black marble table."
+    },
+    {
+      "say": "And that small float is nothing next to what one airline did with its customers' points.",
+      "callout": "",
+      "visual": "A runway at night with blue edge lights stretching to a vanishing point."
+    },
+    {
+      "say": "Part two: the airline whose frequent flyer miles were worth more than its planes.",
+      "callout": "",
+      "visual": "An airplane tail fin lit in a dark hangar, no markings, rain on the concrete."
+    }
+  ],
+  "caption": "Starbucks holds about $1.75 billion in card and app balances. Part 1 of Shadow Finance. Part 1 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Starbucks holds about $1.75 billion in card and app balances. Part 1 of Shadow Finance. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "What do you do with leftover gift card balances?",
+  "facts": [
+    {
+      "claim": "$1,751.7 million stored value card and loyalty balance at Sept 28, 2025",
+      "basis": "Starbucks fiscal 2025 Form 10-K, deferred revenue table"
+    },
+    {
+      "claim": "4% x $1.75 billion = about $70 million (illustration only)",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {}
+}

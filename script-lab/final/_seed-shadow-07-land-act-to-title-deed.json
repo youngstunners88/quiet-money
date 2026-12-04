@@ -1,0 +1,90 @@
+{
+  "title": "From the 1913 Land Act to Who Owns Homes Now",
+  "hook_text": "CAPPED AT 7% OF THE LAND",
+  "beats": [
+    {
+      "say": "In 1913, a South African law barred Black South Africans from buying land outside small reserves.",
+      "callout": "1913 LAND ACT",
+      "visual": "A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air."
+    },
+    {
+      "say": "Those reserves were roughly seven percent of the country. The law was repealed in 1991.",
+      "callout": "~7% OF THE LAND",
+      "visual": "A dry cracked field under a hard midday sun, one fence line cutting across it, no people."
+    },
+    {
+      "say": "A government land audit, using 2015 data and race inferred from names, found Black individuals directly owned about seven percent of registered town and city property.",
+      "callout": "~7% OWNED",
+      "visual": "A wide aerial of a South African suburb at dawn, rows of rooftops, long shadows."
+    },
+    {
+      "say": "Now look at who is buying. Lightstone's June 2026 data says Black buyers under thirty five have more than doubled in twenty years.",
+      "callout": "MORE THAN DOUBLED",
+      "visual": "A brand new house frame being built at sunrise, steel and brick, golden light, no people."
+    },
+    {
+      "say": "White buyers under thirty five fell by a third. Black buyers are about to outnumber them.",
+      "callout": "",
+      "visual": "Two rows of house keys on a dark table, one row growing longer, hard side light."
+    },
+    {
+      "say": "But here is the catch. Under thirty fives are thirty seven percent of people and only seven percent of property owners.",
+      "callout": "37% OF PEOPLE, 7% OF OWNERS",
+      "visual": "A tall stack of coins beside a tiny one on black stone, hard top light."
+    },
+    {
+      "say": "Nationally, Stats SA says about sixty percent of households own their home.",
+      "callout": "60% OWN",
+      "visual": "A row of small homes at golden hour with lit windows, long shadows, no people."
+    },
+    {
+      "say": "The Deeds Office only began collecting race data in 2025, so the first official count is still being built.",
+      "callout": "",
+      "visual": "A sealed document with a ribbon on a dark table, one beam of warm light, no readable text."
+    },
+    {
+      "say": "A title deed can be rented out, borrowed against and passed to your children. That is what the law once blocked.",
+      "callout": "TITLE DEED",
+      "visual": "A single key glowing in an old brass lock, warm light spilling around it."
+    },
+    {
+      "say": "Part eight: the tax rule that wipes out up to five hundred thousand dollars of profit on a home.",
+      "callout": "",
+      "visual": "A suburban house at dusk with a single window lit, wet street, no people."
+    }
+  ],
+  "caption": "The 1913 Land Act capped Black land at about 7%. Who buys homes now? Part 7 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "South African land law, the 2017 land audit and Lightstone's 2026 buyer data. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "What would a title in your name change for your family?",
+  "facts": [
+    {
+      "claim": "1913 Act: reserves about 7% of land; repealed 1991",
+      "basis": "sahistory.org.za; gov.za"
+    },
+    {
+      "claim": "2017 Land Audit (2015 data): Black individuals directly owned about 7% of formally registered town and city property; race inferred",
+      "basis": "Presidential Land Audit; News24; Africa Check"
+    },
+    {
+      "claim": "Black under-35 buyers more than doubled in 20 years; white under-35 buyers fell by a third; under-35s are 37% of the population and 7% of owners; over-50s own 68%",
+      "basis": "Lightstone, 29 June 2026"
+    },
+    {
+      "claim": "About 60.1% of households own their dwelling",
+      "basis": "Stats SA General Household Survey 2024"
+    },
+    {
+      "claim": "Deeds Office began collecting race data in 2025",
+      "basis": "Daily Maverick, April 2025"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": ""
+}

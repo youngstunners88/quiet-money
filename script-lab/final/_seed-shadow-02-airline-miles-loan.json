@@ -1,0 +1,93 @@
+{
+  "title": "The Airline That Borrowed Billions Against Its Miles",
+  "hook_text": "MILES BACKED A LOAN",
+  "beats": [
+    {
+      "say": "In 2020 United Airlines had almost no passengers. So it borrowed billions against something else.",
+      "callout": "",
+      "visual": "A grounded jet in the dark with its engine covers on, rain on the tarmac, no people."
+    },
+    {
+      "say": "It pledged its frequent flyer program, MileagePlus, as collateral.",
+      "callout": "",
+      "visual": "A thick black vault door with a thin line of amber light under it."
+    },
+    {
+      "say": "In July 2020 it raised six point eight billion dollars secured by those miles.",
+      "callout": "$6.8 BILLION",
+      "visual": "A thick bundle of cash bound with black tape in a dark room, single lamp."
+    },
+    {
+      "say": "United said the program alone was worth about twenty two billion dollars.",
+      "callout": "~$22 BILLION",
+      "visual": "A tower made of small gold tokens in a dark room, light raking from the side."
+    },
+    {
+      "say": "The miles are the product. Banks pay airlines for them, and customers chase them.",
+      "callout": "",
+      "visual": "A credit card half sliding out of a black leather wallet, edge light only."
+    },
+    {
+      "say": "Every swipe on a travel card buys miles from the airline, in bulk, at a profit.",
+      "callout": "",
+      "visual": "Long exposure of night traffic on a bridge, light trails, no people."
+    },
+    {
+      "say": "So the airline's best business is not the seat. It is the points.",
+      "callout": "THE POINTS ARE THE BUSINESS",
+      "visual": "An empty airplane seat seen from the aisle in dim blue cabin light."
+    },
+    {
+      "say": "That is why the program was ring fenced, so lenders could be paid before the airline's creditors.",
+      "callout": "",
+      "visual": "A tall iron fence around a dark building, floodlights, no people."
+    },
+    {
+      "say": "It is why points can shrink in value overnight. The company controls the price list.",
+      "callout": "",
+      "visual": "A price board in a dark airport with blank rectangles of light, no readable text."
+    },
+    {
+      "say": "Treat miles as a bonus, not as money. Spend them or use them, but never hoard them.",
+      "callout": "",
+      "visual": "An hourglass nearly empty on a dark surface, side lit."
+    },
+    {
+      "say": "You are not their customer here. You are part of the collateral.",
+      "callout": "",
+      "visual": "A single suitcase on a baggage carousel in an empty airport at night."
+    },
+    {
+      "say": "And that is only how companies use your money. Young builders found a way to use their own.",
+      "callout": "",
+      "visual": "A grocery shelf in the dark with one box lit, the rest in shadow."
+    },
+    {
+      "say": "Part three: the teenagers who built businesses and inventions before they could vote.",
+      "callout": "",
+      "visual": "A cereal box sized shape in a dark pantry, one slice of light across it."
+    }
+  ],
+  "caption": "United pledged its loyalty program to back a $6.8 billion financing in 2020. Part 2 of Shadow Finance. Part 2 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "United pledged its loyalty program to back a $6.8 billion financing in 2020. Part 2 of Shadow Finance. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "How many unused miles are you sitting on?",
+  "facts": [
+    {
+      "claim": "July 2020: United raised $6.8 billion in financings secured by MileagePlus ($3.8B notes + $3.0B term loan)",
+      "basis": "United Airlines press release and 8-K, July 2020"
+    },
+    {
+      "claim": "United's own valuation of the program was about $22 billion",
+      "basis": "United investor materials, 2020 (12x earnings multiple, company estimate, not an appraisal)"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": ""
+}

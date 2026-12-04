@@ -49,7 +49,7 @@ def codes(fl):
     ("npx -y firecrawl-cli@latest init --all --browser", "npm", "firecrawl-cli"),
     ("run npx gooseworks install --claude", "npm", "gooseworks"),
     ("npm i -g @elevenlabs/cli", "npm", "@elevenlabs/cli"),
-    ("pip install muapi-cli", "pypi", "muapi-cli"),
+    ("pip install acme-cli", "pypi", "acme-cli"),
     ("https://mcp.tokconnect.com/mcp", "web", None),
     ("team@orbismedia.ca", "web", None),
 ])
@@ -86,11 +86,11 @@ def test_an_install_time_script_is_a_high_flag_in_a_repo_and_in_the_registry():
     f = intake.github_facts("acme", "tool", fake(repo_routes(package={"name": "tool", "scripts": {"postinstall": "node fetch-binary.js", "test": "jest"}})))
     hit = [x for x in intake.flags(f) if x[1] == "install-hook"]
     assert hit and hit[0][0] == "high" and "postinstall" in hit[0][2] and "jest" not in hit[0][2]
-    npm = intake.npm_facts("muapi-cli", fake({
-        "https://registry.npmjs.org/muapi-cli": (200, json.dumps({"dist-tags": {"latest": "1.2.3"}, "versions": {"1.2.3": {"scripts": {"postinstall": "node install.js"}, "bin": {"muapi": "bin/m.js"}, "license": "MIT"}},
+    npm = intake.npm_facts("acme-cli", fake({
+        "https://registry.npmjs.org/acme-cli": (200, json.dumps({"dist-tags": {"latest": "1.2.3"}, "versions": {"1.2.3": {"scripts": {"postinstall": "node install.js"}, "bin": {"acme": "bin/m.js"}, "license": "MIT"}},
                                                                     "time": {"created": iso(300), "modified": iso(5)}, "maintainers": [{"name": "someone"}], "readme": "# CLI"})),
-        "https://api.npmjs.org/downloads/point/last-week/muapi-cli": (200, json.dumps({"downloads": 120}))}))
-    assert "install-hook" in codes(intake.flags(npm)) and npm["weekly_downloads"] == 120 and npm["bin"] == ["muapi"]
+        "https://api.npmjs.org/downloads/point/last-week/acme-cli": (200, json.dumps({"downloads": 120}))}))
+    assert "install-hook" in codes(intake.flags(npm)) and npm["weekly_downloads"] == 120 and npm["bin"] == ["acme"]
     assert ("low", "tiny", "120 downloads last week") in intake.flags(npm)
 
 

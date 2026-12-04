@@ -36,8 +36,6 @@ PROBES: list[dict] = [
      "fact": lambda j: f"balance {j.get('data')}"},
     {"service": "monid", "vars": ["MONID_API_KEY"], "url": "https://api.monid.ai/v1/wallet/balance", "auth": ("Authorization", "Bearer {k}"),
      "fact": lambda j: f"balance ${(j.get('balance') or {}).get('value')}"},
-    {"service": "muapi", "vars": ["MUAPI_API_KEY"], "url": "https://api.muapi.ai/api/v1/account/balance", "auth": ("x-api-key", "{k}"),
-     "fact": lambda j: f"balance ${j.get('balance')}"},
     {"service": "mistral", "vars": ["MINSTRAL_API_KEY", "MINSTRAL_API_KEY2"], "url": "https://api.mistral.ai/v1/models", "auth": ("Authorization", "Bearer {k}"),
      "fact": _count("data")},
     {"service": "xai", "vars": ["XAI_API"], "url": "https://api.x.ai/v1/models", "auth": ("Authorization", "Bearer {k}"), "fact": None},

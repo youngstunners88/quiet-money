@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s31-math-starbucks-holds-1-75-billion-of",
+  "pillar": "math",
+  "topic": "Starbucks Holds $1.75 Billion of Your Money",
+  "day": "2026-12-04",
+  "slot": 31,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:21:43Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:21:47Z",
+      "seconds": 62.539,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Starbucks Holds $1.75 Billion of Your Money"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1042
+  },
+  "notes": []
+}

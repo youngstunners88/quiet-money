@@ -62,7 +62,6 @@ Before accepting a custom offer, ask any of these the buyer skipped. A buyer's a
 - No sales or growth results.
 
 ## Fulfilment (agent and owner, per order)
-1. `python -m faceless concepts "<the buyer's brief>" --kind logo|character|art --n 6|9|12 --client "<first name>"` (add `--hq` for Refine and Studio: Muapi pictures first, about $0.05 a sheet). This takes about 2-5 minutes. Pictures are made free first (Pollinations), then by Muapi under its daily cap. It never uses the Cloudflare budget that the daily videos need.
 2. Look at `sheet.png`. If a direction is weak, run it again; the brief and the seed are the same, so change `--n` or reword the brief.
 3. Send `sheet.pdf` with the text of `DELIVERY.md`. Orders are written under `channel/services/studio/orders/` and are gitignored, so a client brief never reaches the public repo.
 4. Refining the pick is your hand work, and it is what the higher tiers pay for.
