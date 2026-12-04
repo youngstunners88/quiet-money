@@ -4,19 +4,39 @@
   "topic": "The Airline That Borrowed Billions Against Its Miles",
   "day": "2026-12-04",
   "slot": 32,
-  "status": "scripted",
+  "status": "visualized",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T12:48:58Z",
       "words": 185
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T12:50:27Z",
+      "seconds": 62.614,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-04T12:53:51Z"
     }
   ],
   "artifacts": {
-    "title": "The Airline That Borrowed Billions Against Its Miles"
+    "title": "The Airline That Borrowed Billions Against Its Miles",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "pan",
+      "grade": "warm"
+    }
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1055
+  },
   "notes": []
 }
