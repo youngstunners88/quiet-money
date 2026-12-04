@@ -4,7 +4,7 @@
   "beats": [
     {
       "say": "In 1913, a South African law barred Black South Africans from buying land outside small reserves.",
-      "callout": "1913 LAND ACT",
+      "callout": "",
       "visual": "A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air."
     },
     {
@@ -86,5 +86,7 @@
   ],
   "source": "human",
   "pillar": "story",
-  "look": ""
+  "look": "",
+  "cover": null,
+  "loop_map": {}
 }

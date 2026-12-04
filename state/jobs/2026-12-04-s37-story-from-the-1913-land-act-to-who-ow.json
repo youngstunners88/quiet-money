@@ -4,9 +4,17 @@
   "topic": "From the 1913 Land Act to Who Owns Homes Now",
   "day": "2026-12-04",
   "slot": 37,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:24:05Z"
+    }
+  ],
+  "artifacts": {
+    "title": "From the 1913 Land Act to Who Owns Homes Now"
+  },
   "scores": {},
   "cost": {},
   "notes": []
