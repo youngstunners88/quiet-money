@@ -4,7 +4,7 @@
   "beats": [
     {
       "say": "In 1993, an economist published a paper with a title that sounds like the Grinch wrote it.",
-      "callout": "1993",
+      "callout": "",
       "visual": "A single wrapped gift box on a snowy windowsill at night, warm light inside, cold blue outside."
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "say": "So the waste is real for some gifts and not for others. The difference is how well the giver knows you.",
-      "callout": "KNOW THE PERSON",
+      "callout": "",
       "visual": "A handwritten note tucked into a ribbon, macro, warm candlelight."
     },
     {
       "say": "This year, if you can't name something they actually want, ask, or give less and make it count.",
-      "callout": "ASK FIRST",
+      "callout": "",
       "visual": "A phone screen showing an empty list on a wooden table beside a mug, soft light."
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "say": "Wish list or surprise? Pick one.",
-      "callout": "LIST OR SURPRISE?",
+      "callout": "",
       "visual": "Two gift boxes, one plain, one wrapped, on a black surface, rim light."
     }
   ],
@@ -101,12 +101,13 @@
     "accent_word": "THIRD",
     "style": "outline",
     "position": "lower",
-    "font": "bebas",
     "palette": [
       "#E53935",
       "#0D1B12",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "bebas"
+  },
+  "loop_map": {}
 }

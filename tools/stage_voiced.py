@@ -3,6 +3,7 @@
 
 usage:
   python tools/stage_voiced.py voice  PLAN.json [SLOT ...]   # script gates + voiceover per video, job left at 'voiced' (no pictures, nothing paid for images)
+  (on a fresh checkout run `voice` again first: audio is not in git; it re-records only the videos whose voice.wav is missing, free via Edge)
   python tools/stage_voiced.py finish PLAN.json [SLOT ...]   # on the desktop, after the stills land in production/cache/flow/<day>/<job>/:
                                                              # visuals (Flow stills first) -> render -> gauntlet -> pack (never uploads)
 
@@ -29,7 +30,7 @@ def _videos(plan: dict, slots: list[str]) -> list[dict]:
 def voice(v: dict) -> str:
     try:
         job = load_job(v["job"])
-        if job.reached("voiced") and (job.dir / "voice.json").is_file():
+        if job.reached("voiced") and (job.dir / "voice.json").is_file() and (job.dir / "voice.wav").is_file():
             return f"{v['job']}: already voiced"
     except (OSError, ValueError, TypeError):
         src = json.loads(Path(v["script"]).read_text(encoding="utf-8"))
