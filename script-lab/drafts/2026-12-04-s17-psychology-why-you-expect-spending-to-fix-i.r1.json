@@ -1,0 +1,96 @@
+{
+  "title": "The Calendar Promise That Costs You Thousands",
+  "hook_text": "YOU'LL CUT BACK NEXT MONTH",
+  "beats": [
+    {
+      "say": "You'll cut back next month. That's what the calendar promised.",
+      "callout": "",
+      "visual": "Extreme close-up of a wall calendar page being torn off in dim blue hour light, sharp focus on the grid lines."
+    },
+    {
+      "say": "Your bank app shows a zero balance today, yet you feel strangely calm about next week.",
+      "callout": "ZERO VS HOPE",
+      "visual": "Low angle shot of a smartphone screen resting on dark wet asphalt under a single sodium streetlamp."
+    },
+    {
+      "say": "Why do we expect future spending to fix itself without a new plan?",
+      "callout": "",
+      "visual": "Silhouette of a person walking away down an empty highway at night under heavy fog cutting the skyline."
+    },
+    {
+      "say": "Most people assume their habits will magically shift when a fresh month starts.",
+      "callout": "ASSUME VS FACT",
+      "visual": "Extreme wide shot of a towering concrete bridge over dark water at dusk, small human figure at the rail."
+    },
+    {
+      "say": "The honest catch is that hope isn't a strategy, and optimism bias leaves your account empty.",
+      "callout": "",
+      "visual": "Cold fluorescent lights humming above an empty stainless steel counter in a closed train station."
+    },
+    {
+      "say": "Where does that extra money go before you even touch it?",
+      "callout": "",
+      "visual": "High angle shot of a rain-slick street corner with car tail lights bleeding red streaks into the dark."
+    },
+    {
+      "say": "Take a $6,000 credit card balance at 24% APR paying only the minimum.",
+      "callout": "252 MONTHS",
+      "visual": "Extreme close-up of dark oxidized metal rivets on a rusted industrial bridge at night."
+    },
+    {
+      "say": "It takes 252 months to pay off and costs you $10,887 in interest.",
+      "callout": "$10,887 INTEREST",
+      "visual": "A single practical light casting long shadows across an empty concrete underpass floor."
+    },
+    {
+      "say": "Same $6,000 balance paying $300 a month takes just 26 months.",
+      "callout": "26 MONTHS",
+      "visual": "Silhouette of hands resting on a cold stone parapet overlooking a dark city grid."
+    },
+    {
+      "say": "Future you won't magically spend less unless today you change the math.",
+      "callout": "MATH > HOPE",
+      "visual": "Extreme wide shot of an empty concrete rooftop edge against a slate grey dawn sky."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Low angle shot of a massive steel bridge tower vanishing into heavy morning fog."
+    }
+  ],
+  "caption": "Hope isn't a budget. Follow for the money rules school never taught you.\n\n#moneypsychology #personalfinance #budgeting #moneyrules #financialliteracy",
+  "description": "Optimism bias tricks us into assuming future spending will fix itself without a plan. Here is why calendar promises fail your bank account.",
+  "hashtags": [
+    "#moneypsychology",
+    "#personalfinance",
+    "#budgeting",
+    "#moneyrules",
+    "#financialliteracy"
+  ],
+  "first_comment": "What is one expense you keep telling yourself you will cut next month?",
+  "facts": [
+    {
+      "claim": "$6,000 credit card at 24% APR paying minimum takes 252 months and $10,887 interest",
+      "basis": "$6,000 credit card at 24% APR paying only the minimum (1% + interest, min $25): 252 months (~21 years), $10,887 interest"
+    },
+    {
+      "claim": "Same $6,000 at 24% paying $300/month takes 26 months and $1,739 interest",
+      "basis": "Same $6,000 at 24% paying $300/month: 26 months, $1,739 interest"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A zero bank balance paired with blind optimism about next month's spending.",
+    "big_question": "Why do we expect future spending to fix itself without a new plan?",
+    "assume": "Habits will magically shift when a fresh month starts.",
+    "reveal": "Hope is not a strategy and optimism bias drains accounts through minimum payments.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

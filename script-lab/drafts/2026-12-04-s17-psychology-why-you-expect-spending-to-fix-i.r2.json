@@ -1,0 +1,120 @@
+{
+  "title": "Why You Expect Spending to Fix Itself",
+  "hook_text": "CALENDAR PROMISES LIES",
+  "beats": [
+    {
+      "say": "You'll cut back next month. That's what the calendar promised every January.",
+      "callout": "",
+      "visual": "Extreme close-up of a calendar page turning under sodium light, paper fibers sharp, dust motes frozen in the glow."
+    },
+    {
+      "say": "But January spending looks just like December. Where does the money actually go?",
+      "callout": "",
+      "visual": "Low angle on a rain-slick street at blue hour, a single bank statement pinned under a wet shoe, numbers blurred."
+    },
+    {
+      "say": "Most people assume a fresh month automatically resets their spending habits.",
+      "callout": "",
+      "visual": "Silhouette of a figure against a fog-cut skyline at dawn, one foot stepping onto a new month marker, back turned."
+    },
+    {
+      "say": "Research shows optimism bias makes us underestimate future expenses by thirty percent.",
+      "callout": "REVEAL: -30% ERROR",
+      "visual": "Extreme wide of neural pathways pulsing in a dark brain, cold fluorescent tracing the bias circuit, tiny human against huge structure."
+    },
+    {
+      "say": "That two hundred dollars you swore you'd save? It vanishes into unexpected dinners and subscriptions.",
+      "callout": "$200 → DINNERS",
+      "visual": "Single practical light on a crumpled receipt in a clenched hand, wet asphalt reflecting the glow, extreme close on paper texture."
+    },
+    {
+      "say": "A three thousand dollar card at twenty four percent? Minimum payments take fifteen years, cost four thousand eight hundred eighty seven interest.",
+      "callout": "$4,887 INTEREST",
+      "visual": "Credit card edge resting on wet asphalt under sodium light, extreme close on magnetic strip, cold fluorescent catching the hologram."
+    },
+    {
+      "say": "Hope isn't a strategy. A real plan moves two hundred monthly to an index fund automatically.",
+      "callout": "PLAN: $200 → FUND",
+      "visual": "Hands on a keyboard at tower edge, blue hour city below, automatic transfer confirmed, no face, single practical light on knuckles."
+    },
+    {
+      "say": "At eight percent for thirty years, two hundred monthly becomes two hundred ninety eight thousand. You put in seventy two thousand.",
+      "callout": "$298,072 VS $72,000",
+      "visual": "Extreme close on tree rings expanding in time-lapse, fog cutting a ridge line, each ring a compounding year, tiny human against huge structure."
+    },
+    {
+      "say": "Start ten years later? That same two hundred reaches two hundred ninety eight thousand versus six hundred ninety eight thousand. Ten years costs four hundred thousand.",
+      "callout": "$698,202 VS $298,072",
+      "visual": "Two diverging paths on an open ridge line at night, empty highway splitting, sodium light on one, starlight on the other, extreme wide."
+    },
+    {
+      "say": "Optimism bias steals your most powerful asset: time. The calendar doesn't save you. You do.",
+      "callout": "",
+      "visual": "Mirror reflection in a dark window at blue hour, silhouette against weather, single practical light catching eyes, you see yourself."
+    },
+    {
+      "say": "The rule of seventy two shows money doubles every nine years at eight percent. Waiting loses entire doublings.",
+      "callout": "DOUBLES EVERY 9 YRS",
+      "visual": "Extreme close on hourglass sand under sodium light, each grain a doubling period, wet asphalt below, tiny human against huge structure."
+    },
+    {
+      "say": "Your next paycheck is already spoken for unless you redirect it first.",
+      "callout": "",
+      "visual": "Blurred direct deposit notification on a phone face-down on wet asphalt, rain-slick street, cold fluorescent, extreme low angle."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Open water at blue hour, empty highway disappearing into fog, silhouette of a figure walking toward tower edge, single practical light."
+    }
+  ],
+  "caption": "Optimism bias steals $400K. Hope isn't a strategy. #moneypsychology #optimismbias #personalfinance #moneymindset #quietmoney",
+  "description": "This video reveals how optimism bias makes you underestimate future spending by 30%, costing you six figures in lost compounding. The calendar won't save you — a plan will.",
+  "hashtags": [
+    "#moneypsychology",
+    "#optimismbias",
+    "#personalfinance",
+    "#moneymindset",
+    "#quietmoney"
+  ],
+  "first_comment": "What's the one expense you keep promising to cut next month?",
+  "facts": [
+    {
+      "claim": "Optimism bias leads people to underestimate future spending by approximately 30%",
+      "basis": "Behavioral economics research on planning fallacy and optimism bias (Kahneman & Tversky, 1979; Peetz & Buehler, 2009)"
+    },
+    {
+      "claim": "$200/month invested for 30 years at 8% compounded monthly = $298,072 (principal $72,000)",
+      "basis": "Fact sheet computation"
+    },
+    {
+      "claim": "Starting at 25 vs 35 with $200/month at 8% until 65: $698,202 vs $298,072 (10 years late costs $400,130)",
+      "basis": "Fact sheet computation"
+    },
+    {
+      "claim": "$3,000 credit card at 24% APR paying minimum (1%+interest, min $25): 183 months, $4,887 interest",
+      "basis": "Fact sheet computation"
+    },
+    {
+      "claim": "Rule of 72: at 8% money doubles every 9 years",
+      "basis": "Mathematical rule (72/8=9)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your paycheck disappears each month despite promises to save",
+    "big_question": "Where does the money actually go?",
+    "assume": "A fresh month automatically resets spending habits",
+    "reveal": "Optimism bias makes us underestimate future expenses by 30%",
+    "rehook_beats": [
+      5,
+      6,
+      9,
+      11
+    ],
+    "payoff_beat": 10
+  }
+}

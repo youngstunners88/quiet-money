@@ -9305,3 +9305,15 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:14:56Z", "provider": "gemini", "unit": "tokens", "amount": 706, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:14:56Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i"}
 {"day": "2026-12-04", "t": "2026-12-04T01:15:02Z", "provider": "edge", "unit": "chars", "amount": 1099, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:11Z", "provider": "gemini", "unit": "tokens", "amount": 4807, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:11Z", "provider": "gemini", "unit": "tokens", "amount": 4820, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:13Z", "provider": "gemini", "unit": "tokens", "amount": 721, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:14Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i"}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:17Z", "provider": "gemini", "unit": "tokens", "amount": 667, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:18Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s14-playbook-file-an-insurance-premium-recalc"}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:58Z", "provider": "edge", "unit": "chars", "amount": 1122, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:17Z", "provider": "openrouter", "unit": "tokens", "amount": 9381, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 3965, "tokens_out": 5416}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:19Z", "provider": "gemini", "unit": "tokens", "amount": 815, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:20Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i"}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:21Z", "provider": "gemini", "unit": "tokens", "amount": 4941, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:16:22Z", "provider": "gemini", "unit": "tokens", "amount": 715, "usd": 0.0, "job": null}
