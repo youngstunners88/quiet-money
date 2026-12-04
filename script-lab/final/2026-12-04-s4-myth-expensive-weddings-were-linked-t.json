@@ -59,12 +59,12 @@
     },
     {
       "say": "If you're planning one, set the total before you see a single venue, and protect the guest list over the decorations.",
-      "callout": "BUDGET FIRST",
+      "callout": "",
       "visual": "A handwritten budget on a napkin pinned under a wine glass, macro."
     },
     {
       "say": "Small wedding or big wedding? Pick one.",
-      "callout": "SMALL OR BIG?",
+      "callout": "",
       "visual": "Two cake toppers facing each other on a black surface, rim light."
     },
     {
@@ -97,12 +97,13 @@
     "accent_word": "SHORT",
     "style": "split",
     "position": "lower",
-    "font": "anton",
     "palette": [
       "#E8C27A",
       "#141414",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "anton"
+  },
+  "loop_map": {}
 }

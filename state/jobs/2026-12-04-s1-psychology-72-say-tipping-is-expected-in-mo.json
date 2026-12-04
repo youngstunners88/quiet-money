@@ -4,18 +4,27 @@
   "topic": "72% Say Tipping Is Expected in More Places Now",
   "day": "2026-12-04",
   "slot": 1,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T00:30:34Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:32:39Z",
+      "seconds": 61.96,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "72% Say Tipping Is Expected in More Places Now"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1120
+  },
   "notes": []
 }

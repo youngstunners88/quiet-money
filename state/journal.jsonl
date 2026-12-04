@@ -15542,3 +15542,9 @@
 {"ts": "2026-12-04T00:31:09Z", "t": 1796344269.688, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s7-story-the-two-months-salary-ring-rule", "to": "voiced", "seconds": 64.306, "provider": "edge"}
 {"ts": "2026-12-04T00:31:09Z", "t": 1796344269.69, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-04-s8-playbook-you-might-have-244-sitting-in-a", "pillar": "playbook", "topic": "You Might Have $244 Sitting in a Drawer", "slot": 8}
 {"ts": "2026-12-04T00:31:09Z", "t": 1796344269.698, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-04-s8-playbook-you-might-have-244-sitting-in-a", "source": "human"}
+{"ts": "2026-12-04T00:31:28Z", "t": 1796344288.192, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-04-s4-myth-expensive-weddings-were-linked-t", "round": 0, "score": 93, "failing": ["hook_trigger", "pillar_structure"]}
+{"ts": "2026-12-04T00:31:28Z", "t": 1796344288.193, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s4-myth-expensive-weddings-were-linked-t", "to": "scripted"}
+{"ts": "2026-12-04T00:32:38Z", "t": 1796344358.828, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s1-psychology-72-say-tipping-is-expected-in-mo", "ms": 124096}
+{"ts": "2026-12-04T00:32:39Z", "t": 1796344359.125, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s1-psychology-72-say-tipping-is-expected-in-mo", "to": "voiced", "seconds": 61.96, "provider": "edge"}
+{"ts": "2026-12-04T00:32:39Z", "t": 1796344359.127, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-04-s2-psychology-couples-who-merged-all-their-mon", "pillar": "psychology", "topic": "Couples Who Merged All Their Money Stayed Happier", "slot": 2}
+{"ts": "2026-12-04T00:32:39Z", "t": 1796344359.135, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-04-s2-psychology-couples-who-merged-all-their-mon", "source": "human"}
