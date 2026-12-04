@@ -4,12 +4,19 @@
   "topic": "File an Insurance Premium Recalculation Based on Annual Mileage",
   "day": "2026-12-04",
   "slot": 14,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T01:17:03Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:20:02Z",
+      "seconds": 62.725,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -18,6 +25,8 @@
     "title": "Lower Car Insurance in 3 Steps: Update Your Mileage Today"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1137
+  },
   "notes": []
 }
