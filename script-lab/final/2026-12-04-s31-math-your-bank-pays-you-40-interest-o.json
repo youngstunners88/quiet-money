@@ -1,0 +1,109 @@
+{
+  "title": "Your Bank Pays You $40 Interest on $10,000",
+  "hook_text": "YOUR BANK PAYS $40",
+  "beats": [
+    {
+      "say": "Your bank pays you forty dollars a year to hold your ten thousand.",
+      "callout": "",
+      "visual": "Extreme close-up of a bank vault door wheel in hard side light, deep black shadow filling half the frame, cold steel."
+    },
+    {
+      "say": "That is the national average savings rate, roughly point four percent.",
+      "callout": "0.4% AVERAGE",
+      "visual": "A long dark bank corridor at night with one fluorescent tube flickering, wet polished floor, no people."
+    },
+    {
+      "say": "Now watch where your ten thousand goes the moment you deposit it. Almost nobody asks.",
+      "callout": "",
+      "visual": "A cash drawer sliding shut in a dark teller booth, thin line of amber light through the gap."
+    },
+    {
+      "say": "The bank lends it out. Credit cards charge around twenty one percent.",
+      "callout": "21% CARD APR",
+      "visual": "Rows of identical grey plastic cards fanned across black stone, one edge catching sharp rim light."
+    },
+    {
+      "say": "Twenty one percent of ten thousand is about twenty one hundred dollars.",
+      "callout": "$2,100",
+      "visual": "A single brass scale tipped hard to one side on a dark desk, long shadow across the wall."
+    },
+    {
+      "say": "So the bank pays you forty, and earns about two thousand one hundred.",
+      "callout": "",
+      "visual": "Two glass jars on black, one almost empty, one overflowing with coins, side lit."
+    },
+    {
+      "say": "That gap is the product. It is how the whole building pays for itself.",
+      "callout": "THE GAP IS THE PRODUCT",
+      "visual": "Looking straight up at a dark glass skyscraper at night, rain streaking, a few lit windows."
+    },
+    {
+      "say": "Banks are not hiding it. They just never advertise it.",
+      "callout": "",
+      "visual": "A shadow of a tall building stretched across an empty plaza at blue hour, no people."
+    },
+    {
+      "say": "Online savings accounts often pay around four percent instead.",
+      "callout": "4%",
+      "visual": "Sunrise breaking through a high window onto a bare concrete floor, one strip of gold light."
+    },
+    {
+      "say": "At four percent, your ten thousand earns four hundred a year, not forty.",
+      "callout": "$400 INTEREST",
+      "visual": "A stack of coins catching a single beam of light in a dark room, macro."
+    },
+    {
+      "say": "Same money. Same bank type. Ten times the pay, for ten minutes of switching.",
+      "callout": "10X",
+      "visual": "A hand-sized brass key resting on black velvet, hard top light, extreme close-up."
+    },
+    {
+      "say": "But the spread on your savings is the smallest trick in the building. There are bigger ones.",
+      "callout": "",
+      "visual": "A door ajar at the end of a black hallway, bright light spilling across the floor."
+    },
+    {
+      "say": "Next is the one percent fee that quietly takes a hundred thousand dollars.",
+      "callout": "",
+      "visual": "A thin red line of light under a closed door in total darkness."
+    },
+    {
+      "say": "Follow for part two of Shadow Finance. The next number is worse.",
+      "callout": "",
+      "visual": "A single suitcase sitting under a streetlamp on wet night asphalt, no people."
+    }
+  ],
+  "caption": "Shadow Finance #1: your savings account vs the bank's spread. Part 2 shows the 1% fee. Part 1 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #savings #moneytok",
+  "description": "Shadow Finance #1: your savings account vs the bank's spread. Part 2 shows the 1% fee. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#savings",
+    "#moneytok"
+  ],
+  "first_comment": "Do you know what your savings account pays? Say the number.",
+  "facts": [
+    {
+      "claim": "FDIC national average savings rate is roughly 0.4% (varies by month); 0.4% x $10,000 = $40",
+      "basis": "FDIC national rates; arithmetic"
+    },
+    {
+      "claim": "Many online savings accounts pay about 4% (varies); 4% x $10,000 = $400",
+      "basis": "published bank rates; arithmetic"
+    },
+    {
+      "claim": "Credit card average APR is around 21% (Federal Reserve G.19 consumer credit); 21% x $10,000 = $2,100",
+      "basis": "Fed G.19; arithmetic"
+    },
+    {
+      "claim": "Rates move; spoken figures are labelled 'roughly' and 'around'",
+      "basis": ""
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {}
+}
