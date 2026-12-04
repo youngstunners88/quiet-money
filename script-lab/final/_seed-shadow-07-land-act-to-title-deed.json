@@ -1,0 +1,91 @@
+{
+  "title": "From the 1913 Land Act to Owning a Title Deed",
+  "hook_text": "THE LAW CAPPED THEM AT 7%",
+  "beats": [
+    {
+      "say": "In 1913, a South African law barred Black South Africans from buying land outside small reserves.",
+      "callout": "1913 LAND ACT",
+      "visual": "A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air."
+    },
+    {
+      "say": "Those reserves were roughly seven percent of the country.",
+      "callout": "~7%",
+      "visual": "A dry cracked field under a hard midday sun, one fence line cutting across it, no people."
+    },
+    {
+      "say": "Those laws were repealed in 1991. But a ban that lasted almost eighty years does not vanish with a signature.",
+      "callout": "REPEALED 1991",
+      "visual": "A heavy old iron gate standing open in a stone wall at dawn, no people."
+    },
+    {
+      "say": "A government land audit, using 2015 data, found Black individuals directly owned about seven percent of registered town and city property.",
+      "callout": "~7% OWNED",
+      "visual": "A wide aerial of a South African suburb at dawn, rows of rooftops, long shadows."
+    },
+    {
+      "say": "Black South Africans are roughly four in five people in the country. That gap is real.",
+      "callout": "4 IN 5",
+      "visual": "A packed minibus taxi rank at dawn seen from above, blurred motion, no faces."
+    },
+    {
+      "say": "But the direction is changing. Lightstone's data shows Black buyers are a growing share of buyers under thirty five.",
+      "callout": "GROWING SHARE",
+      "visual": "A brand new house frame being built at sunrise, steel and brick, golden light, no people."
+    },
+    {
+      "say": "FNB reported that under thirty fives were sixty nine percent of first time buyers in April 2024.",
+      "callout": "69% FIRST TIME",
+      "visual": "A set of house keys held up against a bright sunrise, hand silhouette only."
+    },
+    {
+      "say": "A title deed is more than a house. It is an asset you can rent out, borrow against and leave to your children.",
+      "callout": "TITLE DEED",
+      "visual": "A sealed document with a thin ribbon on a dark table, one beam of warm light, no readable text."
+    },
+    {
+      "say": "The law once blocked exactly this, a title in your own name.",
+      "callout": "",
+      "visual": "A single key glowing in a dark lock, warm light spilling around it."
+    },
+    {
+      "say": "If you want to buy, check your credit record, build a deposit, and get pre approved before you view a single house.",
+      "callout": "",
+      "visual": "A tidy folder of papers under a desk lamp, hands out of frame, calm light."
+    },
+    {
+      "say": "Part eight: the tax rule that wipes out up to five hundred thousand dollars of profit on a home.",
+      "callout": "",
+      "visual": "A suburban house at dusk with a single window lit, wet street, no people."
+    }
+  ],
+  "caption": "The 1913 Land Act capped Black land at about 7%. Today Black buyers are a growing share of under-35 purchases. Part 7. Education only. Part 7 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "The 1913 Land Act capped Black land at about 7%. Today Black buyers are a growing share of under-35 purchases. Part 7. Education only. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "What would a title in your name change for your family?",
+  "facts": [
+    {
+      "claim": "1913 Act: reserves about 7% of land; 1936 raised to about 13%; repealed 1991",
+      "basis": "sahistory.org.za; gov.za"
+    },
+    {
+      "claim": "2017 Land Audit (2015 data): Black individuals directly owned about 7% of formally registered town and city property",
+      "basis": "News24 summary of the Presidential Land Audit"
+    },
+    {
+      "claim": "Under-35s were 69% of FNB first-time buyers, April 2024",
+      "basis": "FNB property barometer, as reported"
+    },
+    {
+      "claim": "Black buyers a growing share of under-35 purchases",
+      "basis": "Lightstone newsletter, June 2026"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": ""
+}

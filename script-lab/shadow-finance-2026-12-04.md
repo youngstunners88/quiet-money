@@ -1,10 +1,10 @@
-# Shadow Finance, take 2: next 10 Shorts (2026-12-04)
+# Shadow Finance, take 3: next 10 Shorts (2026-12-04)
 
-Checked against all 340 past scripts; none of these topics has been made before (the first draft repeated the 1% fee, 401k match, inflation, mortgage and card-rewards videos, so it was thrown out). Each part ends on a named teaser for the next; Part 10 points to season two.
+Voiceovers are recorded: `production/voiceovers/shadow-finance/shadow-NN-*.mp3` (AndrewMultilingual neural voice, pace fitted to 64-72 s) with `.words.json` word timings. Parts 3, 7 and 10 were replaced on request (teen founders, South African land and property, Africa and mobile money). Research brief: `channel/research/shadow-finance-teen-sa-africa-2026-12-04.md`. Every part ends on a named teaser for the next.
 
-**Desktop steps:** `git pull`; `python tools/stage_voiced.py voice channel/flow/stills/plan-shadow-finance-2026-12-04.json` (voiceovers); make the stills on flow.google (Image, 9:16, x1, 0 credits, skill `faceless-flow-stills`); `python tools/stage_voiced.py finish <same plan>`; post to TikTok via the phone lane. Slots 31-40, job ids carry 2026-12-04.
+**Desktop steps:** `git pull`; make the stills on flow.google from the prompts below (Image, 9:16, x1, 0 credits; plan file `channel/flow/stills/plan-shadow-finance-2026-12-04.json`; skill `faceless-flow-stills`); then assemble with the recorded voice (`tools/stage_voiced.py voice` re-records through the engine's gates if you prefer its own timing) and `finish`; post to TikTok via the phone lane. AI label on.
 
-**Sources checked 2026-12-04:** Starbucks FY2025 10-K ($1,751.7M stored value and loyalty balance); United Airlines July 2020 release ($6.8B secured by MileagePlus; the ~$22B valuation is United's own estimate); IRS 2026 figures (estate exemption $15M, 0% gains bracket $49,450 single / about $98,900 joint, HSA $4,400 / $8,750, gift exclusion $19,000). Re-check the joint 0% threshold (#9) and the 'about 22% bracket' examples before posting. All videos carry the AI label and the education disclaimer.
+**Verify before posting:** Starbucks $1.75B (FY2025 10-K); United $6.8B (July 2020, the ~$22B value is United's own estimate); Summly's $30M is a press-reported price; South African figures: reserves about 7% (1913) and 13% (1936), the 2017 Land Audit's ~7% of registered urban property owned by Black individuals (2015 data, individuals only), FNB 69% under-35 first-time buyers (April 2024), Lightstone's growing Black share of under-35 buyers (June 2026). No current national share of Black home ownership was found, so none is claimed. IRS 2026 figures for parts 8 and 9 (0% bracket joint ~$98,900 should be re-checked).
 
 
 ---
@@ -59,7 +59,6 @@ Caption: Starbucks holds about $1.75 billion in card and app balances. Part 1 of
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: What do you do with leftover gift card balances?
-Facts: $1,751.7 million stored value card and loyalty balance at Sept 28, 2025; 4% x $1.75 billion = about $70 million (illustration only)
 
 
 ---
@@ -69,7 +68,7 @@ On-screen hook: **MILES BACKED A LOAN**
 Script: `script-lab/final/_seed-shadow-02-airline-miles-loan.json`
 
 ### Voiceover
-In 2020 United Airlines had almost no passengers. So it borrowed billions against something else. It pledged its frequent flyer program, MileagePlus, as collateral. In July 2020 it raised six point eight billion dollars secured by those miles. United said the program alone was worth about twenty two billion dollars. The miles are the product. Banks pay airlines for them, and customers chase them. Every swipe on a travel card buys miles from the airline, in bulk, at a profit. So the airline's best business is not the seat. It is the points. That is why the program was ring fenced, so lenders could be paid before the airline's creditors. It is why points can shrink in value overnight. The company controls the price list. Treat miles as a bonus, not as money. Spend them or use them, but never hoard them. You are not their customer here. You are part of the collateral. But there is a way companies make money that is even sneakier, and it happens to the size of your groceries. Part three: how a box of cereal gets more expensive without the price changing.
+In 2020 United Airlines had almost no passengers. So it borrowed billions against something else. It pledged its frequent flyer program, MileagePlus, as collateral. In July 2020 it raised six point eight billion dollars secured by those miles. United said the program alone was worth about twenty two billion dollars. The miles are the product. Banks pay airlines for them, and customers chase them. Every swipe on a travel card buys miles from the airline, in bulk, at a profit. So the airline's best business is not the seat. It is the points. That is why the program was ring fenced, so lenders could be paid before the airline's creditors. It is why points can shrink in value overnight. The company controls the price list. Treat miles as a bonus, not as money. Spend them or use them, but never hoard them. You are not their customer here. You are part of the collateral. And that is only how companies use your money. Young builders found a way to use their own. Part three: the teenagers who built businesses and inventions before they could vote.
 
 ### Beats (voice / callout / Flow image prompt)
 
@@ -106,10 +105,10 @@ In 2020 United Airlines had almost no passengers. So it borrowed billions agains
 11. "You are not their customer here. You are part of the collateral."  
    IMAGE: A single suitcase on a baggage carousel in an empty airport at night.
 
-12. "But there is a way companies make money that is even sneakier, and it happens to the size of your groceries."  
+12. "And that is only how companies use your money. Young builders found a way to use their own."  
    IMAGE: A grocery shelf in the dark with one box lit, the rest in shadow.
 
-13. "Part three: how a box of cereal gets more expensive without the price changing."  
+13. "Part three: the teenagers who built businesses and inventions before they could vote."  
    IMAGE: A cereal box sized shape in a dark pantry, one slice of light across it.
 
 
@@ -117,65 +116,57 @@ Caption: United pledged its loyalty program to back a $6.8 billion financing in 
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: How many unused miles are you sitting on?
-Facts: July 2020: United raised $6.8 billion in financings secured by MileagePlus ($3.8B notes + $3.0B term loan); United's own valuation of the program was about $22 billion
 
 
 ---
 
-## Part 3: A 16 Ounce Box Quietly Became 14.5: The Math (slot 33, math)
-On-screen hook: **SAME PRICE, 10% MORE**  
-Script: `script-lab/final/_seed-shadow-03-shrinkflation-math.json`
+## Part 3: Three Teenagers Built Millions and Machines (slot 33, story)
+On-screen hook: **TEENS BUILT THIS FIRST**  
+Script: `script-lab/final/_seed-shadow-03-teen-founders.json`
 
 ### Voiceover
-A box goes from sixteen ounces to fourteen and a half, and the price tag never changes. That is called shrinkflation. Nothing on the shelf looks like a price hike. Say the box costs four dollars. At sixteen ounces, that is twenty five cents an ounce. At fourteen and a half ounces, the same four dollars is about twenty eight cents an ounce. Divide sixteen by fourteen and a half. That is a ten percent price increase. Ten percent, and no sign changes, no sale sticker, no announcement. It works because your brain compares the number it remembers, not the number on the back. Do it across a whole cart, and your grocery bill is quietly higher while the receipt looks normal. The fix is the unit price. It is printed in small type on the shelf tag. Compare cents per ounce, not box to box. It takes five seconds. Store brands usually win this comparison, and the box looks smaller on purpose. And if grocery math does this, wait until you see how a house gets the same treatment. Part four: the wealthy don't sell their assets. They borrow against them.
+At seventeen, a London teenager sold his news app to Yahoo for a reported thirty million dollars. His name is Nick D'Aloisio. The app was Summly, and he built the first version himself. In Malawi, fourteen year old William Kamkwamba had no money for school fees. He found a library book, scrap metal and a bicycle frame, and built a windmill that made electricity. In Texas, a four year old named Mikaila Ulmer got stung by bees, then turned a family lemonade recipe into a business. Me and the Bees Lemonade later took a sixty thousand dollar Shark Tank deal and reached store shelves. Three kids, three countries. None waited for a job offer before they started. I am not claiming every teenager gets rich. Most ideas fail, and these are the ones we remember. The lesson is to own the idea, not just sell your hours. Start from a problem you already have. And once an idea works, the wealthy have a trick for keeping what it earns. Part four: why founders take a one dollar salary and never sell their shares.
 
 ### Beats (voice / callout / Flow image prompt)
 
-1. "A box goes from sixteen ounces to fourteen and a half, and the price tag never changes." [16 TO 14.5 OZ]  
-   IMAGE: A cardboard box shaped shadow with a bite taken out of its edge, black background, hard light.
+1. "At seventeen, a London teenager sold his news app to Yahoo for a reported thirty million dollars." [$30 MILLION AT 17]  
+   IMAGE: A teenager's bedroom desk at night, a laptop glowing, a lone figure's back in silhouette, rain on the window, no face.
 
-2. "That is called shrinkflation. Nothing on the shelf looks like a price hike." [SHRINKFLATION]  
-   IMAGE: A grocery aisle at night, only one shelf lit, rows of identical boxes fading to black.
+2. "His name is Nick D'Aloisio. The app was Summly, and he built the first version himself." [SUMMLY]  
+   IMAGE: A phone screen glowing in a dark room, blank white text lines only, shadow of a hand.
 
-3. "Say the box costs four dollars. At sixteen ounces, that is twenty five cents an ounce." [25 CENTS / OZ]  
-   IMAGE: A kitchen scale with a single weight on it in a dark room, macro.
+3. "In Malawi, fourteen year old William Kamkwamba had no money for school fees." [AGE 14]  
+   IMAGE: A dusty red dirt road at dusk in rural Africa, a lone tall tower silhouette in the distance, no people.
 
-4. "At fourteen and a half ounces, the same four dollars is about twenty eight cents an ounce." [~28 CENTS / OZ]  
-   IMAGE: A smaller weight beside a bigger one on a black table, hard top light.
+4. "He found a library book, scrap metal and a bicycle frame, and built a windmill that made electricity." [SCRAP WINDMILL]  
+   IMAGE: A homemade windmill of scrap metal and a bicycle frame against a burning orange African sunset, silhouette.
 
-5. "Divide sixteen by fourteen and a half. That is a ten percent price increase." [+10%]  
-   IMAGE: A thermometer in extreme close-up, red line rising, dark background.
+5. "In Texas, a four year old named Mikaila Ulmer got stung by bees, then turned a family lemonade recipe into a business." [AGE 4]  
+   IMAGE: A jar of golden honey catching one beam of light on a dark wood table, a bee in extreme macro.
 
-6. "Ten percent, and no sign changes, no sale sticker, no announcement."  
-   IMAGE: A blank price shelf label glowing faintly in a dark aisle, no readable text.
+6. "Me and the Bees Lemonade later took a sixty thousand dollar Shark Tank deal and reached store shelves." [$60,000 DEAL]  
+   IMAGE: A row of lemonade bottles on a dark shelf, one lit from behind, no labels visible.
 
-7. "It works because your brain compares the number it remembers, not the number on the back."  
-   IMAGE: A foggy window with one clear circle wiped in it, night street beyond.
+7. "Three kids, three countries. None waited for a job offer before they started."  
+   IMAGE: Three separate doors in a dark corridor, each lit from a different side, no people.
 
-8. "Do it across a whole cart, and your grocery bill is quietly higher while the receipt looks normal."  
-   IMAGE: A long receipt curling off a counter in dark light, no readable text.
+8. "I am not claiming every teenager gets rich. Most ideas fail, and these are the ones we remember."  
+   IMAGE: A single lit lightbulb among many dark ones in a long row.
 
-9. "The fix is the unit price. It is printed in small type on the shelf tag." [UNIT PRICE]  
-   IMAGE: A thin strip of tiny printed numbers on a shelf edge, extreme macro, shallow focus.
+9. "The lesson is to own the idea, not just sell your hours. Start from a problem you already have."  
+   IMAGE: A pencil and a blank notebook under a single desk lamp, dark room.
 
-10. "Compare cents per ounce, not box to box. It takes five seconds."  
-   IMAGE: A thumb pressing a calculator button in the dark, only the lit buttons visible.
+10. "And once an idea works, the wealthy have a trick for keeping what it earns."  
+   IMAGE: A tall dark glass tower with one lit floor, rain streaking the glass.
 
-11. "Store brands usually win this comparison, and the box looks smaller on purpose."  
-   IMAGE: Two plain boxes side by side under one hanging lamp, black backdrop.
-
-12. "And if grocery math does this, wait until you see how a house gets the same treatment."  
-   IMAGE: A single key hanging in the dark, swaying slightly.
-
-13. "Part four: the wealthy don't sell their assets. They borrow against them."  
-   IMAGE: A tall glass tower at night with one floor lit, rain streaking the glass.
+11. "Part four: why founders take a one dollar salary and never sell their shares."  
+   IMAGE: A dark mansion window at night with a single room lit, no people.
 
 
-Caption: Shrinkflation math: 16 to 14.5 ounces at the same price is a 10% increase. Part 3. Part 3 of Shadow Finance.
+Caption: Three teen builders: a $30M app sale at 17, a Malawian windmill at 14, a $60,000 Shark Tank deal. Part 3. Part 3 of Shadow Finance.
 
 #shadowfinance #money #personalfinance #moneytok  
-First comment: What product shrank the most for you?
-Facts: $4.00 / 16 oz = $0.25/oz; $4.00 / 14.5 oz = $0.276/oz; 16 / 14.5 = 1.103, a 10.3% effective increase
+First comment: What would you build if you started this month?
 
 
 ---
@@ -236,7 +227,6 @@ Caption: Buy, borrow, die explained with real math. Part 4. Education only. Part
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: Did anyone ever explain this at school?
-Facts: $1,000,000 - $200,000 basis = $800,000 gain; 20% top federal long-term rate x $800,000 = $160,000 (3.8% surtax may also apply); Step-up in basis at death
 
 
 ---
@@ -297,7 +287,6 @@ Caption: Depreciation, explained with real math. Part 5. Not tax advice. Part 5 
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: Would you ever own a rental?
-Facts: $275,000 / 27.5 years = $10,000; $10,000 x 24% = $2,400
 
 
 ---
@@ -307,7 +296,7 @@ On-screen hook: **LOSSES CAN PAY YOU**
 Script: `script-lab/final/_seed-shadow-06-tax-loss-harvest.json`
 
 ### Voiceover
-The wealthy sell their losing stocks on purpose. Here is why that saves them money. It is called tax loss harvesting. A loss can cancel a gain, dollar for dollar. Say you sold one stock for a ten thousand dollar profit. At a fifteen percent rate, you owe fifteen hundred dollars. Now say another stock sits ten thousand below what you paid. Sell that one too. The loss cancels the gain, and the tax drops to zero. If your losses beat your gains, you can deduct up to three thousand dollars from wages. Extra losses carry forward into later years, until they are used. You still own an investment. You can buy something similar the same day. The rule to know is the wash sale. Buy the same security within thirty days, and the loss is denied. This only works in a regular taxable account. Retirement accounts have no such gain or loss. Do not sell something just for the tax. Sell it because you were already ready to. Check your statements this month for losses you can use before the year ends. Part seven: an account that skips tax three times, and almost no one uses it that way.
+The wealthy sell their losing stocks on purpose. Here is why that saves them money. It is called tax loss harvesting. A loss can cancel a gain, dollar for dollar. Say you sold one stock for a ten thousand dollar profit. At a fifteen percent rate, you owe fifteen hundred dollars. Now say another stock sits ten thousand below what you paid. Sell that one too. The loss cancels the gain, and the tax drops to zero. If your losses beat your gains, you can deduct up to three thousand dollars from wages. Extra losses carry forward into later years, until they are used. You still own an investment. You can buy something similar the same day. The rule to know is the wash sale. Buy the same security within thirty days, and the loss is denied. This only works in a regular taxable account. Retirement accounts have no such gain or loss. Do not sell something just for the tax. Sell it because you were already ready to. Check your statements this month for losses you can use before the year ends. Part seven: the 1913 law that capped Black land ownership at seven percent, and who is buying now.
 
 ### Beats (voice / callout / Flow image prompt)
 
@@ -350,7 +339,7 @@ The wealthy sell their losing stocks on purpose. Here is why that saves them mon
 13. "Check your statements this month for losses you can use before the year ends."  
    IMAGE: A calendar on a black wall showing only a lit corner, no text.
 
-14. "Part seven: an account that skips tax three times, and almost no one uses it that way."  
+14. "Part seven: the 1913 law that capped Black land ownership at seven percent, and who is buying now."  
    IMAGE: Three doors in a dark hall, each with a thin light line under it.
 
 
@@ -358,62 +347,57 @@ Caption: Tax loss harvesting with real numbers. Part 6. Not tax advice. Part 6 o
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: Do you check for losses before year end?
-Facts: Capital losses offset capital gains dollar for dollar; Up to $3,000 of net losses can offset ordinary income per year; 15% x $10,000 = $1,500; Wash sale rule: 30 days
 
 
 ---
 
-## Part 7: The Account That Skips Tax Three Times (slot 37, playbook)
-On-screen hook: **THE TRIPLE TAX SKIP**  
-Script: `script-lab/final/_seed-shadow-07-hsa-triple.json`
+## Part 7: From the 1913 Land Act to Owning a Title Deed (slot 37, story)
+On-screen hook: **THE LAW CAPPED THEM AT 7%**  
+Script: `script-lab/final/_seed-shadow-07-land-act-to-title-deed.json`
 
 ### Voiceover
-There is one account in the tax code that skips tax three times. Almost nobody uses it that way. It is the health savings account, or HSA, and you need a high deductible health plan. First, the money goes in before income tax. Put in three thousand dollars at a twenty two percent bracket. That saves six hundred sixty dollars in federal income tax. If it comes through your paycheck, you also skip about seven point six five percent payroll tax. Add them up and that is about eight hundred ninety dollars saved on three thousand. Second, the money grows tax free if you invest it, instead of letting it sit in cash. Third, spending it on qualified medical costs is tax free too. In 2026 the limit is forty four hundred dollars for one person, and eighty seven fifty for a family. After age sixty five, you can pull it out for anything. Non medical use is taxed like regular income. Check your plan, then check if your employer adds money to it. Part eight: the tax rule that erases up to five hundred thousand dollars of profit on a house.
+In 1913, a South African law barred Black South Africans from buying land outside small reserves. Those reserves were roughly seven percent of the country. Those laws were repealed in 1991. But a ban that lasted almost eighty years does not vanish with a signature. A government land audit, using 2015 data, found Black individuals directly owned about seven percent of registered town and city property. Black South Africans are roughly four in five people in the country. That gap is real. But the direction is changing. Lightstone's data shows Black buyers are a growing share of buyers under thirty five. FNB reported that under thirty fives were sixty nine percent of first time buyers in April 2024. A title deed is more than a house. It is an asset you can rent out, borrow against and leave to your children. The law once blocked exactly this, a title in your own name. If you want to buy, check your credit record, build a deposit, and get pre approved before you view a single house. Part eight: the tax rule that wipes out up to five hundred thousand dollars of profit on a home.
 
 ### Beats (voice / callout / Flow image prompt)
 
-1. "There is one account in the tax code that skips tax three times. Almost nobody uses it that way." [3 TIMES]  
-   IMAGE: A heavy steel door cracked open with white light spilling through, dark corridor.
+1. "In 1913, a South African law barred Black South Africans from buying land outside small reserves." [1913 LAND ACT]  
+   IMAGE: A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air.
 
-2. "It is the health savings account, or HSA, and you need a high deductible health plan." [HSA]  
-   IMAGE: A first aid kit on a black table lit from one side, no text.
+2. "Those reserves were roughly seven percent of the country." [~7%]  
+   IMAGE: A dry cracked field under a hard midday sun, one fence line cutting across it, no people.
 
-3. "First, the money goes in before income tax. Put in three thousand dollars at a twenty two percent bracket." [$3,000 IN]  
-   IMAGE: A hand dropping a coin into a dark jar, macro, droplet splash.
+3. "Those laws were repealed in 1991. But a ban that lasted almost eighty years does not vanish with a signature." [REPEALED 1991]  
+   IMAGE: A heavy old iron gate standing open in a stone wall at dawn, no people.
 
-4. "That saves six hundred sixty dollars in federal income tax." [$660 SAVED]  
-   IMAGE: A thin stack of paper being fed into a shredder, motion blur.
+4. "A government land audit, using 2015 data, found Black individuals directly owned about seven percent of registered town and city property." [~7% OWNED]  
+   IMAGE: A wide aerial of a South African suburb at dawn, rows of rooftops, long shadows.
 
-5. "If it comes through your paycheck, you also skip about seven point six five percent payroll tax." [+7.65%]  
-   IMAGE: A conveyor in a dark factory carrying small grey boxes, one skipped.
+5. "Black South Africans are roughly four in five people in the country. That gap is real." [4 IN 5]  
+   IMAGE: A packed minibus taxi rank at dawn seen from above, blurred motion, no faces.
 
-6. "Add them up and that is about eight hundred ninety dollars saved on three thousand." [~$890]  
-   IMAGE: A glowing brass key on black velvet, hard light.
+6. "But the direction is changing. Lightstone's data shows Black buyers are a growing share of buyers under thirty five." [GROWING SHARE]  
+   IMAGE: A brand new house frame being built at sunrise, steel and brick, golden light, no people.
 
-7. "Second, the money grows tax free if you invest it, instead of letting it sit in cash."  
-   IMAGE: A plant growing from a crack in a concrete floor, shaft of light.
+7. "FNB reported that under thirty fives were sixty nine percent of first time buyers in April 2024." [69% FIRST TIME]  
+   IMAGE: A set of house keys held up against a bright sunrise, hand silhouette only.
 
-8. "Third, spending it on qualified medical costs is tax free too."  
-   IMAGE: An open palm holding a small glowing seed, no face visible.
+8. "A title deed is more than a house. It is an asset you can rent out, borrow against and leave to your children." [TITLE DEED]  
+   IMAGE: A sealed document with a thin ribbon on a dark table, one beam of warm light, no readable text.
 
-9. "In 2026 the limit is forty four hundred dollars for one person, and eighty seven fifty for a family." [$4,400 / $8,750]  
-   IMAGE: A ruler laid across a dark wooden desk, hard rim light.
+9. "The law once blocked exactly this, a title in your own name."  
+   IMAGE: A single key glowing in a dark lock, warm light spilling around it.
 
-10. "After age sixty five, you can pull it out for anything. Non medical use is taxed like regular income."  
-   IMAGE: A staircase leading to a bright doorway at the end of a dark hall.
+10. "If you want to buy, check your credit record, build a deposit, and get pre approved before you view a single house."  
+   IMAGE: A tidy folder of papers under a desk lamp, hands out of frame, calm light.
 
-11. "Check your plan, then check if your employer adds money to it."  
-   IMAGE: A mail slot with a thin line of light, dark door.
-
-12. "Part eight: the tax rule that erases up to five hundred thousand dollars of profit on a house."  
+11. "Part eight: the tax rule that wipes out up to five hundred thousand dollars of profit on a home."  
    IMAGE: A suburban house at dusk with a single window lit, wet street, no people.
 
 
-Caption: The HSA triple tax skip with real math. Part 7. Not tax or medical advice. Part 7 of Shadow Finance.
+Caption: The 1913 Land Act capped Black land at about 7%. Today Black buyers are a growing share of under-35 purchases. Part 7. Education only. Part 7 of Shadow Finance.
 
 #shadowfinance #money #personalfinance #moneytok  
-First comment: Is your health plan HSA eligible?
-Facts: $3,000 x 22% = $660; 7.65% payroll tax on $3,000 = $229.50 when contributed through payroll; 2026 HSA limits: $4,400 self-only, $8,750 family; Non-medical withdrawals after 65 are taxed as ordinary income
+First comment: What would a title in your name change for your family?
 
 
 ---
@@ -471,7 +455,6 @@ Caption: Section 121 explained with real numbers. Part 8. Not tax advice. Part 8
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: Would you live in a fixer upper for two years?
-Facts: Section 121: exclusion up to $250,000 single / $500,000 married filing jointly; Own and use as main home 2 of last 5 years; once every 2 years; 15% x $500,000 = $75,000
 
 
 ---
@@ -481,7 +464,7 @@ On-screen hook: **A 0% BRACKET EXISTS**
 Script: `script-lab/final/_seed-shadow-09-zero-gains-bracket.json`
 
 ### Voiceover
-There is a tax bracket where your investment profit is taxed at exactly zero. It is the zero percent long term capital gains rate. It is real, and it is in the tax code. In 2026, a single filer pays zero on long term gains, up to forty nine thousand four hundred fifty dollars of taxable income. Married couples get roughly double that, around ninety eight thousand nine hundred. The key is that gains stack on top of your other income, then the lines are drawn. Say you sell a ten thousand dollar profit while you are still under the line. In the fifteen percent bracket, you would owe fifteen hundred dollars. In the zero bracket, you owe nothing at all. You can sell, then buy the same investment back. The gain is realized, and your cost basis resets higher. Careful. Extra gains can push you into the next bracket, and the line is taxable income, not salary. It is a tool for the years your income dips. It is not something to plan a life around. Last part of the season: why the biggest tax of all only touches about one in a thousand families.
+There is a tax bracket where your investment profit is taxed at exactly zero. It is the zero percent long term capital gains rate. It is real, and it is in the tax code. In 2026, a single filer pays zero on long term gains, up to forty nine thousand four hundred fifty dollars of taxable income. Married couples get roughly double that, around ninety eight thousand nine hundred. The key is that gains stack on top of your other income, then the lines are drawn. Say you sell a ten thousand dollar profit while you are still under the line. In the fifteen percent bracket, you would owe fifteen hundred dollars. In the zero bracket, you owe nothing at all. You can sell, then buy the same investment back. The gain is realized, and your cost basis resets higher. Careful. Extra gains can push you into the next bracket, and the line is taxable income, not salary. It is a tool for the years your income dips. It is not something to plan a life around. Part ten: the continent that skipped the bank, and built a money system on a phone.
 
 ### Beats (voice / callout / Flow image prompt)
 
@@ -518,7 +501,7 @@ There is a tax bracket where your investment profit is taxed at exactly zero. It
 11. "It is a tool for the years your income dips. It is not something to plan a life around."  
    IMAGE: A single path cutting through dark hills at dusk.
 
-12. "Last part of the season: why the biggest tax of all only touches about one in a thousand families."  
+12. "Part ten: the continent that skipped the bank, and built a money system on a phone."  
    IMAGE: A wide shot of a lone tower, every window dark but one.
 
 
@@ -526,62 +509,54 @@ Caption: The 0% long-term capital gains bracket, 2026 figures. Part 9. Not tax a
 
 #shadowfinance #money #personalfinance #moneytok  
 First comment: Did you know this bracket existed?
-Facts: 2026 0% long-term capital gains: single up to $49,450 taxable income; joint up to $98,900; 15% x $10,000 = $1,500
 
 
 ---
 
-## Part 10: The $15 Million Rule That Shields Most Families (slot 40, escape)
-On-screen hook: **THE $15M TAX LINE**  
-Script: `script-lab/final/_seed-shadow-10-estate-exemption.json`
+## Part 10: Africa Skipped the Bank and Built a Money System (slot 40, escape)
+On-screen hook: **AFRICA SKIPPED THE BANK**  
+Script: `script-lab/final/_seed-shadow-10-africa-skipped-the-bank.json`
 
 ### Voiceover
-There is a tax on inheritance. Almost nobody ever pays it, because the line is fifteen million dollars. That is the 2026 federal estate tax exemption for one person. A married couple can shield about thirty million dollars, if they plan for it. Only the part above that line is taxed, and the top rate is forty percent. Say a single estate is sixteen million dollars. One million dollars is over the line. Forty percent of that million is four hundred thousand dollars of tax. That is why the estate tax reaches only a tiny share of families. But a family trust is built around that line, not around you. Gifts count too. In 2026 you can give nineteen thousand dollars per person per year without a gift tax return. Some states have their own inheritance or estate taxes, with much lower lines. The real planning for most families is not the tax. It is the paperwork, the will and the beneficiary forms. Start there. A form takes an hour, and a missing form can take years to fix. That was season one. Next: who the whole system is built for, and the loophole that works for anyone.
+In 2007, a phone company in Kenya launched a way to send money by text message. It was called M-Pesa, and it needed no bank branch, no paperwork queue and no smartphone. Today, Sub-Saharan Africa has more than one point one billion registered mobile money accounts. That is the GSMA's count for the region, and most new accounts worldwide now come from there. Globally, mobile money moved more than two trillion dollars in 2025. Economists call it leapfrogging. Skip the old system and build on the new one. But convenience has a price. Cash out fees and agent fees can eat a big slice of small payments. Before you use any wallet, check what it charges to send, to receive and to cash out. The unexpected part is the lesson. The fastest financial change in history did not start in a bank. It started with people who were told they were too small to matter. That was season one of Shadow Finance. Season two goes where the money flows when nobody is watching.
 
 ### Beats (voice / callout / Flow image prompt)
 
-1. "There is a tax on inheritance. Almost nobody ever pays it, because the line is fifteen million dollars." [$15 MILLION]  
-   IMAGE: A stone mausoleum door in fog at night, no people.
+1. "In 2007, a phone company in Kenya launched a way to send money by text message." [2007]  
+   IMAGE: A glowing cell phone tower silhouetted against an orange African dusk, birds crossing the sky.
 
-2. "That is the 2026 federal estate tax exemption for one person."  
-   IMAGE: A heavy legal ledger on a dark desk, a single lamp.
+2. "It was called M-Pesa, and it needed no bank branch, no paperwork queue and no smartphone." [M-PESA]  
+   IMAGE: A basic keypad phone lying on a dark wooden stall counter, small screen glowing, no people.
 
-3. "A married couple can shield about thirty million dollars, if they plan for it." [$30 MILLION]  
-   IMAGE: Two tall stacks of coins side by side in a dark vault.
+3. "Today, Sub-Saharan Africa has more than one point one billion registered mobile money accounts." [1.1 BILLION]  
+   IMAGE: An enormous field of tiny glowing lights seen from the air over a dark continent at night, no text.
 
-4. "Only the part above that line is taxed, and the top rate is forty percent." [40%]  
-   IMAGE: A tall dark wall with a bright thin horizon line along its top.
+4. "That is the GSMA's count for the region, and most new accounts worldwide now come from there." [MOST NEW ACCOUNTS]  
+   IMAGE: A map-like glow of connected dots across black, abstract, no readable labels.
 
-5. "Say a single estate is sixteen million dollars. One million dollars is over the line." [$16M ESTATE]  
-   IMAGE: A single bar of gold resting on a black marble slab.
+5. "Globally, mobile money moved more than two trillion dollars in 2025." [$2 TRILLION]  
+   IMAGE: A bright river of light streaming across a dark landscape, long exposure.
 
-6. "Forty percent of that million is four hundred thousand dollars of tax." [$400,000]  
-   IMAGE: A heavy iron gate swinging shut in a dark stone arch.
+6. "Economists call it leapfrogging. Skip the old system and build on the new one." [LEAPFROGGING]  
+   IMAGE: A frog silhouette mid leap over a dark river, one bright moon behind it, stylised.
 
-7. "That is why the estate tax reaches only a tiny share of families."  
-   IMAGE: A long hall of closed doors with one door lit at the end.
+7. "But convenience has a price. Cash out fees and agent fees can eat a big slice of small payments."  
+   IMAGE: A thin stack of coins being counted in a dim kiosk, side light.
 
-8. "But a family trust is built around that line, not around you."  
-   IMAGE: A single key on a ring of many keys in the dark, one catching light.
+8. "Before you use any wallet, check what it charges to send, to receive and to cash out."  
+   IMAGE: A magnifying glass over a blank slip of paper on dark wood, warm lamp.
 
-9. "Gifts count too. In 2026 you can give nineteen thousand dollars per person per year without a gift tax return." [$19,000]  
-   IMAGE: A wrapped box on a black table, ribbon catching one beam.
+9. "The unexpected part is the lesson. The fastest financial change in history did not start in a bank."  
+   IMAGE: A dusty road at dawn leading toward a distant glowing city skyline.
 
-10. "Some states have their own inheritance or estate taxes, with much lower lines."  
-   IMAGE: A map shaped shadow on a dark wall, no readable text.
+10. "It started with people who were told they were too small to matter."  
+   IMAGE: A lit window in a small house on a dark hillside, warm glow, no people.
 
-11. "The real planning for most families is not the tax. It is the paperwork, the will and the beneficiary forms."  
-   IMAGE: A pen resting across a dark document, lamp pooling light.
-
-12. "Start there. A form takes an hour, and a missing form can take years to fix."  
-   IMAGE: A manila folder on a dark desk, an edge of light across it.
-
-13. "That was season one. Next: who the whole system is built for, and the loophole that works for anyone."  
-   IMAGE: A long dark corridor with a bright door at the very end.
+11. "That was season one of Shadow Finance. Season two goes where the money flows when nobody is watching."  
+   IMAGE: A vast dark ocean with one thin line of golden light on the horizon.
 
 
-Caption: The estate tax line, 2026. Part 10. Not legal or tax advice. Part 10 of Shadow Finance.
+Caption: Africa's mobile money: M-Pesa in 2007, over 1.1 billion accounts in Sub-Saharan Africa. Part 10. Education only. Part 10 of Shadow Finance.
 
 #shadowfinance #money #personalfinance #moneytok  
-First comment: Has your family ever filled out a beneficiary form?
-Facts: 2026 federal estate tax exemption $15 million per person, $30 million married couple; Top estate tax rate 40% above the exemption; 40% x $1,000,000 = $400,000; Annual gift exclusion $19,000 per recipient in 2026
+First comment: Do you use mobile money? Which one?

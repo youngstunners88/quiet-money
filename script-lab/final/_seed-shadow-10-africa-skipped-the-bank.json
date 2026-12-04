@@ -1,0 +1,87 @@
+{
+  "title": "Africa Skipped the Bank and Built a Money System",
+  "hook_text": "AFRICA SKIPPED THE BANK",
+  "beats": [
+    {
+      "say": "In 2007, a phone company in Kenya launched a way to send money by text message.",
+      "callout": "2007",
+      "visual": "A glowing cell phone tower silhouetted against an orange African dusk, birds crossing the sky."
+    },
+    {
+      "say": "It was called M-Pesa, and it needed no bank branch, no paperwork queue and no smartphone.",
+      "callout": "M-PESA",
+      "visual": "A basic keypad phone lying on a dark wooden stall counter, small screen glowing, no people."
+    },
+    {
+      "say": "Today, Sub-Saharan Africa has more than one point one billion registered mobile money accounts.",
+      "callout": "1.1 BILLION",
+      "visual": "An enormous field of tiny glowing lights seen from the air over a dark continent at night, no text."
+    },
+    {
+      "say": "That is the GSMA's count for the region, and most new accounts worldwide now come from there.",
+      "callout": "MOST NEW ACCOUNTS",
+      "visual": "A map-like glow of connected dots across black, abstract, no readable labels."
+    },
+    {
+      "say": "Globally, mobile money moved more than two trillion dollars in 2025.",
+      "callout": "$2 TRILLION",
+      "visual": "A bright river of light streaming across a dark landscape, long exposure."
+    },
+    {
+      "say": "Economists call it leapfrogging. Skip the old system and build on the new one.",
+      "callout": "LEAPFROGGING",
+      "visual": "A frog silhouette mid leap over a dark river, one bright moon behind it, stylised."
+    },
+    {
+      "say": "But convenience has a price. Cash out fees and agent fees can eat a big slice of small payments.",
+      "callout": "",
+      "visual": "A thin stack of coins being counted in a dim kiosk, side light."
+    },
+    {
+      "say": "Before you use any wallet, check what it charges to send, to receive and to cash out.",
+      "callout": "",
+      "visual": "A magnifying glass over a blank slip of paper on dark wood, warm lamp."
+    },
+    {
+      "say": "The unexpected part is the lesson. The fastest financial change in history did not start in a bank.",
+      "callout": "",
+      "visual": "A dusty road at dawn leading toward a distant glowing city skyline."
+    },
+    {
+      "say": "It started with people who were told they were too small to matter.",
+      "callout": "",
+      "visual": "A lit window in a small house on a dark hillside, warm glow, no people."
+    },
+    {
+      "say": "That was season one of Shadow Finance. Season two goes where the money flows when nobody is watching.",
+      "callout": "",
+      "visual": "A vast dark ocean with one thin line of golden light on the horizon."
+    }
+  ],
+  "caption": "Africa's mobile money: M-Pesa in 2007, over 1.1 billion accounts in Sub-Saharan Africa. Part 10. Education only. Part 10 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Africa's mobile money: M-Pesa in 2007, over 1.1 billion accounts in Sub-Saharan Africa. Part 10. Education only. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Do you use mobile money? Which one?",
+  "facts": [
+    {
+      "claim": "M-Pesa launched in Kenya in 2007",
+      "basis": "Safaricom/Vodafone; research brief"
+    },
+    {
+      "claim": "Sub-Saharan Africa has over 1.1 billion registered mobile money accounts",
+      "basis": "GSMA State of the Industry Report on Mobile Money 2025"
+    },
+    {
+      "claim": "Global mobile money transaction value passed $2 trillion in 2025",
+      "basis": "GSMA press release, 2026"
+    }
+  ],
+  "source": "human",
+  "pillar": "escape",
+  "look": ""
+}

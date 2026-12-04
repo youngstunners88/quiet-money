@@ -140,71 +140,66 @@
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-03-shrinkflation-math.json",
-   "pillar": "math",
+   "script": "script-lab/final/_seed-shadow-03-teen-founders.json",
+   "pillar": "story",
    "slot": 33,
-   "job": "2026-12-04-s33-math-a-16-ounce-box-quietly-became-14",
-   "title": "A 16 Ounce Box Quietly Became 14.5: The Math",
+   "job": "2026-12-04-s33-story-three-teenagers-built-millions-a",
+   "title": "Three Teenagers Built Millions and Machines",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat01.jpg",
-     "prompt": "A cardboard box shaped shadow with a bite taken out of its edge, black background, hard light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat01.jpg",
+     "prompt": "A teenager's bedroom desk at night, a laptop glowing, a lone figure's back in silhouette, rain on the window, no face. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat02.jpg",
-     "prompt": "A grocery aisle at night, only one shelf lit, rows of identical boxes fading to black. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat02.jpg",
+     "prompt": "A phone screen glowing in a dark room, blank white text lines only, shadow of a hand. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat03.jpg",
+     "prompt": "A dusty red dirt road at dusk in rural Africa, a lone tall tower silhouette in the distance, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat04.jpg",
-     "prompt": "A smaller weight beside a bigger one on a black table, hard top light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat04.jpg",
+     "prompt": "A homemade windmill of scrap metal and a bicycle frame against a burning orange African sunset, silhouette. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat05.jpg",
-     "prompt": "A thermometer in extreme close-up, red line rising, dark background. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat05.jpg",
+     "prompt": "A jar of golden honey catching one beam of light on a dark wood table, a bee in extreme macro. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat06.jpg",
-     "prompt": "A blank price shelf label glowing faintly in a dark aisle, no readable text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat06.jpg",
+     "prompt": "A row of lemonade bottles on a dark shelf, one lit from behind, no labels visible. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat07.jpg",
-     "prompt": "A foggy window with one clear circle wiped in it, night street beyond. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat07.jpg",
+     "prompt": "Three separate doors in a dark corridor, each lit from a different side, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat08.jpg",
-     "prompt": "A long receipt curling off a counter in dark light, no readable text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat08.jpg",
+     "prompt": "A single lit lightbulb among many dark ones in a long row. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat09.jpg",
-     "prompt": "A thin strip of tiny printed numbers on a shelf edge, extreme macro, shallow focus. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat09.jpg",
+     "prompt": "A pencil and a blank notebook under a single desk lamp, dark room. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat10.jpg",
-     "prompt": "A thumb pressing a calculator button in the dark, only the lit buttons visible. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat10.jpg",
+     "prompt": "A tall dark glass tower with one lit floor, rain streaking the glass. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat11.jpg",
-     "prompt": "Two plain boxes side by side under one hanging lamp, black backdrop. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat12.jpg",
-     "prompt": "A single key hanging in the dark, swaying slightly. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat13.jpg",
-     "prompt": "A tall glass tower at night with one floor lit, rain streaking the glass. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-three-teenagers-built-millions-a/beat11.jpg",
+     "prompt": "A dark mansion window at night with a single room lit, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
@@ -426,71 +421,66 @@
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-07-hsa-triple.json",
-   "pillar": "playbook",
+   "script": "script-lab/final/_seed-shadow-07-land-act-to-title-deed.json",
+   "pillar": "story",
    "slot": 37,
-   "job": "2026-12-04-s37-playbook-the-account-that-skips-tax-three",
-   "title": "The Account That Skips Tax Three Times",
+   "job": "2026-12-04-s37-story-from-the-1913-land-act-to-owning",
+   "title": "From the 1913 Land Act to Owning a Title Deed",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat01.jpg",
-     "prompt": "A heavy steel door cracked open with white light spilling through, dark corridor. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat01.jpg",
+     "prompt": "A weathered old surveyor's map spread on a dark table under a single lamp, no readable text, dust in the air. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat02.jpg",
-     "prompt": "A first aid kit on a black table lit from one side, no text. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat02.jpg",
+     "prompt": "A dry cracked field under a hard midday sun, one fence line cutting across it, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat03.jpg",
-     "prompt": "A hand dropping a coin into a dark jar, macro, droplet splash. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat03.jpg",
+     "prompt": "A heavy old iron gate standing open in a stone wall at dawn, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat04.jpg",
-     "prompt": "A thin stack of paper being fed into a shredder, motion blur. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat04.jpg",
+     "prompt": "A wide aerial of a South African suburb at dawn, rows of rooftops, long shadows. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat05.jpg",
-     "prompt": "A conveyor in a dark factory carrying small grey boxes, one skipped. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat05.jpg",
+     "prompt": "A packed minibus taxi rank at dawn seen from above, blurred motion, no faces. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat06.jpg",
-     "prompt": "A glowing brass key on black velvet, hard light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat06.jpg",
+     "prompt": "A brand new house frame being built at sunrise, steel and brick, golden light, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat07.jpg",
-     "prompt": "A plant growing from a crack in a concrete floor, shaft of light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat07.jpg",
+     "prompt": "A set of house keys held up against a bright sunrise, hand silhouette only. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat08.jpg",
-     "prompt": "An open palm holding a small glowing seed, no face visible. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat08.jpg",
+     "prompt": "A sealed document with a thin ribbon on a dark table, one beam of warm light, no readable text. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat09.jpg",
-     "prompt": "A ruler laid across a dark wooden desk, hard rim light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat09.jpg",
+     "prompt": "A single key glowing in a dark lock, warm light spilling around it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat10.jpg",
-     "prompt": "A staircase leading to a bright doorway at the end of a dark hall. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat10.jpg",
+     "prompt": "A tidy folder of papers under a desk lamp, hands out of frame, calm light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat11.jpg",
-     "prompt": "A mail slot with a thin line of light, dark door. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat12.jpg",
-     "prompt": "A suburban house at dusk with a single window lit, wet street, no people. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-story-from-the-1913-land-act-to-owning/beat11.jpg",
+     "prompt": "A suburban house at dusk with a single window lit, wet street, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
@@ -623,51 +613,56 @@
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-10-estate-exemption.json",
+   "script": "script-lab/final/_seed-shadow-10-africa-skipped-the-bank.json",
    "pillar": "escape",
    "slot": 40,
-   "job": "2026-12-04-s40-escape-the-15-million-rule-that-shields",
-   "title": "The $15 Million Rule That Shields Most Families",
+   "job": "2026-12-04-s40-escape-africa-skipped-the-bank-and-buil",
+   "title": "Africa Skipped the Bank and Built a Money System",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat01.jpg",
-     "prompt": "A stone mausoleum door in fog at night, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat01.jpg",
+     "prompt": "A glowing cell phone tower silhouetted against an orange African dusk, birds crossing the sky. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat02.jpg",
-     "prompt": "A heavy legal ledger on a dark desk, a single lamp. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat02.jpg",
+     "prompt": "A basic keypad phone lying on a dark wooden stall counter, small screen glowing, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat04.jpg",
+     "prompt": "A map-like glow of connected dots across black, abstract, no readable labels. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat06.jpg",
+     "prompt": "A frog silhouette mid leap over a dark river, one bright moon behind it, stylised. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat07.jpg",
-     "prompt": "A long hall of closed doors with one door lit at the end. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat07.jpg",
+     "prompt": "A thin stack of coins being counted in a dim kiosk, side light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat08.jpg",
-     "prompt": "A single key on a ring of many keys in the dark, one catching light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat08.jpg",
+     "prompt": "A magnifying glass over a blank slip of paper on dark wood, warm lamp. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat09.jpg",
+     "prompt": "A dusty road at dawn leading toward a distant glowing city skyline. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat10.jpg",
-     "prompt": "A map shaped shadow on a dark wall, no readable text. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat10.jpg",
+     "prompt": "A lit window in a small house on a dark hillside, warm glow, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat11.jpg",
-     "prompt": "A pen resting across a dark document, lamp pooling light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat12.jpg",
-     "prompt": "A manila folder on a dark desk, an edge of light across it. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat13.jpg",
-     "prompt": "A long dark corridor with a bright door at the very end. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-africa-skipped-the-bank-and-buil/beat11.jpg",
+     "prompt": "A vast dark ocean with one thin line of golden light on the horizon. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   }
