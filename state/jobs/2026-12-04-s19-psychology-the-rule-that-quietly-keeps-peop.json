@@ -4,12 +4,19 @@
   "topic": "The rule that quietly keeps people broke: paying yourself last",
   "day": "2026-12-04",
   "slot": 19,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T01:29:29Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:31:45Z",
+      "seconds": 63.881,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -18,6 +25,8 @@
     "title": "The Rule That Keeps You Broke: Paying Yourself Last"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 830
+  },
   "notes": []
 }

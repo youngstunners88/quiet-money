@@ -15938,3 +15938,6 @@
 {"ts": "2026-12-04T01:29:29Z", "t": 1796347769.657, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "round": 2, "score": 82, "failing": ["word_count", "hook_trigger", "originality", "loop_plan", "distinct_topic"]}
 {"ts": "2026-12-04T01:29:29Z", "t": 1796347769.658, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "to": "scripted"}
 {"ts": "2026-12-04T01:30:44Z", "t": 1796347844.452, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "ms": 74793}
+{"ts": "2026-12-04T01:31:45Z", "t": 1796347905.38, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "ms": 60853}
+{"ts": "2026-12-04T01:31:45Z", "t": 1796347905.435, "actor": "engine", "type": "VOICE_REFIT", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "speed": 0.882, "seconds": 63.28}
+{"ts": "2026-12-04T01:31:45Z", "t": 1796347905.697, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "to": "voiced", "seconds": 63.881, "provider": "edge"}

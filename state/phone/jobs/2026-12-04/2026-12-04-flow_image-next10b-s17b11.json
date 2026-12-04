@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10b-s17b11",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10b-s17b11",
+ "status": "queued",
+ "created": "2026-12-04T01:31:50+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "Extreme close on hourglass sand under sodium light, each grain a doubling period, wet asphalt below, tiny human against huge structure. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i/beat11.jpg",
+ "aspect": "9:16"
+}

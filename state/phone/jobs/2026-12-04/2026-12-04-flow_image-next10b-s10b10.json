@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10b-s10b10",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10b-s10b10",
+ "status": "queued",
+ "created": "2026-12-04T01:31:50+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "Extreme wide of a zero balance scale tipping, empty highway at night, single practical light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s10-math-how-lifestyle-creep-eats-a-20-pr/beat10.jpg",
+ "aspect": "9:16"
+}

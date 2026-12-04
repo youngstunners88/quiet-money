@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10b-s14b06",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10b-s14b06",
+ "status": "queued",
+ "created": "2026-12-04T01:31:50+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "Extreme close of blurred phone screen in hand, thumb hovering over insurer app, sodium streetlight glow on knuckles. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s14-playbook-file-an-insurance-premium-recalc/beat06.jpg",
+ "aspect": "9:16"
+}
