@@ -4,18 +4,27 @@
   "topic": "Expensive Weddings Were Linked to Shorter Marriages",
   "day": "2026-12-04",
   "slot": 4,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T00:31:28Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:33:37Z",
+      "seconds": 62.87,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "Expensive Weddings Were Linked to Shorter Marriages"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1168
+  },
   "notes": []
 }
