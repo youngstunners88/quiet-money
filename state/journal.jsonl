@@ -16179,3 +16179,5 @@
 {"ts": "2026-12-04T13:09:23Z", "t": 1796389763.19, "actor": "engine", "type": "MUAPI_RUN", "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a", "model": "gemini-3-8-flash", "usd": 0.0002, "request": "7f8e854d-982", "balance": "13.3667"}
 {"ts": "2026-12-04T13:09:35Z", "t": 1796389775.718, "actor": "engine", "type": "MUAPI_RUN", "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a", "model": "gemini-3-8-flash", "usd": 0.0002, "request": "505340ef-df0", "balance": "13.3667"}
 {"ts": "2026-12-04T13:10:02Z", "t": 1796389802.781, "actor": "engine", "type": "JUDGE_CALL", "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a", "model": "gemini-3-8-flash", "questions": ["text", "face", "logo"], "images": 1, "usd": 0.0002}
+{"ts": "2026-12-04T13:10:05Z", "t": 1796389805.559, "actor": "engine", "type": "VISUALS_DONE", "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a", "providers": {"muapi": 14}, "qa_flagged": 1, "qa_swapped": 1}
+{"ts": "2026-12-04T13:10:05Z", "t": 1796389805.56, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a", "to": "visualized"}
