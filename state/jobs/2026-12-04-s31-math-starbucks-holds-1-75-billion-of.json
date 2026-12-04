@@ -4,7 +4,7 @@
   "topic": "Starbucks Holds $1.75 Billion of Your Money",
   "day": "2026-12-04",
   "slot": 31,
-  "status": "visualized",
+  "status": "held",
   "history": [
     {
       "from": "planned",
@@ -23,6 +23,27 @@
       "from": "voiced",
       "to": "visualized",
       "ts": "2026-12-04T12:53:21Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-04T12:59:42Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-04T12:59:42Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-04T12:59:42Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-04T12:59:42Z"
     }
   ],
   "artifacts": {
@@ -32,11 +53,18 @@
       "composition": "center",
       "camera": "tilt",
       "grade": "gold"
-    }
+    },
+    "video": "/home/user/quiet-money/production/output/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/final.mp4",
+    "cover": "/home/user/quiet-money/production/output/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/cover.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 96,
+    "passed": false
+  },
   "cost": {
     "tts:edge:chars": 1042
   },
-  "notes": []
+  "notes": [
+    "held for review: originality"
+  ]
 }

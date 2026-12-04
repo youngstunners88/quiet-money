@@ -9497,3 +9497,10 @@
 {"day": "2026-12-04", "t": "2026-12-04T12:53:09Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio"}
 {"day": "2026-12-04", "t": "2026-12-04T12:53:09Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio"}
 {"day": "2026-12-04", "t": "2026-12-04T12:53:30Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio"}
+{"day": "2026-12-04", "t": "2026-12-04T12:59:55Z", "provider": "gemini", "unit": "tokens", "amount": 2049, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T12:59:56Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s33-story-three-teenagers-built-millions-a"}
+{"day": "2026-12-04", "t": "2026-12-04T13:00:19Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s33-story-three-teenagers-built-millions-a"}
+{"day": "2026-12-04", "t": "2026-12-04T13:01:14Z", "provider": "gemini", "unit": "tokens", "amount": 1759, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T13:01:15Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a"}
+{"day": "2026-12-04", "t": "2026-12-04T13:01:36Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a"}
+{"day": "2026-12-04", "t": "2026-12-04T13:02:15Z", "provider": "edge", "unit": "chars", "amount": 1011, "usd": 0.0, "job": null}
