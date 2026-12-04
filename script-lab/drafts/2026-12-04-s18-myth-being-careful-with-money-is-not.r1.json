@@ -1,0 +1,100 @@
+{
+  "title": "Three Money Rules That Sound Wrong and Work",
+  "hook_text": "THREE MONEY RULES THAT SOUND WRONG",
+  "beats": [
+    {
+      "say": "Three money rules that sound wrong and actually work.",
+      "callout": "",
+      "visual": "Extreme close-up of a tarnished metal coin on cold wet asphalt, low angle, single sodium light."
+    },
+    {
+      "say": "Rule one. You should spend on what you love, but slash what you don't.",
+      "callout": "RULE ONE",
+      "visual": "Silhouette of a person walking across a vast concrete underpass at dusk."
+    },
+    {
+      "say": "Most folks try to cut every fun line out of their budget.",
+      "callout": "SPEND VS CUT",
+      "visual": "Low angle shot of a massive rusted industrial bridge cutting a grey fogged sky."
+    },
+    {
+      "say": "That fails because willpower is finite. Here is the better question.",
+      "callout": "THE TRAP",
+      "visual": "Extreme wide shot of a solitary car on an empty highway at night under heavy blue hour light."
+    },
+    {
+      "say": "Why does a $3,000 credit card balance at 24% APR cost you $4,887 in interest?",
+      "callout": "$3,000 VS $4,887",
+      "visual": "Extreme close-up of a heavy metal vault door edge under cold fluorescent lighting."
+    },
+    {
+      "say": "Because minimum payments trap you in a fifteen year debt loop.",
+      "callout": "183 MONTHS",
+      "visual": "High angle shot of dark rain-slick stairs descending into a deep concrete trench."
+    },
+    {
+      "say": "Pay $300 a month instead, and that debt vanishes in just 12 months.",
+      "callout": "$300 / MONTH",
+      "visual": "Silhouette of hands holding a dark metallic card against a bright ridge line at dawn."
+    },
+    {
+      "say": "Rule two. You must buy depreciating assets if they buy back your time.",
+      "callout": "",
+      "visual": "Extreme wide shot of a tiny human figure standing on the edge of a massive concrete dam."
+    },
+    {
+      "say": "Rule three. Starting late doesn't mean stopping. It means doubling your monthly rate.",
+      "callout": "",
+      "visual": "Low angle shot of a towering brutalist concrete pillar against a stormy sky."
+    },
+    {
+      "say": "Investing $200 a month at 8% for 40 years yields $698,202.",
+      "callout": "200 VS 698K",
+      "visual": "Extreme close-up of dark water rippling under a single sodium streetlamp."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a lone figure walking toward an open horizon beneath cold blue morning fog."
+    }
+  ],
+  "caption": "Three money rules that sound completely wrong until you see the math work out. #money #personalfinance #wealth #budgeting #investing",
+  "description": "Three counterintuitive money rules that actually build wealth, from smart spending trims to beating high interest debt.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#budgeting",
+    "#investing"
+  ],
+  "first_comment": "Which of these three rules surprised you the most?",
+  "facts": [
+    {
+      "claim": "$3,000 credit card at 24% APR paying minimum costs $4,887 in interest over 183 months",
+      "basis": "MONEY FACT SHEET: $3,000 credit card at 24% APR paying only the minimum (1% + interest, min $25): 183 months (~15 years), $4,887 interest"
+    },
+    {
+      "claim": "Same $3,000 at 24% paying $300/month takes 12 months with $381 interest",
+      "basis": "MONEY FACT SHEET: Same $3,000 at 24% paying $300/month: 12 months, $381 interest"
+    },
+    {
+      "claim": "$200/month invested for 40 years at 8% equals $698,202",
+      "basis": "MONEY FACT SHEET: $200/month invested for 40 years at 8%/yr (monthly compounding) = $698,202 (you put in $96,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your credit card debt and monthly savings rate",
+    "big_question": "Why does minimum payment debt cost thousands more than expected?",
+    "assume": "Most people think cutting every small joy is how you save money",
+    "reveal": "Targeting high interest traps and speeding up payments builds real wealth",
+    "rehook_beats": [
+      4,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}

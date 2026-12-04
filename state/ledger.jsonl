@@ -9349,3 +9349,13 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:21:33Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
 {"day": "2026-12-04", "t": "2026-12-04T01:21:46Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s15-escape-securing-brand-distribution-equi"}
 {"day": "2026-12-04", "t": "2026-12-04T01:21:56Z", "provider": "edge", "unit": "chars", "amount": 831, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:22:24Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
+{"day": "2026-12-04", "t": "2026-12-04T01:22:50Z", "provider": "gemini", "unit": "tokens", "amount": 5168, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:22:55Z", "provider": "gemini", "unit": "tokens", "amount": 777, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:22:56Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
+{"day": "2026-12-04", "t": "2026-12-04T01:23:17Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
+{"day": "2026-12-04", "t": "2026-12-04T01:23:56Z", "provider": "edge", "unit": "chars", "amount": 1109, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:24:14Z", "provider": "gemini", "unit": "tokens", "amount": 5231, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:24:16Z", "provider": "gemini", "unit": "tokens", "amount": 753, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:24:17Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
+{"day": "2026-12-04", "t": "2026-12-04T01:26:07Z", "provider": "edge", "unit": "chars", "amount": 1093, "usd": 0.0, "job": null}

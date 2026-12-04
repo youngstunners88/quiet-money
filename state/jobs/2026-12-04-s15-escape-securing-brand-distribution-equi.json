@@ -4,14 +4,32 @@
   "topic": "Securing Brand Distribution Equity Instead of Upfront Fees",
   "day": "2026-12-04",
   "slot": 15,
-  "status": "planned",
-  "history": [],
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:22:07Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:23:56Z",
+      "seconds": 63.122,
+      "provider": "edge"
+    }
+  ],
   "artifacts": {
     "angle": "Analyze how taylor-swift structured equity and distribution ownership to multiply long-term returns.",
     "brief": "taylor-swift",
-    "hook": "Taking an upfront endorsement fee instead of equity trades a fortune for pocket change."
+    "hook": "Taking an upfront endorsement fee instead of equity trades a fortune for pocket change.",
+    "title": "The Ownership Rule Most Record Deals Miss"
   },
   "scores": {},
-  "cost": {},
-  "notes": []
+  "cost": {
+    "tts:edge:chars": 2202
+  },
+  "notes": [
+    "Claude 2026-12-04: two lines aligned with the taylor-swift brief (timeline; no 'crashed the catalog value' claim); voice re-recorded."
+  ]
 }
