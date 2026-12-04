@@ -1,0 +1,112 @@
+{
+  "title": "The Economist Who Said Christmas Gifts Waste Value",
+  "hook_text": "GIFTS LOSE A THIRD?",
+  "beats": [
+    {
+      "say": "In 1993, an economist published a paper with a title that sounds like the Grinch wrote it.",
+      "callout": "1993",
+      "visual": "A single wrapped gift box on a snowy windowsill at night, warm light inside, cold blue outside."
+    },
+    {
+      "say": "Joel Waldfogel of Yale called it The Deadweight Loss of Christmas.",
+      "callout": "THE DEADWEIGHT LOSS",
+      "visual": "An old typewriter on a desk under a lamp, a sheet of paper in it, snow outside the window."
+    },
+    {
+      "say": "He asked his students two questions about the holiday gifts they'd received.",
+      "callout": "",
+      "visual": "A lecture hall with empty seats, one shaft of winter light falling across the rows."
+    },
+    {
+      "say": "What did the giver pay? And what would you have paid for it yourself?",
+      "callout": "PAID VS WORTH",
+      "visual": "A price tag hanging from a ribbon on an unwrapped box, macro, shallow focus."
+    },
+    {
+      "say": "In one survey, the givers had paid about four hundred thirty eight dollars per student.",
+      "callout": "$438 PAID",
+      "visual": "A huge pile of wrapped presents under a dark tree, lit only by string lights."
+    },
+    {
+      "say": "The students said they'd only pay about three hundred thirteen for the same gifts.",
+      "callout": "$313 VALUED",
+      "visual": "The same pile of presents with a third of them fading into shadow."
+    },
+    {
+      "say": "His conclusion: holiday gifts lose between ten percent and a third of their value.",
+      "callout": "10% TO 1/3 LOST",
+      "visual": "Wrapping paper torn and crumpled on a floor, a single ornament rolling away."
+    },
+    {
+      "say": "Gifts from friends and partners did best. Non-cash gifts from the wider family, like aunts and grandparents, did worst.",
+      "callout": "",
+      "visual": "An old-fashioned knitted sweater folded in a box under a dim lamp."
+    },
+    {
+      "say": "Here's the part people skip. Later researchers asked ordinary people in airports and train stations.",
+      "callout": "THE TWIST",
+      "visual": "An empty train platform at night with snow falling under the station lights."
+    },
+    {
+      "say": "Many of them valued their gifts above what was paid.",
+      "callout": "MANY VALUED MORE",
+      "visual": "A small handmade gift glowing on a table, everything else dark."
+    },
+    {
+      "say": "So the waste is real for some gifts and not for others. The difference is how well the giver knows you.",
+      "callout": "KNOW THE PERSON",
+      "visual": "A handwritten note tucked into a ribbon, macro, warm candlelight."
+    },
+    {
+      "say": "This year, if you can't name something they actually want, ask, or give less and make it count.",
+      "callout": "ASK FIRST",
+      "visual": "A phone screen showing an empty list on a wooden table beside a mug, soft light."
+    },
+    {
+      "say": "A small gift they actually wanted beats an expensive one they quietly return.",
+      "callout": "",
+      "visual": "A returns receipt clipped to a gift bag on a store counter at night."
+    },
+    {
+      "say": "Wish list or surprise? Pick one.",
+      "callout": "LIST OR SURPRISE?",
+      "visual": "Two gift boxes, one plain, one wrapped, on a black surface, rim light."
+    }
+  ],
+  "caption": "In 1993 a Yale economist measured how much our gifts are worth to the people who get them. Wish list or surprise?\n\n#money #christmas #gifts #personalfinance #moneystory",
+  "description": "Joel Waldfogel, The Deadweight Loss of Christmas, American Economic Review, 1993. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#christmas",
+    "#gifts",
+    "#personalfinance",
+    "#moneystory"
+  ],
+  "first_comment": "Wish list or surprise?",
+  "facts": [
+    {
+      "claim": "$438 paid vs $313 valued; 10% to a third of value lost",
+      "basis": "Waldfogel 1993, Table 1"
+    },
+    {
+      "claim": "median yield 111% in a later public survey",
+      "basis": "AEA Research Highlight, 28 Dec 2015"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": "",
+  "cover": {
+    "words": "GIFTS LOSE A THIRD",
+    "accent_word": "THIRD",
+    "style": "outline",
+    "position": "lower",
+    "font": "bebas",
+    "palette": [
+      "#E53935",
+      "#0D1B12",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  }
+}

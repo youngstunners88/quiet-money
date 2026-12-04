@@ -24,17 +24,17 @@
     },
     {
       "say": "Here's the problem. Groceries get eaten long before the last payment is due.",
-      "callout": "EATEN BEFORE PAID",
+      "callout": "",
       "visual": "An empty fridge shelf lit by the fridge bulb, one jar left."
     },
     {
       "say": "Most late payers said they were late by about a week or less. That's how it starts.",
-      "callout": "A WEEK LATE",
+      "callout": "",
       "visual": "A calendar page with one day circled, pinned to a corkboard in a dark kitchen."
     },
     {
       "say": "So next week's food gets paid with money already promised to last week's food.",
-      "callout": "STACKING",
+      "callout": "",
       "visual": "Paper bills stacked in a leaning tower on a counter, about to tip, macro."
     },
     {
@@ -59,12 +59,12 @@
     },
     {
       "say": "Step three: when one plan ends, keep that payment amount for next month's groceries.",
-      "callout": "3. KEEP THE PAYMENT",
+      "callout": "",
       "visual": "A jar with folded bills on a windowsill at sunrise."
     },
     {
       "say": "Pay later for groceries: smart or scary? One word.",
-      "callout": "SMART OR SCARY?",
+      "callout": "",
       "visual": "A single grocery receipt curling on a black surface, rim light."
     },
     {
@@ -97,12 +97,13 @@
     "accent_word": "4",
     "style": "block",
     "position": "upper",
-    "font": "anton",
     "palette": [
       "#9D7CFF",
       "#0E0A1A",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "anton"
+  },
+  "loop_map": {}
 }

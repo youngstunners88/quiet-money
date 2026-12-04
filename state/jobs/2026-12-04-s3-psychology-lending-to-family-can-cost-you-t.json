@@ -4,9 +4,17 @@
   "topic": "Lending to Family Can Cost You the Money and the Relationship",
   "day": "2026-12-04",
   "slot": 3,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:37:20Z"
+    }
+  ],
+  "artifacts": {
+    "title": "Lending to Family Can Cost You the Money and the Relationship"
+  },
   "scores": {},
   "cost": {},
   "notes": []

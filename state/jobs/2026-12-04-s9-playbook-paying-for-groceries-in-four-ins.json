@@ -4,9 +4,17 @@
   "topic": "Paying for Groceries in Four Installments Is a Warning Light",
   "day": "2026-12-04",
   "slot": 9,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:36:57Z"
+    }
+  ],
+  "artifacts": {
+    "title": "Paying for Groceries in Four Installments Is a Warning Light"
+  },
   "scores": {},
   "cost": {},
   "notes": []
