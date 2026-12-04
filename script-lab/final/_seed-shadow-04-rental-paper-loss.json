@@ -1,0 +1,103 @@
+{
+  "title": "How a Rental Loses Money on Paper and Still Wins",
+  "hook_text": "LOSS ON PAPER",
+  "beats": [
+    {
+      "say": "A rental building can lose money on paper while its owner gets richer.",
+      "callout": "LOSS ON PAPER",
+      "visual": "A dark apartment block at dusk, rows of windows, a few lit, rain on the street."
+    },
+    {
+      "say": "The trick is a deduction for something that did not cost you cash this year.",
+      "callout": "",
+      "visual": "A cracked concrete wall in a stairwell, hard overhead light, deep shadow."
+    },
+    {
+      "say": "The tax code lets owners deduct the building's wear and tear, called depreciation.",
+      "callout": "DEPRECIATION",
+      "visual": "An old clock face on a dark wall, hands stopped, side light."
+    },
+    {
+      "say": "Residential rentals are depreciated over twenty seven and a half years.",
+      "callout": "27.5 YEARS",
+      "visual": "A calendar page on a black desk, no text visible, one lamp."
+    },
+    {
+      "say": "Say the building part of your purchase is two hundred seventy five thousand dollars.",
+      "callout": "$275,000 BUILDING",
+      "visual": "A stack of building blocks on a dark table, one catching hard light."
+    },
+    {
+      "say": "Divide by twenty seven and a half. You get ten thousand dollars a year.",
+      "callout": "$10,000 DEDUCTION",
+      "visual": "A single gold brick on black stone, extreme close-up."
+    },
+    {
+      "say": "That ten thousand is a deduction, even though the roof did not cost you ten thousand.",
+      "callout": "",
+      "visual": "A flat rooftop at night with a water tank, sodium light, rain."
+    },
+    {
+      "say": "In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars.",
+      "callout": "$2,400",
+      "visual": "A thin stack of paper being fed into a shredder, motion blur, dark room."
+    },
+    {
+      "say": "Meanwhile the tenant pays the mortgage, and the building often rises in value.",
+      "callout": "",
+      "visual": "A row of mailboxes in a dark hallway, one door open, amber light."
+    },
+    {
+      "say": "Careful. Passive loss rules can limit it, and selling can trigger recapture.",
+      "callout": "",
+      "visual": "A red warning light in a dark engine room, tiny and sharp."
+    },
+    {
+      "say": "Mortgage, rent and depreciation all work together. The paper loss is real tax math.",
+      "callout": "",
+      "visual": "Gears turning inside an open watch in extreme macro, brass and shadow."
+    },
+    {
+      "say": "That is why professional owners talk about cash flow and tax separately.",
+      "callout": "",
+      "visual": "Two receipts side by side on a dark table, no text, hard light."
+    },
+    {
+      "say": "Most people only see the rent check. The owner sees the whole ledger.",
+      "callout": "",
+      "visual": "A long ledger book open on a dark desk, lamp pooling light."
+    },
+    {
+      "say": "Next up: the pay raise hiding in your paycheck that most people skip.",
+      "callout": "",
+      "visual": "A desk drawer cracked open in a dark room, an envelope glowing inside."
+    }
+  ],
+  "caption": "Shadow Finance #4: depreciation, explained with real math. Not tax advice. Part 4 of Shadow Finance.\n\n#shadowfinance #realestate #tax #money #moneytok",
+  "description": "Shadow Finance #4: depreciation, explained with real math. Not tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#realestate",
+    "#tax",
+    "#money",
+    "#moneytok"
+  ],
+  "first_comment": "Would you ever own a rental? Why or why not?",
+  "facts": [
+    {
+      "claim": "$275,000 / 27.5 years = $10,000 per year",
+      "basis": "IRS residential depreciation, 27.5 years"
+    },
+    {
+      "claim": "$10,000 x 24% bracket = $2,400",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Passive loss limits and depreciation recapture can apply",
+      "basis": "IRS rules; stated in script"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": ""
+}

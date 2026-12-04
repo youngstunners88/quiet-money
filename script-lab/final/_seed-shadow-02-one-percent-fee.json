@@ -1,0 +1,107 @@
+{
+  "title": "A 1% Fee Costs You $106,000 Over 30 Years",
+  "hook_text": "1% COSTS $106,000",
+  "beats": [
+    {
+      "say": "A one percent fee sounds like nothing. It costs you a hundred and six thousand dollars.",
+      "callout": "$106,000",
+      "visual": "A single thin crack of light across a black marble floor, extreme close-up, long shadow."
+    },
+    {
+      "say": "Here is the math. Put in five hundred dollars a month for thirty years.",
+      "callout": "$500 / MONTH",
+      "visual": "A hand dropping one coin into a dark jar, macro, hard side light."
+    },
+    {
+      "say": "That is a hundred and eighty thousand dollars of your own money.",
+      "callout": "$180,000 IN",
+      "visual": "Thirty identical grey filing folders stacked in a dark archive room, one lamp."
+    },
+    {
+      "say": "Assume the market gives seven percent a year, before fees.",
+      "callout": "7% BEFORE FEES",
+      "visual": "A rising line of city lights climbing a dark hillside at night, long exposure."
+    },
+    {
+      "say": "A cheap index fund takes about five hundredths of one percent.",
+      "callout": "0.05%",
+      "visual": "One tiny drop of water hanging from a steel pipe, macro, black background."
+    },
+    {
+      "say": "After that, you end with about six hundred and four thousand dollars.",
+      "callout": "$604,000",
+      "visual": "A tall tower of gold coins in a dark room, single beam from above."
+    },
+    {
+      "say": "Now add a one percent advisor or fund fee on top.",
+      "callout": "+1%",
+      "visual": "A dark hand-shaped shadow reaching across a polished desk toward a ledger, no face."
+    },
+    {
+      "say": "Same deposits. Same market. You end with about four hundred and ninety seven thousand.",
+      "callout": "$497,000",
+      "visual": "A shorter tower of coins beside the tall one, both in hard rim light, black stone table."
+    },
+    {
+      "say": "The difference is one hundred and six thousand dollars. That is the fee's cut.",
+      "callout": "$106,000 GONE",
+      "visual": "A single empty glass vault shelf lit from beneath, deep shadow around."
+    },
+    {
+      "say": "You never see it. It comes out of the balance before the statement prints.",
+      "callout": "",
+      "visual": "A printer in a dark office feeding a blank page, one desk lamp, rain on the window."
+    },
+    {
+      "say": "The firm does not need to beat the market. It only needs you to stay.",
+      "callout": "",
+      "visual": "A revolving door spinning at night in an empty glass lobby, motion blur, no people."
+    },
+    {
+      "say": "Ask any fund one question: what is your total expense ratio?",
+      "callout": "",
+      "visual": "A magnifying glass held over a blank sheet of paper on black, a single warm light."
+    },
+    {
+      "say": "Under point two percent is normal. Over one percent is a cost worth questioning.",
+      "callout": "",
+      "visual": "Two doors in a dark corridor, one narrow, one wide, hard light from the left."
+    },
+    {
+      "say": "But the richest people avoid this fee game by never selling. Part three shows how.",
+      "callout": "",
+      "visual": "A locked safe in a dark room with a thin gold line of light around its door."
+    }
+  ],
+  "caption": "Shadow Finance #2: a 1% fee on $500 monthly for 30 years. Part 2 of Shadow Finance.\n\n#shadowfinance #money #investing #fees #moneytok",
+  "description": "Shadow Finance #2: a 1% fee on $500 monthly for 30 years. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#investing",
+    "#fees",
+    "#moneytok"
+  ],
+  "first_comment": "Do you know what your fund's expense ratio is?",
+  "facts": [
+    {
+      "claim": "$500/month for 30 years at 6.95% (7% less 0.05%) = about $604,002",
+      "basis": "moneymath compound formula; arithmetic"
+    },
+    {
+      "claim": "$500/month for 30 years at 5.95% (7% less 1.05%) = about $497,481",
+      "basis": "same formula"
+    },
+    {
+      "claim": "Difference about $106,521; total contributed $180,000",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "7% is an assumption, not a promise; stated in the script",
+      "basis": ""
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": ""
+}

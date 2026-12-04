@@ -1,0 +1,103 @@
+{
+  "title": "Who Pays for Your Credit Card Rewards",
+  "hook_text": "YOUR REWARDS ARE PAID",
+  "beats": [
+    {
+      "say": "Your credit card rewards are partly paid by shoppers who do not use cards.",
+      "callout": "",
+      "visual": "A neon lit convenience store counter at night, no people, rain outside."
+    },
+    {
+      "say": "Every swipe costs the store a fee, often around two percent.",
+      "callout": "~2% FEE",
+      "visual": "A card reader glowing in a dark shop, extreme macro, single light."
+    },
+    {
+      "say": "On thirty thousand dollars of spending, two percent is six hundred dollars.",
+      "callout": "$600",
+      "visual": "A stack of receipts curling under a desk lamp, black background."
+    },
+    {
+      "say": "That is the pool that pays for cash back, points and airline miles.",
+      "callout": "",
+      "visual": "An airport runway at night, blue lights in two long lines."
+    },
+    {
+      "say": "The store cannot charge card users more in most places. So it spreads the cost.",
+      "callout": "",
+      "visual": "A shelf of price tags blurred in the dark, one edge sharp."
+    },
+    {
+      "say": "Prices rise a little for everyone, including people who pay cash.",
+      "callout": "",
+      "visual": "A hand pushing a shopping cart down a dark empty aisle, only the shadow shown."
+    },
+    {
+      "say": "Economists have studied this and found that cash payers help fund card rewards.",
+      "callout": "",
+      "visual": "A cash register drawer open in near total darkness, a single bill inside."
+    },
+    {
+      "say": "It is a quiet transfer. It goes from simple payers to card users with big spending.",
+      "callout": "THE TRANSFER",
+      "visual": "A pair of scales in a dark room, one pan overloaded with coins."
+    },
+    {
+      "say": "If you pay your balance in full every month, you can win this game.",
+      "callout": "",
+      "visual": "A deadbolt turning shut on a heavy wood door, hard light."
+    },
+    {
+      "say": "If you carry a balance, you lose it twice: twenty one percent interest, plus higher prices.",
+      "callout": "LOSE TWICE",
+      "visual": "A rain-soaked trap door in a dark alley, hinges rusty."
+    },
+    {
+      "say": "So the question is not do rewards exist. It is whether you collect or you fund.",
+      "callout": "",
+      "visual": "A fork in a dark road, one path lit and one black, no people."
+    },
+    {
+      "say": "Use one card. Pay it in full. Treat the points as a discount, not as income.",
+      "callout": "",
+      "visual": "A single coin placed in the center of a black glass table."
+    },
+    {
+      "say": "But the fee you pay is small beside the biggest gap in money.",
+      "callout": "",
+      "visual": "A wide empty trading floor with screens dark, one blinking green light."
+    },
+    {
+      "say": "Next, the last number: who owns almost everything that grows. Part ten.",
+      "callout": "",
+      "visual": "A single lit crane against a dark city skyline at night, no people."
+    }
+  ],
+  "caption": "Shadow Finance #9: where card rewards come from. Education only. Part 9 of Shadow Finance.\n\n#shadowfinance #creditcards #money #rewards #moneytok",
+  "description": "Shadow Finance #9: where card rewards come from. Education only. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#creditcards",
+    "#money",
+    "#rewards",
+    "#moneytok"
+  ],
+  "first_comment": "Do you pay your card in full every month?",
+  "facts": [
+    {
+      "claim": "Interchange fees commonly run about 1.5% to 3.5%; used 2% as an example",
+      "basis": "payment industry published ranges"
+    },
+    {
+      "claim": "2% x $30,000 = $600",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Boston Fed research (Schuh, Shy, Stavins) estimates cash payers subsidize card rewards",
+      "basis": "Boston Fed 2010"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": ""
+}
