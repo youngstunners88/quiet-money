@@ -4,12 +4,19 @@
   "topic": "Why You Expect Spending to Fix Itself",
   "day": "2026-12-04",
   "slot": 17,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T01:16:28Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:19:11Z",
+      "seconds": 70.558,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -18,6 +25,8 @@
     "title": "Why You Expect Spending to Fix Itself"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1287
+  },
   "notes": []
 }
