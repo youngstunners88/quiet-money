@@ -9302,3 +9302,6 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:14:44Z", "provider": "edge", "unit": "chars", "amount": 1122, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:14:46Z", "provider": "edge", "unit": "chars", "amount": 1136, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:14:52Z", "provider": "gemini", "unit": "tokens", "amount": 4715, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:14:56Z", "provider": "gemini", "unit": "tokens", "amount": 706, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:14:56Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i"}
+{"day": "2026-12-04", "t": "2026-12-04T01:15:02Z", "provider": "edge", "unit": "chars", "amount": 1099, "usd": 0.0, "job": null}

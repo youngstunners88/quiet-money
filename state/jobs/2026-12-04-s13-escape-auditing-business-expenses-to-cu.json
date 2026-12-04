@@ -4,12 +4,19 @@
   "topic": "Auditing Business Expenses to Cut Hidden Liabilities",
   "day": "2026-12-04",
   "slot": 13,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T01:12:23Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:15:03Z",
+      "seconds": 71.098,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -18,6 +25,8 @@
     "title": "Audit Hidden Liabilities To Escape The Rat Race"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1099
+  },
   "notes": []
 }

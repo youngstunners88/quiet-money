@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-s14-playbook-file-an-insurance-premium-recalc",
+  "pillar": "playbook",
+  "topic": "File an Insurance Premium Recalculation Based on Annual Mileage",
+  "day": "2026-12-04",
+  "slot": 14,
+  "status": "planned",
+  "history": [],
+  "artifacts": {
+    "angle": "Submit an updated odometer reading to your auto insurer to drop premiums if your commute distance decreased.",
+    "hook": "Drivers who cut their weekly commute often keep paying rates based on 12,000 miles until they manually update their odometer reading."
+  },
+  "scores": {},
+  "cost": {},
+  "notes": []
+}
