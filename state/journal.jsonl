@@ -15906,3 +15906,10 @@
 {"ts": "2026-12-04T01:24:26Z", "t": 1796347466.007, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "round": 2, "score": 90, "failing": ["word_count", "hook_trigger", "no_hype"]}
 {"ts": "2026-12-04T01:24:26Z", "t": 1796347466.008, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "to": "scripted"}
 {"ts": "2026-12-04T01:26:07Z", "t": 1796347567.931, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s15-escape-securing-brand-distribution-equi", "ms": 115058}
+{"ts": "2026-12-04T01:26:46Z", "t": 1796347606.475, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "ms": 140465}
+{"ts": "2026-12-04T01:28:27Z", "t": 1796347707.177, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "ms": 100654}
+{"ts": "2026-12-04T01:28:27Z", "t": 1796347707.238, "actor": "engine", "type": "VOICE_REFIT", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "speed": 1.052, "seconds": 62.43}
+{"ts": "2026-12-04T01:28:27Z", "t": 1796347707.504, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s18-myth-being-careful-with-money-is-not", "to": "voiced", "seconds": 63.029, "provider": "edge"}
+{"ts": "2026-12-04T01:28:28Z", "t": 1796347708.074, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "pillar": "psychology", "topic": "The rule that quietly keeps people broke: paying yourself last", "slot": 19}
+{"ts": "2026-12-04T01:28:32Z", "t": 1796347712.375, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "ms": 4290}
+{"ts": "2026-12-04T01:28:32Z", "t": 1796347712.377, "actor": "engine", "type": "SCRIPT_DRAFTED", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "words": 127, "beats": 12, "round": 0}

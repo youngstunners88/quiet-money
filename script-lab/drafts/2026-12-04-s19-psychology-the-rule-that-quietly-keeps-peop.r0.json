@@ -1,0 +1,101 @@
+{
+  "title": "The Rule That Quietly Keeps You Broke",
+  "hook_text": "ONE RULE KEEPS PEOPLE BROKE",
+  "beats": [
+    {
+      "say": "One rule keeps people broke, and it feels responsible.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary commuter walking down a rain-slicked underpass at blue hour."
+    },
+    {
+      "say": "You pay your rent, your bills, your car note, and then you save whatever's left.",
+      "callout": "BILLS FIRST",
+      "visual": "Close-up of a dark, damp concrete floor under a single swinging industrial bulb."
+    },
+    {
+      "say": "Why does that order keep your bank account at zero every month?",
+      "callout": "",
+      "visual": "Low angle shot of a massive steel bridge tower cutting through heavy fog."
+    },
+    {
+      "say": "You assume saving is just what's left over after living.",
+      "callout": "ASSUME",
+      "visual": "Sodium light reflecting off wet asphalt on an empty highway at night."
+    },
+    {
+      "say": "The math proves the opposite.",
+      "callout": "REVEAL",
+      "visual": "Silhouette of a lone figure standing on a concrete ridge line against the cold morning sky."
+    },
+    {
+      "say": "Investing $200 a month at 8% a year turns into $698,000 over 40 years.",
+      "callout": "$698,000 VS $298,000",
+      "visual": "Extreme close-up of rusted iron bolts on a damp industrial wall."
+    },
+    {
+      "say": "Start 10 years later at 35, and that same $200 a month only hits $298,000.",
+      "callout": "10 YEARS LATER",
+      "visual": "High angle shot of dark ocean waves crashing against jagged dark rocks."
+    },
+    {
+      "say": "How do you capture that lost $400,130 gap?",
+      "callout": "",
+      "visual": "Silhouette of a crane arm cutting across a cold gray twilight sky."
+    },
+    {
+      "say": "You stop paying yourself last.",
+      "callout": "STOP LAST",
+      "visual": "Underpass tunnel with a single flickering fluorescent light casting long shadows."
+    },
+    {
+      "say": "Move your savings the exact day your paycheck hits, before you touch a bill.",
+      "callout": "PAYCHECK → SAVINGS",
+      "visual": "Extreme wide shot of an empty concrete parking deck under sodium vapor lamps."
+    },
+    {
+      "say": "Pay yourself first, and let the bills fight over what's left.",
+      "callout": "",
+      "visual": "Cold blue hour light reflecting off a wet metal staircase railing."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Single practical light cutting through thick fog on an empty night street."
+    }
+  ],
+  "caption": "The hidden habit keeping your savings account at zero. Move your savings on payday. \n\n#moneypsychology #personalfinance #savingmoney #wealthbuilding #moneytips",
+  "description": "Paying yourself last guarantees you save nothing. Shifting your savings to payday changes the math of your entire financial life.",
+  "hashtags": [
+    "#moneypsychology",
+    "#personalfinance",
+    "#savingmoney",
+    "#wealthbuilding",
+    "#moneytips"
+  ],
+  "first_comment": "What day of the month do you usually transfer your savings?",
+  "facts": [
+    {
+      "claim": "200 a month invested for 40 years at 8% is $698,202",
+      "basis": "$200/month invested for 40 years at 8%/yr (monthly compounding) = $698,202"
+    },
+    {
+      "claim": "Starting at 35 instead of 25 costs $400,130",
+      "basis": "Starting at 25 vs 35 with $200/month at 8% until 65: $698,202 vs $298,072 (10 years late costs $400,130)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Paying your bills first and saving whatever is left leaves your account at zero.",
+    "big_question": "Why does paying yourself last keep your bank account empty?",
+    "assume": "Saving is whatever money is left over after paying all your monthly expenses.",
+    "reveal": "Starting earlier changes the compounding math dramatically, costing hundreds of thousands.",
+    "rehook_beats": [
+      3,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}
