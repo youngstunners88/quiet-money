@@ -9391,3 +9391,11 @@
 {"day": "2026-12-04", "t": "2026-12-04T12:34:38Z", "provider": "edge", "unit": "chars", "amount": 1050, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T12:34:39Z", "provider": "edge", "unit": "chars", "amount": 1031, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T12:35:53Z", "provider": "edge", "unit": "chars", "amount": 1090, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:09Z", "provider": "gemini", "unit": "tokens", "amount": 1955, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:10Z", "provider": "gemini", "unit": "tokens", "amount": 2534, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:10Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s31-math-starbucks-holds-1-75-billion-of"}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:11Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio"}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:32Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s31-math-starbucks-holds-1-75-billion-of"}
+{"day": "2026-12-04", "t": "2026-12-04T12:48:34Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio"}
+{"day": "2026-12-04", "t": "2026-12-04T12:49:00Z", "provider": "edge", "unit": "chars", "amount": 1055, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T12:49:04Z", "provider": "edge", "unit": "chars", "amount": 1042, "usd": 0.0, "job": null}

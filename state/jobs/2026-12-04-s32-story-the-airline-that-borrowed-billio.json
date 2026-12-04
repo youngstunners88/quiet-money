@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-04-s32-story-the-airline-that-borrowed-billio",
+  "pillar": "story",
+  "topic": "The Airline That Borrowed Billions Against Its Miles",
+  "day": "2026-12-04",
+  "slot": 32,
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T12:48:58Z",
+      "words": 185
+    }
+  ],
+  "artifacts": {
+    "title": "The Airline That Borrowed Billions Against Its Miles"
+  },
+  "scores": {},
+  "cost": {},
+  "notes": []
+}
