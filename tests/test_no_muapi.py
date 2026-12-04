@@ -4,14 +4,14 @@ from pathlib import Path
 import pytest
 
 from faceless import config
-from faceless.providers import ProviderUnavailable, http
+from faceless.providers import ProviderUnavailable, _NoMuapiSession
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
 def test_http_refuses_muapi_hosts():
     with pytest.raises(ProviderUnavailable):
-        http().get("https://api.muapi.ai/api/v1/models", timeout=1)
+        _NoMuapiSession().get("https://api.muapi.ai/api/v1/models", timeout=1)
 
 
 def test_the_muapi_module_is_gone():
