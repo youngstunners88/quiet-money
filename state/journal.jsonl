@@ -15951,3 +15951,4 @@
 {"ts": "2026-12-04T12:12:34Z", "t": 1796386354.165, "actor": "engine", "type": "MUAPI_RUN", "job": "2026-12-04-s31-math-your-bank-pays-you-40-interest-o", "model": "gemini-3-8-flash", "usd": 0.0002, "request": "3a9c88ff-3e7", "balance": "13.7255"}
 {"ts": "2026-12-04T12:12:57Z", "t": 1796386377.616, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-04-s31-math-your-bank-pays-you-40-interest-o", "round": 0, "score": 94, "failing": ["word_count"]}
 {"ts": "2026-12-04T12:12:57Z", "t": 1796386377.617, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s31-math-your-bank-pays-you-40-interest-o", "to": "scripted"}
+{"ts": "2026-12-04T12:13:57Z", "t": 1796386437.887, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s31-math-your-bank-pays-you-40-interest-o", "ms": 60268}
