@@ -2,6 +2,7 @@
 """Split a Short in two halves: the cloud writes and voices it, the desktop strings it together once its Flow stills exist.
 
 usage:
+  python tools/stage_voiced.py new    PLAN.json FIRST_SLOT PILLAR,PILLAR,...   # fresh topics from the backlog: script + voiceover + Flow prompts, no pictures
   python tools/stage_voiced.py voice  PLAN.json [SLOT ...]   # script gates + voiceover per video, job left at 'voiced' (no pictures, nothing paid for images)
   (on a fresh checkout run `voice` again first: audio is not in git; it re-records only the videos whose voice.wav is missing, free via Edge)
   python tools/stage_voiced.py finish PLAN.json [SLOT ...]   # on the desktop, after the stills land in production/cache/flow/<day>/<job>/:
@@ -48,6 +49,46 @@ def voice(v: dict) -> str:
     return f"{job.id}: voiced {vo['duration']:.1f}s via {vo['provider']}" + ("" if ok.passed else f"  (voice gate: {ok.detail})")
 
 
+def plan_entry(job, script_path: Path) -> dict:
+    """One video of a flow_stills_plan.py plan, keyed by the job's real id (an engine-written title can differ from its topic)."""
+    from faceless import config
+    from faceless.pipeline import cards
+    from faceless.pipeline.visuals import build_prompt
+    script = json.loads(script_path.read_text(encoding="utf-8"))
+    planned = cards.pick(script, None, job.pillar, cards.style_for(job.id, job.pillar))
+    folder = Paths.cache / "flow" / job.id[:10] / job.id
+    beats = [{"beat": i + 1, "file": str(folder / f"beat{i + 1:02d}.jpg"),
+              "prompt": build_prompt(b["visual"] or b["say"], config.pillar(job.pillar).style, script.get("look", ""))}
+             for i, b in enumerate(script["beats"]) if i not in planned]
+    return {"script": str(script_path.relative_to(Paths.root)), "pillar": job.pillar, "slot": job.slot, "job": job.id,
+            "title": script.get("title"), "beats": beats}
+
+
+def new(out: Path, pillars: list[str], first_slot: int) -> int:
+    """Fresh videos from the backlog: topic -> gated script -> voiceover, one plan entry each (the plan is rewritten after every video)."""
+    from datetime import datetime, timezone
+    plan = json.loads(out.read_text(encoding="utf-8")) if out.is_file() else {"day": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "videos": []}
+    done = {v["slot"] for v in plan["videos"]}
+    reserved = [v["title"] for v in plan["videos"]]
+    rc = 0
+    for n, pillar in enumerate(pillars):
+        slot = first_slot + n
+        if slot in done:
+            continue
+        try:
+            item = ideate.next_topic(pillar, reserved)
+            job = orchestrator.start_job(pillar, item, slot)
+            reserved.append(item["topic"])
+            msg = voice({"job": job.id})
+            plan["videos"].append(plan_entry(load_job(job.id), Paths.final / f"{job.id}.json"))
+            write_atomic(out, json.dumps(plan, indent=1))
+            print(f"{msg} | {plan['videos'][-1]['title']} | {len(plan['videos'][-1]['beats'])} stills", flush=True)
+        except Exception as e:  # noqa: BLE001
+            rc = 1
+            print(f"slot {slot} {pillar}: FAILED {type(e).__name__}: {str(e)[:300]}", flush=True)
+    return rc
+
+
 def finish(v: dict, allow_missing: bool) -> str:
     job = load_job(v["job"])
     missing = [b["beat"] for b in v["beats"] if not (Paths.root / "production" / "cache" / "flow" / v["job"][:10] / v["job"] / f"beat{b['beat']:02d}.jpg").is_file()]
@@ -62,9 +103,11 @@ def finish(v: dict, allow_missing: bool) -> str:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) < 2 or argv[0] not in ("voice", "finish"):
+    if len(argv) < 2 or argv[0] not in ("voice", "finish", "new"):
         print(__doc__)
         return 1
+    if argv[0] == "new":
+        return new(Path(argv[1]), argv[3].split(","), int(argv[2]))
     plan = json.loads(Path(argv[1]).read_text(encoding="utf-8"))
     slots = [a for a in argv[2:] if not a.startswith("--")]
     rc = 0
