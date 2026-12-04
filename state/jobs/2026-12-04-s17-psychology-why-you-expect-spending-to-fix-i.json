@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-s17-psychology-why-you-expect-spending-to-fix-i",
+  "pillar": "psychology",
+  "topic": "Why You Expect Spending to Fix Itself",
+  "day": "2026-12-04",
+  "slot": 17,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:16:28Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:19:11Z",
+      "seconds": 70.558,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "Optimism bias can lead someone to assume future spending will change without a plan, and the honest catch is that hope is not a strategy.",
+    "hook": "You'll cut back next month. That's what the calendar promised.",
+    "title": "Why You Expect Spending to Fix Itself"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1287
+  },
+  "notes": []
+}

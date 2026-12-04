@@ -1,0 +1,101 @@
+{
+  "title": "The Hidden 1% Fee That Costs You a Luxury Car",
+  "hook_text": "1% FEE STEALS A LUXURY CAR",
+  "beats": [
+    {
+      "say": "Your mutual fund manager silently takes a 1% cut each year, costing you a luxury car in retirement.",
+      "callout": "",
+      "visual": "Extreme close of a luxury car key on a dark table, low angle, sodium light."
+    },
+    {
+      "say": "Over 30 years on a $100,000 start at 7%, that 1% fee shrinks your nest egg dramatically.",
+      "callout": "$574,349 VS $750,626",
+      "visual": "Wide shot of a growing tree with two branches, one trimmed, blue hour."
+    },
+    {
+      "say": "Most investors assume a 1% fee is trivial across three decades of compounding when you watch the numbers.",
+      "callout": "",
+      "visual": "Silhouette of a person looking at a glowing spreadsheet on a wall, fog cutting skyline."
+    },
+    {
+      "say": "The real cost: $176,277 vanished to fees over the full period for the investor.",
+      "callout": "$176,277 LOST",
+      "visual": "Extreme close of a leaking bucket losing coins, rain-slick street."
+    },
+    {
+      "say": "What could that $176K buy you right now in today's market if you kept it?",
+      "callout": "WHAT $176K BUYS",
+      "visual": "High angle of a showroom with a BMW under a single practical light."
+    },
+    {
+      "say": "A new BMW 3 Series, fully loaded, sits at that price point today and you could drive it.",
+      "callout": "BMW 3 SERIES",
+      "visual": "Low angle of the BMW interior, cold fluorescent."
+    },
+    {
+      "say": "Meanwhile the low‑cost fund keeps the full $750,626 intact for you over the same span.",
+      "callout": "$750,626 INTACT",
+      "visual": "Wide shot of a vault door closing, tiny human against huge structure."
+    },
+    {
+      "say": "At a 4% withdrawal rate, that's $30,000 extra income each year for retirement boosting your lifestyle significantly.",
+      "callout": "$30K EXTRA/YR",
+      "visual": "Extreme close of a wallet dispensing cash, wet asphalt."
+    },
+    {
+      "say": "So which fund would you choose for your 30‑year investment horizon today when you see the numbers?",
+      "callout": "",
+      "visual": "Silhouette against weather, open water, ridge line."
+    },
+    {
+      "say": "Pick the 0.05% fund and keep the car money yourself every year and enjoy the difference.",
+      "callout": "PICK 0.05%",
+      "visual": "Extreme close of a low-fee fund fact sheet, single practical light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you today and share so others learn too.",
+      "callout": "",
+      "visual": "Extreme wide empty highway at night, sodium light."
+    },
+    {
+      "say": "Your 1% fee just bought a luxury car you never drove away in retirement.",
+      "callout": "",
+      "visual": "Low angle of a depreciating luxury car in a junkyard, fog."
+    }
+  ],
+  "caption": "A 1% fee erases $176K over 30 years. Choose 0.05% and keep the car money. #money #personalfinance #investing #fees #compoundinterest",
+  "description": "This video shows how a 1% mutual fund fee on a $100,000 portfolio at 7% returns loses $176,277 over 30 years compared to a 0.05% fund. The difference equals a luxury car and $30,000 extra annual income. Learn the math they hide.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#investing",
+    "#fees",
+    "#compoundinterest"
+  ],
+  "first_comment": "What fee are you paying on your biggest fund?",
+  "facts": [
+    {
+      "claim": "$100,000 at 7% for 30 years with 1% fee = $574,349",
+      "basis": "Fact sheet: $100,000 for 30 years at 7% minus a 1.00% annual fee = $574,349"
+    },
+    {
+      "claim": "$100,000 at 7% for 30 years with 0.05% fee = $750,626",
+      "basis": "Fact sheet: $100,000 for 30 years at 7% minus a 0.05% annual fee = $750,626"
+    }
+  ],
+  "source": "llm",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your mutual fund manager silently takes a 1% cut each year, costing you a luxury car in retirement.",
+    "big_question": "Over 30 years on a $100,000 start at 7%, that 1% fee shrinks your nest egg dramatically.",
+    "assume": "Most investors assume a 1% fee is trivial across three decades of compounding when you watch the numbers.",
+    "reveal": "The real cost: $176,277 vanished to fees over the full period for the investor.",
+    "rehook_beats": [
+      5,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

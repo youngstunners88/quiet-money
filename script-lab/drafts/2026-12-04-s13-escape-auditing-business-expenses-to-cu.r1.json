@@ -1,0 +1,97 @@
+{
+  "title": "Why Businesses Fail From Liabilities, Not Revenue",
+  "hook_text": "MOST BUSINESSES FAIL FROM UNMANAGED LIABILITIES",
+  "beats": [
+    {
+      "say": "Most businesses fail not from a lack of revenue, but from unmanaged liabilities bleeding every dollar.",
+      "callout": "",
+      "visual": "Extreme wide shot of a towering concrete bridge pier at blue hour, cold sodium light cutting through heavy fog."
+    },
+    {
+      "say": "Look at a $3,000 balance at 24% APR paying only the minimum.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Low angle close-up of heavy rain hitting a wet asphalt highway at night, single practical amber light reflecting."
+    },
+    {
+      "say": "Where does all that extra cash go?",
+      "callout": "183 MONTHS",
+      "visual": "Silhouette of a solitary worker walking across a massive industrial rooftop under a cold overcast sky."
+    },
+    {
+      "say": "You think small monthly business fees don't matter much.",
+      "callout": "$4,887 INTEREST",
+      "visual": "Extreme close-up of rusted iron rivets on an empty water tower edge against a dark dusk sky."
+    },
+    {
+      "say": "Instead, debt doubles every 3 years under the rule of 72.",
+      "callout": "RULE OF 72",
+      "visual": "High angle shot of a narrow concrete alleyway between two industrial buildings at night, wet ground glowing."
+    },
+    {
+      "say": "How do you strip those silent profit drains from your monthly cash flow?",
+      "callout": "CASH FLOW",
+      "visual": "Extreme wide shot of a tiny human figure standing on a massive concrete dam spillway in the fog."
+    },
+    {
+      "say": "Audit every recurring operational expense and cut what doesn't directly generate revenue.",
+      "callout": "STEP ONE",
+      "visual": "Low angle shot of dark steel girders under an elevated highway overpass, cold fluorescent streetlamps."
+    },
+    {
+      "say": "Can a quick fix replace systematic quarterly audits?",
+      "callout": "STEP TWO",
+      "visual": "Extreme close-up of heavy industrial chain links resting on cold wet concrete in the rain."
+    },
+    {
+      "say": "There's no shortcut here; cutting fixed business liabilities demands daily operational discipline and real risk.",
+      "callout": "",
+      "visual": "Silhouette of a lone crane arm operating against a moody blue hour harbor skyline."
+    },
+    {
+      "say": "This week, list every single recurring charge and cancel every dead asset.",
+      "callout": "",
+      "visual": "High angle view of empty highway lanes cutting through a dark concrete underpass, single sodium light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a massive concrete bridge support standing alone in dark open water at dusk."
+    }
+  ],
+  "caption": "Most businesses fail from unmanaged liabilities, not a lack of revenue. Time to audit your cash flow. #money #personalfinance #business #wealth #finance",
+  "description": "Learn how to audit business expenses to cut hidden liabilities and protect your monthly cash flow from profit drains.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#business",
+    "#wealth",
+    "#finance"
+  ],
+  "first_comment": "What is the biggest recurring expense you recently cut from your budget?",
+  "facts": [
+    {
+      "claim": "debt doubles every 3 years under the rule of 72 at 24% interest",
+      "basis": "Rule of 72: at 24% debt doubles every 3 years"
+    },
+    {
+      "claim": "a $3,000 balance at 24% APR paying only the minimum takes 183 months and costs $4,887 in interest",
+      "basis": "$3,000 credit card at 24% APR paying only the minimum (1% + interest, min $25): 183 months (~15 years), $4,887 interest"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Unmanaged business liabilities bleeding every dollar of revenue.",
+    "big_question": "Where does all that extra cash go?",
+    "assume": "Small monthly business fees don't matter much.",
+    "reveal": "Debt doubles every 3 years under the rule of 72.",
+    "rehook_beats": [
+      3,
+      6,
+      8
+    ],
+    "payoff_beat": 9
+  }
+}

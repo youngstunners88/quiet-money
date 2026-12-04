@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-s10-math-how-lifestyle-creep-eats-a-20-pr",
+  "pillar": "math",
+  "topic": "How lifestyle creep eats a 20% promotion instantly",
+  "day": "2026-12-04",
+  "slot": 10,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:07:35Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:11:04Z",
+      "seconds": 70.536,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "Calculating tax brackets and increased fixed expenses that leave a higher earner with zero net savings gain.",
+    "hook": "You got a $20,000 raise, but after taxes and automatic lifestyle upgrades, your actual net worth went up by exactly zero dollars.",
+    "title": "How a $20K Raise Disappears Instantly"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1066
+  },
+  "notes": []
+}

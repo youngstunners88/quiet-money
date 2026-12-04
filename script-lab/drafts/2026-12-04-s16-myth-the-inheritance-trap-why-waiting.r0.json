@@ -1,0 +1,87 @@
+{
+  "title": "The Inheritance Trap That Destroys Wealth",
+  "hook_text": "WAITING FOR FAMILY MONEY DESTROYS FORTUNES",
+  "beats": [
+    {
+      "say": "Waiting for an inheritance is the riskiest financial plan you can have, and it destroys more fortunes than bad investments.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone silhouette standing on a fog-cut highway overpass at blue hour."
+    },
+    {
+      "say": "Why do millions of adults stall their own savings because of a future family payout?",
+      "callout": "FUTURE VS NOW",
+      "visual": "Low angle close-up of a heavy iron gate latch rusted shut in cold fluorescent light."
+    },
+    {
+      "say": "Most people assume parental assets will eventually solve all their future money problems.",
+      "callout": "ASSUMPTION",
+      "visual": "Sodium light cutting across a dark, rain-slick residential street with closed curtains."
+    },
+    {
+      "say": "The truth is stark. Relying on generational wealth leads to zero independent asset accumulation.",
+      "callout": "REALITY",
+      "visual": "Extreme close-up of empty hands resting flat on cold wet asphalt."
+    },
+    {
+      "say": "Consider what happens when you stop waiting and start building your own portfolio from scratch today.",
+      "callout": "RE-HOOK",
+      "visual": "Silhouette of a worker walking away from a massive concrete dam at dusk."
+    },
+    {
+      "say": "If you invest $500 a month at 8% a year, you reach $745,180 in 30 years.",
+      "callout": "$500/MO → $745,000",
+      "visual": "Cold fluorescent light reflecting off a damp subway platform edge with no trains."
+    },
+    {
+      "say": "Wait 10 years too late, and you miss the compounding engine that creates real independence.",
+      "callout": "RE-HOOK",
+      "visual": "High angle shot of single practical light piercing deep fog in an empty alley."
+    },
+    {
+      "say": "That delay costs hundreds of thousands in missed gains that family promises cannot replace.",
+      "callout": "COST VS GAIN",
+      "visual": "Open water at night under a gray ridge line with sodium light glinting on ripples."
+    },
+    {
+      "say": "Act as if you will receive zero dollars from anyone else and own your financial future.",
+      "callout": "",
+      "visual": "Silhouette of a person walking across a vast concrete bridge against an empty sky."
+    },
+    {
+      "say": "Build your standalone portfolio today and follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide view of a single tower edge cutting a dark blue hour horizon."
+    }
+  ],
+  "caption": "Waiting for family money is a trap that stops you from building your own portfolio. Act as if you get zero dollars. #MoneyPsychology #PersonalFinance #WealthBuilding #GenerationalWealth #FinancialFreedom",
+  "description": "Relying on a future inheritance stalls independent asset accumulation. The rule is to act as if you will receive zero dollars and build from scratch.",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#PersonalFinance",
+    "#WealthBuilding",
+    "#GenerationalWealth",
+    "#FinancialFreedom"
+  ],
+  "first_comment": "What is one money rule you wish you learned earlier?",
+  "facts": [
+    {
+      "claim": "$500/month invested for 30 years at 8%/yr reaches $745,180",
+      "basis": "Money fact sheet: $500/month invested for 30 years at 8%/yr (monthly compounding) = $745,180"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Adults stalling their own savings because of expected family money.",
+    "big_question": "Why does waiting for an inheritance destroy independent asset accumulation?",
+    "assume": "Parental assets will eventually solve all future money problems.",
+    "reveal": "Relying on generational wealth leads to zero independent assets unless you build from scratch.",
+    "rehook_beats": [
+      5,
+      7
+    ],
+    "payoff_beat": 9
+  }
+}

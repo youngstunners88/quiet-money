@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-04-s11-story-refusing-a-salary-for-stock-that",
+  "pillar": "story",
+  "topic": "Refusing a Salary for Stock That Bought an Entire Neighborhood",
+  "day": "2026-12-04",
+  "slot": 11,
+  "status": "held",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:13:12Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:15:59Z",
+      "seconds": 63.731,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "held",
+      "ts": "2026-12-04T01:16:13Z",
+      "reason": "unsourced real-person facts"
+    }
+  ],
+  "artifacts": {
+    "angle": "A mural painter in 1974 turned down standard cash pay for a risky wall decoration gig and accepted company shares instead, quietly minting a fortune.",
+    "hook": "He painted a lobby for stock certificates instead of a paycheck, and that worthless paper later bought him twelve city blocks.",
+    "title": "The Mural Painter Who Took Stock Instead of Cash"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1122
+  },
+  "notes": [
+    "Held by Claude 2026-12-04: no research brief (rule 8) and invented facts (says 1974, Facebook was 2005; '12 city blocks'/'neighborhood' unsupported). Do not render."
+  ]
+}

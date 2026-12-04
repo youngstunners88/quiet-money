@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-04-flow_image-next10-s4b02",
+ "kind": "flow_image",
+ "day": "2026-12-04",
+ "key": "next10-s4b02",
+ "status": "queued",
+ "created": "2026-12-04T00:19:41+00:00",
+ "recipe": "Google Flow image",
+ "media": [],
+ "staged": false,
+ "prompt": "Rows of empty folding chairs in a field at dusk, mist rolling in. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus",
+ "dest": "production/cache/flow/2026-12-04/2026-12-04-s4-myth-expensive-weddings-were-linked-t/beat02.jpg",
+ "aspect": "9:16"
+}

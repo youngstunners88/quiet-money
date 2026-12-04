@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-s18-myth-being-careful-with-money-is-not",
+  "pillar": "myth",
+  "topic": "Being careful with money is not the same as being cheap",
+  "day": "2026-12-04",
+  "slot": 18,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:24:26Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:28:27Z",
+      "seconds": 63.029,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "[format-test] deadpan on-screen rules, no talking head, three rules that sound wrong but work",
+    "hook": "Three money rules that sound wrong and work.",
+    "title": "Three Money Rules That Sound Wrong And Work"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 792
+  },
+  "notes": []
+}

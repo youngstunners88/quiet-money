@@ -1,0 +1,96 @@
+{
+  "title": "The Equity Rule Most Endorsement Deals Miss",
+  "hook_text": "FEE OR EQUITY?",
+  "beats": [
+    {
+      "say": "Taking an upfront endorsement fee instead of equity trades a fortune for pocket change.",
+      "callout": "",
+      "visual": "Extreme wide of a lone silhouette crossing a rain-slick suspension bridge at blue hour, low angle."
+    },
+    {
+      "say": "A young artist signed a standard record deal at 15, letting the label keep the master recordings.",
+      "callout": "LABEL OWNED",
+      "visual": "Close-up of weathered hands flipping through dark, unmarked vinyl records under a single sodium light."
+    },
+    {
+      "say": "Years later, that catalog sold to an investment firm for a reported $300 million or more.",
+      "callout": "ASSET VALUE",
+      "visual": "Low angle of a towering glass skyscraper cutting into heavy fog, sodium lights reflecting on wet asphalt."
+    },
+    {
+      "say": "How do you win back control when you own nothing on paper?",
+      "callout": "CONTROL?",
+      "visual": "Silhouette of a person standing at the edge of a massive concrete dam, rushing water below."
+    },
+    {
+      "say": "Most people assume once an asset is sold, your work on it is completely over.",
+      "callout": "ASSUMPTION",
+      "visual": "Close-up of a rusted iron lock hanging on a heavy chain in cold fluorescent light."
+    },
+    {
+      "say": "Instead, new versions were recorded from scratch, and fan support funded the massive buyout.",
+      "callout": "RE-RECORDED",
+      "visual": "Extreme close of a heavy copper gear turning slowly inside a dark machine."
+    },
+    {
+      "say": "Why did owning the underlying publishing rights make that entire comeback possible?",
+      "callout": "PUBLISHING RIGHTS",
+      "visual": "High angle of a wet cobblestone alleyway lit by a single flickering yellow bulb."
+    },
+    {
+      "say": "Because keeping the composition let the artist rebuild the master catalog from the ground up.",
+      "callout": "STEP ONE",
+      "visual": "Close-up of a heavy steel key sliding into a dark, industrial door lock."
+    },
+    {
+      "say": "The honest catch is that it took six years, a public fight, and millions of dollars.",
+      "callout": "",
+      "visual": "Wide shot of a massive empty freight yard under heavy grey clouds at dusk."
+    },
+    {
+      "say": "Secure distribution equity or ownership upfront so your labor builds your own balance sheet.",
+      "callout": "",
+      "visual": "Low angle of a solitary human figure walking beneath a towering concrete overpass at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide of a sharp mountain ridge line slicing a cold blue morning sky."
+    }
+  ],
+  "caption": "Trade upfront fees for long-term equity. #money #personalfinance #wealthbuilding #business #finance",
+  "description": "Analyze how distribution ownership and equity multiply long-term returns instead of taking a quick flat fee.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealthbuilding",
+    "#business",
+    "#finance"
+  ],
+  "first_comment": "Would you take cash today or equity for tomorrow?",
+  "facts": [
+    {
+      "claim": "Catalog sold for a reported $300 million or more",
+      "basis": "Variety / Billboard reports on Big Machine catalog sale to Shamrock Capital"
+    },
+    {
+      "claim": "Artist kept publishing rights to her songs",
+      "basis": "NPR report on songwriting credits and re-recording rights"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Taking an upfront endorsement fee instead of equity trades a fortune for pocket change.",
+    "big_question": "How do you win back control when you own nothing on paper?",
+    "assume": "Most people assume once an asset is sold, your work on it is completely over.",
+    "reveal": "Instead, new versions were recorded from scratch, and fan support funded the massive buyout.",
+    "rehook_beats": [
+      4,
+      7
+    ],
+    "payoff_beat": 10
+  }
+}

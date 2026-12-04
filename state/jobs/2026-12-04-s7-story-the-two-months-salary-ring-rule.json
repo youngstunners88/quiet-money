@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s7-story-the-two-months-salary-ring-rule",
+  "pillar": "story",
+  "topic": "The 'Two Months' Salary' Ring Rule Came From an Ad",
+  "day": "2026-12-04",
+  "slot": 7,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:29:56Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:31:09Z",
+      "seconds": 64.306,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "The 'Two Months' Salary' Ring Rule Came From an Ad"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1112
+  },
+  "notes": []
+}

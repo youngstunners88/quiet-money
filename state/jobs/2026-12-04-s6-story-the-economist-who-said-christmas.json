@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s6-story-the-economist-who-said-christmas",
+  "pillar": "story",
+  "topic": "The Economist Who Said Christmas Gifts Waste Value",
+  "day": "2026-12-04",
+  "slot": 6,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:41:38Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:43:47Z",
+      "seconds": 62.082,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "The Economist Who Said Christmas Gifts Waste Value"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1143
+  },
+  "notes": []
+}

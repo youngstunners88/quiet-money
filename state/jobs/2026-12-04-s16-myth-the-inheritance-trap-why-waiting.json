@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-s16-myth-the-inheritance-trap-why-waiting",
+  "pillar": "myth",
+  "topic": "The inheritance trap: why waiting for family wealth prevents you from building your own",
+  "day": "2026-12-04",
+  "slot": 16,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:12:36Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:14:46Z",
+      "seconds": 73.058,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "A hidden psychological trap is the belief that an eventual inheritance will solve all future money problems. In reality, relying on generational wealth often leads to poor financial habits and zero independent asset accumulation. The rule is to act as if you will receive zero dollars and build a standalone portfolio from scratch.",
+    "hook": "Waiting for an inheritance is the riskiest financial plan you can have, and it destroys more fortunes than bad investments.",
+    "title": "Why Waiting for Inheritance Costs You $400K"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1136
+  },
+  "notes": []
+}

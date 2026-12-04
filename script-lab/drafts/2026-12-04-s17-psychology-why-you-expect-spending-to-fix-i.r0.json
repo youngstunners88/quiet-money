@@ -1,0 +1,96 @@
+{
+  "title": "Why You Expect Spending to Fix Itself",
+  "hook_text": "YOU'LL CUT BACK NEXT MONTH",
+  "beats": [
+    {
+      "say": "You'll cut back next month. That's what the calendar promised.",
+      "callout": "",
+      "visual": "Extreme close-up of a wall calendar page flipping in a dark, empty room under cold fluorescent light."
+    },
+    {
+      "say": "It's a comforting thought. We all tell it to ourselves when a bill hits.",
+      "callout": "",
+      "visual": "Low angle silhouette of a person standing alone by a rain-slick skyscraper window at night."
+    },
+    {
+      "say": "Where does the extra cash go if future months always look the same?",
+      "callout": "",
+      "visual": "High angle shot of empty wet asphalt under a single sodium streetlamp."
+    },
+    {
+      "say": "Most people assume spending fixes itself automatically. They wait for a reset.",
+      "callout": "HOPE VS PLAN",
+      "visual": "Extreme wide shot of a solitary commuter walking down a massive concrete underpass."
+    },
+    {
+      "say": "That's optimism bias at work. It's the silent assumption that tomorrow pays for today.",
+      "callout": "",
+      "visual": "Cold fluorescent lights humming above an empty highway bridge at midnight."
+    },
+    {
+      "say": "Take a $6,000 credit card balance at 24% APR. Paying only the minimum takes 252 months.",
+      "callout": "252 MONTHS",
+      "visual": "Silhouette of a hand holding a dark plastic card against a backdrop of open water at dusk."
+    },
+    {
+      "say": "That's 21 years of waiting for a calendar page to save you.",
+      "callout": "21 YEARS",
+      "visual": "Extreme close-up of dark water rippling beneath the cold light of a rising moon."
+    },
+    {
+      "say": "Now look at the same balance when you actually commit $300 a month instead.",
+      "callout": "$6,000 VS $300",
+      "visual": "Low angle of a rusted steel ridge line cutting across a dark blue hour sky."
+    },
+    {
+      "say": "It drops to 26 months, and you save $10,887 in interest.",
+      "callout": "26 MONTHS",
+      "visual": "Extreme wide shot of a solitary tower edge fading into thick fog."
+    },
+    {
+      "say": "Hope isn't a strategy. Math doesn't care about next month.",
+      "callout": "",
+      "visual": "Silhouette of a person walking away down a dark, empty street under sodium light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close-up of wet asphalt reflecting a single cold streetlamp."
+    }
+  ],
+  "caption": "Hope is not a budget. Follow for the money rules school never taught you. #moneypsychology #personalfinance #debtfree #wealthmindset #smartmoney",
+  "description": "Optimism bias leads us to assume future spending will fix itself without a concrete plan. The numbers prove that waiting on the calendar costs decades.",
+  "hashtags": [
+    "#moneypsychology",
+    "#personalfinance",
+    "#debtfree",
+    "#wealthmindset",
+    "#smartmoney"
+  ],
+  "first_comment": "What's one expense you keep telling yourself you'll cut next month?",
+  "facts": [
+    {
+      "claim": "$6,000 credit card at 24% APR paying only the minimum takes 252 months and costs $10,887 in interest",
+      "basis": "$6,000 credit card at 24% APR paying only the minimum (1% + interest, min $25): 252 months (~21 years), $10,887 interest"
+    },
+    {
+      "claim": "Same $6,000 at 24% paying $300/month takes 26 months",
+      "basis": "Same $6,000 at 24% paying $300/month: 26 months, $1,739 interest"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A credit card balance and the false promise of a future reset.",
+    "big_question": "Where does the extra cash go if future months always look the same?",
+    "assume": "People assume spending fixes itself automatically.",
+    "reveal": "Optimism bias keeps the balance growing while you wait for a calendar reset.",
+    "rehook_beats": [
+      6,
+      8
+    ],
+    "payoff_beat": 9
+  }
+}

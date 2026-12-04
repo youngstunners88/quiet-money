@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s3-psychology-lending-to-family-can-cost-you-t",
+  "pillar": "psychology",
+  "topic": "Lending to Family Can Cost You the Money and the Relationship",
+  "day": "2026-12-04",
+  "slot": 3,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:37:20Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:40:43Z",
+      "seconds": 63.41,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Lending to Family Can Cost You the Money and the Relationship"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1055
+  },
+  "notes": []
+}

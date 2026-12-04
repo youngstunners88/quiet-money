@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-s12-math-the-hidden-drag-of-high-fee-mutu",
+  "pillar": "math",
+  "topic": "The hidden drag of high-fee mutual funds on a nest egg",
+  "day": "2026-12-04",
+  "slot": 12,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:20:03Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:21:56Z",
+      "seconds": 63.976,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "Comparing a 0.05% expense ratio to a 1.2% active fund fee over 30 years on a $100,000 starting balance.",
+    "hook": "Your mutual fund manager is taking a quiet 1% cut, and that tiny fee just cost you a brand new luxury car in retirement.",
+    "title": "The Hidden Cost of High Mutual Fund Fees"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 831
+  },
+  "notes": []
+}

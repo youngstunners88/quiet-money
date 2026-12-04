@@ -1,0 +1,109 @@
+{
+  "title": "The Pink Tax: Women's Versions Cost 7% More",
+  "hook_text": "SAME THING, PINK PRICE",
+  "beats": [
+    {
+      "say": "If it's pink, there's a chance you're paying extra for the color.",
+      "callout": "",
+      "visual": "A single pink razor standing upright on a black surface, hard spotlight, huge in frame."
+    },
+    {
+      "say": "In 2015, New York City's consumer affairs office compared nearly eight hundred products sold in men's and women's versions.",
+      "callout": "794 PRODUCTS",
+      "visual": "Store shelves at night, one aisle lit, the rest dark, shot down the aisle."
+    },
+    {
+      "say": "Ninety one brands, at two dozen stores.",
+      "callout": "91 BRANDS",
+      "visual": "Shopping bags lined up on a wet sidewalk under a neon sign, reflections in puddles."
+    },
+    {
+      "say": "On average, the women's version cost seven percent more.",
+      "callout": "+7% ON AVERAGE",
+      "visual": "Two identical shampoo bottles, one pink, one grey, side by side, studio light."
+    },
+    {
+      "say": "That's not a sale or a coupon. That's the full shelf price, every day.",
+      "callout": "FULL SHELF PRICE",
+      "visual": "A row of price tags under a cold shelf light, macro, shallow focus."
+    },
+    {
+      "say": "For personal care products, the gap was thirteen percent.",
+      "callout": "+13% PERSONAL CARE",
+      "visual": "A bathroom shelf with a single pink bottle glowing under a vanity light."
+    },
+    {
+      "say": "Even in the toy aisle, girls' toys cost more fifty five percent of the time. Boys' toys, eight percent.",
+      "callout": "55% VS 8%",
+      "visual": "A pink toy car and a blue toy car facing each other on a dark floor, low angle."
+    },
+    {
+      "say": "The myth is that you're paying for a different product. Often it's the same kind of product with a different label.",
+      "callout": "SAME KIND, NEW LABEL",
+      "visual": "A price tag swinging from a string in front of a blurred shelf, macro."
+    },
+    {
+      "say": "The study did say some gaps may have real causes, like different materials.",
+      "callout": "",
+      "visual": "Two fabric swatches, pink and grey, under a magnifying glass."
+    },
+    {
+      "say": "Same aisle, same ingredients on the back, different color on the front.",
+      "callout": "",
+      "visual": "Two bottles turned around showing their back labels, unreadable, side by side."
+    },
+    {
+      "say": "But you don't have to wait for anyone to fix it.",
+      "callout": "",
+      "visual": "A shopping cart alone in an empty parking lot at night, light rain."
+    },
+    {
+      "say": "Next time you shop, check the price per ounce on both versions, and buy the cheaper one if it does the job.",
+      "callout": "",
+      "visual": "A finger pointing at a shelf price label, macro, cool light."
+    },
+    {
+      "say": "Would you buy the men's version to save money? Yes or no?",
+      "callout": "",
+      "visual": "A pink bottle and a grey bottle on a scale, perfectly balanced, black background."
+    },
+    {
+      "say": "Over a lifetime of shopping, a few percent on everyday items is not small.",
+      "callout": "",
+      "visual": "A long supermarket receipt unrolling down a counter onto the floor."
+    }
+  ],
+  "caption": "New York City compared 794 products with men's and women's versions. Would you buy the men's version to save?\n\n#money #pinktax #shopping #personalfinance #moneymyths",
+  "description": "NYC Department of Consumer Affairs, From Cradle to Cane, December 2015. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#pinktax",
+    "#shopping",
+    "#personalfinance",
+    "#moneymyths"
+  ],
+  "first_comment": "Would you buy the men's version to save money?",
+  "facts": [
+    {
+      "claim": "794 products, 91 brands, 24 stores; women's 7% more on average; personal care 13%; girls' toys more 55% vs boys' 8%",
+      "basis": "NYC DCA 2015"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "",
+  "cover": {
+    "words": "SAME THING PINK PRICE",
+    "accent_word": "PINK",
+    "style": "frame",
+    "position": "middle",
+    "palette": [
+      "#FF3EA5",
+      "#120812",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}

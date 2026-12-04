@@ -1,0 +1,102 @@
+{
+  "title": "The Hidden 1% Fee That Steals $176K From Your Nest Egg",
+  "hook_text": "YOUR 1% FEE COSTS A LUXURY CAR",
+  "beats": [
+    {
+      "say": "Your mutual fund manager takes a quiet 1% cut, costing a luxury car in retirement.",
+      "callout": "",
+      "visual": "Silhouette of a luxury car fading into fog at blue hour, low angle, wet asphalt reflecting neon."
+    },
+    {
+      "say": "How much does that 1% fee really steal from your nest egg over thirty years in retirement?",
+      "callout": "1% FEE",
+      "visual": "Extreme wide of an empty highway stretching into fog at night, sodium lights lining the road."
+    },
+    {
+      "say": "Start with one hundred thousand dollars, earn seven percent annually compounded monthly for thirty years.",
+      "callout": "$100K START",
+      "visual": "Extreme close of a vault door opening, cold fluorescent light spilling onto steel."
+    },
+    {
+      "say": "Most investors assume a one percent fee barely dents long‑term returns despite decades of growth.",
+      "callout": "",
+      "visual": "High angle of a single pebble dropping into a dark pool under a single practical light."
+    },
+    {
+      "say": "At a one percent fee you finish with five hundred seventy‑four thousand three hundred forty‑nine dollars after fees.",
+      "callout": "$574,349",
+      "visual": "Extreme close of a calculator screen glowing $574,349 in a dim room, single practical light."
+    },
+    {
+      "say": "At a zero point zero five percent fee you keep seven hundred fifty thousand six hundred twenty‑six dollars after fees.",
+      "callout": "$750,626",
+      "visual": "Silhouette of a mountain ridge at sunrise, tiny human figure on ridge, fog cutting skyline."
+    },
+    {
+      "say": "That difference equals one hundred seventy‑six thousand two hundred seventy‑seven dollars in today's money — a new BMW.",
+      "callout": "$176,277 VS BMW",
+      "visual": "Low angle of a BMW parked on rain‑slick street at night, neon reflections."
+    },
+    {
+      "say": "The fee compounds each year, quietly eating a slice of your gains every single year.",
+      "callout": "",
+      "visual": "Extreme close of a snowball rolling down a wet asphalt slope, growing larger."
+    },
+    {
+      "say": "Switch to a zero point zero five percent index fund and keep that extra money starting today.",
+      "callout": "",
+      "visual": "High angle of a hand moving a gold coin from a jar labeled 'high fee' to a jar labeled 'low fee'."
+    },
+    {
+      "say": "Over thirty years that one percent fee costs you one hundred seventy‑six thousand two hundred seventy‑seven dollars — a luxury car.",
+      "callout": "$176,277 LOST",
+      "visual": "Silhouette of a luxury car dissolving into fog on an open highway at blue hour."
+    },
+    {
+      "say": "Follow now for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide of an open highway at night, headlights fading into distance."
+    },
+    {
+      "say": "Your future self will thank you for the switch every day.",
+      "callout": "",
+      "visual": "Low angle of a sunrise over a ridge line, tiny figure standing, light breaking."
+    }
+  ],
+  "caption": "A 1% fee looks tiny. Over 30 years it steals $176K — a luxury car.\n#money #personalfinance #investing #fees #compoundinterest",
+  "description": "A 1% mutual fund fee on a $100,000 portfolio earning 7% for 30 years leaves you with $574,349. The same portfolio at 0.05% grows to $750,626. The $176,277 gap equals the price of a luxury car.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#investing",
+    "#fees",
+    "#compoundinterest"
+  ],
+  "first_comment": "What fee does your fund charge, and have you checked the impact?",
+  "facts": [
+    {
+      "claim": "$100,000 at 7% for 30 years with a 1% fee ends at $574,349.",
+      "basis": "Fact sheet: $100,000 for 30 years at 7% minus a 1.00% annual fee = $574,349"
+    },
+    {
+      "claim": "$100,000 at 7% for 30 years with a 0.05% fee ends at $750,626.",
+      "basis": "Fact sheet: $100,000 for 30 years at 7% minus a 0.05% annual fee = $750,626"
+    }
+  ],
+  "source": "llm",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your mutual fund manager takes a quiet 1% cut, costing a luxury car in retirement.",
+    "big_question": "How much does that 1% fee really steal from your nest egg over thirty years in retirement?",
+    "assume": "Most investors assume a one percent fee barely dents long‑term returns despite decades of growth.",
+    "reveal": "At a one percent fee you finish with $574,349; at 0.05% you keep $750,626 — a $176,277 gap.",
+    "rehook_beats": [
+      6,
+      7,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

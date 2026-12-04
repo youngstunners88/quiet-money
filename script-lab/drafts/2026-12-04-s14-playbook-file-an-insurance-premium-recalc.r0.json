@@ -1,0 +1,92 @@
+{
+  "title": "Lower Your Auto Insurance Today",
+  "hook_text": "YOU'RE OVERPAYING CAR INSURANCE",
+  "beats": [
+    {
+      "say": "Drivers who cut their weekly commute often keep paying rates based on 12,000 miles until they manually update their odometer reading.",
+      "callout": "",
+      "visual": "Extreme wide shot of an empty asphalt highway vanishing into cold blue hour fog."
+    },
+    {
+      "say": "Why do insurers keep charging you for miles you never drove this year?",
+      "callout": "12,000 MILES",
+      "visual": "Low angle shot of a car dashboard speedometer glowing under sodium streetlights."
+    },
+    {
+      "say": "Most people assume your insurer tracks your actual driving habits automatically every single week.",
+      "callout": "AUTO VS MANUAL",
+      "visual": "Extreme close-up of a key turning in a dark vehicle ignition."
+    },
+    {
+      "say": "Step one. Open your insurer app or customer portal on your phone right now.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a hand holding a phone against a rain-slick skyscraper window."
+    },
+    {
+      "say": "Look for the mileage update section or document upload tab in your profile settings.",
+      "callout": "",
+      "visual": "Close-up of wet asphalt reflecting red tail lights in the dark."
+    },
+    {
+      "say": "How much cash are you losing by letting them guess your annual mileage?",
+      "callout": "YOUR MONEY",
+      "visual": "High angle shot of a dark empty multi-level parking garage under fluorescent tubes."
+    },
+    {
+      "say": "Step two. Take a clear photo of your current dashboard odometer numbers.",
+      "callout": "STEP TWO",
+      "visual": "Extreme close-up of a single practical light bulb swinging in a concrete stairwell."
+    },
+    {
+      "say": "Step three. Submit that photo through the portal to trigger a mileage audit.",
+      "callout": "STEP THREE",
+      "visual": "Silhouette of a person walking across a vast cold concrete underpass."
+    },
+    {
+      "say": "Insurers recalculate your premium the moment a lower annual mileage hits their desk.",
+      "callout": "RECALCULATE",
+      "visual": "Extreme wide shot of a solitary car taillight fading down a mountain ridge line at dusk."
+    },
+    {
+      "say": "Stop paying for miles you didn't drive and keep that cash in your own pocket.",
+      "callout": "",
+      "visual": "Low angle shot of a massive concrete bridge support under heavy rain."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark skyline cutting into a cold gray horizon at dawn."
+    }
+  ],
+  "caption": "Stop paying for miles you didn't drive. A quick odometer update takes two minutes and drops your auto insurance bill today. #money #personalfinance #budgeting #savingmoney #finance",
+  "description": "Drivers often overpay for car insurance because insurers base rates on old commute estimates. Submit your updated odometer reading today to drop your premium.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#budgeting",
+    "#savingmoney",
+    "#finance"
+  ],
+  "first_comment": "When was the last time you checked your annual mileage with your insurer?",
+  "facts": [
+    {
+      "claim": "Auto insurers base rates on estimated annual mileage like 12,000 miles until manually updated.",
+      "basis": "Standard insurance industry rating practice for annual mileage verification."
+    }
+  ],
+  "source": "llm",
+  "pillar": "playbook",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Drivers pay auto insurance rates based on old commute mileage.",
+    "big_question": "Why do insurers keep charging you for miles you never drove?",
+    "assume": "Your insurer automatically tracks your exact driving mileage every week.",
+    "reveal": "You must manually submit an odometer reading to trigger a premium recalculation.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 9
+  }
+}

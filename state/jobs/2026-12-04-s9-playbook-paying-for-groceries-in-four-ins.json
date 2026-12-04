@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins",
+  "pillar": "playbook",
+  "topic": "Paying for Groceries in Four Installments Is a Warning Light",
+  "day": "2026-12-04",
+  "slot": 9,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:36:57Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:40:25Z",
+      "seconds": 62.392,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Paying for Groceries in Four Installments Is a Warning Light"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1042
+  },
+  "notes": []
+}

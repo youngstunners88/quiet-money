@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s8-playbook-you-might-have-244-sitting-in-a",
+  "pillar": "playbook",
+  "topic": "You Might Have $244 Sitting in a Drawer",
+  "day": "2026-12-04",
+  "slot": 8,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:33:56Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:36:04Z",
+      "seconds": 62.146,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "You Might Have $244 Sitting in a Drawer"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1130
+  },
+  "notes": []
+}

@@ -1,0 +1,106 @@
+{
+  "title": "How a $20K Raise Disappears Instantly",
+  "hook_text": "RAISE VANISHES AFTER TAXES",
+  "beats": [
+    {
+      "say": "Your $20,000 raise vanishes once taxes and automatic lifestyle upgrades swallow the entire amount instantly.",
+      "callout": "",
+      "visual": "Extreme close-up of a crisp $20,000 check dissolving into smoke, sodium light, dark background."
+    },
+    {
+      "say": "You ask yourself where every single dollar of that raise actually goes each and every month.",
+      "callout": "",
+      "visual": "Low angle shot of a silhouette walking away from a glowing ATM at blue hour, fog cutting skyline."
+    },
+    {
+      "say": "Most people assume they’ll simply save the extra cash without thinking at all about consequences.",
+      "callout": "",
+      "visual": "High angle view of a hand tossing coins into a bottomless pit, cold fluorescent glow."
+    },
+    {
+      "say": "Assume you keep the full raise. Reality: taxes and automatic upgrades eat it all completely.",
+      "callout": "ASSUME VS REALITY",
+      "visual": "Extreme wide of a city highway at night, rain-slick asphalt, single practical light, tiny human against huge structure."
+    },
+    {
+      "say": "What if you redirected just $200 a month into a low‑cost index fund instead?",
+      "callout": "STEP ONE",
+      "visual": "Close-up of a finger tapping a smartphone screen showing an index fund ticker, blue hour reflection."
+    },
+    {
+      "say": "At 8% annual return for 30 years, $200 a month grows to $298,072 total.",
+      "callout": "$298,072",
+      "visual": "Silhouette against a rising sun, numbers $298,072 projected on mist, ridge line."
+    },
+    {
+      "say": "But lifestyle creep adds a $5 daily coffee habit costing $1,825 every single year.",
+      "callout": "$5 DAILY",
+      "visual": "Extreme close of a coffee cup steaming, $5 bill burning at edges, sodium light."
+    },
+    {
+      "say": "That same $5 daily habit invested would compound to $226,659 over 30 years easily.",
+      "callout": "$226,659",
+      "visual": "Low angle of a growing tree made of dollar bills, $226,659 glowing, fog cutting skyline."
+    },
+    {
+      "say": "And a $15 monthly subscription quietly drains $1,800 over a full decade unnoticed each year.",
+      "callout": "$1,800",
+      "visual": "High angle of a subscription card shredding into confetti, $1,800 falling, cold fluorescent."
+    },
+    {
+      "say": "So the raise builds zero net worth while tiny habits build six‑figure wealth over time.",
+      "callout": "",
+      "visual": "Extreme wide of a zero balance scale tipping, empty highway at night, single practical light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you and start winning today consistently.",
+      "callout": "",
+      "visual": "Silhouette of a person planting a seedling at dawn, ridge line, blue hour."
+    },
+    {
+      "say": "Your next raise can start compounding today if you protect it fiercely and early always.",
+      "callout": "",
+      "visual": "Close-up of a hand closing a folder labeled Future, sodium light, dark background."
+    }
+  ],
+  "caption": "Your raise shouldn't vanish. Learn the hidden math. #money #personalfinance #lifestylecreep #taxes #investing",
+  "description": "A $20,000 raise gets erased by taxes and automatic lifestyle upgrades. Investing just $200 a month could grow to $298,072 in 30 years, but daily habits like a $5 coffee cost $226,659 in lost wealth. Protect your raise and let it compound.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#lifestylecreep",
+    "#taxes",
+    "#investing"
+  ],
+  "first_comment": "What’s the first upgrade you made after a raise?",
+  "facts": [
+    {
+      "claim": "$200/month at 8% for 30 years grows to $298,072.",
+      "basis": "Fact sheet: $200/month invested for 30 years at 8%/yr (monthly compounding) = $298,072."
+    },
+    {
+      "claim": "$5 daily habit invested at 8% for 30 years becomes $226,659.",
+      "basis": "Fact sheet: $5/day habit = $1,825/year; invested monthly at 8% for 30 years = $226,659."
+    },
+    {
+      "claim": "$15 monthly subscription for 10 years totals $1,800.",
+      "basis": "Fact sheet: A $15/month subscription for 10 years = $1,800."
+    }
+  ],
+  "source": "llm",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your $20,000 raise disappears after taxes and lifestyle upgrades.",
+    "big_question": "Where does every dollar of that raise go?",
+    "assume": "Most people assume they’ll simply save the extra cash.",
+    "reveal": "Taxes and automatic upgrades eat the entire raise.",
+    "rehook_beats": [
+      5,
+      7,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}

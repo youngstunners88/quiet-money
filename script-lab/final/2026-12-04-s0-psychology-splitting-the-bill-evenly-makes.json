@@ -1,0 +1,122 @@
+{
+  "title": "Splitting the Bill Evenly Makes Everyone Order More",
+  "hook_text": "EVEN SPLITS COST MORE",
+  "beats": [
+    {
+      "say": "Splitting the bill evenly is how the careful eater ends up paying for everyone's steak.",
+      "callout": "",
+      "visual": "A single heavy steak knife lying across a white restaurant receipt, extreme close-up, low candlelight, deep red shadows."
+    },
+    {
+      "say": "In 2004, three economists tested it in a real restaurant with real lunches.",
+      "callout": "THE 2004 TEST",
+      "visual": "Overhead shot of one long empty dinner table set for six under a single hanging lamp in a dark room."
+    },
+    {
+      "say": "Groups of six strangers ordered. Some paid for their own meal. Others split the bill evenly.",
+      "callout": "SAME MENU",
+      "visual": "Six empty plates arranged in a perfect circle on black slate, shot from directly above."
+    },
+    {
+      "say": "Nobody could talk or coordinate. Everyone wrote their order alone, in silence, on a sheet of paper.",
+      "callout": "",
+      "visual": "A pencil and a blank order slip on a dark table, one beam of light, macro."
+    },
+    {
+      "say": "Paying alone, the average meal came to about thirty seven shekels.",
+      "callout": "37 SHEKELS ALONE",
+      "visual": "One small plate with a modest salad, isolated under a narrow spotlight on a dark wooden table."
+    },
+    {
+      "say": "Splitting evenly, it jumped to about fifty one.",
+      "callout": "51 SHEKELS SPLIT",
+      "visual": "A towering stack of dessert plates and glasses on a cramped table, warm light, shallow focus."
+    },
+    {
+      "say": "That is about thirty six percent more, just from changing who pays.",
+      "callout": "+36%",
+      "visual": "A restaurant bill held by two hands, curling in steam rising from a hot dish, macro lens."
+    },
+    {
+      "say": "And here's the twist. Nobody in the study was being greedy on purpose.",
+      "callout": "",
+      "visual": "Silhouette of a hand reaching for a menu against a glowing neon window at night."
+    },
+    {
+      "say": "And when the experimenters paid for everything, the average meal more than doubled.",
+      "callout": "FREE MEAL: 82",
+      "visual": "An overloaded table of dishes seen from above, steam rising, warm light."
+    },
+    {
+      "say": "Split six ways, a ten dollar dessert costs you about a dollar sixty seven. The table covers the rest.",
+      "callout": "$10 DESSERT = $1.67",
+      "visual": "A single glossy chocolate dessert on a plate, enormous in frame, lit like a jewel."
+    },
+    {
+      "say": "So everyone orders a bit more, and everyone pays for everyone else's extras.",
+      "callout": "",
+      "visual": "A crowded table seen through rain-streaked restaurant glass from the street at night, no faces."
+    },
+    {
+      "say": "The person who ordered the salad covers the difference without saying a word.",
+      "callout": "",
+      "visual": "A lone glass of water beside a small salad bowl at the end of a long, crowded table, cold blue light."
+    },
+    {
+      "say": "Which side are you on when the check arrives? Most people never say it out loud.",
+      "callout": "",
+      "visual": "A closed leather check folder in the center of a table, candle flickering beside it."
+    },
+    {
+      "say": "This week, try one sentence before anyone orders: let's each pay for what we get.",
+      "callout": "",
+      "visual": "A phone screen showing a calculator, face down on a tablecloth, a fork beside it, moody side light."
+    },
+    {
+      "say": "Even split, or pay for what you ate? Pick one and defend it in the comments.",
+      "callout": "",
+      "visual": "Two coins balanced on the edge of a wine glass, black background, sharp rim light."
+    }
+  ],
+  "caption": "Even split or pay for what you ate? A 2004 restaurant experiment picked a side.\n\n#money #personalfinance #splitthebill #moneyhabits #psychology",
+  "description": "Gneezy, Haruvy and Yafe, The Economic Journal, 2004: diners who split the bill evenly spent about 36% more. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#splitthebill",
+    "#moneyhabits",
+    "#psychology"
+  ],
+  "first_comment": "Even split or pay for what you ate?",
+  "facts": [
+    {
+      "claim": "37.3 NIS individual vs 50.9 NIS even split",
+      "basis": "Gneezy et al. 2004, Table 1"
+    },
+    {
+      "claim": "50.9/37.3 = 1.36",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "$10/6 = $1.67",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "",
+  "cover": {
+    "words": "EVEN SPLITS COST MORE",
+    "accent_word": "MORE",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FF4D2E",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}

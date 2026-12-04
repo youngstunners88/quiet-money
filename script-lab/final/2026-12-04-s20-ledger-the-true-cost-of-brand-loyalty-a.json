@@ -1,0 +1,92 @@
+{
+  "title": "The True Cost of Brand Loyalty at the Pump",
+  "hook_text": "$0.50 EXTRA VS $650 LOST",
+  "beats": [
+    {
+      "say": "You pay an extra $0.50 per gallon for premium fuel every time you pull up to the pump.",
+      "callout": "",
+      "visual": "Extreme close-up of a fuel nozzle dripping against wet asphalt under sodium light at night."
+    },
+    {
+      "say": "Why do millions of drivers burn thousands of extra dollars on fuel their cars do not need?",
+      "callout": "$0.50 VS $650",
+      "visual": "Low angle of a dark car silhouette idling under a flickering gas station canopy in the rain."
+    },
+    {
+      "say": "Most drivers assume higher octane means a cleaner engine and better mileage for a standard commuter car.",
+      "callout": "PREMIUM VS REGULAR",
+      "visual": "Extreme wide shot of an empty highway cutting through dark hills under a blue hour sky."
+    },
+    {
+      "say": "That is an expensive myth. If your manual asks for regular fuel, premium burns straight out the exhaust.",
+      "callout": "",
+      "visual": "Macro shot of a heavy steel engine block under cold fluorescent workshop lights."
+    },
+    {
+      "say": "Where does that wasted cash actually go over a standard year of driving 15,000 miles?",
+      "callout": "15,000 MILES",
+      "visual": "High angle shot of rain-slicked wet pavement reflecting a single distant amber streetlamp."
+    },
+    {
+      "say": "At 25 miles per gallon, that routine choice drains over $300 a year straight from your checking account.",
+      "callout": "$300 LOST",
+      "visual": "Silhouette of a lone driver's hands gripping a steering wheel against a dark windshield."
+    },
+    {
+      "say": "What happens if you route that exact difference into an index fund instead of a fuel tank?",
+      "callout": "",
+      "visual": "Extreme close-up of metal car keys dropping onto a cold concrete garage floor."
+    },
+    {
+      "say": "Invested monthly at 8% a year, that habit builds a real asset over time.",
+      "callout": "8% RETURN",
+      "visual": "Low angle shot of a massive concrete overpass slicing across a gray overcast sky."
+    },
+    {
+      "say": "At 30 years, that small monthly fuel difference turns into a six-figure ledger entry.",
+      "callout": "$149,036",
+      "visual": "Extreme wide shot of a solitary person walking across an empty concrete plaza at dusk."
+    },
+    {
+      "say": "Stop paying for a brand name your engine manual never asked for.",
+      "callout": "",
+      "visual": "Close-up of a fuel grade button clicked to regular grade under amber canopy lights."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "$149,036 VS $0",
+      "visual": "Cinematic silhouette of a lone figure standing at the edge of a high concrete rooftop."
+    }
+  ],
+  "caption": "Most drivers throw away hundreds of dollars a year on fuel their engine doesn't even use. #PersonalFinance #MoneyTips #CarTips #FinancialFreedom #WealthBuilding",
+  "description": "Calculating the true yearly cost of buying premium fuel for a standard car and showing how redirecting that cash changes your ledger over thirty years.",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyTips",
+    "#CarTips",
+    "#FinancialFreedom",
+    "#WealthBuilding"
+  ],
+  "first_comment": "Does your car manual require premium or regular fuel?",
+  "facts": [
+    {
+      "claim": "$100/month invested for 30 years at 8%/yr equals $149,036",
+      "basis": "Standard compound interest formula from the money fact sheet."
+    }
+  ],
+  "source": "llm",
+  "pillar": "ledger",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Paying an extra $0.50 per gallon for premium fuel at the pump.",
+    "big_question": "Why do drivers burn extra money on fuel their cars do not need?",
+    "assume": "Higher octane means a cleaner engine and better mileage for standard cars.",
+    "reveal": "If your manual asks for regular, premium burns straight out the exhaust.",
+    "rehook_beats": [
+      5,
+      7
+    ],
+    "payoff_beat": 9
+  }
+}

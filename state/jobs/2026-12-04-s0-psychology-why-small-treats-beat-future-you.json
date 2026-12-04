@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-s0-psychology-why-small-treats-beat-future-you",
+  "pillar": "psychology",
+  "topic": "Why Small Treats Beat Future You",
+  "day": "2026-12-04",
+  "slot": 0,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:16:12Z",
+      "words": 142
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:18:16Z",
+      "seconds": 61.725,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "angle": "Present bias can make immediate comfort outweigh distant rewards, and the honest catch is that good intentions often lose to the moment.",
+    "hook": "You chose the small treat today because the future you were still hypothetical.",
+    "title": "Why Small Treats Beat Future You"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 794
+  },
+  "notes": []
+}

@@ -1,0 +1,96 @@
+{
+  "title": "The Hidden Business Expenses Draining Your Cash Flow",
+  "hook_text": "MOST BUSINESSES FAIL FROM UNMANAGED LIABILITIES",
+  "beats": [
+    {
+      "say": "Most businesses fail not from a lack of revenue, but from unmanaged liabilities bleeding every dollar.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary concrete warehouse under a cold blue hour sky, low angle."
+    },
+    {
+      "say": "Where does the cash go when sales look strong on paper but the bank account stays empty?",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Close-up of wet asphalt reflecting sodium light on an empty street at night, high contrast."
+    },
+    {
+      "say": "Most owners assume every monthly bill keeps the operation running. That assumption is a silent profit leak.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a person standing at the edge of a high concrete parking deck, staring into fog."
+    },
+    {
+      "say": "An asset puts money in your pocket. A liability takes it out every single month without fail.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Extreme close-up of a heavy iron bolt rusting under cold fluorescent light in a dark room."
+    },
+    {
+      "say": "Look at a $3,000 credit card balance at 24% APR paying only the minimum. It drags on for 183 months.",
+      "callout": "183 MONTHS",
+      "visual": "Macro shot of dark water dripping slowly onto a cold steel plate, single practical light."
+    },
+    {
+      "say": "That minimum payment routine costs $4,887 in interest alone over those 15 years.",
+      "callout": "$4,887 INTEREST",
+      "visual": "Low angle shot of a massive concrete bridge support looming against a dark storm sky."
+    },
+    {
+      "say": "Now snap that timeline down. Paying $300 a month clears that same balance in just 12 months.",
+      "callout": "183 MONTHS VS 12 MONTHS",
+      "visual": "Extreme wide shot of an empty highway slicing through dark mountains under twilight."
+    },
+    {
+      "say": "That single adjustment saves thousands in pure interest waste. Your cash flow breathes immediately.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of a worker walking across a vast open loading dock under sodium vapor light."
+    },
+    {
+      "say": "Audit every single outgoing charge this week and label it strictly as an asset or a liability.",
+      "callout": "",
+      "visual": "Close-up of rain running down a cold glass windowpane at night, blurred city lights behind."
+    },
+    {
+      "say": "Strip away the silent drains from your monthly cash flow before they sink the whole operation.",
+      "callout": "",
+      "visual": "Low angle shot of a towering steel crane standing still against a heavy grey cloud cover."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a single amber light glowing in a massive dark industrial park at night."
+    }
+  ],
+  "caption": "Most businesses don't fail from low sales. They fail from silent liabilities bleeding every dollar. #money #personalfinance #business #cashflow #wealth",
+  "description": "Learn how to audit your business expenses and strip hidden liabilities from your monthly cash flow to protect your bottom line.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#business",
+    "#cashflow",
+    "#wealth"
+  ],
+  "first_comment": "What is the biggest monthly expense hiding in your business right now?",
+  "facts": [
+    {
+      "claim": "$3,000 credit card at 24% APR paying only the minimum takes 183 months and costs $4,887 interest",
+      "basis": "$3,000 credit card at 24% APR paying only the minimum (1% + interest, min $25): 183 months (~15 years), $4,887 interest"
+    },
+    {
+      "claim": "$3,000 credit card at 24% APR paying $300 a month takes 12 months and costs $381 interest",
+      "basis": "Same $3,000 at 24% paying $300/month: 12 months, $381 interest"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Unmanaged business liabilities bleeding every dollar of revenue.",
+    "big_question": "Where does the cash go when sales look strong?",
+    "assume": "Most owners assume every monthly bill keeps the operation running.",
+    "reveal": "A liability takes money out every month while assets put it in.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}

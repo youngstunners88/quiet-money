@@ -1,0 +1,105 @@
+{
+  "title": "Three Money Rules That Sound Wrong And Work",
+  "hook_text": "THREE MONEY RULES THAT SOUND WRONG AND WORK",
+  "beats": [
+    {
+      "say": "Three money rules that sound wrong and work.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary sodium streetlamp casting a long silhouette on rain-slick asphalt at blue hour."
+    },
+    {
+      "say": "Rule one: stop hunting for cheap prices when you have a $3,000 credit card balance.",
+      "callout": "$3,000 DEBT",
+      "visual": "Low angle shot of a rusted metal underpass cutting a cold gray sky."
+    },
+    {
+      "say": "Paying only the minimum leaves you trapped for 183 months, paying $4,887 in interest.",
+      "callout": "183 MONTHS",
+      "visual": "Extreme close up of heavy iron chain links rusted in freezing fog."
+    },
+    {
+      "say": "Being careful isn't clipping coupons. It's cutting the debt.",
+      "callout": "",
+      "visual": "High angle shot of empty highway lanes cutting through a dark ridge line."
+    },
+    {
+      "say": "Rule two: why does waiting ten years to invest destroy your future?",
+      "callout": "STARTING AT 25 VS 35",
+      "visual": "Silhouette of a lone tower edge piercing a heavy gray cloud."
+    },
+    {
+      "say": "Because starting at 25 instead of 35 with $200 a month at 8% leaves you with $698,202.",
+      "callout": "$698,000 VS $298,000",
+      "visual": "Extreme wide view of a cold open water horizon under an indigo sky."
+    },
+    {
+      "say": "Waiting ten years costs you $400,130 in missed compound growth.",
+      "callout": "10 YEARS LATE",
+      "visual": "Single practical light cutting through thick wet fog on a deserted bridge."
+    },
+    {
+      "say": "Rule three: what hides inside a 1.00% fund fee?",
+      "callout": "1% FEE COST",
+      "visual": "Low angle shot of a massive concrete pillar under a dark overpass."
+    },
+    {
+      "say": "$100,000 invested for 30 years at 7% minus that fee shrinks your final balance by over $176,000.",
+      "callout": "$574,000 VS $750,000",
+      "visual": "Extreme close up of dark storm water rippling against a concrete pylon."
+    },
+    {
+      "say": "Small fees quietly eat more than bad stock picks.",
+      "callout": "",
+      "visual": "High angle view of a wet asphalt parking lot under harsh fluorescent light."
+    },
+    {
+      "say": "Cheapness saves pennies. Smart math saves decades.",
+      "callout": "",
+      "visual": "Silhouette of a single person walking away on an empty highway at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide cinematic shot of a dark mountain ridge against a pale dawn sky."
+    }
+  ],
+  "caption": "Being careful with money isn't about being cheap. It's about math that works.\n\n#money #personalfinance #investing #wealth #debt",
+  "description": "Three counterintuitive money rules that fix your debt, investment timing, and hidden fund fees using exact math.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#investing",
+    "#wealth",
+    "#debt"
+  ],
+  "first_comment": "Which of these three rules surprised you the most?",
+  "facts": [
+    {
+      "claim": "$3,000 credit card at 24% APR paying only the minimum takes 183 months and costs $4,887 in interest.",
+      "basis": "Money Fact Sheet"
+    },
+    {
+      "claim": "Starting at 25 vs 35 with $200/month at 8% until 65 gives $698,202 vs $298,072, costing $400,130.",
+      "basis": "Money Fact Sheet"
+    },
+    {
+      "claim": "$100,000 for 30 years at 7% minus 1.00% annual fee is $574,349 vs 0.05% fee which is $750,626.",
+      "basis": "Money Fact Sheet"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Viewer's credit card debt and investment timeline.",
+    "big_question": "Why does being cheap fail while actual math wins?",
+    "assume": "Most people think saving every penny makes you rich.",
+    "reveal": "High interest debt and hidden fees destroy more wealth than small daily purchases.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 11
+  }
+}

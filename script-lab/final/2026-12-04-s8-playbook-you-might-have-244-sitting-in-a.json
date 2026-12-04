@@ -1,0 +1,109 @@
+{
+  "title": "You Might Have $244 Sitting in a Drawer",
+  "hook_text": "MONEY IN THE DRAWER",
+  "beats": [
+    {
+      "say": "There's a decent chance you're holding money you forgot was yours.",
+      "callout": "",
+      "visual": "A half-open kitchen drawer at night, a single gift card glowing inside under a shaft of light."
+    },
+    {
+      "say": "In a 2024 Bankrate survey, forty three percent of American adults had at least one unused gift card, voucher or store credit.",
+      "callout": "43% HAVE ONE",
+      "visual": "A messy junk drawer seen from above, cards, keys and receipts, one spotlight."
+    },
+    {
+      "say": "Among them, the average was two hundred forty four dollars.",
+      "callout": "$244 AVERAGE",
+      "visual": "A fan of plastic cards spread on a dark wooden table, macro."
+    },
+    {
+      "say": "Across the country, that's about twenty seven billion dollars sitting unused.",
+      "callout": "$27 BILLION",
+      "visual": "A mountain of plastic cards piled under a single bulb in a dark warehouse."
+    },
+    {
+      "say": "And thirty four percent of adults had already lost money on one, mostly from cards that expired or went missing.",
+      "callout": "34% LOST SOME",
+      "visual": "A gift card half buried in snow on a sidewalk at night."
+    },
+    {
+      "say": "Here's the uncomfortable part. Until you spend it, the store is holding your money.",
+      "callout": "",
+      "visual": "A shop shutter half closed at night, light spilling out underneath."
+    },
+    {
+      "say": "Stores like Walmart and Starbucks each hold more than a billion dollars in unused gift cards, according to Bankrate.",
+      "callout": "$1B+ UNUSED",
+      "visual": "A giant shopping mall at night seen from a high angle, lights on, car park empty."
+    },
+    {
+      "say": "So here's the ten minute fix for this week.",
+      "callout": "10-MINUTE FIX",
+      "visual": "A kitchen timer on a counter, morning light, shallow focus."
+    },
+    {
+      "say": "Step one: empty every drawer, wallet and email inbox, and pull out every card and code.",
+      "callout": "1. COLLECT",
+      "visual": "Hands emptying a wallet onto a table, cards sliding out, overhead shot."
+    },
+    {
+      "say": "Step two: check each balance on the store's website and write it on the card.",
+      "callout": "",
+      "visual": "A marker writing a number on the back of a card, macro."
+    },
+    {
+      "say": "Step three: keep them in your wallet and use them on things you were already going to buy.",
+      "callout": "",
+      "visual": "A grocery bag on a car seat at night, a card resting on top."
+    },
+    {
+      "say": "That's money back in your December budget without spending anything new.",
+      "callout": "",
+      "visual": "A wallet closing on a stack of cards, warm light, snow outside the window."
+    },
+    {
+      "say": "No new spending, no new budget, just money you already had.",
+      "callout": "",
+      "visual": "A wallet on a table beside a cup of tea, a window full of snow behind."
+    },
+    {
+      "say": "Gift cards: thoughtful gift or lazy gift? Pick one.",
+      "callout": "",
+      "visual": "One gift card standing upright on black, rim light."
+    }
+  ],
+  "caption": "43% of US adults have at least one unused gift card. Gift cards: thoughtful gift or lazy gift?\n\n#money #giftcards #personalfinance #moneyhabits #budgeting",
+  "description": "Bankrate survey of 2,373 US adults, September 2024, on unused gift cards. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#giftcards",
+    "#personalfinance",
+    "#moneyhabits",
+    "#budgeting"
+  ],
+  "first_comment": "Gift cards: thoughtful gift or lazy gift?",
+  "facts": [
+    {
+      "claim": "43%; $244 average; about $27 billion; 34% lost money (20% expired, 17% lost)",
+      "basis": "Bankrate/YouGov, Sep 2024"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "",
+  "cover": {
+    "words": "$244 IN THE DRAWER",
+    "accent_word": "$244",
+    "style": "stack",
+    "position": "lower",
+    "palette": [
+      "#FF9F1C",
+      "#101010",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "bebas"
+  },
+  "loop_map": {}
+}

@@ -1,0 +1,96 @@
+{
+  "title": "The Hidden Cost of High Mutual Fund Fees",
+  "hook_text": "YOUR FUND MANAGER TAKES A CUT",
+  "beats": [
+    {
+      "say": "Your mutual fund manager is taking a quiet 1% cut on your life savings.",
+      "callout": "",
+      "visual": "Extreme close-up of a brass key resting on a cold, rain-slicked concrete ledge at dusk."
+    },
+    {
+      "say": "Put $100,000 into a fund for 30 years. Where does that missing money actually go?",
+      "callout": "30 YEARS",
+      "visual": "Low angle shot of a solitary parking meter under a flickering sodium streetlight."
+    },
+    {
+      "say": "Most people assume a 1% fee is just the cost of having experts manage your portfolio.",
+      "callout": "1% FEE VS EXPERTS",
+      "visual": "Silhouette of a lone figure walking across a vast, empty concrete underpass."
+    },
+    {
+      "say": "That is false. A 1% annual fee is a massive leak in your boat.",
+      "callout": "",
+      "visual": "Extreme wide shot of a rusted steel bridge cutting through freezing blue hour fog."
+    },
+    {
+      "say": "Look at the exact math from the prospectus records. Why does one small number change your retirement?",
+      "callout": "1.00% VS 0.05%",
+      "visual": "Close-up of frosted wire glass pane with condensation dripping in cold light."
+    },
+    {
+      "say": "At 7% growth minus a 1.00% annual fee, your $100,000 turns into $574,349.",
+      "callout": "$574,349",
+      "visual": "High angle shot of dark, cold ocean water crashing against jagged black rocks."
+    },
+    {
+      "say": "Now swap that out for a 0.05% index fund fee. What is the actual difference?",
+      "callout": "0.05% INDEX",
+      "visual": "A single practical light bulb swinging slowly in an empty concrete room."
+    },
+    {
+      "say": "That same $100,000 grows to $750,626 when you slash the fee.",
+      "callout": "$750,626",
+      "visual": "Extreme close-up of heavy iron chain links resting on wet industrial asphalt."
+    },
+    {
+      "say": "The difference between those two numbers is $176,277.",
+      "callout": "$176,277",
+      "visual": "Low angle shot of a massive concrete bridge pier disappearing into heavy fog."
+    },
+    {
+      "say": "That tiny fee just cost you a brand new luxury car in retirement.",
+      "callout": "",
+      "visual": "Silhouette of a person standing alone at the edge of a vast, empty ridge line at twilight."
+    },
+    {
+      "say": "Keep your fees low and your wealth intact. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark highway stretching straight into a cold night horizon."
+    }
+  ],
+  "caption": "A 1% mutual fund fee sounds small, but over 30 years it silently drains six figures from your nest egg. Check your expense ratios today. #PersonalFinance #Investing #MoneyTips #WealthBuilding #QuietMoney",
+  "description": "Comparing a 1.00% active fund fee to a 0.05% index fund fee on $100,000 over 30 years reveals a massive $176,277 gap. Protect your retirement from hidden drag.",
+  "hashtags": [
+    "#PersonalFinance",
+    "#Investing",
+    "#MoneyTips",
+    "#WealthBuilding",
+    "#QuietMoney"
+  ],
+  "first_comment": "What is the expense ratio on your main retirement account right now?",
+  "facts": [
+    {
+      "claim": "$100,000 for 30 years at 7% minus a 1.00% annual fee equals $574,349",
+      "basis": "MONEY FACT SHEET"
+    },
+    {
+      "claim": "$100,000 for 30 years at 7% minus a 0.05% annual fee equals $750,626",
+      "basis": "MONEY FACT SHEET"
+    }
+  ],
+  "source": "llm",
+  "pillar": "math",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A $100,000 nest egg subjected to a 1% management fee over 30 years.",
+    "big_question": "Where does that missing money actually go?",
+    "assume": "Most people assume a 1% fee is just the cost of having experts manage your portfolio.",
+    "reveal": "A 1% annual fee drains $176,277 compared to a 0.05% index fund over 30 years.",
+    "rehook_beats": [
+      5,
+      7
+    ],
+    "payoff_beat": 9
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "title": "The Ownership Rule Most Record Deals Miss",
+  "hook_text": "TAKING AN UPFRONT FEE TRADES A FORTUNE FOR POCKET CHANGE",
+  "beats": [
+    {
+      "say": "Taking an upfront advance instead of equity trades a fortune for pocket change.",
+      "callout": "",
+      "visual": "Extreme close-up of a fountain pen signing a harsh paper document under a single bare bulb in a dark room."
+    },
+    {
+      "say": "At fifteen, one famous artist signed a standard record deal and lost control of her master recordings.",
+      "callout": "FEE VS EQUITY",
+      "visual": "Low angle shot of a massive concrete music hall exterior at night, wet asphalt reflecting sodium street lamps."
+    },
+    {
+      "say": "Why did she spend hundreds of millions of dollars six years later to buy them back?",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Silhouette of a lone worker walking across a massive industrial bridge under a cold blue twilight sky."
+    },
+    {
+      "say": "Most people assume upfront cash always beats a percentage of the underlying asset.",
+      "callout": "STEP ONE",
+      "visual": "Extreme wide shot of a fog-cut city skyline at dawn with a single orange tower beacon blinking."
+    },
+    {
+      "say": "The label kept the masters and sold the catalog for reportedly $300 million or more.",
+      "callout": "STEP TWO",
+      "visual": "High angle shot of a rainy asphalt highway intersection with no traffic, lit by harsh white overheads."
+    },
+    {
+      "say": "Because she held the publishing rights to her lyrics, she could legally re-record her entire past.",
+      "callout": "FROM → TO",
+      "visual": "Close-up of a heavy iron vault door handle in shadow, cold blue ambient light."
+    },
+    {
+      "say": "How did re-recording old albums unlock enough leverage to force a buyout?",
+      "callout": "",
+      "visual": "Extreme close-up of vinyl grooves rotating slowly under a harsh, low-angle sodium spotlight."
+    },
+    {
+      "say": "Fans flooded the new versions, shifting listening share and crashing the value of the original catalog.",
+      "callout": "ASSET VS EQUITY",
+      "visual": "Silhouette of a person standing at the edge of a concrete parking garage roof looking at dark clouds."
+    },
+    {
+      "say": "She bought back her masters outright with no strings attached and full financial autonomy.",
+      "callout": "",
+      "visual": "Low angle shot of a towering glass office facade reflecting a slate gray storm sky."
+    },
+    {
+      "say": "The honest catch is that pulling this off took six years of public conflict and hundreds of millions.",
+      "callout": "THE HONEST CATCH",
+      "visual": "Extreme close-up of a wet stone wall under a single sodium light in an empty alley."
+    },
+    {
+      "say": "This week, review your own contracts to see if you own the underlying asset or just the labor.",
+      "callout": "",
+      "visual": "Silhouette of a single person walking down the center of an empty highway at blue hour."
+    },
+    {
+      "say": "Taking an upfront fee trades a fortune for pocket change. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme wide shot of a quiet mountain ridge line against a cold winter sunrise."
+    }
+  ],
+  "caption": "Taking a flat fee instead of equity trades long-term upside for immediate cash. The math of ownership changes everything. #money #personalfinance #wealth #equity #finance",
+  "description": "Analyze how ownership and master recordings outperform upfront fees over the long term. Learn the real cost of trading equity for cash.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#wealth",
+    "#equity",
+    "#finance"
+  ],
+  "first_comment": "What contract are you reviewing for equity this week?",
+  "facts": [
+    {
+      "claim": "Signed with Big Machine at 15 and label kept master recordings",
+      "basis": "The Guardian, 2025-05-30; Research Brief"
+    },
+    {
+      "claim": "Catalog sold to Ithaca Holdings for around $300 million in 2019",
+      "basis": "Variety, 2025; Research Brief"
+    },
+    {
+      "claim": "Catalog sold to Shamrock Capital for reportedly $300 million or more",
+      "basis": "Variety; Billboard; Research Brief"
+    },
+    {
+      "claim": "Bought masters back in May 2025 with no strings attached",
+      "basis": "Reuters; The Verge; Variety; Research Brief"
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "An artist loses master recordings to a standard record deal",
+    "big_question": "Why did she spend hundreds of millions of dollars six years later to buy them back?",
+    "assume": "Most people assume upfront cash always beats a percentage of the underlying asset",
+    "reveal": "Owning the underlying publishing rights enabled re-recordings that forced a buyout",
+    "rehook_beats": [
+      7
+    ],
+    "payoff_beat": 9
+  }
+}

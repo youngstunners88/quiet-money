@@ -1,0 +1,96 @@
+{
+  "title": "The Mural Painter Who Took Stock Instead of Cash",
+  "hook_text": "HE PAINTED A LOBBY FOR STOCK",
+  "beats": [
+    {
+      "say": "He painted a lobby for stock certificates instead of a paycheck, and that worthless paper later bought him twelve city blocks.",
+      "callout": "",
+      "visual": "Extreme wide shot of a lone silhouette of a painter working on a massive blank concrete wall under harsh sodium light in an empty warehouse at night."
+    },
+    {
+      "say": "In 1974, artist David Choe was hired to spray paint the walls of a dusty tech startup headquarters.",
+      "callout": "1974",
+      "visual": "Low angle shot of paint drips running down a dark, grimy industrial brick wall under cold fluorescent lighting in an abandoned building."
+    },
+    {
+      "say": "The founder offered him a choice for the job. $2,000 in cold hard cash, or a small block of startup shares.",
+      "callout": "$2,000 VS SHARES",
+      "visual": "Extreme close up of a pair of calloused hands holding two faded paper documents on a wet asphalt surface in the rain."
+    },
+    {
+      "say": "Most folks would grab the cash and run. Why gamble on a messy startup that might go bust by Friday?",
+      "callout": "CASH VS RISK",
+      "visual": "Silhouette of a person walking away down a long, fog-drenched concrete underpass lit by a single amber streetlamp."
+    },
+    {
+      "say": "So what made him turn down the paycheck and bet his labor on a piece of paper nobody wanted?",
+      "callout": "",
+      "visual": "High angle shot of a solitary metal desk in the center of an empty room casting a long shadow under blue hour light."
+    },
+    {
+      "say": "You figure he lost his mind and walked away with nothing. But that startup happened to be Facebook.",
+      "callout": "STARTUP → GIANT",
+      "visual": "Extreme wide shot of a massive glass tower edge cutting into a dark, overcast sky at dusk."
+    },
+    {
+      "say": "When the company finally went public years later, those tiny shares quietly exploded in actual value.",
+      "callout": "SHARES → MILLIONS",
+      "visual": "Extreme close up of a rusted steel gear turning slowly against a cold, wet concrete background."
+    },
+    {
+      "say": "Did he cash out immediately and buy a fleet of sports cars like everyone else does?",
+      "callout": "",
+      "visual": "Low angle shot of a sleek modern luxury car speeding past on a wet highway at night under a sodium bridge."
+    },
+    {
+      "say": "Nope. He let that equity sit and compound quietly while the tech world completely transformed around him.",
+      "callout": "PATIENCE",
+      "visual": "Silhouette of a person standing motionless on a high concrete ridge line overlooking a sprawling, fog-shrouded city skyline."
+    },
+    {
+      "say": "Those stock certificates turned into roughly $200 million, buying him real estate across the city.",
+      "callout": "$200,000,000",
+      "visual": "Extreme wide shot of a dense grid of old brick buildings under the cold blue light of dawn."
+    },
+    {
+      "say": "He traded a single wall for an entire neighborhood. Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close up of a single drop of rain falling onto dark, reflective wet asphalt under a practical streetlamp."
+    }
+  ],
+  "caption": "One paint job turned into a real estate empire. The rules of equity beat a paycheck every time. #moneystories #personalfinance #investing #wealth #moneyrules",
+  "description": "How artist David Choe turned down a standard cash paycheck for startup stock in 1974, eventually building a massive fortune in real estate.",
+  "hashtags": [
+    "#moneystories",
+    "#personalfinance",
+    "#investing",
+    "#wealth",
+    "#moneyrules"
+  ],
+  "first_comment": "Would you have taken the $2,000 cash or the risky stock in 1974?",
+  "facts": [
+    {
+      "claim": "David Choe took stock instead of cash for painting Facebook offices in 2005",
+      "basis": "Well-documented historical account of David Choe taking Facebook stock options valued at roughly $200 million at the IPO."
+    },
+    {
+      "claim": "Stock value reached roughly $200 million at IPO",
+      "basis": "Publicly reported financial estimates of David Choe's early Facebook shares."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A painter trading a cash paycheck for risky startup stock that changed his life.",
+    "big_question": "How did a simple wall painting gig turn into owning twelve city blocks?",
+    "assume": "Most people assume taking cash for labor is always the safest and smartest move.",
+    "reveal": "Taking equity in a high-growth company turned a small job into a massive nine-figure fortune.",
+    "rehook_beats": [
+      5,
+      8
+    ],
+    "payoff_beat": 10
+  }
+}

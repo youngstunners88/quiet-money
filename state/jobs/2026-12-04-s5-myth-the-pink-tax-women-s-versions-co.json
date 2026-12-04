@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s5-myth-the-pink-tax-women-s-versions-co",
+  "pillar": "myth",
+  "topic": "The Pink Tax: Women's Versions Cost 7% More",
+  "day": "2026-12-04",
+  "slot": 5,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:35:34Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:40:06Z",
+      "seconds": 62.326,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "The Pink Tax: Women's Versions Cost 7% More"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1073
+  },
+  "notes": []
+}

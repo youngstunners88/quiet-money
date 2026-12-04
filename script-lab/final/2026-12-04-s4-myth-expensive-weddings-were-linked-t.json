@@ -1,0 +1,109 @@
+{
+  "title": "Expensive Weddings Were Linked to Shorter Marriages",
+  "hook_text": "BIG WEDDING, SHORT MARRIAGE?",
+  "beats": [
+    {
+      "say": "A bigger wedding does not buy a longer marriage. One study found something closer to the opposite.",
+      "callout": "",
+      "visual": "A towering white wedding cake in an empty, dark ballroom, a single spotlight, chairs stacked behind."
+    },
+    {
+      "say": "Two economists surveyed more than three thousand married Americans about what their weddings cost.",
+      "callout": "3,151 PEOPLE",
+      "visual": "Rows of empty folding chairs in a field at dusk, mist rolling in."
+    },
+    {
+      "say": "Compared with weddings costing five to ten thousand dollars, women who spent twenty thousand or more had one point six times the divorce risk.",
+      "callout": "$20K+ = 1.6X RISK",
+      "visual": "A crystal chandelier hanging over an empty dance floor, one bulb flickering out."
+    },
+    {
+      "say": "And the cheapest weddings? The pattern ran the other way.",
+      "callout": "",
+      "visual": "A single candle burning on a plain wooden table in a small chapel, everything else dark."
+    },
+    {
+      "say": "Men who spent under a thousand dollars had about half the risk.",
+      "callout": "UNDER $1K = HALF",
+      "visual": "A small bouquet of wildflowers on a courthouse bench, morning light."
+    },
+    {
+      "say": "Now the honest part. This is a link, not proof that the price causes anything.",
+      "callout": "A LINK, NOT PROOF",
+      "visual": "A magnifying glass resting on a printed table of numbers, dim lamp light."
+    },
+    {
+      "say": "Couples who spend less might simply be better matched.",
+      "callout": "",
+      "visual": "Two pairs of shoes side by side on a doorstep, rain-soaked, warm porch light."
+    },
+    {
+      "say": "Or a big wedding can start a marriage with debt, and the researchers found debt stress in the data too.",
+      "callout": "DEBT STRESS",
+      "visual": "A pile of unopened envelopes beside a champagne glass on a dark counter."
+    },
+    {
+      "say": "So what did go with lasting marriages? More guests, and taking a honeymoon at all, whatever it cost.",
+      "callout": "GUESTS + HONEYMOON",
+      "visual": "A long outdoor table under string lights at night, chairs pulled out, no faces."
+    },
+    {
+      "say": "Think about what that means. The guest list predicted more than the bar tab.",
+      "callout": "",
+      "visual": "Rows of name cards on a long table, blank, lit by string lights."
+    },
+    {
+      "say": "The people in the room mattered more than the price of the room.",
+      "callout": "PEOPLE OVER PRICE",
+      "visual": "An open barn door glowing with warm light in a dark snowy field."
+    },
+    {
+      "say": "If you're planning one, set the total before you see a single venue, and protect the guest list over the decorations.",
+      "callout": "",
+      "visual": "A handwritten budget on a napkin pinned under a wine glass, macro."
+    },
+    {
+      "say": "Small wedding or big wedding? Pick one.",
+      "callout": "",
+      "visual": "Two cake toppers facing each other on a black surface, rim light."
+    },
+    {
+      "say": "Spend on the people who show up, not on proving something to them.",
+      "callout": "",
+      "visual": "An empty dance floor with a single spotlight and confetti on the boards."
+    }
+  ],
+  "caption": "A study of 3,151 married people found the costliest weddings were not the longest marriages. Big or small?\n\n#money #wedding #marriage #personalfinance #moneymyths",
+  "description": "Francis-Tan and Mialon, Economic Inquiry, 2015. An association, not proof of cause. Sources in the research brief. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#wedding",
+    "#marriage",
+    "#personalfinance",
+    "#moneymyths"
+  ],
+  "first_comment": "Small wedding or big wedding?",
+  "facts": [
+    {
+      "claim": "3,151 ever-married adults; $20,000+ wedding 1.6x divorce hazard (women) vs $5,000-10,000; under $1,000 about half (men)",
+      "basis": "Francis-Tan and Mialon 2015"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "",
+  "cover": {
+    "words": "BIG WEDDING SHORT MARRIAGE",
+    "accent_word": "SHORT",
+    "style": "split",
+    "position": "lower",
+    "palette": [
+      "#E8C27A",
+      "#141414",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "anton"
+  },
+  "loop_map": {}
+}

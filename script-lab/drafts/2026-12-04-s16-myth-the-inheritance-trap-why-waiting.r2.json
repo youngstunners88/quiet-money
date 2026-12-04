@@ -1,0 +1,124 @@
+{
+  "title": "Why Waiting for Inheritance Costs You $400K",
+  "hook_text": "INHERITANCE WAIT DESTROYS WEALTH",
+  "beats": [
+    {
+      "say": "You delay investing $200 a month, betting a future inheritance will fund your retirement.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary figure on a rain-slick city bridge at blue hour, silhouetted against glowing skyline, tiny human against huge structure."
+    },
+    {
+      "say": "How much does that waiting actually cost you in lost compound growth over decades?",
+      "callout": "",
+      "visual": "Low angle view of a cracked piggy bank on wet asphalt under sodium light, coins spilling slowly."
+    },
+    {
+      "say": "Most people assume the inheritance will arrive intact and cover every financial shortfall.",
+      "callout": "",
+      "visual": "High angle of an empty highway at night, fog cutting the skyline, headlights fading into distance."
+    },
+    {
+      "say": "Starting ten years later at $200 monthly loses roughly $400,000 in potential gains.",
+      "callout": "WAIT VS INVEST",
+      "visual": "Extreme close-up of a ticking analog watch on a cold fluorescent desk, second hand jumping."
+    },
+    {
+      "say": "What if you invested that $200 right now instead of waiting for a windfall?",
+      "callout": "",
+      "visual": "Silhouette of a hand dropping a coin into a glass jar under single practical light, dust motes drifting."
+    },
+    {
+      "say": "At 8% for 30 years $200 monthly grows to about $298,000 in assets.",
+      "callout": "$298,000",
+      "visual": "Wide shot of a growing tree on a ridge line at dawn, roots spreading, symbolizing compound growth."
+    },
+    {
+      "say": "What if you increased the contribution to $500 a month and started today?",
+      "callout": "",
+      "visual": "Low angle of a stack of cash rising on a conveyor belt under sodium light, each bill larger."
+    },
+    {
+      "say": "At 8% for 30 years $500 monthly builds roughly $745,000, far exceeding any likely inheritance.",
+      "callout": "$745,000",
+      "visual": "Extreme wide of a massive vault door opening onto open water, light pouring out."
+    },
+    {
+      "say": "What happens if you only manage $100 a month but begin immediately?",
+      "callout": "",
+      "visual": "Close-up of a seedling pushing through cracked concrete on wet asphalt, morning dew."
+    },
+    {
+      "say": "At 8% for 30 years $100 monthly still reaches about $149,000, proving consistency beats luck.",
+      "callout": "$149,000",
+      "visual": "High angle of a spreadsheet glowing on a dark desk, numbers climbing steadily."
+    },
+    {
+      "say": "The rule: assume zero inheritance and build a standalone portfolio from your first paycheck.",
+      "callout": "",
+      "visual": "Silhouette of a person planting a flag on a tower edge at sunrise, tiny against vast sky."
+    },
+    {
+      "say": "Act as if you will receive zero dollars and invest consistently from now on.",
+      "callout": "ZERO INHERITANCE",
+      "visual": "Extreme close of a key turning in a lock, unlocking a dark room, single practical light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you and start today.",
+      "callout": "",
+      "visual": "Wide shot of an empty subway platform at blue hour, faint glow of arriving train."
+    },
+    {
+      "say": "Waiting for inheritance is the riskiest plan; build your own wealth instead.",
+      "callout": "",
+      "visual": "Low angle of a sunrise over a city skyline, fog cutting the towers, promise of new day."
+    }
+  ],
+  "caption": "Stop betting on a windfall. Build your own portfolio now. #money #personalfinance #inheritance #investing #wealthbuilding",
+  "description": "Many people delay investing because they expect an inheritance to solve their future. Data shows waiting ten years costs $400,000 in lost growth. The rule: assume zero inheritance and start investing today.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#inheritance",
+    "#investing",
+    "#wealthbuilding"
+  ],
+  "first_comment": "What’s the biggest money myth you’ve let go of?",
+  "facts": [
+    {
+      "claim": "Starting ten years later at $200/month loses roughly $400,000 in potential gains.",
+      "basis": "Fact sheet: Starting at 25 vs 35 with $200/month at 8% until 65 yields $698,202 vs $298,072, a $400,130 difference."
+    },
+    {
+      "claim": "$200/month for 30 years at 8% grows to about $298,000.",
+      "basis": "Fact sheet: $200/month invested for 30 years at 8% = $298,072."
+    },
+    {
+      "claim": "$500/month for 30 years at 8% builds roughly $745,000.",
+      "basis": "Fact sheet: $500/month invested for 30 years at 8% = $745,180."
+    },
+    {
+      "claim": "$100/month for 30 years at 8% reaches about $149,000.",
+      "basis": "Fact sheet: $100/month invested for 30 years at 8% = $149,036."
+    },
+    {
+      "claim": "Assuming zero inheritance and investing consistently builds independent wealth.",
+      "basis": "General principle supported by compound growth calculations above."
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "You delay investing $200 a month, betting a future inheritance will fund your retirement.",
+    "big_question": "How much does that waiting actually cost you in lost compound growth over decades?",
+    "assume": "Most people assume the inheritance will arrive intact and cover every financial shortfall.",
+    "reveal": "Starting ten years later at $200 monthly loses roughly $400,000 in potential gains.",
+    "rehook_beats": [
+      5,
+      7,
+      9
+    ],
+    "payoff_beat": 12
+  }
+}

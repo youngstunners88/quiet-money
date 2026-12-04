@@ -1,0 +1,110 @@
+{
+  "title": "Audit Hidden Liabilities To Escape The Rat Race",
+  "hook_text": "LIABILITIES BLEED YOUR BUSINESS EVERY MONTH",
+  "beats": [
+    {
+      "say": "Most businesses fail not from lack of revenue, but unmanaged liabilities silently bleeding every dollar each month.",
+      "callout": "",
+      "visual": "Extreme wide shot of a silent factory floor at blue hour, cold fluorescent light pooling on idle machinery."
+    },
+    {
+      "say": "Where does your cash disappear each month without you noticing the hidden leak?",
+      "callout": "",
+      "visual": "Low angle close-up of a leaking faucet dripping into a dark sink, sodium light reflecting on wet metal."
+    },
+    {
+      "say": "You track revenue closely, but expenses hide in subscriptions, fees, and idle inventory unnoticed each cycle.",
+      "callout": "",
+      "visual": "High angle view of a desk cluttered with subscription cards, receipts, and a dormant laptop, fog cutting the background."
+    },
+    {
+      "say": "Most owners assume cutting ad spend saves the most money quickly and easily.",
+      "callout": "",
+      "visual": "Silhouette of a business owner against a rain‑slick streetlamp, single practical light outlining a clipboard."
+    },
+    {
+      "say": "The real drain is recurring $15 tools that total $1,800 over ten years unnoticed.",
+      "callout": "$1,800",
+      "visual": "Extreme close-up of a $15 price tag on a software box, glowing faintly under cold fluorescent."
+    },
+    {
+      "say": "Next, audit every line item for asset versus liability status each quarter consistently.",
+      "callout": "ASSET VS LIABILITY",
+      "visual": "Wide shot of a printed spreadsheet spread across a table, blue hour light through a window."
+    },
+    {
+      "say": "Step one: list each monthly outlay and ask if it generates cash flow reliably.",
+      "callout": "STEP ONE",
+      "visual": "Close-up of a hand writing a list on a notebook, low angle, sodium glow on paper."
+    },
+    {
+      "say": "Step two: cancel or renegotiate anything that only costs money each month without return.",
+      "callout": "STEP TWO",
+      "visual": "Hand crossing out a line on the list, extreme close, cold fluorescent reflection."
+    },
+    {
+      "say": "Now redirect those freed dollars into a low‑cost index fund at 8% annually.",
+      "callout": "PAYCHECK → $200",
+      "visual": "Cash bills moving from a wallet into an index fund brochure, high angle, foggy background."
+    },
+    {
+      "say": "At 8% a year, $200 monthly becomes $117,804 in twenty years total invested.",
+      "callout": "$117,804",
+      "visual": "Time-lapse of a growing bar chart on a wall, extreme wide, tower edge silhouette."
+    },
+    {
+      "say": "That audit turns hidden liabilities into compounding assets you control today and tomorrow.",
+      "callout": "",
+      "visual": "Silhouette of a person standing on a ridge line at sunrise, open water behind, tiny human against huge structure."
+    },
+    {
+      "say": "It takes a weekend of spreadsheet work, not magic, to start now and see results.",
+      "callout": "",
+      "visual": "Weekend desk with laptop, coffee, spreadsheet, low angle, single practical light."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Empty highway at night, sodium lights stretching, tiny car disappearing."
+    }
+  ],
+  "caption": "Cut silent profit drains. Turn $15 tools into $117K. #money #personalfinance #business #ratrace #audit",
+  "description": "Most businesses lose money not from low sales but from unmanaged recurring costs. A simple asset‑vs‑liability audit reveals hidden $15 subscriptions that total $1,800 over ten years. Redirect those dollars into an 8% index fund and $200 monthly compounds to $117,804 in twenty years.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#business",
+    "#ratrace",
+    "#audit"
+  ],
+  "first_comment": "What recurring expense could you cancel this week?",
+  "facts": [
+    {
+      "claim": "A $15 monthly subscription totals $1,800 over ten years.",
+      "basis": "Fact sheet: $15/month subscription for 10 years = $1,800."
+    },
+    {
+      "claim": "$200 monthly invested at 8% for 20 years grows to $117,804.",
+      "basis": "Fact sheet: $200/month for 20 years at 8% = $117,804."
+    },
+    {
+      "claim": "At 24% APR, debt doubles every 3 years per Rule of 72.",
+      "basis": "Fact sheet: Rule of 72: at 24% debt doubles every 3 years."
+    }
+  ],
+  "source": "llm",
+  "pillar": "escape",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Business cash bleeding from hidden liabilities.",
+    "big_question": "Where does your cash disappear each month without you noticing the hidden leak?",
+    "assume": "Most owners assume cutting ad spend saves the most money quickly and easily.",
+    "reveal": "The real drain is recurring $15 tools that total $1,800 over ten years unnoticed.",
+    "rehook_beats": [
+      6,
+      9
+    ],
+    "payoff_beat": 11
+  }
+}
