@@ -2,637 +2,672 @@
  "day": "2026-12-04",
  "videos": [
   {
-   "script": "script-lab/final/_seed-shadow-01-bank-pays-40.json",
+   "script": "script-lab/final/_seed-shadow-01-starbucks-bank.json",
    "pillar": "math",
    "slot": 31,
-   "job": "2026-12-04-s31-math-your-bank-pays-you-40-interest-o",
-   "title": "Your Bank Pays You $40 Interest on $10,000",
+   "job": "2026-12-04-s31-math-starbucks-holds-1-75-billion-of",
+   "title": "Starbucks Holds $1.75 Billion of Your Money",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat01.jpg",
-     "prompt": "Extreme close-up of a bank vault door wheel in hard side light, deep black shadow filling half the frame, cold steel. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat01.jpg",
+     "prompt": "A glowing green neon circle sign seen through rain-streaked glass at night, no people, extreme close-up. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat02.jpg",
+     "prompt": "A phone lying face up on a dark wet counter, screen a blank warm glow, steam drifting past. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat03.jpg",
-     "prompt": "A cash drawer sliding shut in a dark teller booth, thin line of amber light through the gap. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat03.jpg",
+     "prompt": "A cash drawer closed and locked in a dark cafe, one brass key hanging just out of frame. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat05.jpg",
+     "prompt": "A single espresso machine lit like a furnace in a dark empty cafe, long shadow across the floor. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat06.jpg",
-     "prompt": "Two glass jars on black, one almost empty, one overflowing with coins, side lit. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat06.jpg",
+     "prompt": "A river of tail lights on a night highway, long exposure, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat07.jpg",
-     "prompt": "Looking straight up at a dark glass skyscraper at night, rain streaking, a few lit windows. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat07.jpg",
+     "prompt": "A huge stack of cash wrapped in paper bands on black stone, one beam of light from above. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat08.jpg",
-     "prompt": "A shadow of a tall building stretched across an empty plaza at blue hour, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat08.jpg",
+     "prompt": "A drawer full of forgotten plastic cards in a dark closet, a thin line of light across them. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat12.jpg",
-     "prompt": "A door ajar at the end of a black hallway, bright light spilling across the floor. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat13.jpg",
-     "prompt": "A thin red line of light under a closed door in total darkness. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-your-bank-pays-you-40-interest-o/beat14.jpg",
-     "prompt": "A single suitcase sitting under a streetlamp on wet night asphalt, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    }
-   ]
-  },
-  {
-   "script": "script-lab/final/_seed-shadow-02-one-percent-fee.json",
-   "pillar": "math",
-   "slot": 32,
-   "job": "2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3",
-   "title": "A 1% Fee Costs You $106,000 Over 30 Years",
-   "beats": [
-    {
-     "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat01.jpg",
-     "prompt": "A single thin crack of light across a black marble floor, extreme close-up, long shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat07.jpg",
-     "prompt": "A dark hand-shaped shadow reaching across a polished desk toward a ledger, no face. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat09.jpg",
+     "prompt": "A glass of water draining slowly beside a clock, dark background, cold light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat10.jpg",
-     "prompt": "A printer in a dark office feeding a blank page, one desk lamp, rain on the window. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat10.jpg",
+     "prompt": "A single coin standing on its edge on a black marble table. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat11.jpg",
-     "prompt": "A revolving door spinning at night in an empty glass lobby, motion blur, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat11.jpg",
+     "prompt": "A runway at night with blue edge lights stretching to a vanishing point. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat12.jpg",
-     "prompt": "A magnifying glass held over a blank sheet of paper on black, a single warm light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat13.jpg",
-     "prompt": "Two doors in a dark corridor, one narrow, one wide, hard light from the left. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-math-a-1-fee-costs-you-106-000-over-3/beat14.jpg",
-     "prompt": "A locked safe in a dark room with a thin gold line of light around its door. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s31-math-starbucks-holds-1-75-billion-of/beat12.jpg",
+     "prompt": "An airplane tail fin lit in a dark hangar, no markings, rain on the concrete. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-03-buy-borrow-die.json",
+   "script": "script-lab/final/_seed-shadow-02-airline-miles-loan.json",
    "pillar": "story",
+   "slot": 32,
+   "job": "2026-12-04-s32-story-the-airline-that-borrowed-billio",
+   "title": "The Airline That Borrowed Billions Against Its Miles",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat01.jpg",
+     "prompt": "A grounded jet in the dark with its engine covers on, rain on the tarmac, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat02.jpg",
+     "prompt": "A thick black vault door with a thin line of amber light under it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat03.jpg",
+     "prompt": "A thick bundle of cash bound with black tape in a dark room, single lamp. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat04.jpg",
+     "prompt": "A tower made of small gold tokens in a dark room, light raking from the side. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat05.jpg",
+     "prompt": "A credit card half sliding out of a black leather wallet, edge light only. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat06.jpg",
+     "prompt": "Long exposure of night traffic on a bridge, light trails, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat07.jpg",
+     "prompt": "An empty airplane seat seen from the aisle in dim blue cabin light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat08.jpg",
+     "prompt": "A tall iron fence around a dark building, floodlights, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat09.jpg",
+     "prompt": "A price board in a dark airport with blank rectangles of light, no readable text. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat10.jpg",
+     "prompt": "An hourglass nearly empty on a dark surface, side lit. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat11.jpg",
+     "prompt": "A single suitcase on a baggage carousel in an empty airport at night. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat12.jpg",
+     "prompt": "A grocery shelf in the dark with one box lit, the rest in shadow. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s32-story-the-airline-that-borrowed-billio/beat13.jpg",
+     "prompt": "A cereal box sized shape in a dark pantry, one slice of light across it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/final/_seed-shadow-03-shrinkflation-math.json",
+   "pillar": "math",
    "slot": 33,
-   "job": "2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a",
+   "job": "2026-12-04-s33-math-a-16-ounce-box-quietly-became-14",
+   "title": "A 16 Ounce Box Quietly Became 14.5: The Math",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat01.jpg",
+     "prompt": "A cardboard box shaped shadow with a bite taken out of its edge, black background, hard light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat02.jpg",
+     "prompt": "A grocery aisle at night, only one shelf lit, rows of identical boxes fading to black. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat04.jpg",
+     "prompt": "A smaller weight beside a bigger one on a black table, hard top light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat05.jpg",
+     "prompt": "A thermometer in extreme close-up, red line rising, dark background. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat06.jpg",
+     "prompt": "A blank price shelf label glowing faintly in a dark aisle, no readable text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat07.jpg",
+     "prompt": "A foggy window with one clear circle wiped in it, night street beyond. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat08.jpg",
+     "prompt": "A long receipt curling off a counter in dark light, no readable text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat09.jpg",
+     "prompt": "A thin strip of tiny printed numbers on a shelf edge, extreme macro, shallow focus. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat10.jpg",
+     "prompt": "A thumb pressing a calculator button in the dark, only the lit buttons visible. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat11.jpg",
+     "prompt": "Two plain boxes side by side under one hanging lamp, black backdrop. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat12.jpg",
+     "prompt": "A single key hanging in the dark, swaying slightly. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-math-a-16-ounce-box-quietly-became-14/beat13.jpg",
+     "prompt": "A tall glass tower at night with one floor lit, rain streaking the glass. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/final/_seed-shadow-04-buy-borrow-die.json",
+   "pillar": "story",
+   "slot": 34,
+   "job": "2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a",
    "title": "Buy, Borrow, Die: How the Wealthy Avoid Selling",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat01.jpg",
-     "prompt": "A dark mansion window at night with one lit room, rain on the glass, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat01.jpg",
+     "prompt": "A dark mansion window at night with one room lit, rain on the glass, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat02.jpg",
-     "prompt": "A stock exchange floor emptied after close, dim lights, papers on the floor. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat02.jpg",
+     "prompt": "A stock exchange floor after close, empty chairs, dim lights. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat03.jpg",
      "prompt": "A glass tower of poker chips on a dark table, one side catching light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat04.jpg",
-     "prompt": "A single red marker line drawn across a dark ledger page, macro. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat04.jpg",
+     "prompt": "A thick red line drawn across a black ledger page, macro. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat05.jpg",
      "prompt": "A heavy iron gate closing in a stone alley at night, long shadow. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat06.jpg",
-     "prompt": "A key turning slowly in an old brass lock, extreme close-up, amber glow. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat06.jpg",
+     "prompt": "A key turning slowly in an old brass lock, amber glow. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat07.jpg",
-     "prompt": "A bridge at night, cables lit, fog below, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat07.jpg",
+     "prompt": "A long black car parked under a bridge in the rain, empty. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat08.jpg",
-     "prompt": "A long black car parked under a bridge in the rain, no driver visible, headlights off. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat08.jpg",
+     "prompt": "A single candle on a dark wooden table, smoke curling up. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat09.jpg",
-     "prompt": "A single candle on a dark wooden table, a smoke curl rising. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat09.jpg",
      "prompt": "An old wooden box opening on black velvet, soft light inside. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat10.jpg",
+     "prompt": "A tightrope over a dark gorge, thick fog, tiny anonymous figure. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat11.jpg",
-     "prompt": "A tightrope stretched across a dark gorge, heavy fog, tiny and anonymous. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat11.jpg",
+     "prompt": "An empty boardroom table seen from its end, city lights behind glass. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat12.jpg",
-     "prompt": "An empty executive boardroom table seen from the end, city lights through glass. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat12.jpg",
+     "prompt": "Two doors at the end of a corridor, one lit, one dark. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat13.jpg",
-     "prompt": "Two doors at the end of a corridor, one lit one dark, symmetrical, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat13.jpg",
+     "prompt": "A single lit window high on a dark apartment block, rain. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s33-story-buy-borrow-die-how-the-wealthy-a/beat14.jpg",
-     "prompt": "A single lit window on the top floor of a dark tower, rain streaks, wide shot. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-story-buy-borrow-die-how-the-wealthy-a/beat14.jpg",
+     "prompt": "A dark apartment block at dusk, rows of windows, a few glowing. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-04-rental-paper-loss.json",
+   "script": "script-lab/final/_seed-shadow-05-rental-paper-loss.json",
    "pillar": "math",
-   "slot": 34,
-   "job": "2026-12-04-s34-math-how-a-rental-loses-money-on-pape",
+   "slot": 35,
+   "job": "2026-12-04-s35-math-how-a-rental-loses-money-on-pape",
    "title": "How a Rental Loses Money on Paper and Still Wins",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat01.jpg",
      "prompt": "A dark apartment block at dusk, rows of windows, a few lit, rain on the street. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat02.jpg",
-     "prompt": "A cracked concrete wall in a stairwell, hard overhead light, deep shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat02.jpg",
+     "prompt": "A cracked concrete wall in a stairwell, hard overhead light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat03.jpg",
-     "prompt": "An old clock face on a dark wall, hands stopped, side light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat07.jpg",
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat06.jpg",
      "prompt": "A flat rooftop at night with a water tank, sodium light, rain. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat09.jpg",
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat08.jpg",
      "prompt": "A row of mailboxes in a dark hallway, one door open, amber light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat10.jpg",
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat09.jpg",
      "prompt": "A red warning light in a dark engine room, tiny and sharp. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat10.jpg",
+     "prompt": "A closed door with a light line beneath it in a dark corridor. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat11.jpg",
-     "prompt": "Gears turning inside an open watch in extreme macro, brass and shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat11.jpg",
+     "prompt": "Gears turning inside an open watch, brass and shadow, macro. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat12.jpg",
-     "prompt": "Two receipts side by side on a dark table, no text, hard light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat12.jpg",
+     "prompt": "Two receipts on a dark table, no readable text, hard light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat13.jpg",
-     "prompt": "A long ledger book open on a dark desk, lamp pooling light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat13.jpg",
+     "prompt": "A thin red line on a black screen sloping downward, no text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s34-math-how-a-rental-loses-money-on-pape/beat14.jpg",
-     "prompt": "A desk drawer cracked open in a dark room, an envelope glowing inside. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-math-how-a-rental-loses-money-on-pape/beat14.jpg",
+     "prompt": "A single umbrella lying open on wet black pavement. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-05-401k-match.json",
+   "script": "script-lab/final/_seed-shadow-06-tax-loss-harvest.json",
    "pillar": "playbook",
-   "slot": 35,
-   "job": "2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1",
-   "title": "Skipping Your 401k Match Is an $1,800 Pay Cut",
+   "slot": 36,
+   "job": "2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t",
+   "title": "Sell a Loser, Cancel a Winner's Tax Bill",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat01.jpg",
-     "prompt": "A paycheck envelope on black, half of it sealed in shadow, extreme close-up. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat01.jpg",
+     "prompt": "A single red candlestick shaped shadow on a dark wall, hard light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat02.jpg",
-     "prompt": "A lone office window at night with one desk lamp on, city below, no people. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat02.jpg",
+     "prompt": "A pair of scales balanced in a dark room, one coin on each side. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat03.jpg",
-     "prompt": "A coin being split in half by a thin blade of light on black. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat03.jpg",
+     "prompt": "A tall gold coin stack catching light in a dark room. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat04.jpg",
-     "prompt": "A tall stack of coins, hard side light, dark background. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat04.jpg",
+     "prompt": "A thin red line across black paper, extreme close-up. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat05.jpg",
-     "prompt": "A second smaller stack sliding into frame beside the first, motion blur. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat05.jpg",
+     "prompt": "A shorter coin stack toppled on a black table. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat06.jpg",
-     "prompt": "A sprinting shadow cast on a brick wall at sunset, no face. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat06.jpg",
+     "prompt": "A candle snuffed out, thin smoke curling in a dark room. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat07.jpg",
-     "prompt": "A locked metal cabinet in a dark office, one key just out of reach. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat07.jpg",
+     "prompt": "A paycheck shaped shadow shrinking on a wall, dark room. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat08.jpg",
-     "prompt": "An untouched plate on a long dark dining table, candle behind it. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat08.jpg",
+     "prompt": "A staircase of lit steps going up into darkness. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat09.jpg",
-     "prompt": "A staircase going up into darkness, each step lit in turn. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat09.jpg",
+     "prompt": "Two nearly identical doors side by side in a dark corridor. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat10.jpg",
-     "prompt": "A magnifying glass over blank paper, black background, warm lamp. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat10.jpg",
+     "prompt": "A calendar page flipping in macro, no readable text, dark. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat11.jpg",
-     "prompt": "A thumb about to press a glowing switch on a dark panel, no face. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat11.jpg",
+     "prompt": "A locked box inside a larger locked box on a dark table. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat12.jpg",
-     "prompt": "A river of light trails on a night highway, long exposure. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat12.jpg",
+     "prompt": "A hand hovering over a switch in the dark, no face. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat13.jpg",
-     "prompt": "A thin sliver of light along a dark horizon, ocean below, very wide. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat13.jpg",
+     "prompt": "A calendar on a black wall showing only a lit corner, no text. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s35-playbook-skipping-your-401k-match-is-an-1/beat14.jpg",
-     "prompt": "A single door standing alone in an empty dark field, light behind it. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-playbook-sell-a-loser-cancel-a-winner-s-t/beat14.jpg",
+     "prompt": "Three doors in a dark hall, each with a thin light line under it. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-06-inflation-halves.json",
-   "pillar": "math",
-   "slot": 36,
-   "job": "2026-12-04-s36-math-at-3-inflation-your-cash-loses-h",
-   "title": "At 3% Inflation, Your Cash Loses Half Its Power",
+   "script": "script-lab/final/_seed-shadow-07-hsa-triple.json",
+   "pillar": "playbook",
+   "slot": 37,
+   "job": "2026-12-04-s37-playbook-the-account-that-skips-tax-three",
+   "title": "The Account That Skips Tax Three Times",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat01.jpg",
-     "prompt": "A single hundred dollar bill burning slowly at the edge on a dark table, close-up. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat01.jpg",
+     "prompt": "A heavy steel door cracked open with white light spilling through, dark corridor. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat02.jpg",
-     "prompt": "A chalkboard wall in a dark classroom with no readable writing, one lamp. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat02.jpg",
+     "prompt": "A first aid kit on a black table lit from one side, no text. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat03.jpg",
+     "prompt": "A hand dropping a coin into a dark jar, macro, droplet splash. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat04.jpg",
+     "prompt": "A thin stack of paper being fed into a shredder, motion blur. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat05.jpg",
-     "prompt": "A grocery store aisle at night, lights half off, no people, long perspective. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat05.jpg",
+     "prompt": "A conveyor in a dark factory carrying small grey boxes, one skipped. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat06.jpg",
+     "prompt": "A glowing brass key on black velvet, hard light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat07.jpg",
-     "prompt": "A dark rain puddle reflecting a lone streetlamp, extreme low angle. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat07.jpg",
+     "prompt": "A plant growing from a crack in a concrete floor, shaft of light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat08.jpg",
-     "prompt": "A melting ice block on a dark metal table, warm light from one side. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat08.jpg",
+     "prompt": "An open palm holding a small glowing seed, no face visible. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat09.jpg",
-     "prompt": "A fire extinguisher on a red wall in a dark hallway, hard light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat09.jpg",
+     "prompt": "A ruler laid across a dark wooden desk, hard rim light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat10.jpg",
-     "prompt": "A runner's silhouette on a wet track at dusk, motion blur, no face. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat10.jpg",
+     "prompt": "A staircase leading to a bright doorway at the end of a dark hall. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat11.jpg",
-     "prompt": "A long wide field of tall grass with a storm cloud wall behind it. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat11.jpg",
+     "prompt": "A mail slot with a thin line of light, dark door. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat12.jpg",
-     "prompt": "A single chess piece on a black board, hard shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat13.jpg",
-     "prompt": "A figure of silhouette cast across a dark stairwell, no face. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s36-math-at-3-inflation-your-cash-loses-h/beat14.jpg",
-     "prompt": "A single house key resting on dark wet pavement under a streetlight. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-playbook-the-account-that-skips-tax-three/beat12.jpg",
+     "prompt": "A suburban house at dusk with a single window lit, wet street, no people. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-07-mortgage-melts.json",
-   "pillar": "math",
-   "slot": 37,
-   "job": "2026-12-04-s37-math-why-a-2-528-mortgage-payment-get",
-   "title": "Why a $2,528 Mortgage Payment Gets Cheaper Every Year",
-   "beats": [
-    {
-     "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat01.jpg",
-     "prompt": "A house at dusk with one window lit, wet lawn, shot from low angle, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat05.jpg",
-     "prompt": "A wall of old brick with a faded ladder shadow, side light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat07.jpg",
-     "prompt": "A scale with a heavy weight on one pan and a feather on the other, dark room. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat08.jpg",
-     "prompt": "A rain soaked bridge at night, headlights streaking, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat09.jpg",
-     "prompt": "A single stuck elevator light blinking in a dark hallway. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat11.jpg",
-     "prompt": "Two candles side by side, one almost out, one burning high, black background. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat12.jpg",
-     "prompt": "A glass door opening to a rain-slicked rooftop terrace at night, no people. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat13.jpg",
-     "prompt": "A wide shot of an empty highway at night, one pair of tail lights vanishing. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s37-math-why-a-2-528-mortgage-payment-get/beat14.jpg",
-     "prompt": "A single paper airplane resting on wet pavement, shadow stretched long. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    }
-   ]
-  },
-  {
-   "script": "script-lab/final/_seed-shadow-08-first-payment.json",
+   "script": "script-lab/final/_seed-shadow-08-home-sale-exclusion.json",
    "pillar": "myth",
    "slot": 38,
-   "job": "2026-12-04-s38-myth-your-first-mortgage-payment-pays",
-   "title": "Your First Mortgage Payment Pays Only $362 of the Loan",
+   "job": "2026-12-04-s38-myth-the-tax-rule-that-erases-500-000",
+   "title": "The Tax Rule That Erases $500,000 of Home Profit",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat01.jpg",
-     "prompt": "A fresh grey concrete foundation slab in the rain at dawn, wide, no people. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat01.jpg",
+     "prompt": "A house at dusk with one window lit and a wet empty street, no people. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat02.jpg",
-     "prompt": "A black ink stain spreading across a pale desk blotter, macro. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat02.jpg",
+     "prompt": "A heavy law book closed on a dark desk, a lamp behind it. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat03.jpg",
-     "prompt": "A thirty step staircase in a dark tunnel, lights in a line. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat03.jpg",
+     "prompt": "Two keys side by side on black velvet, one larger, hard light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat04.jpg",
-     "prompt": "A conveyor belt carrying small grey boxes in a dark warehouse, one lit. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat04.jpg",
+     "prompt": "A calendar page with two circled squares glowing, no readable text. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat05.jpg",
-     "prompt": "A line of dominoes in a dark room, the first just starting to fall. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat05.jpg",
+     "prompt": "A for sale sign shaped shadow on a lawn at night, no text. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat06.jpg",
-     "prompt": "A dawn sun slowly rising over a dark industrial skyline, very wide. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat06.jpg",
+     "prompt": "A heavy iron gate closing across a dark driveway. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat07.jpg",
-     "prompt": "A huge pile of coins beside a small house model on a black table. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat07.jpg",
+     "prompt": "A front door opening onto bright light in a dark hallway. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat08.jpg",
-     "prompt": "A scale model house dwarfed by a coin stack, hard light, low angle. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat08.jpg",
+     "prompt": "A dark living room under renovation, one work light, dust in the air, no people. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat09.jpg",
-     "prompt": "A circular drain in a dark concrete floor, water swirling, top-down. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat09.jpg",
+     "prompt": "A red warning light in a dark hallway. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat10.jpg",
-     "prompt": "A hallway of identical closed doors in a dim building, one lit at the end. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat10.jpg",
+     "prompt": "A wide empty street at dusk with wet pavement, single streetlamp. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat11.jpg",
-     "prompt": "A hand-sized hammer resting on an anvil in orange forge glow, no person. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat11.jpg",
+     "prompt": "A shoebox of receipts under a single lamp, no readable text. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat12.jpg",
-     "prompt": "A calendar flipping in extreme macro, only the shadow of numbers. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat12.jpg",
+     "prompt": "A bright rectangle of light at the end of a black tunnel. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat13.jpg",
-     "prompt": "A thick document with a pen across it on a dark desk, lamp light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-your-first-mortgage-payment-pays/beat14.jpg",
-     "prompt": "A single credit card slid halfway out of a wallet, black background, edge light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s38-myth-the-tax-rule-that-erases-500-000/beat13.jpg",
+     "prompt": "A door standing open in a dark field, bright light behind it. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-09-card-rewards.json",
-   "pillar": "psychology",
+   "script": "script-lab/final/_seed-shadow-09-zero-gains-bracket.json",
+   "pillar": "math",
    "slot": 39,
-   "job": "2026-12-04-s39-psychology-who-pays-for-your-credit-card-re",
-   "title": "Who Pays for Your Credit Card Rewards",
+   "job": "2026-12-04-s39-math-there-is-a-tax-bracket-that-char",
+   "title": "There Is a Tax Bracket That Charges You Zero",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat01.jpg",
-     "prompt": "A neon lit convenience store counter at night, no people, rain outside. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat01.jpg",
+     "prompt": "A black door with a single bright rectangle of light around its edge. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat02.jpg",
-     "prompt": "A card reader glowing in a dark shop, extreme macro, single light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat03.jpg",
-     "prompt": "A stack of receipts curling under a desk lamp, black background. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat02.jpg",
+     "prompt": "A heavy law book open to a blank page under one lamp, no readable text. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat04.jpg",
-     "prompt": "An airport runway at night, blue lights in two long lines. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat04.jpg",
+     "prompt": "Two parallel staircases rising in the dark, both lit. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat05.jpg",
-     "prompt": "A shelf of price tags blurred in the dark, one edge sharp. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat05.jpg",
+     "prompt": "A stack of translucent glass layers in a dark room, light passing through. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat06.jpg",
-     "prompt": "A hand pushing a shopping cart down a dark empty aisle, only the shadow shown. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat07.jpg",
-     "prompt": "A cash register drawer open in near total darkness, a single bill inside. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat08.jpg",
-     "prompt": "A pair of scales in a dark room, one pan overloaded with coins. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat06.jpg",
+     "prompt": "A single coin stack under a hard white spotlight. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat09.jpg",
-     "prompt": "A deadbolt turning shut on a heavy wood door, hard light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat09.jpg",
+     "prompt": "Two identical doors, one closed, one open, bright light inside. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat10.jpg",
-     "prompt": "A rain-soaked trap door in a dark alley, hinges rusty. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat10.jpg",
+     "prompt": "A ruler laid across a dark desk with a thin shadow. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat11.jpg",
-     "prompt": "A fork in a dark road, one path lit and one black, no people. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat11.jpg",
+     "prompt": "A single path cutting through dark hills at dusk. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat12.jpg",
-     "prompt": "A single coin placed in the center of a black glass table. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat13.jpg",
-     "prompt": "A wide empty trading floor with screens dark, one blinking green light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
-    },
-    {
-     "beat": 14,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-psychology-who-pays-for-your-credit-card-re/beat14.jpg",
-     "prompt": "A single lit crane against a dark city skyline at night, no people. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s39-math-there-is-a-tax-bracket-that-char/beat12.jpg",
+     "prompt": "A wide shot of a lone tower, every window dark but one. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   },
   {
-   "script": "script-lab/final/_seed-shadow-10-who-owns-it.json",
+   "script": "script-lab/final/_seed-shadow-10-estate-exemption.json",
    "pillar": "escape",
    "slot": 40,
-   "job": "2026-12-04-s40-escape-ten-percent-of-households-own-ab",
-   "title": "Ten Percent of Households Own About Ninety Percent of Stocks",
+   "job": "2026-12-04-s40-escape-the-15-million-rule-that-shields",
+   "title": "The $15 Million Rule That Shields Most Families",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat01.jpg",
-     "prompt": "A lone tower with every window lit above a dark ordinary city, extreme wide. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat01.jpg",
+     "prompt": "A stone mausoleum door in fog at night, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat02.jpg",
-     "prompt": "A stack of sealed documents with one thin red ribbon, dark desk, no text. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat02.jpg",
+     "prompt": "A heavy legal ledger on a dark desk, a single lamp. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat03.jpg",
-     "prompt": "A rising tide line on a dark beach at night, one white wave. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat07.jpg",
+     "prompt": "A long hall of closed doors with one door lit at the end. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
-     "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat06.jpg",
-     "prompt": "A small plant growing inside a dark concrete crack, hard light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat08.jpg",
+     "prompt": "A single key on a ring of many keys in the dark, one catching light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat10.jpg",
-     "prompt": "A lightning flash over a dark ocean, one tiny boat, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat10.jpg",
+     "prompt": "A map shaped shadow on a dark wall, no readable text. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat11.jpg",
-     "prompt": "A gate left open in a tall iron fence, light behind it. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat11.jpg",
+     "prompt": "A pen resting across a dark document, lamp pooling light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat12.jpg",
-     "prompt": "A single thread of light passing through the eye of a needle, macro. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat12.jpg",
+     "prompt": "A manila folder on a dark desk, an edge of light across it. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-ten-percent-of-households-own-ab/beat13.jpg",
-     "prompt": "A seed in an open palm lit from beneath, no face. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-04/2026-12-04-s40-escape-the-15-million-rule-that-shields/beat13.jpg",
+     "prompt": "A long dark corridor with a bright door at the very end. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
     }
    ]
   }

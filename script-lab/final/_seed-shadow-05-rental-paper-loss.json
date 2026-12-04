@@ -1,0 +1,98 @@
+{
+  "title": "How a Rental Loses Money on Paper and Still Wins",
+  "hook_text": "LOSS ON PAPER, WIN IN REAL LIFE",
+  "beats": [
+    {
+      "say": "A rental building can lose money on paper while its owner gets richer.",
+      "callout": "LOSS ON PAPER",
+      "visual": "A dark apartment block at dusk, rows of windows, a few lit, rain on the street."
+    },
+    {
+      "say": "The trick is a deduction for wear and tear that did not cost you cash this year.",
+      "callout": "",
+      "visual": "A cracked concrete wall in a stairwell, hard overhead light."
+    },
+    {
+      "say": "The tax code calls it depreciation. Homes you rent out are depreciated over twenty seven and a half years.",
+      "callout": "27.5 YEARS",
+      "visual": "An old clock face on a dark wall, hands stopped, side light."
+    },
+    {
+      "say": "Say the building part of your purchase is two hundred seventy five thousand dollars.",
+      "callout": "$275,000",
+      "visual": "A stack of building blocks on a dark table, one catching hard light."
+    },
+    {
+      "say": "Divide by twenty seven and a half. You get a ten thousand dollar deduction.",
+      "callout": "$10,000 DEDUCTION",
+      "visual": "A single gold brick on black stone, extreme close-up."
+    },
+    {
+      "say": "The roof did not cost ten thousand dollars this year. The deduction counts anyway.",
+      "callout": "",
+      "visual": "A flat rooftop at night with a water tank, sodium light, rain."
+    },
+    {
+      "say": "In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars.",
+      "callout": "$2,400",
+      "visual": "A thin stack of paper entering a shredder, motion blur, dark room."
+    },
+    {
+      "say": "Meanwhile the tenant pays the mortgage, and the building can rise in value.",
+      "callout": "",
+      "visual": "A row of mailboxes in a dark hallway, one door open, amber light."
+    },
+    {
+      "say": "The catch is real. Passive loss rules can limit it, and selling can trigger recapture.",
+      "callout": "",
+      "visual": "A red warning light in a dark engine room, tiny and sharp."
+    },
+    {
+      "say": "So the paper loss delays tax. It does not erase it.",
+      "callout": "",
+      "visual": "A closed door with a light line beneath it in a dark corridor."
+    },
+    {
+      "say": "Still, delaying a tax bill for years is worth money, because you invest the difference.",
+      "callout": "",
+      "visual": "Gears turning inside an open watch, brass and shadow, macro."
+    },
+    {
+      "say": "That is why owners talk about cash flow and taxes as two separate scoreboards.",
+      "callout": "",
+      "visual": "Two receipts on a dark table, no readable text, hard light."
+    },
+    {
+      "say": "But what if you lose money on purpose in the stock market? It can lower your tax too.",
+      "callout": "",
+      "visual": "A thin red line on a black screen sloping downward, no text."
+    },
+    {
+      "say": "Part six: the loss you are supposed to take.",
+      "callout": "",
+      "visual": "A single umbrella lying open on wet black pavement."
+    }
+  ],
+  "caption": "Depreciation, explained with real math. Part 5. Not tax advice. Part 5 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Depreciation, explained with real math. Part 5. Not tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Would you ever own a rental?",
+  "facts": [
+    {
+      "claim": "$275,000 / 27.5 years = $10,000",
+      "basis": "IRS residential rental depreciation"
+    },
+    {
+      "claim": "$10,000 x 24% = $2,400",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": ""
+}

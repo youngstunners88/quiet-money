@@ -1,0 +1,97 @@
+{
+  "title": "A 16 Ounce Box Quietly Became 14.5: The Math",
+  "hook_text": "SAME PRICE, 10% MORE",
+  "beats": [
+    {
+      "say": "A box goes from sixteen ounces to fourteen and a half, and the price tag never changes.",
+      "callout": "16 TO 14.5 OZ",
+      "visual": "A cardboard box shaped shadow with a bite taken out of its edge, black background, hard light."
+    },
+    {
+      "say": "That is called shrinkflation. Nothing on the shelf looks like a price hike.",
+      "callout": "SHRINKFLATION",
+      "visual": "A grocery aisle at night, only one shelf lit, rows of identical boxes fading to black."
+    },
+    {
+      "say": "Say the box costs four dollars. At sixteen ounces, that is twenty five cents an ounce.",
+      "callout": "25 CENTS / OZ",
+      "visual": "A kitchen scale with a single weight on it in a dark room, macro."
+    },
+    {
+      "say": "At fourteen and a half ounces, the same four dollars is about twenty eight cents an ounce.",
+      "callout": "~28 CENTS / OZ",
+      "visual": "A smaller weight beside a bigger one on a black table, hard top light."
+    },
+    {
+      "say": "Divide sixteen by fourteen and a half. That is a ten percent price increase.",
+      "callout": "+10%",
+      "visual": "A thermometer in extreme close-up, red line rising, dark background."
+    },
+    {
+      "say": "Ten percent, and no sign changes, no sale sticker, no announcement.",
+      "callout": "",
+      "visual": "A blank price shelf label glowing faintly in a dark aisle, no readable text."
+    },
+    {
+      "say": "It works because your brain compares the number it remembers, not the number on the back.",
+      "callout": "",
+      "visual": "A foggy window with one clear circle wiped in it, night street beyond."
+    },
+    {
+      "say": "Do it across a whole cart, and your grocery bill is quietly higher while the receipt looks normal.",
+      "callout": "",
+      "visual": "A long receipt curling off a counter in dark light, no readable text."
+    },
+    {
+      "say": "The fix is the unit price. It is printed in small type on the shelf tag.",
+      "callout": "UNIT PRICE",
+      "visual": "A thin strip of tiny printed numbers on a shelf edge, extreme macro, shallow focus."
+    },
+    {
+      "say": "Compare cents per ounce, not box to box. It takes five seconds.",
+      "callout": "",
+      "visual": "A thumb pressing a calculator button in the dark, only the lit buttons visible."
+    },
+    {
+      "say": "Store brands usually win this comparison, and the box looks smaller on purpose.",
+      "callout": "",
+      "visual": "Two plain boxes side by side under one hanging lamp, black backdrop."
+    },
+    {
+      "say": "And if grocery math does this, wait until you see how a house gets the same treatment.",
+      "callout": "",
+      "visual": "A single key hanging in the dark, swaying slightly."
+    },
+    {
+      "say": "Part four: the wealthy don't sell their assets. They borrow against them.",
+      "callout": "",
+      "visual": "A tall glass tower at night with one floor lit, rain streaking the glass."
+    }
+  ],
+  "caption": "Shrinkflation math: 16 to 14.5 ounces at the same price is a 10% increase. Part 3. Part 3 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Shrinkflation math: 16 to 14.5 ounces at the same price is a 10% increase. Part 3. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "What product shrank the most for you?",
+  "facts": [
+    {
+      "claim": "$4.00 / 16 oz = $0.25/oz",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "$4.00 / 14.5 oz = $0.276/oz",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "16 / 14.5 = 1.103, a 10.3% effective increase",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": ""
+}

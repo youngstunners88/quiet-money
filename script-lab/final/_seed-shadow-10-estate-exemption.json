@@ -1,0 +1,97 @@
+{
+  "title": "The $15 Million Rule That Shields Most Families",
+  "hook_text": "THE $15M TAX LINE",
+  "beats": [
+    {
+      "say": "There is a tax on inheritance. Almost nobody ever pays it, because the line is fifteen million dollars.",
+      "callout": "$15 MILLION",
+      "visual": "A stone mausoleum door in fog at night, no people."
+    },
+    {
+      "say": "That is the 2026 federal estate tax exemption for one person.",
+      "callout": "",
+      "visual": "A heavy legal ledger on a dark desk, a single lamp."
+    },
+    {
+      "say": "A married couple can shield about thirty million dollars, if they plan for it.",
+      "callout": "$30 MILLION",
+      "visual": "Two tall stacks of coins side by side in a dark vault."
+    },
+    {
+      "say": "Only the part above that line is taxed, and the top rate is forty percent.",
+      "callout": "40%",
+      "visual": "A tall dark wall with a bright thin horizon line along its top."
+    },
+    {
+      "say": "Say a single estate is sixteen million dollars. One million dollars is over the line.",
+      "callout": "$16M ESTATE",
+      "visual": "A single bar of gold resting on a black marble slab."
+    },
+    {
+      "say": "Forty percent of that million is four hundred thousand dollars of tax.",
+      "callout": "$400,000",
+      "visual": "A heavy iron gate swinging shut in a dark stone arch."
+    },
+    {
+      "say": "That is why the estate tax reaches only a tiny share of families.",
+      "callout": "",
+      "visual": "A long hall of closed doors with one door lit at the end."
+    },
+    {
+      "say": "But a family trust is built around that line, not around you.",
+      "callout": "",
+      "visual": "A single key on a ring of many keys in the dark, one catching light."
+    },
+    {
+      "say": "Gifts count too. In 2026 you can give nineteen thousand dollars per person per year without a gift tax return.",
+      "callout": "$19,000",
+      "visual": "A wrapped box on a black table, ribbon catching one beam."
+    },
+    {
+      "say": "Some states have their own inheritance or estate taxes, with much lower lines.",
+      "callout": "",
+      "visual": "A map shaped shadow on a dark wall, no readable text."
+    },
+    {
+      "say": "The real planning for most families is not the tax. It is the paperwork, the will and the beneficiary forms.",
+      "callout": "",
+      "visual": "A pen resting across a dark document, lamp pooling light."
+    },
+    {
+      "say": "Start there. A form takes an hour, and a missing form can take years to fix.",
+      "callout": "",
+      "visual": "A manila folder on a dark desk, an edge of light across it."
+    },
+    {
+      "say": "That was season one. Next: who the whole system is built for, and the loophole that works for anyone.",
+      "callout": "",
+      "visual": "A long dark corridor with a bright door at the very end."
+    }
+  ],
+  "caption": "The estate tax line, 2026. Part 10. Not legal or tax advice. Part 10 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "The estate tax line, 2026. Part 10. Not legal or tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Has your family ever filled out a beneficiary form?",
+  "facts": [
+    {
+      "claim": "2026 federal estate tax exemption $15 million per person, $30 million married couple",
+      "basis": "IRS Rev. Proc. 2025-32; One Big Beautiful Bill Act"
+    },
+    {
+      "claim": "Top estate tax rate 40% above the exemption; 40% x $1,000,000 = $400,000",
+      "basis": "IRC section 2001; arithmetic"
+    },
+    {
+      "claim": "Annual gift exclusion $19,000 per recipient in 2026",
+      "basis": "IRS Rev. Proc. 2025-32"
+    }
+  ],
+  "source": "human",
+  "pillar": "escape",
+  "look": ""
+}

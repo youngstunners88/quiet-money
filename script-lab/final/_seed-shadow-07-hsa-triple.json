@@ -1,0 +1,96 @@
+{
+  "title": "The Account That Skips Tax Three Times",
+  "hook_text": "THE TRIPLE TAX SKIP",
+  "beats": [
+    {
+      "say": "There is one account in the tax code that skips tax three times. Almost nobody uses it that way.",
+      "callout": "3 TIMES",
+      "visual": "A heavy steel door cracked open with white light spilling through, dark corridor."
+    },
+    {
+      "say": "It is the health savings account, or HSA, and you need a high deductible health plan.",
+      "callout": "HSA",
+      "visual": "A first aid kit on a black table lit from one side, no text."
+    },
+    {
+      "say": "First, the money goes in before income tax. Put in three thousand dollars at a twenty two percent bracket.",
+      "callout": "$3,000 IN",
+      "visual": "A hand dropping a coin into a dark jar, macro, droplet splash."
+    },
+    {
+      "say": "That saves six hundred sixty dollars in federal income tax.",
+      "callout": "$660 SAVED",
+      "visual": "A thin stack of paper being fed into a shredder, motion blur."
+    },
+    {
+      "say": "If it comes through your paycheck, you also skip about seven point six five percent payroll tax.",
+      "callout": "+7.65%",
+      "visual": "A conveyor in a dark factory carrying small grey boxes, one skipped."
+    },
+    {
+      "say": "Add them up and that is about eight hundred ninety dollars saved on three thousand.",
+      "callout": "~$890",
+      "visual": "A glowing brass key on black velvet, hard light."
+    },
+    {
+      "say": "Second, the money grows tax free if you invest it, instead of letting it sit in cash.",
+      "callout": "",
+      "visual": "A plant growing from a crack in a concrete floor, shaft of light."
+    },
+    {
+      "say": "Third, spending it on qualified medical costs is tax free too.",
+      "callout": "",
+      "visual": "An open palm holding a small glowing seed, no face visible."
+    },
+    {
+      "say": "In 2026 the limit is forty four hundred dollars for one person, and eighty seven fifty for a family.",
+      "callout": "$4,400 / $8,750",
+      "visual": "A ruler laid across a dark wooden desk, hard rim light."
+    },
+    {
+      "say": "After age sixty five, you can pull it out for anything. Non medical use is taxed like regular income.",
+      "callout": "",
+      "visual": "A staircase leading to a bright doorway at the end of a dark hall."
+    },
+    {
+      "say": "Check your plan, then check if your employer adds money to it.",
+      "callout": "",
+      "visual": "A mail slot with a thin line of light, dark door."
+    },
+    {
+      "say": "Part eight: the tax rule that erases up to five hundred thousand dollars of profit on a house.",
+      "callout": "",
+      "visual": "A suburban house at dusk with a single window lit, wet street, no people."
+    }
+  ],
+  "caption": "The HSA triple tax skip with real math. Part 7. Not tax or medical advice. Part 7 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "The HSA triple tax skip with real math. Part 7. Not tax or medical advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Is your health plan HSA eligible?",
+  "facts": [
+    {
+      "claim": "$3,000 x 22% = $660",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "7.65% payroll tax on $3,000 = $229.50 when contributed through payroll",
+      "basis": "IRS FICA rate; arithmetic"
+    },
+    {
+      "claim": "2026 HSA limits: $4,400 self-only, $8,750 family",
+      "basis": "IRS Rev. Proc. 2025-19"
+    },
+    {
+      "claim": "Non-medical withdrawals after 65 are taxed as ordinary income",
+      "basis": "IRS Publication 969"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": ""
+}

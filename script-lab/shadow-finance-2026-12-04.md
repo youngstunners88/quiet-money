@@ -1,647 +1,587 @@
-# Shadow Finance: next 10 Shorts (written 2026-12-04)
+# Shadow Finance, take 2: next 10 Shorts (2026-12-04)
 
-Series hook: every video ends on a named teaser for the next part. Part 10 points to Part 11 (the 0% bracket), so the loop keeps going.
+Checked against all 340 past scripts; none of these topics has been made before (the first draft repeated the 1% fee, 401k match, inflation, mortgage and card-rewards videos, so it was thrown out). Each part ends on a named teaser for the next; Part 10 points to season two.
 
-**Desktop steps:** `git pull`, then `python tools/stage_voiced.py voice channel/flow/stills/plan-shadow-finance-2026-12-04.json` (voiceovers, free Edge TTS), make the stills on flow.google (Image, 9:16, x1, 0 credits; skill `faceless-flow-stills`, prompts are in the plan JSON), then `python tools/stage_voiced.py finish <same plan>`, then post to TikTok through the phone lane. Slots 31-40; the plan's job ids carry day 2026-12-04, so run on that UTC day or re-cut the plan with `tools/flow_stills_plan.py`.
+**Desktop steps:** `git pull`; `python tools/stage_voiced.py voice channel/flow/stills/plan-shadow-finance-2026-12-04.json` (voiceovers); make the stills on flow.google (Image, 9:16, x1, 0 credits, skill `faceless-flow-stills`); `python tools/stage_voiced.py finish <same plan>`; post to TikTok via the phone lane. Slots 31-40, job ids carry 2026-12-04.
 
-**Verify before posting** (rates move): FDIC average savings about 0.4% and card APR about 21% (#1), the Boston Fed card-rewards study and the 1.5-3.5% interchange range (#9), the Fed top-10%-owns-about-90%-of-stocks figure (#10). Spoken lines say roughly/around/about. Every video is tagged AI-generated and carries the education disclaimer.
-
-
----
-
-## Part 1: Your Bank Pays You $40 Interest on $10,000  (slot 31, pillar math)
-
-On-screen hook: **YOUR BANK PAYS $40**  
-Script file: `script-lab/final/_seed-shadow-01-bank-pays-40.json`
-
-### Voiceover (read in order)
-
-Your bank pays you forty dollars a year to hold your ten thousand. That is the national average savings rate, roughly point four percent. Now watch where your ten thousand goes the moment you deposit it. Almost nobody asks. The bank lends it out. Credit cards charge around twenty one percent. Twenty one percent of ten thousand is about twenty one hundred dollars. So the bank pays you forty, and earns about two thousand one hundred. That gap is the product. It is how the whole building pays for itself. Banks are not hiding it. They just never advertise it. Online savings accounts often pay around four percent instead. At four percent, your ten thousand earns four hundred a year, not forty. Same money. Same bank type. Ten times the pay, for ten minutes of switching. But the spread on your savings is the smallest trick in the building. There are bigger ones. Next is the one percent fee that quietly takes a hundred thousand dollars. Follow for part two of Shadow Finance. The next number is worse.
-
-### Beats: voice line / callout / Flow image prompt
-
-1. "Your bank pays you forty dollars a year to hold your ten thousand." [$40 INTEREST]  
-   IMAGE: Extreme close-up of a bank vault door wheel in hard side light, deep black shadow filling half the frame, cold steel.
-
-2. "That is the national average savings rate, roughly point four percent." [0.4% AVERAGE]  
-   IMAGE: A long dark bank corridor at night with one fluorescent tube flickering, wet polished floor, no people.
-
-3. "Now watch where your ten thousand goes the moment you deposit it. Almost nobody asks."  
-   IMAGE: A cash drawer sliding shut in a dark teller booth, thin line of amber light through the gap.
-
-4. "The bank lends it out. Credit cards charge around twenty one percent." [21% CARD APR]  
-   IMAGE: Rows of identical grey plastic cards fanned across black stone, one edge catching sharp rim light.
-
-5. "Twenty one percent of ten thousand is about twenty one hundred dollars." [$2,100]  
-   IMAGE: A single brass scale tipped hard to one side on a dark desk, long shadow across the wall.
-
-6. "So the bank pays you forty, and earns about two thousand one hundred."  
-   IMAGE: Two glass jars on black, one almost empty, one overflowing with coins, side lit.
-
-7. "That gap is the product. It is how the whole building pays for itself." [THE GAP IS THE PRODUCT]  
-   IMAGE: Looking straight up at a dark glass skyscraper at night, rain streaking, a few lit windows.
-
-8. "Banks are not hiding it. They just never advertise it."  
-   IMAGE: A shadow of a tall building stretched across an empty plaza at blue hour, no people.
-
-9. "Online savings accounts often pay around four percent instead." [4%]  
-   IMAGE: Sunrise breaking through a high window onto a bare concrete floor, one strip of gold light.
-
-10. "At four percent, your ten thousand earns four hundred a year, not forty." [$400 INTEREST]  
-   IMAGE: A stack of coins catching a single beam of light in a dark room, macro.
-
-11. "Same money. Same bank type. Ten times the pay, for ten minutes of switching." [10X]  
-   IMAGE: A hand-sized brass key resting on black velvet, hard top light, extreme close-up.
-
-12. "But the spread on your savings is the smallest trick in the building. There are bigger ones."  
-   IMAGE: A door ajar at the end of a black hallway, bright light spilling across the floor.
-
-13. "Next is the one percent fee that quietly takes a hundred thousand dollars."  
-   IMAGE: A thin red line of light under a closed door in total darkness.
-
-14. "Follow for part two of Shadow Finance. The next number is worse."  
-   IMAGE: A single suitcase sitting under a streetlamp on wet night asphalt, no people.
-
-
-Caption: Shadow Finance #1: your savings account vs the bank's spread. Part 2 shows the 1% fee. Part 1 of Shadow Finance.
-
-#shadowfinance #money #personalfinance #savings #moneytok  
-First comment: Do you know what your savings account pays? Say the number.
-
-Facts: FDIC national average savings rate is roughly 0.4% (varies by month); 0.4% x $10,000 = $40; Many online savings accounts pay about 4% (varies); 4% x $10,000 = $400; Credit card average APR is around 21% (Federal Reserve G.19 consumer credit); 21% x $10,000 = $2,100; Rates move; spoken figures are labelled 'roughly' and 'around'
+**Sources checked 2026-12-04:** Starbucks FY2025 10-K ($1,751.7M stored value and loyalty balance); United Airlines July 2020 release ($6.8B secured by MileagePlus; the ~$22B valuation is United's own estimate); IRS 2026 figures (estate exemption $15M, 0% gains bracket $49,450 single / about $98,900 joint, HSA $4,400 / $8,750, gift exclusion $19,000). Re-check the joint 0% threshold (#9) and the 'about 22% bracket' examples before posting. All videos carry the AI label and the education disclaimer.
 
 
 ---
 
-## Part 2: A 1% Fee Costs You $106,000 Over 30 Years  (slot 32, pillar math)
+## Part 1: Starbucks Holds $1.75 Billion of Your Money (slot 31, math)
+On-screen hook: **STARBUCKS IS A BANK**  
+Script: `script-lab/final/_seed-shadow-01-starbucks-bank.json`
 
-On-screen hook: **1% COSTS $106,000**  
-Script file: `script-lab/final/_seed-shadow-02-one-percent-fee.json`
+### Voiceover
+Starbucks is holding about one point seven five billion dollars of other people's money. That is the balance sitting on its cards and in its app, in the company's own annual report. You loaded it. They have it. And you cannot take it out like a bank account. A bank would pay you interest for that deposit. Starbucks pays you nothing. Meanwhile the company keeps the money to run its business until you spend it. Finance people call this float. It is a loan from customers that costs the company nothing. Park that much money in a four percent account and it would earn about seventy million dollars. Some cards are never spent. The industry calls that breakage, and the company books it as profit. Your move: stop topping up cards you will not finish. Spend the balance down, then stop. Pay for coffee at the register with a card you already own, and you keep your cash. And that small float is nothing next to what one airline did with its customers' points. Part two: the airline whose frequent flyer miles were worth more than its planes.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-A one percent fee sounds like nothing. It costs you a hundred and six thousand dollars. Here is the math. Put in five hundred dollars a month for thirty years. That is a hundred and eighty thousand dollars of your own money. Assume the market gives seven percent a year, before fees. A cheap index fund takes about five hundredths of one percent. After that, you end with about six hundred and four thousand dollars. Now add a one percent advisor or fund fee on top. Same deposits. Same market. You end with about four hundred and ninety seven thousand. The difference is one hundred and six thousand dollars. That is the fee's cut. You never see it. It comes out of the balance before the statement prints. The firm does not need to beat the market. It only needs you to stay. Ask any fund one question: what is your total expense ratio? Under point two percent is normal. Over one percent is a cost worth questioning. But the richest people avoid this fee game by never selling. Part three shows how.
+1. "Starbucks is holding about one point seven five billion dollars of other people's money." [$1.75 BILLION]  
+   IMAGE: A glowing green neon circle sign seen through rain-streaked glass at night, no people, extreme close-up.
 
-### Beats: voice line / callout / Flow image prompt
+2. "That is the balance sitting on its cards and in its app, in the company's own annual report."  
+   IMAGE: A phone lying face up on a dark wet counter, screen a blank warm glow, steam drifting past.
 
-1. "A one percent fee sounds like nothing. It costs you a hundred and six thousand dollars." [$106,000]  
-   IMAGE: A single thin crack of light across a black marble floor, extreme close-up, long shadow.
+3. "You loaded it. They have it. And you cannot take it out like a bank account."  
+   IMAGE: A cash drawer closed and locked in a dark cafe, one brass key hanging just out of frame.
 
-2. "Here is the math. Put in five hundred dollars a month for thirty years." [$500 / MONTH]  
-   IMAGE: A hand dropping one coin into a dark jar, macro, hard side light.
+4. "A bank would pay you interest for that deposit. Starbucks pays you nothing." [$0 INTEREST]  
+   IMAGE: A dripping tap over an empty white cup in a dark kitchen, macro, hard side light.
 
-3. "That is a hundred and eighty thousand dollars of your own money." [$180,000 IN]  
-   IMAGE: Thirty identical grey filing folders stacked in a dark archive room, one lamp.
+5. "Meanwhile the company keeps the money to run its business until you spend it."  
+   IMAGE: A single espresso machine lit like a furnace in a dark empty cafe, long shadow across the floor.
 
-4. "Assume the market gives seven percent a year, before fees." [7% BEFORE FEES]  
-   IMAGE: A rising line of city lights climbing a dark hillside at night, long exposure.
+6. "Finance people call this float. It is a loan from customers that costs the company nothing." [THE FLOAT]  
+   IMAGE: A river of tail lights on a night highway, long exposure, no people.
 
-5. "A cheap index fund takes about five hundredths of one percent." [0.05%]  
-   IMAGE: One tiny drop of water hanging from a steel pipe, macro, black background.
+7. "Park that much money in a four percent account and it would earn about seventy million dollars." [~$70 MILLION]  
+   IMAGE: A huge stack of cash wrapped in paper bands on black stone, one beam of light from above.
 
-6. "After that, you end with about six hundred and four thousand dollars." [$604,000]  
-   IMAGE: A tall tower of gold coins in a dark room, single beam from above.
+8. "Some cards are never spent. The industry calls that breakage, and the company books it as profit." [BREAKAGE]  
+   IMAGE: A drawer full of forgotten plastic cards in a dark closet, a thin line of light across them.
 
-7. "Now add a one percent advisor or fund fee on top." [+1%]  
-   IMAGE: A dark hand-shaped shadow reaching across a polished desk toward a ledger, no face.
+9. "Your move: stop topping up cards you will not finish. Spend the balance down, then stop."  
+   IMAGE: A glass of water draining slowly beside a clock, dark background, cold light.
 
-8. "Same deposits. Same market. You end with about four hundred and ninety seven thousand." [$497,000]  
-   IMAGE: A shorter tower of coins beside the tall one, both in hard rim light, black stone table.
+10. "Pay for coffee at the register with a card you already own, and you keep your cash."  
+   IMAGE: A single coin standing on its edge on a black marble table.
 
-9. "The difference is one hundred and six thousand dollars. That is the fee's cut." [$106,000 GONE]  
-   IMAGE: A single empty glass vault shelf lit from beneath, deep shadow around.
+11. "And that small float is nothing next to what one airline did with its customers' points."  
+   IMAGE: A runway at night with blue edge lights stretching to a vanishing point.
 
-10. "You never see it. It comes out of the balance before the statement prints."  
-   IMAGE: A printer in a dark office feeding a blank page, one desk lamp, rain on the window.
-
-11. "The firm does not need to beat the market. It only needs you to stay."  
-   IMAGE: A revolving door spinning at night in an empty glass lobby, motion blur, no people.
-
-12. "Ask any fund one question: what is your total expense ratio?"  
-   IMAGE: A magnifying glass held over a blank sheet of paper on black, a single warm light.
-
-13. "Under point two percent is normal. Over one percent is a cost worth questioning."  
-   IMAGE: Two doors in a dark corridor, one narrow, one wide, hard light from the left.
-
-14. "But the richest people avoid this fee game by never selling. Part three shows how."  
-   IMAGE: A locked safe in a dark room with a thin gold line of light around its door.
+12. "Part two: the airline whose frequent flyer miles were worth more than its planes."  
+   IMAGE: An airplane tail fin lit in a dark hangar, no markings, rain on the concrete.
 
 
-Caption: Shadow Finance #2: a 1% fee on $500 monthly for 30 years. Part 2 of Shadow Finance.
+Caption: Starbucks holds about $1.75 billion in card and app balances. Part 1 of Shadow Finance. Part 1 of Shadow Finance.
 
-#shadowfinance #money #investing #fees #moneytok  
-First comment: Do you know what your fund's expense ratio is?
-
-Facts: $500/month for 30 years at 6.95% (7% less 0.05%) = about $604,002; $500/month for 30 years at 5.95% (7% less 1.05%) = about $497,481; Difference about $106,521; total contributed $180,000; 7% is an assumption, not a promise; stated in the script
+#shadowfinance #money #personalfinance #moneytok  
+First comment: What do you do with leftover gift card balances?
+Facts: $1,751.7 million stored value card and loyalty balance at Sept 28, 2025; 4% x $1.75 billion = about $70 million (illustration only)
 
 
 ---
 
-## Part 3: Buy, Borrow, Die: How the Wealthy Avoid Selling  (slot 33, pillar story)
+## Part 2: The Airline That Borrowed Billions Against Its Miles (slot 32, story)
+On-screen hook: **MILES BACKED A LOAN**  
+Script: `script-lab/final/_seed-shadow-02-airline-miles-loan.json`
 
+### Voiceover
+In 2020 United Airlines had almost no passengers. So it borrowed billions against something else. It pledged its frequent flyer program, MileagePlus, as collateral. In July 2020 it raised six point eight billion dollars secured by those miles. United said the program alone was worth about twenty two billion dollars. The miles are the product. Banks pay airlines for them, and customers chase them. Every swipe on a travel card buys miles from the airline, in bulk, at a profit. So the airline's best business is not the seat. It is the points. That is why the program was ring fenced, so lenders could be paid before the airline's creditors. It is why points can shrink in value overnight. The company controls the price list. Treat miles as a bonus, not as money. Spend them or use them, but never hoard them. You are not their customer here. You are part of the collateral. But there is a way companies make money that is even sneakier, and it happens to the size of your groceries. Part three: how a box of cereal gets more expensive without the price changing.
+
+### Beats (voice / callout / Flow image prompt)
+
+1. "In 2020 United Airlines had almost no passengers. So it borrowed billions against something else."  
+   IMAGE: A grounded jet in the dark with its engine covers on, rain on the tarmac, no people.
+
+2. "It pledged its frequent flyer program, MileagePlus, as collateral."  
+   IMAGE: A thick black vault door with a thin line of amber light under it.
+
+3. "In July 2020 it raised six point eight billion dollars secured by those miles." [$6.8 BILLION]  
+   IMAGE: A thick bundle of cash bound with black tape in a dark room, single lamp.
+
+4. "United said the program alone was worth about twenty two billion dollars." [~$22 BILLION]  
+   IMAGE: A tower made of small gold tokens in a dark room, light raking from the side.
+
+5. "The miles are the product. Banks pay airlines for them, and customers chase them."  
+   IMAGE: A credit card half sliding out of a black leather wallet, edge light only.
+
+6. "Every swipe on a travel card buys miles from the airline, in bulk, at a profit."  
+   IMAGE: Long exposure of night traffic on a bridge, light trails, no people.
+
+7. "So the airline's best business is not the seat. It is the points." [THE POINTS ARE THE BUSINESS]  
+   IMAGE: An empty airplane seat seen from the aisle in dim blue cabin light.
+
+8. "That is why the program was ring fenced, so lenders could be paid before the airline's creditors."  
+   IMAGE: A tall iron fence around a dark building, floodlights, no people.
+
+9. "It is why points can shrink in value overnight. The company controls the price list."  
+   IMAGE: A price board in a dark airport with blank rectangles of light, no readable text.
+
+10. "Treat miles as a bonus, not as money. Spend them or use them, but never hoard them."  
+   IMAGE: An hourglass nearly empty on a dark surface, side lit.
+
+11. "You are not their customer here. You are part of the collateral."  
+   IMAGE: A single suitcase on a baggage carousel in an empty airport at night.
+
+12. "But there is a way companies make money that is even sneakier, and it happens to the size of your groceries."  
+   IMAGE: A grocery shelf in the dark with one box lit, the rest in shadow.
+
+13. "Part three: how a box of cereal gets more expensive without the price changing."  
+   IMAGE: A cereal box sized shape in a dark pantry, one slice of light across it.
+
+
+Caption: United pledged its loyalty program to back a $6.8 billion financing in 2020. Part 2 of Shadow Finance. Part 2 of Shadow Finance.
+
+#shadowfinance #money #personalfinance #moneytok  
+First comment: How many unused miles are you sitting on?
+Facts: July 2020: United raised $6.8 billion in financings secured by MileagePlus ($3.8B notes + $3.0B term loan); United's own valuation of the program was about $22 billion
+
+
+---
+
+## Part 3: A 16 Ounce Box Quietly Became 14.5: The Math (slot 33, math)
+On-screen hook: **SAME PRICE, 10% MORE**  
+Script: `script-lab/final/_seed-shadow-03-shrinkflation-math.json`
+
+### Voiceover
+A box goes from sixteen ounces to fourteen and a half, and the price tag never changes. That is called shrinkflation. Nothing on the shelf looks like a price hike. Say the box costs four dollars. At sixteen ounces, that is twenty five cents an ounce. At fourteen and a half ounces, the same four dollars is about twenty eight cents an ounce. Divide sixteen by fourteen and a half. That is a ten percent price increase. Ten percent, and no sign changes, no sale sticker, no announcement. It works because your brain compares the number it remembers, not the number on the back. Do it across a whole cart, and your grocery bill is quietly higher while the receipt looks normal. The fix is the unit price. It is printed in small type on the shelf tag. Compare cents per ounce, not box to box. It takes five seconds. Store brands usually win this comparison, and the box looks smaller on purpose. And if grocery math does this, wait until you see how a house gets the same treatment. Part four: the wealthy don't sell their assets. They borrow against them.
+
+### Beats (voice / callout / Flow image prompt)
+
+1. "A box goes from sixteen ounces to fourteen and a half, and the price tag never changes." [16 TO 14.5 OZ]  
+   IMAGE: A cardboard box shaped shadow with a bite taken out of its edge, black background, hard light.
+
+2. "That is called shrinkflation. Nothing on the shelf looks like a price hike." [SHRINKFLATION]  
+   IMAGE: A grocery aisle at night, only one shelf lit, rows of identical boxes fading to black.
+
+3. "Say the box costs four dollars. At sixteen ounces, that is twenty five cents an ounce." [25 CENTS / OZ]  
+   IMAGE: A kitchen scale with a single weight on it in a dark room, macro.
+
+4. "At fourteen and a half ounces, the same four dollars is about twenty eight cents an ounce." [~28 CENTS / OZ]  
+   IMAGE: A smaller weight beside a bigger one on a black table, hard top light.
+
+5. "Divide sixteen by fourteen and a half. That is a ten percent price increase." [+10%]  
+   IMAGE: A thermometer in extreme close-up, red line rising, dark background.
+
+6. "Ten percent, and no sign changes, no sale sticker, no announcement."  
+   IMAGE: A blank price shelf label glowing faintly in a dark aisle, no readable text.
+
+7. "It works because your brain compares the number it remembers, not the number on the back."  
+   IMAGE: A foggy window with one clear circle wiped in it, night street beyond.
+
+8. "Do it across a whole cart, and your grocery bill is quietly higher while the receipt looks normal."  
+   IMAGE: A long receipt curling off a counter in dark light, no readable text.
+
+9. "The fix is the unit price. It is printed in small type on the shelf tag." [UNIT PRICE]  
+   IMAGE: A thin strip of tiny printed numbers on a shelf edge, extreme macro, shallow focus.
+
+10. "Compare cents per ounce, not box to box. It takes five seconds."  
+   IMAGE: A thumb pressing a calculator button in the dark, only the lit buttons visible.
+
+11. "Store brands usually win this comparison, and the box looks smaller on purpose."  
+   IMAGE: Two plain boxes side by side under one hanging lamp, black backdrop.
+
+12. "And if grocery math does this, wait until you see how a house gets the same treatment."  
+   IMAGE: A single key hanging in the dark, swaying slightly.
+
+13. "Part four: the wealthy don't sell their assets. They borrow against them."  
+   IMAGE: A tall glass tower at night with one floor lit, rain streaking the glass.
+
+
+Caption: Shrinkflation math: 16 to 14.5 ounces at the same price is a 10% increase. Part 3. Part 3 of Shadow Finance.
+
+#shadowfinance #money #personalfinance #moneytok  
+First comment: What product shrank the most for you?
+Facts: $4.00 / 16 oz = $0.25/oz; $4.00 / 14.5 oz = $0.276/oz; 16 / 14.5 = 1.103, a 10.3% effective increase
+
+
+---
+
+## Part 4: Buy, Borrow, Die: How the Wealthy Avoid Selling (slot 34, story)
 On-screen hook: **THEY NEVER SELL**  
-Script file: `script-lab/final/_seed-shadow-03-buy-borrow-die.json`
+Script: `script-lab/final/_seed-shadow-04-buy-borrow-die.json`
 
-### Voiceover (read in order)
+### Voiceover
+Some founders take a one dollar salary, and still live like billionaires. Here is how. They own stock that keeps growing. Selling it creates a tax bill, so they don't sell. Say they hold a million dollars of stock that cost them two hundred thousand. Sell it, and eight hundred thousand dollars is taxable gain. At a twenty percent federal rate, that is one hundred sixty thousand dollars of tax. So they borrow against the stock instead. A loan is not income. They spend the loan, the stock keeps growing, and no sale ever happens. When the owner dies, the cost basis can reset to the value that day. The heirs can often sell with little or no tax on decades of growth. It is legal, and it has risks. Loans have interest, and a falling stock can force a sale. The lesson is not to copy it. It is to see how the system was built. Ordinary savers sell and pay. Owners borrow and wait. But the tax code has a quieter trick for people who own buildings. Part five: how a rental can lose money on paper and still make its owner richer.
 
-The wealthy have a strategy with three words. Buy. Borrow. Die. It starts with a simple fact. Selling stock that went up creates a tax bill. Say you bought a million dollars of stock, and your cost was two hundred thousand. Sell it, and eight hundred thousand is a taxable gain. At a twenty percent federal long term rate, that is one hundred sixty thousand dollars. So the wealthy simply do not sell. They borrow against the stock instead. A loan is not income. A loan is not a taxable sale. They spend the borrowed cash, while the stock keeps growing. Then, when they die, the cost basis can reset to the value that day. Heirs can often sell with little or no tax on all that old growth. It is legal. It is not magic. The loan has interest, and the stock can fall. The point is not to copy it. The point is to see who the tax code was written around. Ordinary savers sell and pay. Owners borrow and wait. Next time: the building that loses money on paper while it makes you richer.
+### Beats (voice / callout / Flow image prompt)
 
-### Beats: voice line / callout / Flow image prompt
+1. "Some founders take a one dollar salary, and still live like billionaires. Here is how." [$1 SALARY]  
+   IMAGE: A dark mansion window at night with one room lit, rain on the glass, no people.
 
-1. "The wealthy have a strategy with three words. Buy. Borrow. Die." [BUY. BORROW. DIE.]  
-   IMAGE: A dark mansion window at night with one lit room, rain on the glass, no people.
+2. "They own stock that keeps growing. Selling it creates a tax bill, so they don't sell."  
+   IMAGE: A stock exchange floor after close, empty chairs, dim lights.
 
-2. "It starts with a simple fact. Selling stock that went up creates a tax bill."  
-   IMAGE: A stock exchange floor emptied after close, dim lights, papers on the floor.
-
-3. "Say you bought a million dollars of stock, and your cost was two hundred thousand." [$1M STOCK]  
+3. "Say they hold a million dollars of stock that cost them two hundred thousand." [$1M STOCK]  
    IMAGE: A glass tower of poker chips on a dark table, one side catching light.
 
-4. "Sell it, and eight hundred thousand is a taxable gain." [$800K GAIN]  
-   IMAGE: A single red marker line drawn across a dark ledger page, macro.
+4. "Sell it, and eight hundred thousand dollars is taxable gain." [$800K GAIN]  
+   IMAGE: A thick red line drawn across a black ledger page, macro.
 
-5. "At a twenty percent federal long term rate, that is one hundred sixty thousand dollars." [$160,000 TAX]  
+5. "At a twenty percent federal rate, that is one hundred sixty thousand dollars of tax." [$160,000]  
    IMAGE: A heavy iron gate closing in a stone alley at night, long shadow.
 
-6. "So the wealthy simply do not sell. They borrow against the stock instead."  
-   IMAGE: A key turning slowly in an old brass lock, extreme close-up, amber glow.
+6. "So they borrow against the stock instead. A loan is not income." [LOAN IS NOT INCOME]  
+   IMAGE: A key turning slowly in an old brass lock, amber glow.
 
-7. "A loan is not income. A loan is not a taxable sale." [LOAN IS NOT INCOME]  
-   IMAGE: A bridge at night, cables lit, fog below, no people.
+7. "They spend the loan, the stock keeps growing, and no sale ever happens."  
+   IMAGE: A long black car parked under a bridge in the rain, empty.
 
-8. "They spend the borrowed cash, while the stock keeps growing."  
-   IMAGE: A long black car parked under a bridge in the rain, no driver visible, headlights off.
+8. "When the owner dies, the cost basis can reset to the value that day." [BASIS RESETS]  
+   IMAGE: A single candle on a dark wooden table, smoke curling up.
 
-9. "Then, when they die, the cost basis can reset to the value that day." [BASIS RESETS]  
-   IMAGE: A single candle on a dark wooden table, a smoke curl rising.
-
-10. "Heirs can often sell with little or no tax on all that old growth."  
+9. "The heirs can often sell with little or no tax on decades of growth."  
    IMAGE: An old wooden box opening on black velvet, soft light inside.
 
-11. "It is legal. It is not magic. The loan has interest, and the stock can fall."  
-   IMAGE: A tightrope stretched across a dark gorge, heavy fog, tiny and anonymous.
+10. "It is legal, and it has risks. Loans have interest, and a falling stock can force a sale."  
+   IMAGE: A tightrope over a dark gorge, thick fog, tiny anonymous figure.
 
-12. "The point is not to copy it. The point is to see who the tax code was written around."  
-   IMAGE: An empty executive boardroom table seen from the end, city lights through glass.
+11. "The lesson is not to copy it. It is to see how the system was built."  
+   IMAGE: An empty boardroom table seen from its end, city lights behind glass.
 
-13. "Ordinary savers sell and pay. Owners borrow and wait."  
-   IMAGE: Two doors at the end of a corridor, one lit one dark, symmetrical, no people.
+12. "Ordinary savers sell and pay. Owners borrow and wait."  
+   IMAGE: Two doors at the end of a corridor, one lit, one dark.
 
-14. "Next time: the building that loses money on paper while it makes you richer."  
-   IMAGE: A single lit window on the top floor of a dark tower, rain streaks, wide shot.
+13. "But the tax code has a quieter trick for people who own buildings."  
+   IMAGE: A single lit window high on a dark apartment block, rain.
+
+14. "Part five: how a rental can lose money on paper and still make its owner richer."  
+   IMAGE: A dark apartment block at dusk, rows of windows, a few glowing.
 
 
-Caption: Shadow Finance #3: why borrowing can beat selling for the wealthy. Education only. Part 3 of Shadow Finance.
+Caption: Buy, borrow, die explained with real math. Part 4. Education only. Part 4 of Shadow Finance.
 
-#shadowfinance #money #tax #wealth #moneytok  
-First comment: Did anyone ever explain this to you at school?
-
-Facts: $1,000,000 stock - $200,000 basis = $800,000 gain; Long-term federal capital gains top rate is 20% (plus a possible 3.8% surtax); 20% x $800,000 = $160,000; Loan proceeds are not taxable income; Step-up in basis at death, IRC section 1014
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Did anyone ever explain this at school?
+Facts: $1,000,000 - $200,000 basis = $800,000 gain; 20% top federal long-term rate x $800,000 = $160,000 (3.8% surtax may also apply); Step-up in basis at death
 
 
 ---
 
-## Part 4: How a Rental Loses Money on Paper and Still Wins  (slot 34, pillar math)
+## Part 5: How a Rental Loses Money on Paper and Still Wins (slot 35, math)
+On-screen hook: **LOSS ON PAPER, WIN IN REAL LIFE**  
+Script: `script-lab/final/_seed-shadow-05-rental-paper-loss.json`
 
-On-screen hook: **LOSS ON PAPER**  
-Script file: `script-lab/final/_seed-shadow-04-rental-paper-loss.json`
+### Voiceover
+A rental building can lose money on paper while its owner gets richer. The trick is a deduction for wear and tear that did not cost you cash this year. The tax code calls it depreciation. Homes you rent out are depreciated over twenty seven and a half years. Say the building part of your purchase is two hundred seventy five thousand dollars. Divide by twenty seven and a half. You get a ten thousand dollar deduction. The roof did not cost ten thousand dollars this year. The deduction counts anyway. In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars. Meanwhile the tenant pays the mortgage, and the building can rise in value. The catch is real. Passive loss rules can limit it, and selling can trigger recapture. So the paper loss delays tax. It does not erase it. Still, delaying a tax bill for years is worth money, because you invest the difference. That is why owners talk about cash flow and taxes as two separate scoreboards. But what if you lose money on purpose in the stock market? It can lower your tax too. Part six: the loss you are supposed to take.
 
-### Voiceover (read in order)
-
-A rental building can lose money on paper while its owner gets richer. The trick is a deduction for something that did not cost you cash this year. The tax code lets owners deduct the building's wear and tear, called depreciation. Residential rentals are depreciated over twenty seven and a half years. Say the building part of your purchase is two hundred seventy five thousand dollars. Divide by twenty seven and a half. You get ten thousand dollars a year. That ten thousand is a deduction, even though the roof did not cost you ten thousand. In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars. Meanwhile the tenant pays the mortgage, and the building often rises in value. Careful. Passive loss rules can limit it, and selling can trigger recapture. Mortgage, rent and depreciation all work together. The paper loss is real tax math. That is why professional owners talk about cash flow and tax separately. Most people only see the rent check. The owner sees the whole ledger. Next up: the pay raise hiding in your paycheck that most people skip.
-
-### Beats: voice line / callout / Flow image prompt
+### Beats (voice / callout / Flow image prompt)
 
 1. "A rental building can lose money on paper while its owner gets richer." [LOSS ON PAPER]  
    IMAGE: A dark apartment block at dusk, rows of windows, a few lit, rain on the street.
 
-2. "The trick is a deduction for something that did not cost you cash this year."  
-   IMAGE: A cracked concrete wall in a stairwell, hard overhead light, deep shadow.
+2. "The trick is a deduction for wear and tear that did not cost you cash this year."  
+   IMAGE: A cracked concrete wall in a stairwell, hard overhead light.
 
-3. "The tax code lets owners deduct the building's wear and tear, called depreciation." [DEPRECIATION]  
+3. "The tax code calls it depreciation. Homes you rent out are depreciated over twenty seven and a half years." [27.5 YEARS]  
    IMAGE: An old clock face on a dark wall, hands stopped, side light.
 
-4. "Residential rentals are depreciated over twenty seven and a half years." [27.5 YEARS]  
-   IMAGE: A calendar page on a black desk, no text visible, one lamp.
-
-5. "Say the building part of your purchase is two hundred seventy five thousand dollars." [$275,000 BUILDING]  
+4. "Say the building part of your purchase is two hundred seventy five thousand dollars." [$275,000]  
    IMAGE: A stack of building blocks on a dark table, one catching hard light.
 
-6. "Divide by twenty seven and a half. You get ten thousand dollars a year." [$10,000 DEDUCTION]  
+5. "Divide by twenty seven and a half. You get a ten thousand dollar deduction." [$10,000 DEDUCTION]  
    IMAGE: A single gold brick on black stone, extreme close-up.
 
-7. "That ten thousand is a deduction, even though the roof did not cost you ten thousand."  
+6. "The roof did not cost ten thousand dollars this year. The deduction counts anyway."  
    IMAGE: A flat rooftop at night with a water tank, sodium light, rain.
 
-8. "In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars." [$2,400]  
-   IMAGE: A thin stack of paper being fed into a shredder, motion blur, dark room.
+7. "In a twenty four percent bracket, that deduction is worth about twenty four hundred dollars." [$2,400]  
+   IMAGE: A thin stack of paper entering a shredder, motion blur, dark room.
 
-9. "Meanwhile the tenant pays the mortgage, and the building often rises in value."  
+8. "Meanwhile the tenant pays the mortgage, and the building can rise in value."  
    IMAGE: A row of mailboxes in a dark hallway, one door open, amber light.
 
-10. "Careful. Passive loss rules can limit it, and selling can trigger recapture."  
+9. "The catch is real. Passive loss rules can limit it, and selling can trigger recapture."  
    IMAGE: A red warning light in a dark engine room, tiny and sharp.
 
-11. "Mortgage, rent and depreciation all work together. The paper loss is real tax math."  
-   IMAGE: Gears turning inside an open watch in extreme macro, brass and shadow.
+10. "So the paper loss delays tax. It does not erase it."  
+   IMAGE: A closed door with a light line beneath it in a dark corridor.
 
-12. "That is why professional owners talk about cash flow and tax separately."  
-   IMAGE: Two receipts side by side on a dark table, no text, hard light.
+11. "Still, delaying a tax bill for years is worth money, because you invest the difference."  
+   IMAGE: Gears turning inside an open watch, brass and shadow, macro.
 
-13. "Most people only see the rent check. The owner sees the whole ledger."  
-   IMAGE: A long ledger book open on a dark desk, lamp pooling light.
+12. "That is why owners talk about cash flow and taxes as two separate scoreboards."  
+   IMAGE: Two receipts on a dark table, no readable text, hard light.
 
-14. "Next up: the pay raise hiding in your paycheck that most people skip."  
-   IMAGE: A desk drawer cracked open in a dark room, an envelope glowing inside.
+13. "But what if you lose money on purpose in the stock market? It can lower your tax too."  
+   IMAGE: A thin red line on a black screen sloping downward, no text.
 
-
-Caption: Shadow Finance #4: depreciation, explained with real math. Not tax advice. Part 4 of Shadow Finance.
-
-#shadowfinance #realestate #tax #money #moneytok  
-First comment: Would you ever own a rental? Why or why not?
-
-Facts: $275,000 / 27.5 years = $10,000 per year; $10,000 x 24% bracket = $2,400; Passive loss limits and depreciation recapture can apply
+14. "Part six: the loss you are supposed to take."  
+   IMAGE: A single umbrella lying open on wet black pavement.
 
 
----
+Caption: Depreciation, explained with real math. Part 5. Not tax advice. Part 5 of Shadow Finance.
 
-## Part 5: Skipping Your 401k Match Is an $1,800 Pay Cut  (slot 35, pillar playbook)
-
-On-screen hook: **$1,800 PAY CUT**  
-Script file: `script-lab/final/_seed-shadow-05-401k-match.json`
-
-### Voiceover (read in order)
-
-If your job offers a 401k match and you skip it, you took an eighteen hundred dollar pay cut. Here is how it works. Say you earn sixty thousand dollars. Your employer matches fifty cents on every dollar, up to six percent of pay. Six percent of sixty thousand is thirty six hundred dollars. You put in thirty six hundred. They add eighteen hundred, automatically. That is a fifty percent return on day one. No investment does that. If you contribute nothing, that eighteen hundred stays on the company's books. It is part of your pay package. Skipping it is leaving pay on the table. Check one thing too: vesting. Some matches belong to you only after a few years. Check the formula, not the headline. Match rules differ by company. The move this week: log in and set your contribution to the full match. It takes five minutes, and the money comes out before you notice it. This is the smallest shadow in the system. The next one cuts your pay in half. It happens quietly, every year, and it has a name. Part six is next.
-
-### Beats: voice line / callout / Flow image prompt
-
-1. "If your job offers a 401k match and you skip it, you took an eighteen hundred dollar pay cut." [$1,800 PAY CUT]  
-   IMAGE: A paycheck envelope on black, half of it sealed in shadow, extreme close-up.
-
-2. "Here is how it works. Say you earn sixty thousand dollars." [$60,000]  
-   IMAGE: A lone office window at night with one desk lamp on, city below, no people.
-
-3. "Your employer matches fifty cents on every dollar, up to six percent of pay." [50% MATCH]  
-   IMAGE: A coin being split in half by a thin blade of light on black.
-
-4. "Six percent of sixty thousand is thirty six hundred dollars." [$3,600]  
-   IMAGE: A tall stack of coins, hard side light, dark background.
-
-5. "You put in thirty six hundred. They add eighteen hundred, automatically." [+$1,800]  
-   IMAGE: A second smaller stack sliding into frame beside the first, motion blur.
-
-6. "That is a fifty percent return on day one. No investment does that." [50% INSTANT]  
-   IMAGE: A sprinting shadow cast on a brick wall at sunset, no face.
-
-7. "If you contribute nothing, that eighteen hundred stays on the company's books."  
-   IMAGE: A locked metal cabinet in a dark office, one key just out of reach.
-
-8. "It is part of your pay package. Skipping it is leaving pay on the table."  
-   IMAGE: An untouched plate on a long dark dining table, candle behind it.
-
-9. "Check one thing too: vesting. Some matches belong to you only after a few years." [VESTING]  
-   IMAGE: A staircase going up into darkness, each step lit in turn.
-
-10. "Check the formula, not the headline. Match rules differ by company."  
-   IMAGE: A magnifying glass over blank paper, black background, warm lamp.
-
-11. "The move this week: log in and set your contribution to the full match."  
-   IMAGE: A thumb about to press a glowing switch on a dark panel, no face.
-
-12. "It takes five minutes, and the money comes out before you notice it."  
-   IMAGE: A river of light trails on a night highway, long exposure.
-
-13. "This is the smallest shadow in the system. The next one cuts your pay in half."  
-   IMAGE: A thin sliver of light along a dark horizon, ocean below, very wide.
-
-14. "It happens quietly, every year, and it has a name. Part six is next."  
-   IMAGE: A single door standing alone in an empty dark field, light behind it.
-
-
-Caption: Shadow Finance #5: the match math, with your own pay in the example. Check your plan's rules. Part 5 of Shadow Finance.
-
-#shadowfinance #401k #money #paycheck #moneytok  
-First comment: Did you know your match rule before today?
-
-Facts: 6% x $60,000 = $3,600; 50% match x $3,600 = $1,800; Match formulas and vesting vary by employer
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Would you ever own a rental?
+Facts: $275,000 / 27.5 years = $10,000; $10,000 x 24% = $2,400
 
 
 ---
 
-## Part 6: At 3% Inflation, Your Cash Loses Half Its Power  (slot 36, pillar math)
+## Part 6: Sell a Loser, Cancel a Winner's Tax Bill (slot 36, playbook)
+On-screen hook: **LOSSES CAN PAY YOU**  
+Script: `script-lab/final/_seed-shadow-06-tax-loss-harvest.json`
 
-On-screen hook: **CASH LOSES HALF**  
-Script file: `script-lab/final/_seed-shadow-06-inflation-halves.json`
+### Voiceover
+The wealthy sell their losing stocks on purpose. Here is why that saves them money. It is called tax loss harvesting. A loss can cancel a gain, dollar for dollar. Say you sold one stock for a ten thousand dollar profit. At a fifteen percent rate, you owe fifteen hundred dollars. Now say another stock sits ten thousand below what you paid. Sell that one too. The loss cancels the gain, and the tax drops to zero. If your losses beat your gains, you can deduct up to three thousand dollars from wages. Extra losses carry forward into later years, until they are used. You still own an investment. You can buy something similar the same day. The rule to know is the wash sale. Buy the same security within thirty days, and the loss is denied. This only works in a regular taxable account. Retirement accounts have no such gain or loss. Do not sell something just for the tax. Sell it because you were already ready to. Check your statements this month for losses you can use before the year ends. Part seven: an account that skips tax three times, and almost no one uses it that way.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-At three percent inflation, your cash loses half its buying power in twenty four years. There is a shortcut called the rule of seventy two. Divide seventy two by the inflation rate. Seventy two divided by three is twenty four. So a hundred dollars today buys about forty nine dollars' worth in twenty four years. Nobody sends you a bill for this. Prices just creep up. Your savings account at point four percent loses to it every single year. That is the shadow tax. It takes from savers and quietly helps people who owe. So holding cash is not safe. It is a slow, steady loss of purchasing power. Keep an emergency fund in cash anyway. That job is safety, not growth. Money you will not need for ten years has a different job. It has to outrun prices. Stocks, index funds and inflation linked bonds exist for that reason. No return is certain. The point is that doing nothing is also a choice with a price. And the people who understand this use inflation as a weapon, in a way that feels backwards. Next time: why a mortgage payment gets cheaper every year. Follow for part seven.
+1. "The wealthy sell their losing stocks on purpose. Here is why that saves them money."  
+   IMAGE: A single red candlestick shaped shadow on a dark wall, hard light.
 
-### Beats: voice line / callout / Flow image prompt
+2. "It is called tax loss harvesting. A loss can cancel a gain, dollar for dollar." [TAX LOSS HARVESTING]  
+   IMAGE: A pair of scales balanced in a dark room, one coin on each side.
 
-1. "At three percent inflation, your cash loses half its buying power in twenty four years." [24 YEARS]  
-   IMAGE: A single hundred dollar bill burning slowly at the edge on a dark table, close-up.
+3. "Say you sold one stock for a ten thousand dollar profit." [+$10,000]  
+   IMAGE: A tall gold coin stack catching light in a dark room.
 
-2. "There is a shortcut called the rule of seventy two." [RULE OF 72]  
-   IMAGE: A chalkboard wall in a dark classroom with no readable writing, one lamp.
+4. "At a fifteen percent rate, you owe fifteen hundred dollars." [$1,500 TAX]  
+   IMAGE: A thin red line across black paper, extreme close-up.
 
-3. "Divide seventy two by the inflation rate. Seventy two divided by three is twenty four." [72 / 3 = 24]  
-   IMAGE: A stopwatch ticking in extreme macro, black background.
+5. "Now say another stock sits ten thousand below what you paid." [-$10,000]  
+   IMAGE: A shorter coin stack toppled on a black table.
 
-4. "So a hundred dollars today buys about forty nine dollars' worth in twenty four years." [$100 TO $49]  
-   IMAGE: A hundred dollar bill folded in half on black stone, hard side light.
+6. "Sell that one too. The loss cancels the gain, and the tax drops to zero." [$0 TAX]  
+   IMAGE: A candle snuffed out, thin smoke curling in a dark room.
 
-5. "Nobody sends you a bill for this. Prices just creep up."  
-   IMAGE: A grocery store aisle at night, lights half off, no people, long perspective.
+7. "If your losses beat your gains, you can deduct up to three thousand dollars from wages." [$3,000 AGAINST WAGES]  
+   IMAGE: A paycheck shaped shadow shrinking on a wall, dark room.
 
-6. "Your savings account at point four percent loses to it every single year." [0.4% < 3%]  
-   IMAGE: A leaking bucket under a dripping pipe in a dark basement.
+8. "Extra losses carry forward into later years, until they are used."  
+   IMAGE: A staircase of lit steps going up into darkness.
 
-7. "That is the shadow tax. It takes from savers and quietly helps people who owe." [THE SHADOW TAX]  
-   IMAGE: A dark rain puddle reflecting a lone streetlamp, extreme low angle.
+9. "You still own an investment. You can buy something similar the same day."  
+   IMAGE: Two nearly identical doors side by side in a dark corridor.
 
-8. "So holding cash is not safe. It is a slow, steady loss of purchasing power."  
-   IMAGE: A melting ice block on a dark metal table, warm light from one side.
+10. "The rule to know is the wash sale. Buy the same security within thirty days, and the loss is denied." [30 DAYS]  
+   IMAGE: A calendar page flipping in macro, no readable text, dark.
 
-9. "Keep an emergency fund in cash anyway. That job is safety, not growth."  
-   IMAGE: A fire extinguisher on a red wall in a dark hallway, hard light.
+11. "This only works in a regular taxable account. Retirement accounts have no such gain or loss."  
+   IMAGE: A locked box inside a larger locked box on a dark table.
 
-10. "Money you will not need for ten years has a different job. It has to outrun prices."  
-   IMAGE: A runner's silhouette on a wet track at dusk, motion blur, no face.
+12. "Do not sell something just for the tax. Sell it because you were already ready to."  
+   IMAGE: A hand hovering over a switch in the dark, no face.
 
-11. "Stocks, index funds and inflation linked bonds exist for that reason."  
-   IMAGE: A long wide field of tall grass with a storm cloud wall behind it.
+13. "Check your statements this month for losses you can use before the year ends."  
+   IMAGE: A calendar on a black wall showing only a lit corner, no text.
 
-12. "No return is certain. The point is that doing nothing is also a choice with a price."  
-   IMAGE: A single chess piece on a black board, hard shadow.
-
-13. "And the people who understand this use inflation as a weapon, in a way that feels backwards."  
-   IMAGE: A figure of silhouette cast across a dark stairwell, no face.
-
-14. "Next time: why a mortgage payment gets cheaper every year. Follow for part seven."  
-   IMAGE: A single house key resting on dark wet pavement under a streetlight.
+14. "Part seven: an account that skips tax three times, and almost no one uses it that way."  
+   IMAGE: Three doors in a dark hall, each with a thin light line under it.
 
 
-Caption: Shadow Finance #6: the rule of 72 for inflation. Education only. Part 6 of Shadow Finance.
+Caption: Tax loss harvesting with real numbers. Part 6. Not tax advice. Part 6 of Shadow Finance.
 
-#shadowfinance #inflation #money #ruleof72 #moneytok  
-First comment: What is the oldest price you still remember?
-
-Facts: 72 / 3 = 24 years to halve (rule of 72, approximate); 1 / 1.03^24 = 0.49, so $100 buys about $49 of today's goods; Savings average about 0.4% (FDIC), below 3% inflation
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Do you check for losses before year end?
+Facts: Capital losses offset capital gains dollar for dollar; Up to $3,000 of net losses can offset ordinary income per year; 15% x $10,000 = $1,500; Wash sale rule: 30 days
 
 
 ---
 
-## Part 7: Why a $2,528 Mortgage Payment Gets Cheaper Every Year  (slot 37, pillar math)
+## Part 7: The Account That Skips Tax Three Times (slot 37, playbook)
+On-screen hook: **THE TRIPLE TAX SKIP**  
+Script: `script-lab/final/_seed-shadow-07-hsa-triple.json`
 
-On-screen hook: **DEBT GETS CHEAPER**  
-Script file: `script-lab/final/_seed-shadow-07-mortgage-melts.json`
+### Voiceover
+There is one account in the tax code that skips tax three times. Almost nobody uses it that way. It is the health savings account, or HSA, and you need a high deductible health plan. First, the money goes in before income tax. Put in three thousand dollars at a twenty two percent bracket. That saves six hundred sixty dollars in federal income tax. If it comes through your paycheck, you also skip about seven point six five percent payroll tax. Add them up and that is about eight hundred ninety dollars saved on three thousand. Second, the money grows tax free if you invest it, instead of letting it sit in cash. Third, spending it on qualified medical costs is tax free too. In 2026 the limit is forty four hundred dollars for one person, and eighty seven fifty for a family. After age sixty five, you can pull it out for anything. Non medical use is taxed like regular income. Check your plan, then check if your employer adds money to it. Part eight: the tax rule that erases up to five hundred thousand dollars of profit on a house.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-A fixed mortgage payment gets cheaper every year. Here is the strange part. Take a four hundred thousand dollar loan at six and a half percent for thirty years. The payment is twenty five hundred twenty eight dollars a month. It never changes. Now add three percent inflation, which is the long run assumption. Prices and wages creep up. The payment does not. By year thirty, that same twenty five hundred buys what about one thousand forty buys today. The bank is repaid in dollars that are worth less than the ones it lent. That is why borrowers can win when inflation runs, and savers lose. It only works if your income rises. If your pay stays flat, the payment does not shrink in real terms. It also does not work for variable debt, like a credit card at twenty one percent. Fixed and cheap melts. Variable and expensive grows. The wealthy know this, so they hold fixed, low rate debt and invest the spare cash. But the order of every mortgage payment hides another trick. Next time: why your first payment barely touches the loan. Part eight.
+1. "There is one account in the tax code that skips tax three times. Almost nobody uses it that way." [3 TIMES]  
+   IMAGE: A heavy steel door cracked open with white light spilling through, dark corridor.
 
-### Beats: voice line / callout / Flow image prompt
+2. "It is the health savings account, or HSA, and you need a high deductible health plan." [HSA]  
+   IMAGE: A first aid kit on a black table lit from one side, no text.
 
-1. "A fixed mortgage payment gets cheaper every year. Here is the strange part."  
-   IMAGE: A house at dusk with one window lit, wet lawn, shot from low angle, no people.
+3. "First, the money goes in before income tax. Put in three thousand dollars at a twenty two percent bracket." [$3,000 IN]  
+   IMAGE: A hand dropping a coin into a dark jar, macro, droplet splash.
 
-2. "Take a four hundred thousand dollar loan at six and a half percent for thirty years." [$400,000 AT 6.5%]  
-   IMAGE: A thick blueprint roll on a dark table, one lamp, no text.
+4. "That saves six hundred sixty dollars in federal income tax." [$660 SAVED]  
+   IMAGE: A thin stack of paper being fed into a shredder, motion blur.
 
-3. "The payment is twenty five hundred twenty eight dollars a month. It never changes." [$2,528 FIXED]  
-   IMAGE: A steel tape measure stretched across black stone, extreme close-up.
+5. "If it comes through your paycheck, you also skip about seven point six five percent payroll tax." [+7.65%]  
+   IMAGE: A conveyor in a dark factory carrying small grey boxes, one skipped.
 
-4. "Now add three percent inflation, which is the long run assumption." [3% INFLATION]  
-   IMAGE: A thin line of fog across a night harbor, red buoy light blinking.
+6. "Add them up and that is about eight hundred ninety dollars saved on three thousand." [~$890]  
+   IMAGE: A glowing brass key on black velvet, hard light.
 
-5. "Prices and wages creep up. The payment does not."  
-   IMAGE: A wall of old brick with a faded ladder shadow, side light.
+7. "Second, the money grows tax free if you invest it, instead of letting it sit in cash."  
+   IMAGE: A plant growing from a crack in a concrete floor, shaft of light.
 
-6. "By year thirty, that same twenty five hundred buys what about one thousand forty buys today." [$1,042]  
-   IMAGE: A coin shrinking in a series of three frames on black, smooth light.
+8. "Third, spending it on qualified medical costs is tax free too."  
+   IMAGE: An open palm holding a small glowing seed, no face visible.
 
-7. "The bank is repaid in dollars that are worth less than the ones it lent."  
-   IMAGE: A scale with a heavy weight on one pan and a feather on the other, dark room.
+9. "In 2026 the limit is forty four hundred dollars for one person, and eighty seven fifty for a family." [$4,400 / $8,750]  
+   IMAGE: A ruler laid across a dark wooden desk, hard rim light.
 
-8. "That is why borrowers can win when inflation runs, and savers lose."  
-   IMAGE: A rain soaked bridge at night, headlights streaking, no people.
+10. "After age sixty five, you can pull it out for anything. Non medical use is taxed like regular income."  
+   IMAGE: A staircase leading to a bright doorway at the end of a dark hall.
 
-9. "It only works if your income rises. If your pay stays flat, the payment does not shrink in real terms."  
-   IMAGE: A single stuck elevator light blinking in a dark hallway.
+11. "Check your plan, then check if your employer adds money to it."  
+   IMAGE: A mail slot with a thin line of light, dark door.
 
-10. "It also does not work for variable debt, like a credit card at twenty one percent." [21% DOES NOT MELT]  
-   IMAGE: A red hot stove coil glowing in a dark kitchen, close-up.
-
-11. "Fixed and cheap melts. Variable and expensive grows."  
-   IMAGE: Two candles side by side, one almost out, one burning high, black background.
-
-12. "The wealthy know this, so they hold fixed, low rate debt and invest the spare cash."  
-   IMAGE: A glass door opening to a rain-slicked rooftop terrace at night, no people.
-
-13. "But the order of every mortgage payment hides another trick."  
-   IMAGE: A wide shot of an empty highway at night, one pair of tail lights vanishing.
-
-14. "Next time: why your first payment barely touches the loan. Part eight."  
-   IMAGE: A single paper airplane resting on wet pavement, shadow stretched long.
+12. "Part eight: the tax rule that erases up to five hundred thousand dollars of profit on a house."  
+   IMAGE: A suburban house at dusk with a single window lit, wet street, no people.
 
 
-Caption: Shadow Finance #7: how inflation shrinks a fixed payment. Not advice. Part 7 of Shadow Finance.
+Caption: The HSA triple tax skip with real math. Part 7. Not tax or medical advice. Part 7 of Shadow Finance.
 
-#shadowfinance #mortgage #inflation #money #moneytok  
-First comment: Would you take a fixed rate or a variable one?
-
-Facts: $400,000, 6.5%, 30 years: payment $2,528.27; $2,528.27 / 1.03^30 = about $1,042 of today's buying power; Works only if income rises with prices; variable-rate debt differs
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Is your health plan HSA eligible?
+Facts: $3,000 x 22% = $660; 7.65% payroll tax on $3,000 = $229.50 when contributed through payroll; 2026 HSA limits: $4,400 self-only, $8,750 family; Non-medical withdrawals after 65 are taxed as ordinary income
 
 
 ---
 
-## Part 8: Your First Mortgage Payment Pays Only $362 of the Loan  (slot 38, pillar myth)
+## Part 8: The Tax Rule That Erases $500,000 of Home Profit (slot 38, myth)
+On-screen hook: **$500,000 TAX FREE**  
+Script: `script-lab/final/_seed-shadow-08-home-sale-exclusion.json`
 
-On-screen hook: **ONLY $362 PAYS DOWN**  
-Script file: `script-lab/final/_seed-shadow-08-first-payment.json`
+### Voiceover
+You can sell your home, keep up to five hundred thousand dollars of profit, and owe no tax on it. It is Section 121 of the tax code, and most people never plan around it. Singles can exclude up to two hundred fifty thousand dollars. Married couples, five hundred thousand. The rules are simple. You owned the home and lived in it for two of the last five years. Say a couple buys a house and sells it for five hundred thousand dollars of profit. Without the exclusion, at a fifteen percent rate, they would owe seventy five thousand dollars. With it, the tax bill is zero. That is why some people live in a fixer upper, repair it, and sell after two years. The exclusion has limits. Rental use, depreciation and high profits can reduce it. The myth is that real estate profit is always taxed hard. Your home may be the exception. Keep every receipt for improvements. They raise your cost basis and shrink the profit. But there is a tax bracket that is not even a discount. It is a zero. Part nine: the bracket where profit is taxed at nothing at all.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-On a four hundred thousand dollar mortgage, your first payment pays down just three hundred sixty two dollars. The rest, twenty one hundred sixty seven dollars, is pure interest. That is a six and a half percent loan over thirty years. The payment is twenty five hundred twenty eight dollars, every month, split on a schedule. Early on, the schedule gives the lender interest first. Principal only takes over late in the loan. Over thirty years you pay about five hundred ten thousand dollars in interest. That is more than the original loan on a four hundred thousand dollar house. It is not a trick. It is how the loan math works. But it means the early years are rent paid to the lender, with a tiny ownership slice. Extra principal early is the strongest lever you have. One extra payment a year can cut years off a loan, because it skips ahead on the schedule. Ask your lender for the amortization table before you sign. It is the real contract. Next time: who really pays for your credit card rewards. Part nine.
+1. "You can sell your home, keep up to five hundred thousand dollars of profit, and owe no tax on it." [$500,000]  
+   IMAGE: A house at dusk with one window lit and a wet empty street, no people.
 
-### Beats: voice line / callout / Flow image prompt
+2. "It is Section 121 of the tax code, and most people never plan around it." [SECTION 121]  
+   IMAGE: A heavy law book closed on a dark desk, a lamp behind it.
 
-1. "On a four hundred thousand dollar mortgage, your first payment pays down just three hundred sixty two dollars." [$362]  
-   IMAGE: A fresh grey concrete foundation slab in the rain at dawn, wide, no people.
+3. "Singles can exclude up to two hundred fifty thousand dollars. Married couples, five hundred thousand." [$250K / $500K]  
+   IMAGE: Two keys side by side on black velvet, one larger, hard light.
 
-2. "The rest, twenty one hundred sixty seven dollars, is pure interest." [$2,167 INTEREST]  
-   IMAGE: A black ink stain spreading across a pale desk blotter, macro.
+4. "The rules are simple. You owned the home and lived in it for two of the last five years." [2 OF 5 YEARS]  
+   IMAGE: A calendar page with two circled squares glowing, no readable text.
 
-3. "That is a six and a half percent loan over thirty years." [6.5% / 30 YEARS]  
-   IMAGE: A thirty step staircase in a dark tunnel, lights in a line.
+5. "Say a couple buys a house and sells it for five hundred thousand dollars of profit."  
+   IMAGE: A for sale sign shaped shadow on a lawn at night, no text.
 
-4. "The payment is twenty five hundred twenty eight dollars, every month, split on a schedule." [$2,528]  
-   IMAGE: A conveyor belt carrying small grey boxes in a dark warehouse, one lit.
+6. "Without the exclusion, at a fifteen percent rate, they would owe seventy five thousand dollars." [$75,000]  
+   IMAGE: A heavy iron gate closing across a dark driveway.
 
-5. "Early on, the schedule gives the lender interest first."  
-   IMAGE: A line of dominoes in a dark room, the first just starting to fall.
+7. "With it, the tax bill is zero." [$0]  
+   IMAGE: A front door opening onto bright light in a dark hallway.
 
-6. "Principal only takes over late in the loan."  
-   IMAGE: A dawn sun slowly rising over a dark industrial skyline, very wide.
+8. "That is why some people live in a fixer upper, repair it, and sell after two years."  
+   IMAGE: A dark living room under renovation, one work light, dust in the air, no people.
 
-7. "Over thirty years you pay about five hundred ten thousand dollars in interest." [$510,000]  
-   IMAGE: A huge pile of coins beside a small house model on a black table.
+9. "The exclusion has limits. Rental use, depreciation and high profits can reduce it."  
+   IMAGE: A red warning light in a dark hallway.
 
-8. "That is more than the original loan on a four hundred thousand dollar house."  
-   IMAGE: A scale model house dwarfed by a coin stack, hard light, low angle.
+10. "The myth is that real estate profit is always taxed hard. Your home may be the exception."  
+   IMAGE: A wide empty street at dusk with wet pavement, single streetlamp.
 
-9. "It is not a trick. It is how the loan math works."  
-   IMAGE: A circular drain in a dark concrete floor, water swirling, top-down.
+11. "Keep every receipt for improvements. They raise your cost basis and shrink the profit."  
+   IMAGE: A shoebox of receipts under a single lamp, no readable text.
 
-10. "But it means the early years are rent paid to the lender, with a tiny ownership slice."  
-   IMAGE: A hallway of identical closed doors in a dim building, one lit at the end.
+12. "But there is a tax bracket that is not even a discount. It is a zero."  
+   IMAGE: A bright rectangle of light at the end of a black tunnel.
 
-11. "Extra principal early is the strongest lever you have."  
-   IMAGE: A hand-sized hammer resting on an anvil in orange forge glow, no person.
-
-12. "One extra payment a year can cut years off a loan, because it skips ahead on the schedule."  
-   IMAGE: A calendar flipping in extreme macro, only the shadow of numbers.
-
-13. "Ask your lender for the amortization table before you sign. It is the real contract."  
-   IMAGE: A thick document with a pen across it on a dark desk, lamp light.
-
-14. "Next time: who really pays for your credit card rewards. Part nine."  
-   IMAGE: A single credit card slid halfway out of a wallet, black background, edge light.
+13. "Part nine: the bracket where profit is taxed at nothing at all."  
+   IMAGE: A door standing open in a dark field, bright light behind it.
 
 
-Caption: Shadow Finance #8: what the first payment really does. Check your own loan. Part 8 of Shadow Finance.
+Caption: Section 121 explained with real numbers. Part 8. Not tax advice. Part 8 of Shadow Finance.
 
-#shadowfinance #mortgage #homebuying #money #moneytok  
-First comment: Did anyone show you your amortization table?
-
-Facts: $400,000, 6.5%, 30 years: first month interest $2,166.67, principal $361.61; Total interest about $510,178; Extra principal payments shorten the loan
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Would you live in a fixer upper for two years?
+Facts: Section 121: exclusion up to $250,000 single / $500,000 married filing jointly; Own and use as main home 2 of last 5 years; once every 2 years; 15% x $500,000 = $75,000
 
 
 ---
 
-## Part 9: Who Pays for Your Credit Card Rewards  (slot 39, pillar psychology)
+## Part 9: There Is a Tax Bracket That Charges You Zero (slot 39, math)
+On-screen hook: **A 0% BRACKET EXISTS**  
+Script: `script-lab/final/_seed-shadow-09-zero-gains-bracket.json`
 
-On-screen hook: **YOUR REWARDS ARE PAID**  
-Script file: `script-lab/final/_seed-shadow-09-card-rewards.json`
+### Voiceover
+There is a tax bracket where your investment profit is taxed at exactly zero. It is the zero percent long term capital gains rate. It is real, and it is in the tax code. In 2026, a single filer pays zero on long term gains, up to forty nine thousand four hundred fifty dollars of taxable income. Married couples get roughly double that, around ninety eight thousand nine hundred. The key is that gains stack on top of your other income, then the lines are drawn. Say you sell a ten thousand dollar profit while you are still under the line. In the fifteen percent bracket, you would owe fifteen hundred dollars. In the zero bracket, you owe nothing at all. You can sell, then buy the same investment back. The gain is realized, and your cost basis resets higher. Careful. Extra gains can push you into the next bracket, and the line is taxable income, not salary. It is a tool for the years your income dips. It is not something to plan a life around. Last part of the season: why the biggest tax of all only touches about one in a thousand families.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-Your credit card rewards are partly paid by shoppers who do not use cards. Every swipe costs the store a fee, often around two percent. On thirty thousand dollars of spending, two percent is six hundred dollars. That is the pool that pays for cash back, points and airline miles. The store cannot charge card users more in most places. So it spreads the cost. Prices rise a little for everyone, including people who pay cash. Economists have studied this and found that cash payers help fund card rewards. It is a quiet transfer. It goes from simple payers to card users with big spending. If you pay your balance in full every month, you can win this game. If you carry a balance, you lose it twice: twenty one percent interest, plus higher prices. So the question is not do rewards exist. It is whether you collect or you fund. Use one card. Pay it in full. Treat the points as a discount, not as income. But the fee you pay is small beside the biggest gap in money. Next, the last number: who owns almost everything that grows. Part ten.
+1. "There is a tax bracket where your investment profit is taxed at exactly zero." [0% TAX]  
+   IMAGE: A black door with a single bright rectangle of light around its edge.
 
-### Beats: voice line / callout / Flow image prompt
+2. "It is the zero percent long term capital gains rate. It is real, and it is in the tax code."  
+   IMAGE: A heavy law book open to a blank page under one lamp, no readable text.
 
-1. "Your credit card rewards are partly paid by shoppers who do not use cards."  
-   IMAGE: A neon lit convenience store counter at night, no people, rain outside.
+3. "In 2026, a single filer pays zero on long term gains, up to forty nine thousand four hundred fifty dollars of taxable income." [$49,450]  
+   IMAGE: A bright staircase going up into white light, dark walls.
 
-2. "Every swipe costs the store a fee, often around two percent." [~2% FEE]  
-   IMAGE: A card reader glowing in a dark shop, extreme macro, single light.
+4. "Married couples get roughly double that, around ninety eight thousand nine hundred." [~$98,900]  
+   IMAGE: Two parallel staircases rising in the dark, both lit.
 
-3. "On thirty thousand dollars of spending, two percent is six hundred dollars." [$600]  
-   IMAGE: A stack of receipts curling under a desk lamp, black background.
+5. "The key is that gains stack on top of your other income, then the lines are drawn."  
+   IMAGE: A stack of translucent glass layers in a dark room, light passing through.
 
-4. "That is the pool that pays for cash back, points and airline miles."  
-   IMAGE: An airport runway at night, blue lights in two long lines.
+6. "Say you sell a ten thousand dollar profit while you are still under the line." [+$10,000]  
+   IMAGE: A single coin stack under a hard white spotlight.
 
-5. "The store cannot charge card users more in most places. So it spreads the cost."  
-   IMAGE: A shelf of price tags blurred in the dark, one edge sharp.
+7. "In the fifteen percent bracket, you would owe fifteen hundred dollars." [$1,500]  
+   IMAGE: A thin red line across a black ledger page.
 
-6. "Prices rise a little for everyone, including people who pay cash."  
-   IMAGE: A hand pushing a shopping cart down a dark empty aisle, only the shadow shown.
+8. "In the zero bracket, you owe nothing at all." [$0]  
+   IMAGE: An empty bowl catching one beam of light on a black table.
 
-7. "Economists have studied this and found that cash payers help fund card rewards."  
-   IMAGE: A cash register drawer open in near total darkness, a single bill inside.
+9. "You can sell, then buy the same investment back. The gain is realized, and your cost basis resets higher."  
+   IMAGE: Two identical doors, one closed, one open, bright light inside.
 
-8. "It is a quiet transfer. It goes from simple payers to card users with big spending." [THE TRANSFER]  
-   IMAGE: A pair of scales in a dark room, one pan overloaded with coins.
+10. "Careful. Extra gains can push you into the next bracket, and the line is taxable income, not salary."  
+   IMAGE: A ruler laid across a dark desk with a thin shadow.
 
-9. "If you pay your balance in full every month, you can win this game."  
-   IMAGE: A deadbolt turning shut on a heavy wood door, hard light.
+11. "It is a tool for the years your income dips. It is not something to plan a life around."  
+   IMAGE: A single path cutting through dark hills at dusk.
 
-10. "If you carry a balance, you lose it twice: twenty one percent interest, plus higher prices." [LOSE TWICE]  
-   IMAGE: A rain-soaked trap door in a dark alley, hinges rusty.
-
-11. "So the question is not do rewards exist. It is whether you collect or you fund."  
-   IMAGE: A fork in a dark road, one path lit and one black, no people.
-
-12. "Use one card. Pay it in full. Treat the points as a discount, not as income."  
-   IMAGE: A single coin placed in the center of a black glass table.
-
-13. "But the fee you pay is small beside the biggest gap in money."  
-   IMAGE: A wide empty trading floor with screens dark, one blinking green light.
-
-14. "Next, the last number: who owns almost everything that grows. Part ten."  
-   IMAGE: A single lit crane against a dark city skyline at night, no people.
+12. "Last part of the season: why the biggest tax of all only touches about one in a thousand families."  
+   IMAGE: A wide shot of a lone tower, every window dark but one.
 
 
-Caption: Shadow Finance #9: where card rewards come from. Education only. Part 9 of Shadow Finance.
+Caption: The 0% long-term capital gains bracket, 2026 figures. Part 9. Not tax advice. Part 9 of Shadow Finance.
 
-#shadowfinance #creditcards #money #rewards #moneytok  
-First comment: Do you pay your card in full every month?
-
-Facts: Interchange fees commonly run about 1.5% to 3.5%; used 2% as an example; 2% x $30,000 = $600; Boston Fed research (Schuh, Shy, Stavins) estimates cash payers subsidize card rewards
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Did you know this bracket existed?
+Facts: 2026 0% long-term capital gains: single up to $49,450 taxable income; joint up to $98,900; 15% x $10,000 = $1,500
 
 
 ---
 
-## Part 10: Ten Percent of Households Own About Ninety Percent of Stocks  (slot 40, pillar escape)
+## Part 10: The $15 Million Rule That Shields Most Families (slot 40, escape)
+On-screen hook: **THE $15M TAX LINE**  
+Script: `script-lab/final/_seed-shadow-10-estate-exemption.json`
 
-On-screen hook: **10% OWN 90%**  
-Script file: `script-lab/final/_seed-shadow-10-who-owns-it.json`
+### Voiceover
+There is a tax on inheritance. Almost nobody ever pays it, because the line is fifteen million dollars. That is the 2026 federal estate tax exemption for one person. A married couple can shield about thirty million dollars, if they plan for it. Only the part above that line is taxed, and the top rate is forty percent. Say a single estate is sixteen million dollars. One million dollars is over the line. Forty percent of that million is four hundred thousand dollars of tax. That is why the estate tax reaches only a tiny share of families. But a family trust is built around that line, not around you. Gifts count too. In 2026 you can give nineteen thousand dollars per person per year without a gift tax return. Some states have their own inheritance or estate taxes, with much lower lines. The real planning for most families is not the tax. It is the paperwork, the will and the beneficiary forms. Start there. A form takes an hour, and a missing form can take years to fix. That was season one. Next: who the whole system is built for, and the loophole that works for anyone.
 
-### Voiceover (read in order)
+### Beats (voice / callout / Flow image prompt)
 
-Ten percent of American households own about ninety percent of stocks. That comes from Federal Reserve data on who holds financial assets. It explains why the same market can make some people richer and others no richer. If you earn wages, you are paid for time. If you own assets, you are paid for owning. Wages are taxed up to thirty seven percent. Long term gains top out at twenty. Ownership also compounds. It does not need your hours. Put in one thousand dollars a month for thirty years at seven percent. You contribute three hundred sixty thousand dollars. It grows to about one point two million. Eight hundred sixty thousand of that is growth. It is the market doing the work. Seven percent is an assumption. Markets fall. Nothing here is certain. But ownership is the only part of the system that anyone can join. An index fund is a way to own a tiny slice of every large company for a tiny fee. You do not have to start with a lot. You start with owning something at all. That is the shadow, and now you can see it. Part eleven: the tax bracket that charges zero.
+1. "There is a tax on inheritance. Almost nobody ever pays it, because the line is fifteen million dollars." [$15 MILLION]  
+   IMAGE: A stone mausoleum door in fog at night, no people.
 
-### Beats: voice line / callout / Flow image prompt
+2. "That is the 2026 federal estate tax exemption for one person."  
+   IMAGE: A heavy legal ledger on a dark desk, a single lamp.
 
-1. "Ten percent of American households own about ninety percent of stocks." [10% OWN 90%]  
-   IMAGE: A lone tower with every window lit above a dark ordinary city, extreme wide.
+3. "A married couple can shield about thirty million dollars, if they plan for it." [$30 MILLION]  
+   IMAGE: Two tall stacks of coins side by side in a dark vault.
 
-2. "That comes from Federal Reserve data on who holds financial assets."  
-   IMAGE: A stack of sealed documents with one thin red ribbon, dark desk, no text.
+4. "Only the part above that line is taxed, and the top rate is forty percent." [40%]  
+   IMAGE: A tall dark wall with a bright thin horizon line along its top.
 
-3. "It explains why the same market can make some people richer and others no richer."  
-   IMAGE: A rising tide line on a dark beach at night, one white wave.
+5. "Say a single estate is sixteen million dollars. One million dollars is over the line." [$16M ESTATE]  
+   IMAGE: A single bar of gold resting on a black marble slab.
 
-4. "If you earn wages, you are paid for time. If you own assets, you are paid for owning." [WAGES VS ASSETS]  
-   IMAGE: Two doors, one with a clock above, one with a key above, dark hallway.
+6. "Forty percent of that million is four hundred thousand dollars of tax." [$400,000]  
+   IMAGE: A heavy iron gate swinging shut in a dark stone arch.
 
-5. "Wages are taxed up to thirty seven percent. Long term gains top out at twenty." [37% VS 20%]  
-   IMAGE: A lit scoreboard blank on a black wall, two columns of light only.
+7. "That is why the estate tax reaches only a tiny share of families."  
+   IMAGE: A long hall of closed doors with one door lit at the end.
 
-6. "Ownership also compounds. It does not need your hours."  
-   IMAGE: A small plant growing inside a dark concrete crack, hard light.
+8. "But a family trust is built around that line, not around you."  
+   IMAGE: A single key on a ring of many keys in the dark, one catching light.
 
-7. "Put in one thousand dollars a month for thirty years at seven percent." [$1,000 / MONTH]  
-   IMAGE: A coin dropping in slow motion into a dark jar, droplet splash.
+9. "Gifts count too. In 2026 you can give nineteen thousand dollars per person per year without a gift tax return." [$19,000]  
+   IMAGE: A wrapped box on a black table, ribbon catching one beam.
 
-8. "You contribute three hundred sixty thousand dollars. It grows to about one point two million." [$1.2 MILLION]  
-   IMAGE: A towering gold coin stack under a single beam in a dark room.
+10. "Some states have their own inheritance or estate taxes, with much lower lines."  
+   IMAGE: A map shaped shadow on a dark wall, no readable text.
 
-9. "Eight hundred sixty thousand of that is growth. It is the market doing the work." [$860K GROWTH]  
-   IMAGE: A fast time lapse of city lights streaking across a night hill.
+11. "The real planning for most families is not the tax. It is the paperwork, the will and the beneficiary forms."  
+   IMAGE: A pen resting across a dark document, lamp pooling light.
 
-10. "Seven percent is an assumption. Markets fall. Nothing here is certain."  
-   IMAGE: A lightning flash over a dark ocean, one tiny boat, no people.
+12. "Start there. A form takes an hour, and a missing form can take years to fix."  
+   IMAGE: A manila folder on a dark desk, an edge of light across it.
 
-11. "But ownership is the only part of the system that anyone can join."  
-   IMAGE: A gate left open in a tall iron fence, light behind it.
-
-12. "An index fund is a way to own a tiny slice of every large company for a tiny fee."  
-   IMAGE: A single thread of light passing through the eye of a needle, macro.
-
-13. "You do not have to start with a lot. You start with owning something at all."  
-   IMAGE: A seed in an open palm lit from beneath, no face.
-
-14. "That is the shadow, and now you can see it. Part eleven: the tax bracket that charges zero." [0% BRACKET]  
-   IMAGE: A long hallway of closed doors with one slightly open and bright, no people.
+13. "That was season one. Next: who the whole system is built for, and the loophole that works for anyone."  
+   IMAGE: A long dark corridor with a bright door at the very end.
 
 
-Caption: Shadow Finance #10: who owns the growth. Part 11 is the 0% bracket. Part 10 of Shadow Finance.
+Caption: The estate tax line, 2026. Part 10. Not legal or tax advice. Part 10 of Shadow Finance.
 
-#shadowfinance #investing #wealth #money #moneytok  
-First comment: What is the first asset you ever owned?
-
-Facts: Federal Reserve Distributional Financial Accounts: the top 10% of households hold roughly 90% of corporate equities (varies by quarter); $1,000/month, 30 years, 7% = about $1,219,971; contributed $360,000; growth about $859,971; Top federal ordinary rate 37%, top long-term capital gains rate 20%
+#shadowfinance #money #personalfinance #moneytok  
+First comment: Has your family ever filled out a beneficiary form?
+Facts: 2026 federal estate tax exemption $15 million per person, $30 million married couple; Top estate tax rate 40% above the exemption; 40% x $1,000,000 = $400,000; Annual gift exclusion $19,000 per recipient in 2026
