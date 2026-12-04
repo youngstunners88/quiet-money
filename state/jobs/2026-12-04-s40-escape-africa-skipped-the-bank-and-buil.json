@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s40-escape-africa-skipped-the-bank-and-buil",
+  "pillar": "escape",
+  "topic": "Africa Skipped the Bank and Built a Money System",
+  "day": "2026-12-04",
+  "slot": 40,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:27:43Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:30:34Z",
+      "seconds": 63.177,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Africa Skipped the Bank and Built a Money System"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 960
+  },
+  "notes": []
+}

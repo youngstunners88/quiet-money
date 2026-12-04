@@ -40,11 +40,6 @@ def test_upload_post_is_ready_only_with_both_values(monkeypatch):
     assert state_of(distribute.status(connected={}), "auto-post: Upload-Post")["state"] == "ready"
 
 
-def test_the_muapi_youtube_publisher_is_not_offered_as_the_rail_because_it_has_no_synthetic_flag():
-    row = state_of(distribute.status(connected={}), "auto-post: Muapi")
-    assert row["state"] == "planned" and "no synthetic-content flag" in row["detail"] and "Upload-Post is the better rail" in row["next"]
-
-
 def test_a_pinned_offer_means_the_profile_link_is_in_place(monkeypatch):
     assert state_of(distribute.status(connected={}), "profile links")["state"] == "needs owner"
     offer.append_row({"video_id": "v1", "slug": "checklist", "status": "pinned"})

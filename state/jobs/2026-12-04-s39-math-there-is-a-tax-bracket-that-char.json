@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-04-s39-math-there-is-a-tax-bracket-that-char",
+  "pillar": "math",
+  "topic": "There Is a Tax Bracket That Charges You Zero",
+  "day": "2026-12-04",
+  "slot": 39,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T13:27:05Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:31:20Z",
+      "seconds": 62.129,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "There Is a Tax Bracket That Charges You Zero"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1035
+  },
+  "notes": []
+}

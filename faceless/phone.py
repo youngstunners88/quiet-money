@@ -9,7 +9,7 @@ Why a queue and not a live connection: the engine runs in the cloud and the phon
                            OpenDeviceMCP drop folder; the agent pushes them to the phone, drives the app, and screenshots the result
            `phone done`    records what happened (receipt), so nothing is posted twice and the caps hold across both machines
            `phone inbound` (Flow images) commits what the phone made to the same branch under in/<day>/<id>/
-  cloud    `phone collect` copies inbound images to where the engine looks first (a vibe video's shot cache), so Muapi is not paid
+  cloud    `phone collect` copies inbound images to where the engine looks first (a vibe video's shot cache), so no picture is bought
 
 Job kinds: yt_community (a comic on the Posts tab), yt_short (a Short the API could not upload), tiktok (a Short on TikTok),
 flow_image (a picture made in Google Flow on the owner's account), fiverr_inbox (read new Fiverr messages, draft replies, send nothing),
@@ -254,7 +254,7 @@ def queue_flow(day: str, prompts_file: Path) -> list[dict]:
 
 
 def flow_from_vibe(slug: str) -> Path:
-    """A prompts file for every still of a planned vibe video that is not made yet, so Flow paints them instead of Muapi."""
+    """A prompts file for every still of a planned vibe video that is not made yet, so Flow paints them."""
     work = Paths.cache / "vibe" / slug
     shots = json.loads((work / "plan.json").read_text(encoding="utf-8"))      # vibe.plan: one {prompt, motion, clip_prompt} per shot
     rows = [{"name": f"{slug}-shot{i + 1:02d}", "prompt": s["prompt"], "aspect": "16:9", "dest": f"production/cache/vibe/{slug}/shot{i + 1:02d}.png"}

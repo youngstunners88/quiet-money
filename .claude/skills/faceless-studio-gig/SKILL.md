@@ -16,7 +16,6 @@ the studio never messages anyone.
 ```bash
 python -m faceless concepts "<the buyer's brief, as written>" --kind logo|character|art --n 6|9|12 --client "<first name>" [--hq]
 ```
-- `--n` follows the tier: Explore 6, Refine 9, Studio 12. `--hq` for Refine and Studio puts Muapi pictures first (about half a cent
   each, under its daily cap); otherwise Pollinations draws free. Cloudflare is never used: its free budget belongs to the daily videos.
 - Output in `channel/services/studio/orders/<date>-<client>/` (gitignored: a client brief never reaches the public repo): `sheet.png`,
   `sheet.pdf`, the pictures, `directions.json`, `DELIVERY.md` (the message to paste with the PDF).

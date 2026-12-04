@@ -32,7 +32,7 @@ visit counter), how many videos carry an offer and how many the owner has pinned
 Production without distribution is the failure mode of every autonomous shop we read about: if the same rail has waited on the owner for two weeks, say so first in the report.
 
 ## Keys check (every weekly run)
-Run `python -m faceless keys` (skill `faceless-keys`). Put in the report: any service the studio relies on with no working key, and any balance under $5 (OpenRouter and Muapi run dry first). Name the variable and the dashboard, never a value.
+Run `python -m faceless keys` (skill `faceless-keys`). Put in the report: any service the studio relies on with no working key, and any balance under $5 (OpenRouter runs dry first). Name the variable and the dashboard, never a value.
 
 ## Policy watch (every weekly run)
 `scout --act` re-reads the rule pages in `channel/compliance/watchlist.json` and writes `channel/compliance/POLICY-WATCH.md`. Pages the machine cannot fetch

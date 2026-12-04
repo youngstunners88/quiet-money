@@ -4,7 +4,6 @@ Live variable per service, balances at the time of the check. Re-run the command
 
 | Tool | Use it for | Live variable | State and cost | Gotchas |
 |---|---|---|---|---|
-| Muapi | image, video, audio, lipsync, 3D, edits, model search; the studio's Muapi desk | `MUAPI_API_KEY` | $20.19 | the desk (`faceless/muapi.py`) enforces a per-job cap, $2/day and the ledger. The CLI/MCP do not: MCP works over stdio (`muapi mcp serve`), HTTP shows "connected" with no tools. Files expire after about 30 days |
 | OpenRouter | paid fallback for scripts and images, Haiku 5.5 motion scenes | `OPENROUTER_API_KEY` (`OPENROUTER_2` is the same account) | **$4.01 left** | the first thing to run dry; the image cap is 60 a day |
 | Gemini | scripts, judge, embeddings, music library | `GEMINI_API_KEY` (`GEMINI` also works) | free tier | quota resets daily |
 | Cloudflare | free FLUX stills, Clef quality checks, EmbeddingGemma, R2 | `CLOUDFLARE_API_KEY` with `CLOUDFLARE_ACCOUNT_ID` | free 10,000 neurons/day | `CLOUDFLARE_API_KEY2` and `CLAUDECLOUDFLARE_API` are other active tokens; `CLOUDFLARE_API_TOKEN` is rejected |
@@ -27,4 +26,4 @@ Connectors that need no key (sessions only): Exa, TokConnect (TikTok research), 
 Design-plugin connectors (Asana, Atlassian, Figma, Intercom, Linear, Notion, Slack) need the owner's one-time sign-in in claude.ai.
 
 ## Order of preference for a job
-Free first (Cloudflare, Gemini, Edge TTS, HyperFrames), then Mistral, then the paid wallets (OpenRouter, Muapi) inside their caps, and Monid last.
+Free first (Cloudflare, Gemini, Edge TTS, HyperFrames), then Mistral, then the paid wallets (OpenRouter) inside their caps, and Monid last.

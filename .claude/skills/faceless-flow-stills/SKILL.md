@@ -5,7 +5,7 @@ description: Make every still for one or more Shorts in Google Flow (Image mode,
 
 # Flow stills, three lanes in parallel
 
-Owner rule (2026-11-01): stills for re-renders come from Flow, not Muapi; never the FLUX 4B model ([[feedback-never-flux-4b]]). Flow Image mode costs 0 credits.
+Owner rule (2026-11-01): stills for re-renders come from Flow; never the FLUX 4B model ([[feedback-never-flux-4b]]). Flow Image mode costs 0 credits.
 
 ## How the pipeline takes them
 `faceless/pipeline/visuals.py` uses `production/cache/flow/<day>/<job id>/beatNN.jpg` for a beat before calling any image generator. Job ids are `<UTC day>-s<slot>-<pillar>-<slug(title)>`, so plan and render on the same UTC day with the same slot.

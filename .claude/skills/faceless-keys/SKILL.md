@@ -6,7 +6,7 @@ description: Check which API key of each service in the environment actually wor
 # Keys and tools
 
 `python -m faceless keys` asks every service one free, read-only question per variable (who am I, what is my balance) and prints
-`service  VARIABLE  state  fact`. `python -m faceless keys muapi` checks one service; `--json` is for scripts. Nothing is spent, nothing is
+`service  VARIABLE  state  fact`. `python -m faceless keys monid` checks one service; `--json` is for scripts. Nothing is spent, nothing is
 written, and a key's value is never printed. States: `works`, `rejected` (bad or expired), `no credit`, `forbidden` (valid but this key lacks the permission),
 `unreachable`, `not set`.
 
@@ -22,7 +22,6 @@ written, and a key's value is never printed. States: `works`, `rejected` (bad or
 ## What to do with the result
 - `rejected` on the variable the code reads: tell the owner; do not paper over it with another service.
 - `no credit`: the key is fine and the account is empty; the owner tops it up.
-- OpenRouter below $5 or Muapi below $5: say so in the report; the studio's paid fallbacks are what run out first.
 
 `references/tools.md` lists each tool, what it is for here, which variable is live (as of the last check), what it costs, and its known gotchas.
 - Flint (`recursive/flint-v1.0:free`) uses the same `OPENROUTER_API_KEY` but is extra capacity only: `python -m faceless flint status`, skill `faceless-flint`. It is never in `[llm].chain`.

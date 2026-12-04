@@ -35,7 +35,6 @@ GATES = {   # owner-only steps: money, accounts, legal, face. Codes keep the ask
     "pod": "Open Etsy + Printify accounts",
     "adobe": "Open an Adobe Stock contributor account and confirm the image model's terms allow resale",
     "affiliate": "Sign affiliate programs, after a compliance review of each offer",
-    "hookspend": "Approve about $0.30 a day for animated hook clips (set [production.hookclip] enabled = true)",
     "longcat": "Create a free LongCat API account (longcat.chat/platform) and add LONGCAT_API_KEY to the environment",
     "mistral": "Say yes to using the Mistral key already in the environment (MINSTRAL_API_KEY) as a fallback script provider",
     "posthog": "Say yes to using the PostHog key already in the environment, and add its snippet id to studio.toml [site]",

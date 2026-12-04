@@ -156,7 +156,7 @@ def topup(pillar: str, n: int = TOPUP_BATCH) -> list[dict]:
 def run(act: bool = False, extra: list[dict] | None = None) -> dict:
     h = health()
     props = proposals(h) + [dict(x, score=round(x.get("impact", 3) / max(1, x.get("effort", 3)), 2)) for x in (extra or [])]
-    props += watch_policies() + watch_variety() + watch_wallet()
+    props += watch_policies() + watch_variety()
     done: list[str] = []
     if act:
         for p in [p for p in props if p["autonomy"] == "auto" and p["id"].startswith("topup-")]:
@@ -185,25 +185,6 @@ def watch_policies() -> list[dict]:
         out.append({"id": "policy-fetch", "title": f"{len(blind)} rule pages need a session fetch (Exa) and `faceless policy --record`", "category": "compliance",
                     "impact": 3, "effort": 1, "autonomy": "operator", "why": ", ".join(blind), "score": 3.0})
     return out
-
-
-def watch_wallet(days_floor: int = 21) -> list[dict]:
-    """Muapi supplies images once the free Cloudflare budget is spent: warn the owner while there are still weeks of runway."""
-    try:
-        from faceless import forecast
-        from faceless.providers import images
-        bal = images.muapi_balance()
-        if bal is None:
-            return []
-        per_day = max(0.01, forecast.monthly_cost()["muapi"] / 30)
-        left = bal / per_day
-    except Exception:  # noqa: BLE001 - a status check must never break the weekly scan
-        return []
-    if left >= days_floor:
-        return []
-    return [{"id": "muapi-topup", "title": f"Top up the Muapi wallet: ${bal:.2f} is about {left:.0f} days of images", "category": "supply",
-             "impact": 5, "effort": 1, "autonomy": "owner", "why": f"at about ${per_day:.2f} a day; when it hits zero images fall back to OpenRouter (8x dearer) or placeholder art",
-             "score": 5.0}]
 
 
 def watch_variety() -> list[dict]:

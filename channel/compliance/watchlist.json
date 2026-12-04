@@ -10,6 +10,5 @@
   {"id": "fiverr-standards", "name": "Fiverr Community Standards", "url": "https://help.fiverr.com/hc/en-us/articles/32242973123985-Our-Community-Standards", "why": "Honest profile, one account, no copied gigs; AI use conditions."},
   {"id": "ftc-canspam", "name": "FTC CAN-SPAM compliance guide", "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business", "why": "Postal address, opt-out within 10 business days, honest headers: required before the first newsletter send."},
   {"id": "cloudflare-workers-ai-pricing", "name": "Cloudflare Workers AI pricing", "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/", "why": "Free neuron allowance and unit prices drive the image supply cost."},
-  {"id": "gemini-pricing", "name": "Gemini API pricing", "url": "https://ai.google.dev/gemini-api/docs/pricing", "why": "Free-tier limits for scripts, music and embeddings."},
-  {"id": "muapi-pricing", "name": "Muapi pricing", "url": "https://muapi.ai/docs/pricing", "why": "Image and video prices drive the supply cost; the public catalog is checked by `faceless forecast`."}
+  {"id": "gemini-pricing", "name": "Gemini API pricing", "url": "https://ai.google.dev/gemini-api/docs/pricing", "why": "Free-tier limits for scripts, music and embeddings."}
 ]

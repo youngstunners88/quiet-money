@@ -10,7 +10,7 @@ import requests.adapters
 from faceless import cmdcache, config, events, instruments, variety, ledger, missions, offer, team
 from faceless.providers import clef
 
-KEY_MARKERS = ("API_KEY", "_TOKEN", "API_TOKEN", "SECRET", "ACCOUNT_ID", "COMPOSIO_API", "FIRECRAWL", "ELEVENLABS", "MUAPI", "GEMINI",
+KEY_MARKERS = ("API_KEY", "_TOKEN", "API_TOKEN", "SECRET", "ACCOUNT_ID", "COMPOSIO_API", "FIRECRAWL", "ELEVENLABS", "GEMINI",
                "OPENROUTER", "CLOUDFLARE", "TINYFISH", "LONGCAT", "NAMESILO", "MONID", "XAI_API", "MINSTRAL", "MISTRAL", "POSTHOG",
                "SENTRY", "GPT", "SUPA")
 

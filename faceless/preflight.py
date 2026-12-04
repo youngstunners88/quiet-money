@@ -41,7 +41,7 @@ def checks_config() -> list[Check]:
         cfg = config.load()
     except Exception as e:  # noqa: BLE001 - a broken studio.toml is the first thing to report
         return [Check("config", FAIL, f"studio.toml does not load: {type(e).__name__}: {str(e)[:100]}", "fix the TOML syntax; `git diff studio.toml` shows the last edit")]
-    need = ["channel", "production", "voice", "images", "llm", "publish", "safety", "muapi", "qa"]
+    need = ["channel", "production", "voice", "images", "llm", "publish", "safety", "qa"]
     gone = [s for s in need if s not in cfg]
     return [Check("config", FAIL if gone else OK, f"missing sections: {gone}" if gone else f"studio.toml loads, {len(cfg['pillars'])} pillars", "restore the sections from git history" if gone else "")]
 
@@ -67,7 +67,7 @@ def checks_tools() -> list[Check]:
 
 def checks_keys() -> list[Check]:
     llm = _present("GEMINI_API_KEY", "LONGCAT_API_KEY", "OPENROUTER_API_KEY")
-    img = _present("CLOUDFLARE_API_KEY", "MUAPI_API_KEY", "OPENROUTER_API_KEY")
+    img = _present("CLOUDFLARE_API_KEY", "OPENROUTER_API_KEY")
     sketch_on = config.load()["production"].get("sketch", {}).get("mode") == "on"
     sketch = [Check("keys:sketch", OK if _present("OPENROUTER_API_KEY") else WARN, "motion scenes are on and OPENROUTER_API_KEY is set" if _present("OPENROUTER_API_KEY")
                     else "motion scenes are on but OPENROUTER_API_KEY is not set: every video keeps its stills",
@@ -75,9 +75,8 @@ def checks_keys() -> list[Check]:
     return sketch + [Check("keys:llm", OK if llm else FAIL, f"{', '.join(llm)}" if llm else "no script-writing provider has a key (only the anonymous fallback is left)", "" if llm else "add GEMINI_API_KEY to the environment"),
             Check("keys:images", OK if len(img) >= 2 else WARN, f"{', '.join(img) or 'none'}; procedural art is the last resort",
                   "" if len(img) >= 2 else "a second image provider makes a day survive one outage"),
-            Check("keys:qa", OK if (_present("CLOUDFLARE_API_KEY") and _present("CLOUDFLARE_ACCOUNT_ID")) or _present("MUAPI_API_KEY") else WARN,
-                  "semantic QA can run (" + " and ".join(x for x, ok in (("Cloudflare Clef", _present("CLOUDFLARE_API_KEY") and _present("CLOUDFLARE_ACCOUNT_ID")), ("the Muapi judge", _present("MUAPI_API_KEY"))) if ok) + ")"
-                  if (_present("CLOUDFLARE_API_KEY") and _present("CLOUDFLARE_ACCOUNT_ID")) or _present("MUAPI_API_KEY") else "semantic QA is off: stills and scripts ship unchecked", "")]
+            Check("keys:qa", OK if (_present("CLOUDFLARE_API_KEY") and _present("CLOUDFLARE_ACCOUNT_ID")) else WARN,
+                  "semantic QA can run (Cloudflare Clef)" if (_present("CLOUDFLARE_API_KEY") and _present("CLOUDFLARE_ACCOUNT_ID")) else "semantic QA is off: stills and scripts ship unchecked", "")]
 
 
 def checks_safety() -> list[Check]:
@@ -86,19 +85,6 @@ def checks_safety() -> list[Check]:
     lvl = FAIL if spent >= cap else WARN if spent >= 0.8 * cap else OK
     return [Check("kill switch", FAIL if why else OK, f"PAUSED: {why}" if why else "running", "`python -m faceless pause --resume` once the reason is dealt with" if why else ""),
             Check("spend today", lvl, f"${spent:.2f} of the ${cap:.2f} ceiling", "raise [safety] daily_usd_ceiling only with the owner's yes" if lvl != OK else "")]
-
-
-def checks_wallet() -> list[Check]:
-    from faceless import muapi
-    if not muapi.available():
-        return [Check("muapi wallet", WARN, "no MUAPI_API_KEY: images use the free tier, then OpenRouter", "")]
-    bal = muapi.balance()
-    if bal is None:
-        return [Check("muapi wallet", WARN, "the balance call failed (network or key)", "run `python -m faceless muapi doctor`")]
-    per_day = float(config.load()["images"].get("muapi_daily_usd", 1.5)) * 0.25        # real use is a fraction of the cap; the forecast measures it
-    days = bal / per_day if per_day else 999
-    lvl = FAIL if bal < 1 else WARN if days < 21 else OK
-    return [Check("muapi wallet", lvl, f"${bal:.2f} (about {days:.0f} days at ${per_day:.2f} a day)", "the owner tops up at muapi.ai: say so in the report" if lvl != OK else "")]
 
 
 def checks_quota() -> list[Check]:
@@ -241,11 +227,6 @@ def run(wallet: bool = True) -> list[Check]:
             out += g()
         except Exception as e:  # noqa: BLE001 - a check that crashes is itself a finding, never a crash
             out.append(Check(g.__name__.replace("checks_", ""), WARN, f"the check failed to run: {type(e).__name__}: {str(e)[:80]}"))
-    if wallet:
-        try:
-            out += checks_wallet()
-        except Exception as e:  # noqa: BLE001
-            out.append(Check("muapi wallet", WARN, f"the check failed to run: {type(e).__name__}"))
     return out
 
 

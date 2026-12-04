@@ -30,13 +30,6 @@ class Session:
         return r or Resp(404, {})
 
 
-def test_a_working_key_reports_its_balance_and_the_value_never_appears(monkeypatch):
-    monkeypatch.setenv("MUAPI_API_KEY", SECRET)
-    rows = keys.check(Session({"https://api.muapi.ai/api/v1/account/balance": Resp(200, {"balance": 20.19, "echo": SECRET})}), only="muapi")
-    assert rows == [{"service": "muapi", "var": "MUAPI_API_KEY", "status": 200, "state": "works", "detail": "balance $20.19"}]
-    assert SECRET not in json.dumps(rows) and SECRET not in keys.render(rows)
-
-
 def test_a_rejected_key_is_named_and_an_error_body_that_echoes_the_key_is_scrubbed(monkeypatch):
     monkeypatch.setenv("TINYFISH_API_KEY", SECRET)
     monkeypatch.setenv("TINYFISH_API_kEY2", "good-key-value-1234567890")
@@ -50,11 +43,10 @@ def test_unset_variables_and_unreachable_services_do_not_stop_the_rest(monkeypat
     for v in ("OPENROUTER_API_KEY", "OPENROUTER_2"):
         monkeypatch.delenv(v, raising=False)
     monkeypatch.setenv("MONID_API_KEY", SECRET)
-    monkeypatch.setenv("MUAPI_API_KEY", SECRET)
-    s = Session({"https://api.monid.ai/v1/wallet/balance": TimeoutError("slow"), "https://api.muapi.ai/api/v1/account/balance": Resp(200, {"balance": 1})})
+    s = Session({"https://api.monid.ai/v1/wallet/balance": TimeoutError("slow")})
     rows = {(r["service"], r["var"]): r for r in keys.check(s)}
     assert rows[("openrouter", "OPENROUTER_API_KEY")]["state"] == "not set"
-    assert rows[("monid", "MONID_API_KEY")]["state"] == "unreachable" and rows[("muapi", "MUAPI_API_KEY")]["state"] == "works"
+    assert rows[("monid", "MONID_API_KEY")]["state"] == "unreachable"
 
 
 def test_no_credit_is_told_apart_from_a_bad_key(monkeypatch):

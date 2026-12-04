@@ -44,7 +44,6 @@ def test_the_export_holds_what_a_commit_would_and_never_an_ignored_file(tmp_path
 
 
 def test_the_runner_environment_has_no_keys_and_only_the_runner_tools(tmp_path, monkeypatch):
-    monkeypatch.setenv("MUAPI_API_KEY", "k-should-not-leak")
     monkeypatch.setenv("GITHUB_TOKEN", "t-should-not-leak")
     env = cilocal.clean_env(tmp_path)
     assert set(env) == {"HOME", "PATH", "LANG", "PYTHONDONTWRITEBYTECODE", "CI", "PYTHONUSERBASE"}

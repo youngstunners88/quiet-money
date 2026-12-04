@@ -4,18 +4,27 @@
   "topic": "How a Rental Loses Money on Paper and Still Wins",
   "day": "2026-12-04",
   "slot": 35,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T13:23:24Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T13:26:51Z",
+      "seconds": 63.065,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "How a Rental Loses Money on Paper and Still Wins"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1108
+  },
   "notes": []
 }

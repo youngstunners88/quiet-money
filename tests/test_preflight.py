@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from faceless import config, ledger, muapi, preflight, safety
+from faceless import config, ledger, preflight, safety
 from faceless.config import Paths
 
 by_name = lambda checks: {c.name: c for c in checks}               # noqa: E731
@@ -38,9 +38,8 @@ def test_keys_are_reported_by_name_and_the_script_writer_is_mandatory(monkeypatc
     monkeypatch.setenv("GEMINI_API_KEY", "g-secret-value-1234567890")
     monkeypatch.setenv("CLOUDFLARE_API_KEY", "c-secret-value-1234567890")
     monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "acct")
-    monkeypatch.setenv("MUAPI_API_KEY", "m-secret-value-1234567890")
     c = by_name(preflight.checks_keys())
-    assert c["keys:llm"].level == c["keys:images"].level == c["keys:qa"].level == preflight.OK
+    assert c["keys:llm"].level == c["keys:qa"].level == preflight.OK     # one paid-free image pool is enough now Muapi is gone
     assert "GEMINI_API_KEY" in c["keys:llm"].detail
     assert "secret-value" not in json.dumps([x.__dict__ for x in preflight.checks_keys()])        # names only, never a value
 
@@ -95,18 +94,6 @@ def test_cloudflare_pool_warns_when_over_the_cap_or_told_to_stop(monkeypatch):
     assert by_name(preflight.checks_quota())["cloudflare free pool"].level == preflight.OK
     ledger.spend("cloudflare", "neurons", cap + 1)
     assert by_name(preflight.checks_quota())["cloudflare free pool"].level == preflight.WARN
-
-
-def test_wallet_lights_follow_the_balance(monkeypatch):
-    monkeypatch.setenv("MUAPI_API_KEY", "k")
-    assert preflight.checks_wallet()[0].level in (preflight.OK, preflight.WARN, preflight.FAIL)
-    for bal, level in ((0.4, preflight.FAIL), (3.0, preflight.WARN), (30.0, preflight.OK)):
-        monkeypatch.setattr(muapi, "balance", lambda b=bal: b)
-        assert preflight.checks_wallet()[0].level == level
-    monkeypatch.setattr(muapi, "balance", lambda: None)
-    assert preflight.checks_wallet()[0].level == preflight.WARN
-    monkeypatch.delenv("MUAPI_API_KEY")
-    assert preflight.checks_wallet()[0].level == preflight.WARN
 
 
 def test_a_secret_value_in_a_tracked_file_is_found_by_file_name_only(repo, monkeypatch):

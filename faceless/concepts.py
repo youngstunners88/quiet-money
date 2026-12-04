@@ -2,7 +2,7 @@
 
 The engine behind a Fiverr gig for logo, character and art concepts. A language model (the [llm] chain, free providers first)
 turns the brief into N directions that differ on purpose: each has a name, a one-line idea, a style, a three-colour palette
-and an image prompt. Each direction is drawn (Pollinations free first, then Muapi under its daily cap; never Cloudflare, whose
+and an image prompt. Each direction is drawn (Pollinations, free; never Cloudflare, whose
 free budget belongs to the daily videos), and everything is laid out as one labelled sheet (PNG and PDF) for the client to
 pick from. The owner refines the pick by hand; that is the paid part of the gig.
 
@@ -11,7 +11,7 @@ Guard rails: a brief that asks to copy a living artist's style or an existing br
 images may not be registrable as trademarks. Client orders are written under `channel/services/studio/orders/` (gitignored);
 `--samples` builds the gig gallery under `channel/services/studio/samples/`.
 
-`python -m faceless concepts "<brief>" --kind logo|character|art [--n 8] [--client NAME] [--hq]`, `concepts --samples`.
+`python -m faceless concepts "<brief>" --kind logo|character|art [--n 8] [--client NAME]`, `concepts --samples`.
 """
 
 from __future__ import annotations
@@ -89,8 +89,8 @@ def directions(brief: str, kind: str, n: int, *, complete=None) -> list[dict]:
     return out[:n]
 
 
-def draw(prompt: str, kind: str, seed: int, out: Path, hq: bool = False) -> str:
-    """One square picture for a direction. Free first; `hq` (a paid tier) puts Muapi first, under its daily cap. Returns the provider used."""
+def draw(prompt: str, kind: str, seed: int, out: Path) -> str:
+    """One square picture for a direction. Free providers only. Returns the provider used."""
     from faceless.providers import images, run_chain
     full = f"{prompt}. {KINDS[kind]}"
 
@@ -100,13 +100,13 @@ def draw(prompt: str, kind: str, seed: int, out: Path, hq: bool = False) -> str:
             getattr(images, name)(full, 1024, 1024, seed, raw)
             im = Image.open(raw).convert("RGB")
             w, h = im.size
-            side = min(w, h)                               # Muapi draws 9:16; the subject is asked to sit centred
+            side = min(w, h)                               # the picture may be 9:16; the subject is asked to sit centred
             im.crop(((w - side) // 2, (h - side) // 2, (w + side) // 2, (h + side) // 2)).resize((TILE, TILE), Image.LANCZOS).save(out, quality=92)
             raw.unlink(missing_ok=True)
             return name
         return call
 
-    provider, _ = run_chain("image", [(n, make(n)) for n in (("muapi", "pollinations") if hq else ("pollinations", "muapi"))], job="concepts")
+    provider, _ = run_chain("image", [(n, make(n)) for n in ("pollinations",)], job="concepts")
     return provider
 
 
@@ -150,8 +150,7 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:40] or "order"
 
 
-def make(brief: str, kind: str = "logo", n: int = 8, *, client: str = "", out_dir: Path | None = None, complete=None, painter=None,
-         hq: bool = False) -> dict:
+def make(brief: str, kind: str = "logo", n: int = 8, *, client: str = "", out_dir: Path | None = None, complete=None, painter=None) -> dict:
     """Run one order end to end. `painter(prompt, kind, seed, out) -> provider` draws; a test passes its own."""
     if kind not in KINDS:
         raise Refused(f"kind must be one of {', '.join(KINDS)}")
@@ -162,7 +161,7 @@ def make(brief: str, kind: str = "logo", n: int = 8, *, client: str = "", out_di
         raise RuntimeError(f"only {len(dirs)} usable directions came back (need {N_MIN}); run it again")
     folder = out_dir or ORDERS / f"{config.today_utc().isoformat()}-{slug(client or brief)}"
     folder.mkdir(parents=True, exist_ok=True)
-    painter = painter or (lambda prompt, kind, seed, out: draw(prompt, kind, seed, out, hq=hq))
+    painter = painter or (lambda prompt, kind, seed, out: draw(prompt, kind, seed, out))
     rnd = random.Random(slug(brief))
     pictures, used = [], []
     for i, dr in enumerate(dirs):

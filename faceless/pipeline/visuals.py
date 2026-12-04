@@ -6,7 +6,7 @@ import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 
-from faceless import config, events, flow, hookclip, qa
+from faceless import config, events, flow, qa
 from faceless.config import Paths
 from faceless.pipeline import cards, sketch
 from faceless.providers import ProviderUnavailable, images
@@ -46,7 +46,7 @@ def _claim_hook_clip(job) -> dict | None:
 
 
 def run_drawn(job, script: dict) -> list[dict]:
-    """A drawn series: every beat, the hook included, is a scene drawn in code. No image generator of any kind is called (no Cloudflare, Muapi,
+    """A drawn series: every beat, the hook included, is a scene drawn in code. No image generator of any kind is called (no Cloudflare,
     OpenRouter or Pollinations), so the series costs nothing and cannot be held up by an image quota. Needs Node 22 and ffmpeg; without them the
     video is refused rather than shipped with placeholder art."""
     if not cards.available():
@@ -110,12 +110,6 @@ def run(job, script: dict) -> list[dict]:
                 res2 = qa.check_image(path2, beat["say"], job=job.id) if provider2 != "procedural" else None
                 if res2 is not None and len(res2["flags"]) < len(res["flags"]):
                     row = {"beat": i, "provider": provider2, "path": path2, "prompt": clean, "qa": res2, "retried": True}
-        if i == 0 and provider != "procedural" and not row.get("qa", {}).get("flags") and hookclip.enabled():
-            need = _hook_need(job)     # no owner-made Flow clip waiting: animate the hook still (off unless [production.hookclip] enabled)
-            got = hookclip.make(job, row["path"], need + 0.2, beat["say"]) if need else None
-            if got:
-                row["clip"] = got["clip"]
-                events.emit("HOOK_CLIP_MADE", job=job.id, source=got["source"], usd=got["usd"], seconds=round(got["duration"], 1))
         return row
 
     with ThreadPoolExecutor(max_workers=1) as sx:           # motion scenes are written while the stills are drawn; they only ever replace a still after a review

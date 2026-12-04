@@ -48,8 +48,3 @@ def test_index_keeps_this_week_and_search_finds_a_note(home):
     note.write_text(note.read_text().replace("## In one line\n", "## In one line\nStakes, a question, a twist, a re-hook.\n"))
     assert brain.index() == 1 and "keep me" in (home / "INDEX.md").read_text()
     assert brain.search("twist re-hook")[0]["note"] == note.name
-
-
-def test_the_paid_fetch_refuses_a_bad_id():
-    with pytest.raises(ValueError):
-        brain.fetch_paid("../../etc")

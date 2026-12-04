@@ -1,7 +1,7 @@
 """Monid desk: pay-per-use data endpoints (social, search, product, company data) for finding what wins and how to market it.
 
 Monid is a Bearer-key HTTP API: discover (search by words), inspect (schema and price), run (sync, or async then poll). Same protections
-as the Muapi desk, because every run spends the owner's wallet:
+like any paid desk, because every run spends the owner's wallet:
 
   * the key comes from the environment only (MONID_API_KEY); it is never written to a file or printed
   * every endpoint is inspected and priced first; a run is refused above the per-call limit, the desk's daily budget, the kill switch or

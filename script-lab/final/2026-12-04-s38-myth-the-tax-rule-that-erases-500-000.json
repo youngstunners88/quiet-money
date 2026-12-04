@@ -1,0 +1,99 @@
+{
+  "title": "The Tax Rule That Erases $500,000 of Home Profit",
+  "hook_text": "$500,000 TAX FREE",
+  "beats": [
+    {
+      "say": "You can sell your home, keep up to five hundred thousand dollars of profit, and owe no tax on it.",
+      "callout": "",
+      "visual": "A house at dusk with one window lit and a wet empty street, no people."
+    },
+    {
+      "say": "It is Section 121 of the tax code, and most people never plan around it.",
+      "callout": "SECTION 121",
+      "visual": "A heavy law book closed on a dark desk, a lamp behind it."
+    },
+    {
+      "say": "Singles can exclude up to two hundred fifty thousand dollars. Married couples, five hundred thousand.",
+      "callout": "$250K / $500K",
+      "visual": "Two keys side by side on black velvet, one larger, hard light."
+    },
+    {
+      "say": "The rules are simple. You owned the home and lived in it for two of the last five years.",
+      "callout": "2 OF 5 YEARS",
+      "visual": "A calendar page with two circled squares glowing, no readable text."
+    },
+    {
+      "say": "Say a couple buys a house and sells it for five hundred thousand dollars of profit.",
+      "callout": "",
+      "visual": "A for sale sign shaped shadow on a lawn at night, no text."
+    },
+    {
+      "say": "Without the exclusion, at a fifteen percent rate, they would owe seventy five thousand dollars.",
+      "callout": "$75,000",
+      "visual": "A heavy iron gate closing across a dark driveway."
+    },
+    {
+      "say": "With it, the tax bill is zero.",
+      "callout": "$0",
+      "visual": "A front door opening onto bright light in a dark hallway."
+    },
+    {
+      "say": "That is why some people live in a fixer upper, repair it, and sell after two years.",
+      "callout": "",
+      "visual": "A dark living room under renovation, one work light, dust in the air, no people."
+    },
+    {
+      "say": "The exclusion has limits. Rental use, depreciation and high profits can reduce it.",
+      "callout": "",
+      "visual": "A red warning light in a dark hallway."
+    },
+    {
+      "say": "The myth is that real estate profit is always taxed hard. Your home may be the exception.",
+      "callout": "",
+      "visual": "A wide empty street at dusk with wet pavement, single streetlamp."
+    },
+    {
+      "say": "Keep every receipt for improvements. They raise your cost basis and shrink the profit.",
+      "callout": "",
+      "visual": "A shoebox of receipts under a single lamp, no readable text."
+    },
+    {
+      "say": "But there is a tax bracket that is not even a discount. It is a zero.",
+      "callout": "",
+      "visual": "A bright rectangle of light at the end of a black tunnel."
+    },
+    {
+      "say": "Part nine: the bracket where profit is taxed at nothing at all.",
+      "callout": "",
+      "visual": "A door standing open in a dark field, bright light behind it."
+    }
+  ],
+  "caption": "Section 121 explained with real numbers. Part 8. Not tax advice. Part 8 of Shadow Finance.\n\n#shadowfinance #money #personalfinance #moneytok",
+  "description": "Section 121 explained with real numbers. Part 8. Not tax advice. General education, not financial advice.",
+  "hashtags": [
+    "#shadowfinance",
+    "#money",
+    "#personalfinance",
+    "#moneytok"
+  ],
+  "first_comment": "Would you live in a fixer upper for two years?",
+  "facts": [
+    {
+      "claim": "Section 121: exclusion up to $250,000 single / $500,000 married filing jointly",
+      "basis": "IRC section 121"
+    },
+    {
+      "claim": "Own and use as main home 2 of last 5 years; once every 2 years",
+      "basis": "IRC section 121"
+    },
+    {
+      "claim": "15% x $500,000 = $75,000",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {}
+}

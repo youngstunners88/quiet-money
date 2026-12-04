@@ -15,14 +15,11 @@ the configured caps, or that posts publicly, needs the owner's yes.
 | `preflight` FAIL `git state` | A merge or rebase was left unfinished | `git status`, then finish it or `git rebase --abort` / `git merge --abort`. Never start a batch on top of it. |
 | `preflight` FAIL `secrets in git` | A live key's value is in a tracked file | Remove it from the file, tell the owner at once: the key is in git history and must be rotated. Never print it. |
 | `preflight` FAIL `state:*` with conflict markers | A merge left `<<<<<<<` lines in a log | The logs merge by union (`.gitattributes`), so this means someone resolved by hand. Remove the marker lines and keep every JSON line; sort by `t`. Do not choose one side. |
-| A still is blank or procedural | Every image provider refused or was out of quota | `python -m faceless doctor`: look at Cloudflare neurons and the Muapi wallet. Note the QA reserve in `studio.toml` keeps 2,500 neurons for checks. The video is still valid; report which provider ran dry. |
 | Many stills replaced by cards (`qa_swapped`) | The semantic check saw text, a face or a logo in generated images | Normal in small numbers. If most stills swap, the prompts are drifting: read `images.json` for the flagged reasons and tighten the beat's visual prompt. |
 | Voice failed | Edge TTS unreachable | The chain tries ElevenLabs then Gemini if keys exist. Re-run later; the day resumes. |
 | `held` video | A hard gate failed | `faceless-gauntlet` skill. Never publish a held video without fixing its hard gates. |
 | `failed` video | A step raised | `grep JOB_FAILED state/journal.jsonl | tail -3`, fix the root cause, `python -m faceless daily` refills only the open slots. |
 | `git push` rejected | The remote moved (another session pushed) | `git fetch origin main`, then `git rebase origin/main` (or merge). The logs union-merge. Run the tests, then push again. Never force-push `main`. |
-| Muapi says "credit exhausted" | The wallet is empty | The desk marks Muapi blocked for the day and the chain moves on. Report `python -m faceless muapi balance`; only the owner tops up. |
-| Muapi job "failed" with an upstream message | The data provider behind that model is down | Nothing was charged. Use another model or try tomorrow; see the `muapi` skill, Troubleshooting. |
 | Session is about to run out of time | A long batch | The run resumes. Commit `state/`, `script-lab/`, `gauntlet/reports/`, `analytics/` and push what is done; the next run fills the rest. |
 
 ## After any incident

@@ -47,7 +47,6 @@ technique with a deterministic timeline, so the build is the safe version: **the
 
 | Question | Answer |
 |---|---|
-| Price | Haiku 5.5 is $0.10 in and $0.50 out per million tokens (Anthropic and OpenRouter list the same; Muapi has Haiku 4.5 only so far) |
 | Cost and speed per scene | about $0.0011 and 6 to 10 s at low effort; $0.0015 per accepted scene counting retries; a review of the rendered frames is $0.0002 |
 | Does it save money? | **No.** A still from the free Cloudflare pool is free, so a scene is an addition, not a saving. Per video the whole lane costs about $0.01 |
 | Then why? | variety (every scene is composed for its own beat) and animated graphics instead of photographs; TikTok's Creator Rewards excludes videos made of photos or text overlays alone, and YouTube's templated-content rule is about sameness |
@@ -88,7 +87,6 @@ assets matter for learning, not only for reach.
 ## Considered and not done
 | Idea | Why not |
 |---|---|
-| treg (tool gateway, lead signals) | B2B prospecting with contact look-ups; a third-party token and a prepaid balance; our research data already comes from TokConnect, Exa, TinyFish and the Muapi desk. Parked: `repo-farm/intake/2026-10-08b/` |
 | rea (reverse-engineering MCP) | its use here would be rebuilding private platform APIs to drive the owner's Etsy or Flow account, which puts a real account at risk. Killed again |
 | Adobe Stock and Fiverr gigs | Grok's review of this repository said to skip a standalone Adobe Stock skill and to hold Fiverr until the Gumroad pages have sales; a brand-kit gig competes with the studio for the same hour. Portfolio S1/S2/M1 stay as they are |
 | Meme-token tie-in for a character | a securities-and-fraud magnet attached to a personal-finance brand; the transcript's own numbers are wallet receipts, not profit. Rejected |

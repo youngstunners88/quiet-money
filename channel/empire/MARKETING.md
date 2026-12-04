@@ -535,7 +535,6 @@ Planned variable marketing spend: up to **$5** in the first 30 days (assumed), n
 | Haiku 5.5 drafting, about 150 calls | about $0.25 | About $0.0015 a call (assumed; rep:F11) |
 | Jev shadow calls | under $0.02 | About $0.000015 a call (assumed; prior from rep:F9, weakened) |
 | faceless-panel runs | about $0.03 | Under $0.01 each (assumed) |
-| Listing gallery and silent flip-through video (Muapi desk) | at most $1.50 | Priced first under the Muapi desk cap (assumed) |
 | Start Here long-form render | at most $1.00 | Skipped on any day with under $0.50 headroom below the $3 ceiling (sourced: rep:F16) |
 | Policy-sentinel fetches | at most $0.30 | Free fetch path first, paid fetch priced first (assumed) |
 | Contingency | about $0.80 | (assumed) |

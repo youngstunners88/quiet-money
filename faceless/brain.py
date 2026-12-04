@@ -5,7 +5,6 @@
     python -m faceless brain index                                           # rebuild the table in brain/INDEX.md (keeps "This week")
     python -m faceless brain search "words"                                  # which notes cover it
     python -m faceless brain watch                                           # new uploads from the watchlist's public RSS feeds, to a queue
-    python -m faceless brain fetch VIDEO_ID --paid                           # Muapi subtitles (priced first, [brain] cap), when Exa failed twice
     python -m faceless brain status
 
 Claude writes the notes (skill faceless-brain); this module stores, lints and finds them. Transcripts are other people's words: the raw text lives in
@@ -193,21 +192,6 @@ def watch() -> list[dict]:
     old = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
     write_atomic(QUEUE, json.dumps(old + fresh, indent=1))
     return fresh
-
-
-def fetch_paid(video_id: str) -> str:
-    """YouTube subtitles through the Muapi desk (priced first, under [brain] per_call_usd, the desk cap and the studio ceiling). Only after Exa failed twice."""
-    from faceless import ledger, muapi
-    from faceless.providers import ProviderUnavailable
-    if not re.fullmatch(r"[A-Za-z0-9_-]{6,20}", video_id):
-        raise ValueError("not a YouTube video id")
-    c = cfg()
-    if ledger.used("muapi", "brain_usd") >= float(c["paid_weekly_usd"]):
-        raise ProviderUnavailable("brain paid budget for the week is used")
-    out = muapi.run("seo-youtube-video-subtitles", {"video_id": video_id}, Paths.state / "brain" / "paid", max_usd=float(c["per_call_usd"]), label=f"brain-{video_id}")
-    ledger.spend("muapi", "brain_usd", out["usd"])
-    text = "\n".join(out.get("text") or []) or json.dumps(out.get("data") or "")[:200000]
-    return text
 
 
 def status() -> dict:

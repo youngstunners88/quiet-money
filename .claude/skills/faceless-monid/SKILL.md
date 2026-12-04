@@ -12,7 +12,6 @@ metadata:
 The owner approved Monid on 2026-10-13 to find winning solutions and marketing angles. It is a wallet of the owner's money: every run is priced first and capped (`[monid]` in studio.toml: $1 a day, $0.25 a call; the $3 studio ceiling and `state/PAUSE` still apply).
 
 ## Steps
-1. **Use a free tool first.** TokConnect, Exa, TinyFish and the Muapi data models cover most research. Monid is for what they lack (see `references/endpoints.md` for what has worked).
 2. `python -m faceless monid find "<words>"` lists endpoints with their price. Prefer `PER_CALL` at a cent or less.
 3. `python -m faceless monid inspect <provider> <endpoint>`. The schema is often empty: a 400 names the real field (not charged), so the first try costs nothing.
 4. `python -m faceless monid run <provider> <endpoint> --input '{...}'` is a dry run that prints the worst-case price. Add `--yes` to spend. A per-result endpoint needs `--results N`.

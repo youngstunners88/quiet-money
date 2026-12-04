@@ -32,7 +32,6 @@ the cap is in pages, not dollars. Set it to 0 to switch Firecrawl off. Raising i
 - Logged-in or API-key scraping of X/Instagram, DM harvesting, follower exports, email scraping or appending.
 - Buying lead lists, or any source whose terms forbid the use.
 - Telegram/Discord member scraping.
-- The capped paid desks (`monid`, `muapi`) for lead discovery: they are budgeted for content research, and this desk
   raises no caps. If a lead genuinely needs paid data, that is an owner decision, written in the owner queue first.
 
 ## Contact-detail rule

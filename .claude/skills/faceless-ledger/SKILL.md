@@ -8,8 +8,8 @@ description: The second visual style of the Quiet Money series, the "ledger" loo
 > **Retired 2026-10-31.** The owner scrapped the Penny / Fee Gremlin cast: its one measured video got 2 views (median 15.5; seven were made, one reached YouTube). The pillar is `enabled = false`; the code stays so it can be brought back. New drawn work uses `faceless-explainer`.
 
 ## The drawn series "The Ledger" (pillar `ledger`, `drawn = true`)
-Owner's rule (2026-10-11): no OpenRouter for images, and a series independent of Muapi. The Ledger is that series. It calls **no image generator of any kind**
-(no Cloudflare, Muapi, OpenRouter or Pollinations): `visuals.run_drawn` draws every beat, the hook included, as a scene in code; the hook opens on a drawn title page
+Owner's rule (2026-10-11): no OpenRouter for images, and a series independent of any image supplier. The Ledger is that series. It calls **no image generator of any kind**
+(no Cloudflare, OpenRouter or Pollinations): `visuals.run_drawn` draws every beat, the hook included, as a scene in code; the hook opens on a drawn title page
 (`open` card) with the caption layer's hook box on top, and the cover is the hook on ledger paper (`render.paper_page`). Voice is Edge (free), the script comes from
 the free text chain. Marginal cost per video is about zero; it cannot be held up by an image quota. Without Node 22 and ffmpeg the video is refused, never shipped with placeholder art.
 First end-to-end run: 12 drawn scenes, 63.7 s, gauntlet 93; contact sheet `channel/empire/ledger-series-sample.png`.
@@ -39,7 +39,6 @@ a two-bar comparison, two numbered steps, two phrase cards).
   the hook becomes a drawn scene: comparison, numbered step, counting number, or the beat's key phrase. The hook keeps its still (cover and hook box sit on it).
 - `faceless/pipeline/visuals.py` picks the look once per video and records it in `job.artifacts["style"]`; `render_reel` reads it for the theme.
 - `[production.ledger]` in `studio.toml`: `mode` (off | on), `pillars`, `share` (fraction of those series drawn in ledger, fixed per video by a hash of its id), `accent`.
-- Cost: a ledger video makes about one image instead of ten, so almost no image spend. Image spend is already small (Muapi about $0.50 a day since 8 October; OpenRouter
   images were the $9.79 of the first week and are now a handful a day), so expect a small saving. The value is the variation and the A/B.
 
 ## Turn it on (owner decision)
