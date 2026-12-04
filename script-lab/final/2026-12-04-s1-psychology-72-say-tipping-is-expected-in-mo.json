@@ -49,17 +49,17 @@
     },
     {
       "say": "Here's the fix. Decide your tipping rules at home, not at the counter.",
-      "callout": "DECIDE AT HOME",
+      "callout": "",
       "visual": "A handwritten index card on a kitchen table at night, a single lamp, the words unreadable."
     },
     {
       "say": "For example: full service always gets a tip, a grab-and-go counter only when you choose.",
-      "callout": "YOUR RULE",
+      "callout": "",
       "visual": "A takeaway bag on an empty counter under a single spotlight, rain on the window behind."
     },
     {
       "say": "Write it down once, then stop renegotiating with yourself every time you buy a coffee.",
-      "callout": "WRITE IT ONCE",
+      "callout": "",
       "visual": "A pen resting on a small notebook beside a coffee cup at dawn."
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "say": "So tell me, tip at the self-serve counter: yes or no? One word.",
-      "callout": "YES OR NO?",
+      "callout": "",
       "visual": "Two glowing buttons on a black screen, nothing else in frame."
     }
   ],
@@ -97,12 +97,13 @@
     "accent_word": "ASKING",
     "style": "band",
     "position": "lower",
-    "font": "montserrat",
     "palette": [
       "#00E5FF",
       "#0A0A0A",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

@@ -4,9 +4,17 @@
   "topic": "The 'Two Months' Salary' Ring Rule Came From an Ad",
   "day": "2026-12-04",
   "slot": 7,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T00:29:56Z"
+    }
+  ],
+  "artifacts": {
+    "title": "The 'Two Months' Salary' Ring Rule Came From an Ad"
+  },
   "scores": {},
   "cost": {},
   "notes": []

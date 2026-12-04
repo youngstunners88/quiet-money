@@ -24,7 +24,7 @@
     },
     {
       "say": "The agency's job was simple: make a diamond feel like the only way to say yes.",
-      "callout": "SELL THE FEELING",
+      "callout": "",
       "visual": "Spotlight on an empty theater stage with a single chair in the middle."
     },
     {
@@ -49,22 +49,22 @@
     },
     {
       "say": "In Japan, the ads said three.",
-      "callout": "3 MONTHS",
+      "callout": "",
       "visual": "A city street in Tokyo at night in the rain, neon reflections, no faces."
     },
     {
       "say": "Same diamond, same marriage. The only thing that changed between countries was the ad.",
-      "callout": "SAME RING, NEW AD",
+      "callout": "",
       "visual": "A world map on a dark wall lit by a single desk lamp, pins scattered."
     },
     {
       "say": "That's the move. Once something feels like tradition, a price can be written into it.",
-      "callout": "TRADITION, PRICED",
+      "callout": "",
       "visual": "A wax seal pressed onto an envelope, macro, candlelight."
     },
     {
       "say": "If you're buying a ring, pick the number from your own budget, not from an old ad.",
-      "callout": "YOUR NUMBER",
+      "callout": "",
       "visual": "A calculator and a ring box on a kitchen table under a single pendant light."
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "say": "One month, two months, or your own number? Pick one.",
-      "callout": "WHAT'S YOUR NUMBER?",
+      "callout": "",
       "visual": "An open ring box, empty, on black velvet, rim light."
     }
   ],
@@ -102,12 +102,13 @@
     "accent_word": "AD",
     "style": "band",
     "position": "upper",
-    "font": "bebas",
     "palette": [
       "#B9F2FF",
       "#0A0F1A",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "bebas"
+  },
+  "loop_map": {}
 }

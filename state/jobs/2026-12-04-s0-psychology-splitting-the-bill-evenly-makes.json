@@ -4,18 +4,27 @@
   "topic": "Splitting the Bill Evenly Makes Everyone Order More",
   "day": "2026-12-04",
   "slot": 0,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T00:27:54Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T00:30:48Z",
+      "seconds": 67.508,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "Splitting the Bill Evenly Makes Everyone Order More"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1191
+  },
   "notes": []
 }
