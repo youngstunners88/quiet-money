@@ -4,12 +4,19 @@
   "topic": "The hidden drag of high-fee mutual funds on a nest egg",
   "day": "2026-12-04",
   "slot": 12,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-04T01:20:03Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-04T01:21:56Z",
+      "seconds": 63.976,
+      "provider": "edge"
     }
   ],
   "artifacts": {
@@ -18,6 +25,8 @@
     "title": "The Hidden Cost of High Mutual Fund Fees"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 831
+  },
   "notes": []
 }

@@ -9336,3 +9336,16 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:19:41Z", "provider": "gemini", "unit": "tokens", "amount": 765, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:19:42Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s12-math-the-hidden-drag-of-high-fee-mutu"}
 {"day": "2026-12-04", "t": "2026-12-04T01:20:02Z", "provider": "edge", "unit": "chars", "amount": 1137, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:20:09Z", "provider": "gemini", "unit": "tokens", "amount": 5518, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:20:34Z", "provider": "openrouter", "unit": "tokens", "amount": 3067, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 1380, "tokens_out": 1687}
+{"day": "2026-12-04", "t": "2026-12-04T01:20:35Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s15-escape-securing-brand-distribution-equi"}
+{"day": "2026-12-04", "t": "2026-12-04T01:20:42Z", "provider": "edge", "unit": "chars", "amount": 831, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:20:57Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s15-escape-securing-brand-distribution-equi"}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:22Z", "provider": "gemini", "unit": "tokens", "amount": 6300, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:24Z", "provider": "gemini", "unit": "tokens", "amount": 1591, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:25Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s15-escape-securing-brand-distribution-equi"}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:30Z", "provider": "openrouter", "unit": "tokens", "amount": 15695, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 3851, "tokens_out": 11844}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:32Z", "provider": "gemini", "unit": "tokens", "amount": 911, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:33Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s18-myth-being-careful-with-money-is-not"}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:46Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s15-escape-securing-brand-distribution-equi"}
+{"day": "2026-12-04", "t": "2026-12-04T01:21:56Z", "provider": "edge", "unit": "chars", "amount": 831, "usd": 0.0, "job": null}
