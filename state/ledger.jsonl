@@ -9278,3 +9278,27 @@
 {"day": "2026-12-04", "t": "2026-12-04T01:09:21Z", "provider": "edge", "unit": "chars", "amount": 1066, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:11:03Z", "provider": "edge", "unit": "chars", "amount": 1066, "usd": 0.0, "job": null}
 {"day": "2026-12-04", "t": "2026-12-04T01:11:09Z", "provider": "gemini", "unit": "tokens", "amount": 1978, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:16Z", "provider": "gemini", "unit": "tokens", "amount": 3418, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:18Z", "provider": "gemini", "unit": "tokens", "amount": 691, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:19Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s11-story-refusing-a-salary-for-stock-that"}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:37Z", "provider": "gemini", "unit": "tokens", "amount": 3492, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:39Z", "provider": "gemini", "unit": "tokens", "amount": 713, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:40Z", "provider": "openrouter", "unit": "tokens", "amount": 14754, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 4220, "tokens_out": 10534}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:40Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s11-story-refusing-a-salary-for-stock-that"}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:41Z", "provider": "gemini", "unit": "tokens", "amount": 744, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:42Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s13-escape-auditing-business-expenses-to-cu"}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:50Z", "provider": "openrouter", "unit": "tokens", "amount": 15336, "usd": 0, "job": null, "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "tokens_in": 3991, "tokens_out": 11345}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:53Z", "provider": "gemini", "unit": "tokens", "amount": 877, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:11:53Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s16-myth-the-inheritance-trap-why-waiting"}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:01Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s11-story-refusing-a-salary-for-stock-that"}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:03Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s13-escape-auditing-business-expenses-to-cu"}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:15Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s16-myth-the-inheritance-trap-why-waiting"}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:26Z", "provider": "gemini", "unit": "tokens", "amount": 3648, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:29Z", "provider": "gemini", "unit": "tokens", "amount": 745, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:30Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s11-story-refusing-a-salary-for-stock-that"}
+{"day": "2026-12-04", "t": "2026-12-04T01:12:52Z", "provider": "muapi", "unit": "desk_usd", "amount": 0.0002, "usd": 0.0002, "job": "2026-12-04-s11-story-refusing-a-salary-for-stock-that"}
+{"day": "2026-12-04", "t": "2026-12-04T01:13:40Z", "provider": "edge", "unit": "chars", "amount": 1136, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:13:41Z", "provider": "edge", "unit": "chars", "amount": 1099, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:14:44Z", "provider": "edge", "unit": "chars", "amount": 1122, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:14:46Z", "provider": "edge", "unit": "chars", "amount": 1136, "usd": 0.0, "job": null}
+{"day": "2026-12-04", "t": "2026-12-04T01:14:52Z", "provider": "gemini", "unit": "tokens", "amount": 4715, "usd": 0.0, "job": null}

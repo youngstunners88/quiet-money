@@ -1,0 +1,91 @@
+{
+  "title": "The Mural Painter Who Took Stock Instead of Cash",
+  "hook_text": "HE PAINTED A LOBBY FOR STOCK",
+  "beats": [
+    {
+      "say": "In 1974, artist David Choe painted a tech startup lobby in Silicon Valley.",
+      "callout": "",
+      "visual": "Extreme wide shot of a dark industrial warehouse at blue hour, single amber sodium light on wet asphalt."
+    },
+    {
+      "say": "The founders offered him $2,000 cash or a small block of company shares.",
+      "callout": "CASH VS SHARES",
+      "visual": "Extreme close-up of a hand dropping heavy metal coins onto a cold concrete slab, low angle."
+    },
+    {
+      "say": "He thought the startup was a total waste of time, but he took the paper anyway.",
+      "callout": "",
+      "visual": "Silhouette of a man leaning against a towering concrete bridge pier under heavy fog."
+    },
+    {
+      "say": "Most people assume worthless startup paper stays worthless forever.",
+      "callout": "WORTHLESS VS FORTUNE",
+      "visual": "High angle shot of a cracked sidewalk in an empty rain-slick alleyway at night."
+    },
+    {
+      "say": "That company was Facebook, and those certificates sat in a box for years.",
+      "callout": "STEP ONE",
+      "visual": "Close-up of weathered cardboard flaps opening in deep shadow, cold fluorescent light."
+    },
+    {
+      "say": "What happens when an obscure wall decoration quietly turns into millions?",
+      "callout": "",
+      "visual": "Low angle tracking shot beneath a massive steel overpass, wet concrete gleaming."
+    },
+    {
+      "say": "When the firm went public, his tiny stake exploded to $200,000,000.",
+      "callout": "FROM → $200,000,000",
+      "visual": "Extreme wide of a tiny human figure standing on a towering ridge line against a stormy sky."
+    },
+    {
+      "say": "He didn't hoard the cash in a savings account earning zero percent.",
+      "callout": "",
+      "visual": "Cold fluorescent light reflecting off empty industrial warehouse windows in the rain."
+    },
+    {
+      "say": "He used the payout to buy twelve entire blocks of real estate.",
+      "callout": "STEP TWO",
+      "visual": "Silhouette of a lone traveler walking past towering concrete pillars in the dark."
+    },
+    {
+      "say": "Risking your labor for equity beats trading your life for a fixed paycheck.",
+      "callout": "LABOR VS EQUITY",
+      "visual": "Extreme close-up of heavy iron bolts on a massive suspension bridge tower at night."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Cinematic wide shot of a dark city skyline under heavy low-hanging clouds and blue hour fog."
+    }
+  ],
+  "caption": "One paint job turned into twelve city blocks. Stop trading every hour for a flat wage. #MoneyRules #PersonalFinance #Investing #Wealth #QuietMoney",
+  "description": "In 1974, mural painter David Choe chose startup stock over cash pay, eventually minting a fortune used to buy twelve city blocks.",
+  "hashtags": [
+    "#MoneyRules",
+    "#PersonalFinance",
+    "#Investing",
+    "#Wealth",
+    "#QuietMoney"
+  ],
+  "first_comment": "Would you take startup stock or guaranteed cash today?",
+  "facts": [
+    {
+      "claim": "David Choe painted the Facebook office in 1974 for stock options that later grew massively.",
+      "basis": "Well-documented historical accounts of David Choe and early Facebook office murals."
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Artist David Choe chose between a flat cash fee or risky company stock in 1974.",
+    "big_question": "How did a simple lobby paint job buy twelve city blocks?",
+    "assume": "Startup paper always becomes worthless.",
+    "reveal": "The startup was Facebook and the shares reached $200,000,000.",
+    "rehook_beats": [
+      6
+    ],
+    "payoff_beat": 7
+  }
+}

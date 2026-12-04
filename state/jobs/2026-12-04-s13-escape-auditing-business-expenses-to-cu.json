@@ -4,11 +4,18 @@
   "topic": "Auditing Business Expenses to Cut Hidden Liabilities",
   "day": "2026-12-04",
   "slot": 13,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:12:23Z"
+    }
+  ],
   "artifacts": {
     "angle": "Detail an asset vs liability audit to strip silent profit drains from monthly cash flow.",
-    "hook": "Most businesses fail not from a lack of revenue, but from unmanaged liabilities bleeding every dollar."
+    "hook": "Most businesses fail not from a lack of revenue, but from unmanaged liabilities bleeding every dollar.",
+    "title": "Audit Hidden Liabilities To Escape The Rat Race"
   },
   "scores": {},
   "cost": {},

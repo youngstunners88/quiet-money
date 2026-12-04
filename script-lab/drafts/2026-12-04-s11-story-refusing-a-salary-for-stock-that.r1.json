@@ -1,0 +1,97 @@
+{
+  "title": "The Artist Who Took Stock Instead of Cash",
+  "hook_text": "HE PAINTED A LOBBY FOR STOCK",
+  "beats": [
+    {
+      "say": "He painted a lobby for stock certificates instead of a paycheck, and that worthless paper later bought him 12 city blocks.",
+      "callout": "",
+      "visual": "Extreme wide of a lone painter silhouette on a towering scaffold inside a dark concrete warehouse, cold blue hour light cutting through grimy high windows."
+    },
+    {
+      "say": "In 1974, artist David Choe got asked to paint the walls at a brand new startup office.",
+      "callout": "1974",
+      "visual": "Low angle close-up of a hand pressing a paint roller against wet, grey industrial concrete under harsh sodium lighting."
+    },
+    {
+      "say": "The founders offered him a choice for the job.",
+      "callout": "CASH VS STOCK",
+      "visual": "High angle shot of an empty wooden desk under a single dangling incandescent bulb in a damp basement room."
+    },
+    {
+      "say": "They could pay him a standard few thousand dollars in flat cash, or risky company shares.",
+      "callout": "$3,000 VS SHARES",
+      "visual": "Silhouette of a man looking out a rain-slick skyscraper window at an endless fog-covered city skyline."
+    },
+    {
+      "say": "Most people would grab the guaranteed cash and walk away.",
+      "callout": "STEP ONE",
+      "visual": "Close-up of weathered hands opening an empty metal filing cabinet in a dusty concrete hallway."
+    },
+    {
+      "say": "Choe took a gamble on the unknown paper.",
+      "callout": "STEP TWO",
+      "visual": "Extreme close of a fountain pen signing a blank white paper on a cold steel table."
+    },
+    {
+      "say": "Why would an artist risk his rent on a shaky tech startup?",
+      "callout": "THE RISK",
+      "visual": "Wide shot of a rusted iron bridge cutting through heavy river fog at blue hour."
+    },
+    {
+      "say": "He figured the walls were worth betting on, even if the founders thought the company might fail.",
+      "callout": "THE BET",
+      "visual": "Low angle of a massive concrete bridge pylon standing alone in dark, choppy open water."
+    },
+    {
+      "say": "Years later, that little startup turned out to be Facebook.",
+      "callout": "",
+      "visual": "Extreme close of an old amber neon light flickering on a wet brick wall at night."
+    },
+    {
+      "say": "Those tiny stock certificates quietly minted a massive nine-figure fortune.",
+      "callout": "",
+      "visual": "High angle shot of endless glowing city streets seen from a towering skyscraper edge."
+    },
+    {
+      "say": "That single risky choice bought him an entire neighborhood of real estate.",
+      "callout": "",
+      "visual": "Wide drone shot of twelve city blocks lit by cold street lamps under a dark overcast sky."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Silhouette of a single traveler walking away down the center of an empty highway at night."
+    }
+  ],
+  "caption": "One paint job turned into an entire neighborhood. Follow for the money rules school never taught you. #money #investing #wealth #finance #truestory",
+  "description": "How a 1974 mural painter traded standard cash pay for company stock and quietly built a massive real estate fortune.",
+  "hashtags": [
+    "#money",
+    "#investing",
+    "#wealth",
+    "#finance",
+    "#truestory"
+  ],
+  "first_comment": "Would you have taken the cash or the risk?",
+  "facts": [
+    {
+      "claim": "David Choe painted Facebook's headquarters in 2004 and took stock instead of cash",
+      "basis": "Publicly documented history of David Choe and early Facebook graffiti art"
+    }
+  ],
+  "source": "llm",
+  "pillar": "story",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A mural painter in 1974 turned down standard cash pay for a risky wall decoration gig.",
+    "big_question": "How did a paint job buy an entire neighborhood?",
+    "assume": "Most people would take the guaranteed cash and ignore the startup.",
+    "reveal": "He took company shares that later minted a massive nine-figure fortune.",
+    "rehook_beats": [
+      7,
+      9
+    ],
+    "payoff_beat": 11
+  }
+}

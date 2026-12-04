@@ -4,11 +4,18 @@
   "topic": "Refusing a Salary for Stock That Bought an Entire Neighborhood",
   "day": "2026-12-04",
   "slot": 11,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:13:12Z"
+    }
+  ],
   "artifacts": {
     "angle": "A mural painter in 1974 turned down standard cash pay for a risky wall decoration gig and accepted company shares instead, quietly minting a fortune.",
-    "hook": "He painted a lobby for stock certificates instead of a paycheck, and that worthless paper later bought him twelve city blocks."
+    "hook": "He painted a lobby for stock certificates instead of a paycheck, and that worthless paper later bought him twelve city blocks.",
+    "title": "The Mural Painter Who Took Stock Instead of Cash"
   },
   "scores": {},
   "cost": {},
