@@ -1,0 +1,106 @@
+{
+  "title": "The Inheritance Trap That Delays Wealth",
+  "hook_text": "WAITING FOR INHERITANCE DESTROYS YOUR FUTURE",
+  "beats": [
+    {
+      "say": "Waiting for an inheritance is the riskiest plan you can have.",
+      "callout": "",
+      "visual": "Extreme wide shot of a solitary commuter walking down a rain-slick street under sodium streetlights at night."
+    },
+    {
+      "say": "Countless adults assume generational wealth will solve all their future money problems.",
+      "callout": "ASSUME VS FACT",
+      "visual": "Low angle shot of a massive concrete bridge pier cutting through heavy fog during blue hour."
+    },
+    {
+      "say": "In reality, expecting a payout often delays your own wealth-building by decades.",
+      "callout": "DELAY VS BUILD",
+      "visual": "Close-up of wet asphalt reflecting a single cold fluorescent light outside an empty warehouse."
+    },
+    {
+      "say": "Why do people pause their savings while waiting for family money?",
+      "callout": "",
+      "visual": "Silhouette of a person standing at the edge of a high-rise tower looking down at distant traffic."
+    },
+    {
+      "say": "Most think an expected windfall replaces the need for a personal portfolio.",
+      "callout": "GIFT VS PORTFOLIO",
+      "visual": "Extreme close-up of rusted iron bolts on a massive suspension bridge girder."
+    },
+    {
+      "say": "But what happens to your timeline when you start investing late?",
+      "callout": "",
+      "visual": "High angle shot of empty railway tracks curving away into darkness under cold moonlight."
+    },
+    {
+      "say": "Starting at 25 versus 35 with $200 a month at 8% until 65 changes everything.",
+      "callout": "$698,000 VS $298,000",
+      "visual": "Wide shot of a dark industrial harbor with crane booms cutting across a pale winter sky."
+    },
+    {
+      "say": "That 10-year delay costs you $400,130 in lost gains.",
+      "callout": "FROM → $400,130",
+      "visual": "Close-up of dark river water rushing past concrete pillars under a single overhead light."
+    },
+    {
+      "say": "What is the rule that fixes this hidden psychological trap?",
+      "callout": "",
+      "visual": "Extreme wide shot of a single car driving across an empty desert highway at night."
+    },
+    {
+      "say": "Act as if you will receive zero dollars from family.",
+      "callout": "STEP ONE",
+      "visual": "Silhouette of a lone figure walking across a vast concrete plaza under gray overcast skies."
+    },
+    {
+      "say": "Build your own standalone portfolio from scratch today.",
+      "callout": "STEP TWO",
+      "visual": "Low angle shot of a heavy steel staircase winding upward against a dark concrete wall."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close-up of a weathered stone ridge line fading into deep blue morning fog."
+    }
+  ],
+  "caption": "Waiting for family money is a hidden trap. Build your own portfolio instead. #personalfinance #moneytips #wealthbuilding #investing #moneypsychology",
+  "description": "Relying on an expected inheritance can stall your savings for decades. Learn why acting as if you will receive zero dollars is the safest wealth strategy.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#wealthbuilding",
+    "#investing",
+    "#moneypsychology"
+  ],
+  "first_comment": "What is one money habit you changed this year?",
+  "facts": [
+    {
+      "claim": "$200/month invested for 40 years at 8%/yr = $698,202",
+      "basis": "Fact sheet: $200/month invested for 40 years at 8%/yr (monthly compounding) = $698,202"
+    },
+    {
+      "claim": "$200/month invested for 30 years at 8%/yr = $298,072",
+      "basis": "Fact sheet: $200/month invested for 30 years at 8%/yr (monthly compounding) = $298,072"
+    },
+    {
+      "claim": "10 years late costs $400,130",
+      "basis": "Fact sheet: Starting at 25 vs 35 with $200/month at 8% until 65: $698,202 vs $298,072 (10 years late costs $400,130)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "myth",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Waiting for an inheritance instead of building a personal portfolio.",
+    "big_question": "Why do people pause their savings while waiting for family money?",
+    "assume": "An expected windfall replaces the need for personal savings.",
+    "reveal": "Expecting a payout often delays your own wealth-building by decades and costs hundreds of thousands in lost gains.",
+    "rehook_beats": [
+      4,
+      6,
+      9
+    ],
+    "payoff_beat": 10
+  }
+}
