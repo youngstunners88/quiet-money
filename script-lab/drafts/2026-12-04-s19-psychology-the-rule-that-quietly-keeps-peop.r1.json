@@ -1,0 +1,97 @@
+{
+  "title": "The Rule That Keeps You Broke: Paying Yourself Last",
+  "hook_text": "ONE RULE KEEPS YOU BROKE",
+  "beats": [
+    {
+      "say": "One rule keeps you broke, and it feels responsible.",
+      "callout": "",
+      "visual": "Extreme close-up of a lone plastic payment card resting on wet cold asphalt under sodium light."
+    },
+    {
+      "say": "You pay rent, bills, and coffee, then save whatever is left over at month end.",
+      "callout": "BILLS FIRST",
+      "visual": "Low angle of a towering brutalist concrete building against a dark blue hour sky."
+    },
+    {
+      "say": "Why does that leftover balance always hit zero right before payday?",
+      "callout": "ZERO BALANCE",
+      "visual": "Silhouette of a lone person walking past a towering glass facade under harsh fluorescent light."
+    },
+    {
+      "say": "Most people assume discipline fixes that vanishing cash.",
+      "callout": "DISCIPLINE VS HABIT",
+      "visual": "Extreme wide shot of a fog-cut highway at night with a single tail light disappearing into dark curves."
+    },
+    {
+      "say": "That is false. Discipline fails when the money is sitting right there in your checking account.",
+      "callout": "CHECKING VS SAVING",
+      "visual": "Cold fluorescent light reflecting off wet pavement in an empty urban underpass."
+    },
+    {
+      "say": "Here is the exact shift that breaks the cycle. Move your savings on payday morning.",
+      "callout": "PAYDAY → $500",
+      "visual": "Single practical light casting sharp shadows across a stark concrete wall in an empty room."
+    },
+    {
+      "say": "What happens when you reverse the order and pay yourself first?",
+      "callout": "",
+      "visual": "High angle shot of a massive empty bridge span stretching out into open water at dusk."
+    },
+    {
+      "say": "If you invest $500 a month at 8% a year, that habit builds up over time.",
+      "callout": "$500 A MONTH",
+      "visual": "Extreme close-up of heavy iron rivets on a dark industrial bridge girder in fog."
+    },
+    {
+      "say": "After 30 years at 8% a year, that steady habit grows to $745,180.",
+      "callout": "$745,180 VS ZERO",
+      "visual": "Low angle shot of a massive concrete tower edge cutting a sharp line across a gray sky."
+    },
+    {
+      "say": "You never miss what you never saw in your checking account.",
+      "callout": "",
+      "visual": "Sodium light cutting through thick mist on an empty rain-slick street at midnight."
+    },
+    {
+      "say": "That is the quiet mechanic behind building wealth that lasts.",
+      "callout": "",
+      "visual": "Extreme wide shot of a tiny human silhouette standing on a massive concrete dam wall."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "A single bright practical light glowing against a vast dark industrial backdrop at night."
+    }
+  ],
+  "caption": "The habit that keeps your account at zero isn't lack of discipline. It's the order of operations. #personalfinance #moneypsychology #wealth #investing #smartmoney",
+  "description": "Discover why paying yourself last drains your account and how flipping the order on payday changes everything.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneypsychology",
+    "#wealth",
+    "#investing",
+    "#smartmoney"
+  ],
+  "first_comment": "What day of the month do you currently move your savings?",
+  "facts": [
+    {
+      "claim": "$500 a month invested for 30 years at 8% a year reaches $745,180",
+      "basis": "$500/month invested for 30 years at 8%/yr (monthly compounding) = $745,180"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Your checking account hitting zero before payday due to reverse budgeting.",
+    "big_question": "Why does the leftover balance always vanish?",
+    "assume": "Most people assume strict discipline fixes vanishing cash.",
+    "reveal": "Discipline fails against available cash; you must reverse the order on payday.",
+    "rehook_beats": [
+      3,
+      7
+    ],
+    "payoff_beat": 9
+  }
+}

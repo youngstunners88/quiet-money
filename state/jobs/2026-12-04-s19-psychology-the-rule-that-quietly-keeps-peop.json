@@ -4,11 +4,18 @@
   "topic": "The rule that quietly keeps people broke: paying yourself last",
   "day": "2026-12-04",
   "slot": 19,
-  "status": "planned",
-  "history": [],
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-04T01:29:29Z"
+    }
+  ],
   "artifacts": {
     "angle": "[format-test] one rule, one idea, 55-65 s, spoken; fix is moving savings to payday",
-    "hook": "One rule keeps people broke, and it feels responsible."
+    "hook": "One rule keeps people broke, and it feels responsible.",
+    "title": "The Rule That Keeps You Broke: Paying Yourself Last"
   },
   "scores": {},
   "cost": {},

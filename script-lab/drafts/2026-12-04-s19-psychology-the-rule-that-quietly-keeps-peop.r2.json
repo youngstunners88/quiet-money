@@ -1,0 +1,97 @@
+{
+  "title": "The Rule That Keeps You Broke: Paying Yourself Last",
+  "hook_text": "ONE RULE KEEPS PEOPLE BROKE",
+  "beats": [
+    {
+      "say": "One rule keeps people broke, and it feels responsible.",
+      "callout": "",
+      "visual": "Extreme close-up of a lone car taillight glowing red in heavy fog on a wet highway."
+    },
+    {
+      "say": "You pay the rent. You pay the bills. You buy the groceries.",
+      "callout": "BILLS FIRST",
+      "visual": "Low angle shot of a heavy steel bridge truss cutting across a gray overcast sky."
+    },
+    {
+      "say": "Then you save whatever is left at the end of the month.",
+      "callout": "LEFT-OVERS",
+      "visual": "Extreme close-up of dark coffee swirling in a plain ceramic mug under cold fluorescent light."
+    },
+    {
+      "say": "Why does that common habit guarantee you never build real wealth?",
+      "callout": "THE TRAP",
+      "visual": "Silhouette of a lone commuter walking past a towering brutalist concrete wall at dusk."
+    },
+    {
+      "say": "Most people assume spending shrinks to fit what is left after saving.",
+      "callout": "ASSUME VS REALITY",
+      "visual": "Wide shot of empty train tracks vanishing into a dark underpass lit by a single sodium bulb."
+    },
+    {
+      "say": "Parkinson's Law proves expenses simply expand to swallow every single dollar in your checking account.",
+      "callout": "",
+      "visual": "High angle shot of dark rain hitting the roof of an empty car parked on black asphalt."
+    },
+    {
+      "say": "If you wait until month's end to save, your account hits zero every time.",
+      "callout": "BALANCE: $0",
+      "visual": "Extreme close-up of a brass key resting on a cold granite slab under blue hour light."
+    },
+    {
+      "say": "What happens when you flip the script and pay your future self first?",
+      "callout": "",
+      "visual": "Silhouette of a person standing at the edge of a high concrete roof looking at open water."
+    },
+    {
+      "say": "Moving $100 a month into an investment account at 8% interest turns into $149,036 in 30 years.",
+      "callout": "$149,036 TOTAL",
+      "visual": "Extreme close-up of water droplets sliding down a cold glass windowpane at night."
+    },
+    {
+      "say": "You only put in $36,000 of your own money over that entire span.",
+      "callout": "$36,000 DEPOSITED",
+      "visual": "Low angle shot of massive steel power transmission lines humming against a twilight sky."
+    },
+    {
+      "say": "Automate your transfer on payday so you never even see the cash.",
+      "callout": "",
+      "visual": "Wide shot of a dark empty bridge stretching across a cold river at midnight."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Extreme close-up of a single warm amber streetlamp glowing against a pitch-black night sky."
+    }
+  ],
+  "caption": "The quiet habit that keeps your account at zero every month. Change the order, change the outcome. \n\n#moneypsychology #personalfinance #wealthbuilding #smartmoney #financialfreedom",
+  "description": "Paying yourself last ensures you never save a dime. Here is how flipping your transfer order builds thousands over time through automated investing.",
+  "hashtags": [
+    "#moneypsychology",
+    "#personalfinance",
+    "#wealthbuilding",
+    "#smartmoney",
+    "#financialfreedom"
+  ],
+  "first_comment": "Do you pay your savings account first or last on payday?",
+  "facts": [
+    {
+      "claim": "$100/month invested for 30 years at 8%/yr equals $149,036 with $36,000 principal",
+      "basis": "MONEY FACT SHEET: $100/month invested for 30 years at 8%/yr (monthly compounding) = $149,036 (you put in $36,000)"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "A paycheck that vanishes into bills before anything is saved.",
+    "big_question": "Why does the habit of paying yourself last guarantee you never build wealth?",
+    "assume": "People assume spending shrinks to fit what is left over.",
+    "reveal": "Expenses expand to swallow every dollar unless you save first.",
+    "rehook_beats": [
+      4,
+      8
+    ],
+    "payoff_beat": 9
+  }
+}
