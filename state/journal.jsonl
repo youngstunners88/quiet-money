@@ -15582,3 +15582,7 @@
 {"ts": "2026-12-04T00:35:33Z", "t": 1796344533.934, "actor": "engine", "type": "JUDGE_CALL", "job": "2026-12-04-s5-myth-the-pink-tax-women-s-versions-co", "model": "gemini-3-8-flash", "questions": ["promises_returns", "specific_advice", "hype"], "images": 0, "usd": 0.0002}
 {"ts": "2026-12-04T00:35:34Z", "t": 1796344534.487, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-04-s5-myth-the-pink-tax-women-s-versions-co", "round": 0, "score": 98, "failing": ["pillar_structure"]}
 {"ts": "2026-12-04T00:35:34Z", "t": 1796344534.488, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s5-myth-the-pink-tax-women-s-versions-co", "to": "scripted"}
+{"ts": "2026-12-04T00:36:04Z", "t": 1796344564.06, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s8-playbook-you-might-have-244-sitting-in-a", "ms": 127776}
+{"ts": "2026-12-04T00:36:04Z", "t": 1796344564.368, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s8-playbook-you-might-have-244-sitting-in-a", "to": "voiced", "seconds": 62.146, "provider": "edge"}
+{"ts": "2026-12-04T00:36:04Z", "t": 1796344564.37, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins", "pillar": "playbook", "topic": "Paying for Groceries in Four Installments Is a Warning Light", "slot": 9}
+{"ts": "2026-12-04T00:36:04Z", "t": 1796344564.378, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-04-s9-playbook-paying-for-groceries-in-four-ins", "source": "human"}
