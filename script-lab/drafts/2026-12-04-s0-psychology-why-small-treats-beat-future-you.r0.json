@@ -1,0 +1,97 @@
+{
+  "title": "Why Small Treats Beat Future You",
+  "hook_text": "THE FUTURE YOU WAS HYPOTHETICAL",
+  "beats": [
+    {
+      "say": "You chose the small treat today because the future you were still hypothetical.",
+      "callout": "",
+      "visual": "Extreme close-up of a warm coffee cup on wet asphalt under harsh sodium light at blue hour."
+    },
+    {
+      "say": "That five dollar daily habit turns into one thousand eight hundred twenty five dollars a year.",
+      "callout": "$5/DAY → $1,825",
+      "visual": "Low angle shot of a solitary parking meter glowing in the cold fog."
+    },
+    {
+      "say": "It feels small right now. But where does that missing cash actually go?",
+      "callout": "WHERE DOES IT GO",
+      "visual": "Silhouette of a person walking across a vast, empty concrete bridge at night."
+    },
+    {
+      "say": "Most people assume small daily expenses don't touch long term wealth.",
+      "callout": "SMALL SPENDS VS WEALTH",
+      "visual": "High angle shot of single practical light cutting through a dark stairwell."
+    },
+    {
+      "say": "They think a skipped latte won't change retirement.",
+      "callout": "LATTE VS RETIREMENT",
+      "visual": "Extreme wide shot of a solitary commuter standing on a massive train platform."
+    },
+    {
+      "say": "The math says something very different.",
+      "callout": "THE REAL MATH",
+      "visual": "Cold fluorescent lights humming above an empty highway overpass at night."
+    },
+    {
+      "say": "If you invest that five dollars a day at 8% for 30 years, it grows.",
+      "callout": "8% RETURN",
+      "visual": "Wet asphalt reflecting the red tail lights of a distant truck in the rain."
+    },
+    {
+      "say": "It hits two hundred twenty six thousand six hundred fifty nine dollars.",
+      "callout": "$226,659 TOTAL",
+      "visual": "Tower edge cutting into a dark, overcast night sky with heavy fog."
+    },
+    {
+      "say": "That is the real cost of trading your future for today.",
+      "callout": "",
+      "visual": "Single set of keys resting on a cold, rain-slick stone bench outdoors."
+    },
+    {
+      "say": "Present bias wins because the reward is right now.",
+      "callout": "",
+      "visual": "Extreme close-up of a mechanical watch ticking behind fogged glass."
+    },
+    {
+      "say": "Future you needs the money more than today you needs the treat.",
+      "callout": "",
+      "visual": "Silhouette of a lone figure standing against a massive concrete dam at dusk."
+    },
+    {
+      "say": "Follow for the money rules school never taught you.",
+      "callout": "",
+      "visual": "Open water stretching out into a cold, dark horizon under a pale moon."
+    }
+  ],
+  "caption": "Small treats feel harmless today, but present bias steals from future you. #MoneyPsychology #PersonalFinance #WealthBuilding #SmartMoney #FinancialLiteracy",
+  "description": "Present bias makes immediate comfort outweigh distant rewards. Here is how small daily spending impacts your long-term wealth.",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#PersonalFinance",
+    "#WealthBuilding",
+    "#SmartMoney",
+    "#FinancialLiteracy"
+  ],
+  "first_comment": "What is one small daily habit you are willing to trade for your future?",
+  "facts": [
+    {
+      "claim": "$5/day habit = $1,825/year; invested monthly at 8% for 30 years = $226,659",
+      "basis": "MONEY FACT SHEET"
+    }
+  ],
+  "source": "llm",
+  "pillar": "psychology",
+  "look": "",
+  "cover": null,
+  "loop_map": {
+    "stakes": "Daily small treats drain your long-term wealth without you noticing.",
+    "big_question": "Where does that missing cash actually go over time?",
+    "assume": "Most people assume small daily expenses don't touch long-term wealth.",
+    "reveal": "A five dollar daily habit grows to two hundred twenty six thousand dollars over 30 years at 8%.",
+    "rehook_beats": [
+      3,
+      6
+    ],
+    "payoff_beat": 8
+  }
+}

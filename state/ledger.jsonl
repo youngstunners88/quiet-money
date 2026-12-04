@@ -9189,3 +9189,4 @@
 {"day": "2026-12-02", "t": "2026-12-02T04:44:52Z", "provider": "edge", "unit": "chars", "amount": 988, "usd": 0.0, "job": null}
 {"day": "2026-12-03", "t": "2026-12-03T11:46:25Z", "provider": "tinyfish-flow", "unit": "microusd", "amount": 750000.0, "usd": 0.75, "job": "flow:1 test run 2a2f4540 (46 steps x $0.016 + browser)"}
 {"day": "2026-12-03", "t": "2026-12-03T11:52:01Z", "provider": "tinyfish-flow", "unit": "microusd", "amount": 12000.0, "usd": 0.012, "job": "flow: 4 CDP probe sessions (~6 min browser at $0.002/min)"}
+{"day": "2026-12-04", "t": "2026-12-04T00:11:55Z", "provider": "gemini", "unit": "tokens", "amount": 4602, "usd": 0.0, "job": null}
