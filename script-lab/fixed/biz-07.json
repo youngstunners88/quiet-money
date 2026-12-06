@@ -1,0 +1,107 @@
+{
+ "title": "Bold Is Not Reckless: Cap the Loss at $500, Keep the Upside",
+ "hook_text": "RISK $500, NOT $10,000",
+ "beats": [
+  {
+   "say": "Two owners see the same chance. One risks five hundred dollars. The other risks ten thousand.",
+   "callout": "",
+   "visual": "two lit doorways in a dark corridor, one small, one huge, symmetrical, cinematic"
+  },
+  {
+   "say": "Only one of them is bold. The other is gambling.",
+   "callout": "BOLD OR GAMBLING",
+   "visual": "a single poker chip balanced on the edge of a dark glass table, rim light, black background"
+  },
+  {
+   "say": "Calculated boldness takes the move others avoid, after sizing the loss.",
+   "callout": "SIZE THE LOSS FIRST",
+   "visual": "a tightrope walker's silhouette crossing between two buildings at dusk with a safety net below, wide shot"
+  },
+  {
+   "say": "Say a test costs five hundred. You guess a one in four chance of three thousand.",
+   "callout": "1 IN 4",
+   "visual": "a four-pane window with one pane glowing gold at night, wide shot, moody"
+  },
+  {
+   "say": "One quarter of three thousand is seven hundred and fifty dollars on average.",
+   "callout": "$750 EXPECTED",
+   "visual": "seven stacks of coins and one small stack of fifty, slate surface, hard light"
+  },
+  {
+   "say": "Minus the five hundred it costs, that is a plus two hundred and fifty dollar bet.",
+   "callout": "+$250",
+   "visual": "a scale tipping slightly toward a pile of coins, black background, rim light"
+  },
+  {
+   "say": "And the worst case is a known number. You can lose five hundred dollars. You cannot lose more.",
+   "callout": "MAX LOSS: $500",
+   "visual": "a hand drawing a bold red line under a figure in a notebook, macro, daylight"
+  },
+  {
+   "say": "Risk ten thousand on the same odds and one loss could end the business.",
+   "callout": "TOO BIG",
+   "visual": "a wooden bridge with a missing plank over a deep foggy ravine, cold light"
+  },
+  {
+   "say": "Here's the part nobody tells you. Whoever is still standing can act when others freeze.",
+   "callout": "STILL ALIVE",
+   "visual": "a lone lit shopfront on a dark empty street after rain, reflections on the pavement, night"
+  },
+  {
+   "say": "Boldness is not a feeling. It is a cap on the loss and a bias toward moving first.",
+   "callout": "CAP + MOVE",
+   "visual": "a runner at the start line of an empty track at dawn, long shadow, mist"
+  },
+  {
+   "say": "The catch is that these odds are a guess. Real odds are rarely known, so keep your tests small and run many.",
+   "callout": "ODDS ARE GUESSES",
+   "visual": "a handful of small dice scattered across a dark table, one in focus, shallow depth of field"
+  },
+  {
+   "say": "Write a number before you start. What is the most you can lose without losing sleep?",
+   "callout": "WRITE YOUR CAP",
+   "visual": "a pen over a blank index card on a clean desk, soft daylight"
+  },
+  {
+   "say": "Then take the move others skip. Follow for the money rules nobody taught you.",
+   "callout": "THEN MOVE",
+   "visual": "an open door at the end of a long dim hallway with bright light spilling in, symmetrical"
+  }
+ ],
+ "caption": "What is your cap on one test?\n\n#money #entrepreneur #risk #business #investing",
+ "description": "Expected-value illustration: 25% chance of $3,000 for a $500 test. Round numbers, not a prediction. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#entrepreneur",
+  "#risk",
+  "#business",
+  "#investing"
+ ],
+ "first_comment": "What is your cap on one test?",
+ "facts": [
+  {
+   "claim": "25% x $3,000 = $750; minus $500 = +$250 expected",
+   "basis": "arithmetic"
+  },
+  {
+   "claim": "Worst case on the test: -$500",
+   "basis": "arithmetic"
+  }
+ ],
+ "source": "human",
+ "pillar": "escape",
+ "look": "",
+ "cover": {
+  "words": "RISK $500, NOT $10,000",
+  "accent_word": "$500",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#FFD23F",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

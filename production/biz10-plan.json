@@ -1,0 +1,705 @@
+{
+ "day": "2026-12-06",
+ "videos": [
+  {
+   "script": "script-lab/fixed/biz-01.json",
+   "pillar": "myth",
+   "slot": 1,
+   "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa",
+   "title": "2 Billion Workers Run on Informal Work, Not Side Hustles",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat01.jpg",
+     "prompt": "a lone market stall under a tarp at dawn, crates of fruit and a hand scale, warm low sun, long shadows, no people visible. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat02.jpg",
+     "prompt": "a vast aerial view of a crowded open-air market from above, hundreds of colourful canopies, golden hour. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat03.jpg",
+     "prompt": "a roadside mechanic's hands covered in oil working on a motorbike engine under a hanging bulb, night. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat04.jpg",
+     "prompt": "a large wall map in a dim room with dozens of glowing pins, a single desk lamp, shallow focus. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat05.jpg",
+     "prompt": "a half-lit factory floor split down the middle, one side bright and orderly, the other side dim and busy with stalls. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat06.jpg",
+     "prompt": "a clean glass office tower reflecting a pale sky, empty plaza, cool blue light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat07.jpg",
+     "prompt": "a busy street of small shops with hand-painted signs blurred, motion of scooters, evening light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat08.jpg",
+     "prompt": "a long dirt road lined with makeshift roadside stands under dusty orange light, silhouettes only. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat09.jpg",
+     "prompt": "a single coin balanced on the edge of a worn wooden market table, dramatic side light, black background. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat10.jpg",
+     "prompt": "an empty folding chair under a flickering streetlight beside a closed stall at night, rain on the pavement. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat11.jpg",
+     "prompt": "hands arranging goods on a plastic table, a phone propped against a crate, soft morning light, macro. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat12.jpg",
+     "prompt": "a hand passing folded banknotes across a wooden counter, shallow depth of field, warm amber light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/beat13.jpg",
+     "prompt": "two doors in a long concrete corridor, one open with warm light, one closed in shadow, symmetrical. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-02.json",
+   "pillar": "escape",
+   "slot": 2,
+   "job": "2026-12-06-s2-escape-a-street-seller-can-charge-15-le",
+   "title": "A Street Seller Can Charge 15% Less. Here's the Catch",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat01.jpg",
+     "prompt": "two bakery counters side by side at dawn, one in a shopfront, one a cart on the pavement, bread loaves in warm light, no people. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat02.jpg",
+     "prompt": "a desk of stamped forms, a calculator and a rent receipt under a green banker's lamp, close up. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat03.jpg",
+     "prompt": "fifteen small copper coins stacked beside a loaf of bread on slate, hard top light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat04.jpg",
+     "prompt": "a bicycle cart loaded with bread crossing a bridge at sunrise, silhouette, long shadow. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat05.jpg",
+     "prompt": "a street cart under heavy rain with a stack of umbrellas replacing the bread, neon reflections on wet asphalt. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat06.jpg",
+     "prompt": "a stopwatch held mid-air against a dark background, a motion blur of a crowd behind it. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat07.jpg",
+     "prompt": "a cracked umbrella lying on an empty pavement in grey light, a shuttered stall behind it. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat08.jpg",
+     "prompt": "a handwritten ledger page with an unpaid line smudged by a thumb, desk lamp, macro. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat09.jpg",
+     "prompt": "a locked glass bank door at dusk with the lights off, reflection of a street, cold blue tones. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat10.jpg",
+     "prompt": "a row of empty painted rectangles on a pavement where stalls once stood, early morning mist. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat11.jpg",
+     "prompt": "a brass balance scale holding a coin on one side and a feather on the other, black background, rim light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat12.jpg",
+     "prompt": "a notebook and pen beside a phone showing a blank screen, tidy desk, soft daylight. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/beat13.jpg",
+     "prompt": "a hand writing numbers in a pocket notebook next to a till drawer, warm light, shallow focus. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-03.json",
+   "pillar": "playbook",
+   "slot": 3,
+   "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w",
+   "title": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat01.jpg",
+     "prompt": "a single sheet of white paper with one line of handwriting on a clean desk, bright daylight, overhead shot. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat02.jpg",
+     "prompt": "five different signposts pointing in five directions at a foggy crossroads, grey morning light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat03.jpg",
+     "prompt": "a single lit candle in a dark room, very shallow focus, black background. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat07.jpg",
+     "prompt": "a kitchen timer on a counter at ten seconds, close up, soft window light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat08.jpg",
+     "prompt": "a paper bag of fresh bread on an office desk at sunrise, a laptop closed beside it, warm light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat09.jpg",
+     "prompt": "an overstuffed shelf in a cluttered storeroom beside one neat single shelf, split composition. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat10.jpg",
+     "prompt": "one bright arrow sign standing alone in an open field, dusk, minimal. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat11.jpg",
+     "prompt": "a phone with a stopwatch running beside a notebook, top-down, clean daylight. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat12.jpg",
+     "prompt": "a long straight empty road disappearing toward a bright horizon, early morning. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/beat13.jpg",
+     "prompt": "a pen resting on a blank page, a mug steaming beside it, quiet desk, soft green daylight. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-04.json",
+   "pillar": "myth",
+   "slot": 4,
+   "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix",
+   "title": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat01.jpg",
+     "prompt": "a megaphone pointed at a blurry out-of-focus street scene, dramatic backlight, cold tones. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat02.jpg",
+     "prompt": "an old brass megaphone on a stone wall at dusk, rim light, empty plaza behind. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat03.jpg",
+     "prompt": "a turnstile gate with a crowd of dark silhouettes queuing behind it, high contrast, night. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat04.jpg",
+     "prompt": "two lit windows in a large dark apartment block at night, wide shot, moody noir. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat05.jpg",
+     "prompt": "two folded twenty and a ten dollar bill on a wooden table, hard side light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat06.jpg",
+     "prompt": "eight lit windows in a dark apartment block at night, wide shot, warm yellow glow. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat07.jpg",
+     "prompt": "a stack of banknotes four times taller beside a smaller stack, black background, rim light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat08.jpg",
+     "prompt": "a leaking bucket under a tap in a dark room, water spilling over the edges, close up. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat09.jpg",
+     "prompt": "a hand crossing out lines on a typed page with a red pen, macro, daylight. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat10.jpg",
+     "prompt": "three identical steel doors in a row in a bright corridor, one slightly ajar. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat11.jpg",
+     "prompt": "a small speaker on a desk beside a volume dial turned low, black background, rim light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat12.jpg",
+     "prompt": "a hand holding a pencil over a simple tally sheet of check marks, soft window light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/beat13.jpg",
+     "prompt": "a clear glass of water in front of a bright window with a sharp reflection, minimalist. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-05.json",
+   "pillar": "math",
+   "slot": 5,
+   "job": "2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a",
+   "title": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat01.jpg",
+     "prompt": "a long staircase of identical stone steps climbing into a bright sky, wide angle, golden hour. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat03.jpg",
+     "prompt": "a small green seedling just breaking through dark soil, macro, soft side light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat04.jpg",
+     "prompt": "a young tree in an open field at sunrise, long shadow, wide shot. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat06.jpg",
+     "prompt": "a single footpath worn into grass across a field, seen from above, early light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat07.jpg",
+     "prompt": "a wall calendar with a neat column of crossed-off days, daylight, close up. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat08.jpg",
+     "prompt": "a shop shutter being pulled up at the same early hour, blue-grey dawn, empty street. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat09.jpg",
+     "prompt": "a jagged line of footprints in snow climbing a hill, long shadows, cold light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat10.jpg",
+     "prompt": "a hand drawing a smooth line on a window fogged with condensation, dim light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat11.jpg",
+     "prompt": "a worn running shoe on a wet track at dawn, macro, mist. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat12.jpg",
+     "prompt": "a single key on a table next to an open padlock, hard side light, black background. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/beat13.jpg",
+     "prompt": "a sunrise through a window onto an empty desk with a notebook, quiet, golden light. dark cinematic still life, deep black background, gold rim light, macro product photography, ultra sharp, high contrast, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-06.json",
+   "pillar": "psychology",
+   "slot": 6,
+   "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep",
+   "title": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat01.jpg",
+     "prompt": "a notebook page with twenty small boxes, three of them filled in gold, overhead shot on dark wood. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat02.jpg",
+     "prompt": "a calm hand holding a clipboard in front of a stormy window, shallow focus, cold light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat03.jpg",
+     "prompt": "a lone figure silhouette standing at a window in the rain at night, noir blue tones. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat04.jpg",
+     "prompt": "a heavy suitcase left on an empty platform of an old train station at dusk, long shadows. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat05.jpg",
+     "prompt": "an anchor half buried in dark sand at low tide, moody grey light, macro. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat06.jpg",
+     "prompt": "a pencil and a sheet of lined paper with tidy tally marks, window light, close up. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat07.jpg",
+     "prompt": "twenty small coloured sticky notes grouped into three neat clusters on a glass wall, daylight. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat08.jpg",
+     "prompt": "a row of three keys hanging on hooks each with a different colour tag, soft light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat09.jpg",
+     "prompt": "a signpost at a fork in a road with one arm turned, sunrise behind it, silhouette. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat10.jpg",
+     "prompt": "a simple wooden gate with a latch half open in a misty field, early light. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat11.jpg",
+     "prompt": "two hands passing a small wrapped parcel across a counter, warm light, macro. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/beat13.jpg",
+     "prompt": "a hand turning to a fresh page in a notebook, golden window light, shallow focus. moody editorial photography, single window light, muted desaturated palette, lonely urban scenes, film noir shadows, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-07.json",
+   "pillar": "escape",
+   "slot": 7,
+   "job": "2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los",
+   "title": "Bold Is Not Reckless: Cap the Loss at $500, Keep the Upside",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat01.jpg",
+     "prompt": "two lit doorways in a dark corridor, one small, one huge, symmetrical, cinematic. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat02.jpg",
+     "prompt": "a single poker chip balanced on the edge of a dark glass table, rim light, black background. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat03.jpg",
+     "prompt": "a tightrope walker's silhouette crossing between two buildings at dusk with a safety net below, wide shot. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat06.jpg",
+     "prompt": "a scale tipping slightly toward a pile of coins, black background, rim light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat07.jpg",
+     "prompt": "a hand drawing a bold red line under a figure in a notebook, macro, daylight. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat08.jpg",
+     "prompt": "a wooden bridge with a missing plank over a deep foggy ravine, cold light. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat09.jpg",
+     "prompt": "a lone lit shopfront on a dark empty street after rain, reflections on the pavement, night. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat10.jpg",
+     "prompt": "a runner at the start line of an empty track at dawn, long shadow, mist. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat11.jpg",
+     "prompt": "a handful of small dice scattered across a dark table, one in focus, shallow depth of field. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat12.jpg",
+     "prompt": "a pen over a blank index card on a clean desk, soft daylight. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los/beat13.jpg",
+     "prompt": "an open door at the end of a long dim hallway with bright light spilling in, symmetrical. ambitious cinematic night photography, city skyline seen from a high window, hands sketching plans on paper, keys and a signed contract on a desk, deep navy and electric orange palette, strong rim light, sense of momentum, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-08.json",
+   "pillar": "myth",
+   "slot": 8,
+   "job": "2026-12-06-s8-myth-only-3-of-family-firms-last-it-c",
+   "title": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat01.jpg",
+     "prompt": "a long row of identical old brick factory buildings at dusk under a smoky sky, wide angle, warm amber. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat02.jpg",
+     "prompt": "three descending stone steps lit one by one from above, dark background, cinematic. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat03.jpg",
+     "prompt": "an old hardback book open on a library desk with a brass reading lamp, dust in the beam, vintage film look. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat04.jpg",
+     "prompt": "a stack of old yellowed ledgers and a typewriter on a wooden desk, warm vintage light, no people. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat05.jpg",
+     "prompt": "an old shopfront sign blank and weathered above a door with fresh paint, golden hour, vintage. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat06.jpg",
+     "prompt": "a single sapling growing through cracked concrete in an old factory yard, macro, soft light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat07.jpg",
+     "prompt": "a hand sliding a key across a desk to another hand, shallow focus, noir lighting. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat08.jpg",
+     "prompt": "a signed document with a pen on a conference table, dark room, one lamp. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat09.jpg",
+     "prompt": "a lone factory chimney against a flat prairie horizon at dusk, wide shot, desaturated. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat10.jpg",
+     "prompt": "a family tree of branching ink lines on aged paper with new branches in gold, macro, dark background. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat11.jpg",
+     "prompt": "a baton on the ground between two empty running lanes at dusk, cinematic. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat12.jpg",
+     "prompt": "a yellow caution sign on a quiet country road at dawn, mist, wide shot. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/beat13.jpg",
+     "prompt": "a magnifying glass over a printed page of small numbers, shallow focus, warm lamp light. bold high contrast cinematic photography, dramatic chiaroscuro, crimson and charcoal palette, symbolic objects, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-09.json",
+   "pillar": "playbook",
+   "slot": 9,
+   "job": "2026-12-06-s9-playbook-3-things-a-family-business-shoul",
+   "title": "3 Things a Family Business Should Write Down Before a Fight",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat01.jpg",
+     "prompt": "a long dining table set for a large family dinner, dim, one empty chair at the head, warm tungsten light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat02.jpg",
+     "prompt": "a single typed page and a fountain pen on a polished wooden table, soft side light, shallow focus. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat03.jpg",
+     "prompt": "a row of empty hooks on a wall, three with coats, macro, warm hallway light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat04.jpg",
+     "prompt": "an old compass on a map laid across a table, brass, warm lamplight, macro. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat05.jpg",
+     "prompt": "a hard hat, a leather briefcase and a clipboard hanging on three hooks, even daylight. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat06.jpg",
+     "prompt": "two identical desks, one with a name plate turned face down, bright office, no people. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat07.jpg",
+     "prompt": "two meeting rooms seen through glass walls, one cosy with a sofa, one formal with a long table, split composition. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat08.jpg",
+     "prompt": "eleven leather chairs around a long dark oval table under pendant lamps, cinematic, no people. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat09.jpg",
+     "prompt": "a pair of reading glasses placed on a document beside a candle, close up, vintage. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat10.jpg",
+     "prompt": "a cracked ceramic bowl mended with gold seams on a wooden table, macro, rim light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat11.jpg",
+     "prompt": "two empty chairs facing each other across a small table in a quiet room, window light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat12.jpg",
+     "prompt": "a signature at the bottom of a single page with a fountain pen, macro, warm light. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/beat13.jpg",
+     "prompt": "a family table under lamplight with the last of the dishes cleared and a single page left in the middle, quiet. clean modern lifestyle photography, bright soft daylight, minimal tidy desk scenes, fresh green and white palette, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  },
+  {
+   "script": "script-lab/fixed/biz-10.json",
+   "pillar": "story",
+   "slot": 10,
+   "job": "2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i",
+   "title": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook",
+   "beats": [
+    {
+     "beat": 1,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat01.jpg",
+     "prompt": "an old letterpress printing machine in a dim workshop with rows of metal type, warm vintage light, no people. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 2,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat02.jpg",
+     "prompt": "hands setting small metal letters into a wooden tray, macro, amber light, vintage film. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 3,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat03.jpg",
+     "prompt": "stacked reams of paper and rolls of packaging in a warehouse, shafts of light through high windows. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 4,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat04.jpg",
+     "prompt": "twelve identical glass doors in a long modern corridor, one glowing, symmetrical. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 5,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat05.jpg",
+     "prompt": "a large empty boardroom table with a single microphone and dozens of chairs, wide cinematic shot. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 6,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat06.jpg",
+     "prompt": "two hands holding opposite ends of a single sheet of paper, close up, soft light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 7,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat07.jpg",
+     "prompt": "rows of empty wooden chairs in an old hall lit by tall windows, wide shot, vintage. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 8,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat08.jpg",
+     "prompt": "a small round table with six chairs and one open folder in a quiet room, warm lamplight. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 9,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat09.jpg",
+     "prompt": "a question mark made of shadows on a plain wall, hard side light, black background. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 10,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat10.jpg",
+     "prompt": "a white chalk line running across a concrete floor in a bright warehouse, overhead shot. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 11,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat11.jpg",
+     "prompt": "a single raised voice-shaped ripple spreading across a still dark pond at dusk, cinematic. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 12,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat12.jpg",
+     "prompt": "a small neon-lit shop front at dusk with a hand-painted sign, empty street, warm and cool contrast. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    },
+    {
+     "beat": 13,
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/beat13.jpg",
+     "prompt": "a pen resting on a signature line on a single page, shallow focus, golden light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, subject in the center third, cinematic, highly detailed, no text, no letters, no numbers, no watermark, no logo, any printed surface out of focus"
+    }
+   ]
+  }
+ ]
+}

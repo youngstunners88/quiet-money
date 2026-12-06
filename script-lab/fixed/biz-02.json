@@ -1,0 +1,107 @@
+{
+ "title": "A Street Seller Can Charge 15% Less. Here's the Catch",
+ "hook_text": "15% CHEAPER, ZERO COVER",
+ "beats": [
+  {
+   "say": "Imagine two bakeries on one street. One can charge fifteen percent less and still profit.",
+   "callout": "",
+   "visual": "two bakery counters side by side at dawn, one in a shopfront, one a cart on the pavement, bread loaves in warm light, no people"
+  },
+  {
+   "say": "The shop pays a licence, taxes, rent on a unit, and an accountant.",
+   "callout": "THE OVERHEAD",
+   "visual": "a desk of stamped forms, a calculator and a rent receipt under a green banker's lamp, close up"
+  },
+  {
+   "say": "Say that overhead adds fifteen cents to every dollar of bread.",
+   "callout": "+15 CENTS",
+   "visual": "fifteen small copper coins stacked beside a loaf of bread on slate, hard top light"
+  },
+  {
+   "say": "The cart skips most of that, so it can cut the price or keep the margin.",
+   "callout": "SKIP THE COST",
+   "visual": "a bicycle cart loaded with bread crossing a bridge at sunrise, silhouette, long shadow"
+  },
+  {
+   "say": "It also adapts instantly. New crowd, new corner. Rain, switch to umbrellas.",
+   "callout": "ADAPTS TODAY",
+   "visual": "a street cart under heavy rain with a stack of umbrellas replacing the bread, neon reflections on wet asphalt"
+  },
+  {
+   "say": "No permit meeting. No board. No waiting. Speed is the advantage.",
+   "callout": "SPEED WINS",
+   "visual": "a stopwatch held mid-air against a dark background, a motion blur of a crowd behind it"
+  },
+  {
+   "say": "Here's the catch. The International Labour Organization found most informal workers lack social protection and legal rights at work.",
+   "callout": "NO LEGAL COVER",
+   "visual": "a cracked umbrella lying on an empty pavement in grey light, a shuttered stall behind it"
+  },
+  {
+   "say": "No contract means a customer who skips payment is just a lost sale.",
+   "callout": "NO CONTRACT",
+   "visual": "a handwritten ledger page with an unpaid line smudged by a thumb, desk lamp, macro"
+  },
+  {
+   "say": "No paperwork often means banks cannot see your income, so loans stay out of reach.",
+   "callout": "NO PROOF",
+   "visual": "a locked glass bank door at dusk with the lights off, reflection of a street, cold blue tones"
+  },
+  {
+   "say": "And without a permit, a city can move you on in a day.",
+   "callout": "MOVED ON TODAY",
+   "visual": "a row of empty painted rectangles on a pavement where stalls once stood, early morning mist"
+  },
+  {
+   "say": "So the price edge is real, and so is the risk. It is a trade, not a trick.",
+   "callout": "A TRADE",
+   "visual": "a brass balance scale holding a coin on one side and a feather on the other, black background, rim light"
+  },
+  {
+   "say": "The smart move is to keep the speed and build the paper trail.",
+   "callout": "SPEED + PAPER",
+   "visual": "a notebook and pen beside a phone showing a blank screen, tidy desk, soft daylight"
+  },
+  {
+   "say": "Write down every sale this month. Proof of income opens doors later. Follow for the money rules nobody taught you.",
+   "callout": "LOG EVERY SALE",
+   "visual": "a hand writing numbers in a pocket notebook next to a till drawer, warm light, shallow focus"
+  }
+ ],
+ "caption": "Price edge or protection: which would you take?\n\n#money #smallbusiness #informaleconomy #entrepreneur #business",
+ "description": "Illustration with round numbers, plus the ILO finding that most informal workers lack social protection. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#smallbusiness",
+  "#informaleconomy",
+  "#entrepreneur",
+  "#business"
+ ],
+ "first_comment": "Price edge or protection: which would you take?",
+ "facts": [
+  {
+   "claim": "Illustration: overhead of 15 cents per dollar",
+   "basis": "round-number example, labelled 'say' in the script"
+  },
+  {
+   "claim": "Most informal workers lack social protection and rights at work",
+   "basis": "ILO 2018"
+  }
+ ],
+ "source": "human",
+ "pillar": "escape",
+ "look": "",
+ "cover": {
+  "words": "15% CHEAPER, ZERO COVER",
+  "accent_word": "ZERO",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#FFD23F",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}
