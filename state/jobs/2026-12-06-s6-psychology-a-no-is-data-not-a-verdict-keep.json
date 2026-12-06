@@ -4,18 +4,27 @@
   "topic": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally",
   "day": "2026-12-06",
   "slot": 6,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-06T01:50:34Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:53:05Z",
+      "seconds": 62.596,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1092
+  },
   "notes": []
 }

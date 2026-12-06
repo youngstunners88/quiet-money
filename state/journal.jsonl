@@ -16012,3 +16012,7 @@
 {"ts": "2026-12-06T01:50:34Z", "t": 1796521834.41, "actor": "engine", "type": "CLEF_CALL", "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep", "model": "clef", "questions": ["promises_returns", "specific_advice", "hype"], "images": 0, "input_tokens": 585}
 {"ts": "2026-12-06T01:50:34Z", "t": 1796521834.887, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep", "round": 0, "score": 100, "failing": []}
 {"ts": "2026-12-06T01:50:34Z", "t": 1796521834.887, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep", "to": "scripted"}
+{"ts": "2026-12-06T01:53:05Z", "t": 1796521985.289, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep", "ms": 150401}
+{"ts": "2026-12-06T01:53:05Z", "t": 1796521985.579, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep", "to": "voiced", "seconds": 62.596, "provider": "edge"}
+{"ts": "2026-12-06T01:53:05Z", "t": 1796521985.582, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los", "pillar": "escape", "topic": "Bold Is Not Reckless: Cap the Loss at $500, Keep the Upside", "slot": 7}
+{"ts": "2026-12-06T01:53:05Z", "t": 1796521985.604, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-06-s7-escape-bold-is-not-reckless-cap-the-los", "source": "human"}
