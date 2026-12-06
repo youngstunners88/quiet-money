@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w",
+  "pillar": "playbook",
+  "topic": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes",
+  "day": "2026-12-06",
+  "slot": 3,
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:37:47Z"
+    }
+  ],
+  "artifacts": {
+    "title": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes"
+  },
+  "scores": {},
+  "cost": {},
+  "notes": []
+}

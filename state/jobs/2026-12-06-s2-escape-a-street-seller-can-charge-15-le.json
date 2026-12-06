@@ -4,10 +4,27 @@
   "topic": "A Street Seller Can Charge 15% Less. Here's the Catch",
   "day": "2026-12-06",
   "slot": 2,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:34:16Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:37:36Z",
+      "seconds": 63.089,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "A Street Seller Can Charge 15% Less. Here's the Catch"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1025
+  },
   "notes": []
 }

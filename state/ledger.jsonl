@@ -9377,3 +9377,11 @@
 {"day": "2026-12-06", "t": "2026-12-06T01:30:57Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.0436, "usd": 0.0, "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa"}
 {"day": "2026-12-06", "t": "2026-12-06T01:32:39Z", "provider": "edge", "unit": "chars", "amount": 1026, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T01:34:00Z", "provider": "edge", "unit": "chars", "amount": 1026, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:34:12Z", "provider": "gemini", "unit": "tokens", "amount": 1495, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:34:13Z", "provider": "cloudflare", "unit": "neurons", "amount": 13.1127, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:34:13Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.3491, "usd": 0.0, "job": "2026-12-06-s2-escape-a-street-seller-can-charge-15-le"}
+{"day": "2026-12-06", "t": "2026-12-06T01:35:27Z", "provider": "edge", "unit": "chars", "amount": 1025, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:37:35Z", "provider": "edge", "unit": "chars", "amount": 1025, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:37:43Z", "provider": "gemini", "unit": "tokens", "amount": 1507, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:37:44Z", "provider": "cloudflare", "unit": "neurons", "amount": 13.7891, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:37:45Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.7418, "usd": 0.0, "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w"}

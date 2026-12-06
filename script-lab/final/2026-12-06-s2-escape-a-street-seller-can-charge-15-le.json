@@ -44,27 +44,27 @@
     },
     {
       "say": "No paperwork often means banks cannot see your income, so loans stay out of reach.",
-      "callout": "NO PROOF",
+      "callout": "",
       "visual": "a locked glass bank door at dusk with the lights off, reflection of a street, cold blue tones"
     },
     {
       "say": "And without a permit, a city can move you on in a day.",
-      "callout": "MOVED ON TODAY",
+      "callout": "",
       "visual": "a row of empty painted rectangles on a pavement where stalls once stood, early morning mist"
     },
     {
       "say": "So the price edge is real, and so is the risk. It is a trade, not a trick.",
-      "callout": "A TRADE",
+      "callout": "",
       "visual": "a brass balance scale holding a coin on one side and a feather on the other, black background, rim light"
     },
     {
       "say": "The smart move is to keep the speed and build the paper trail.",
-      "callout": "SPEED + PAPER",
+      "callout": "",
       "visual": "a notebook and pen beside a phone showing a blank screen, tidy desk, soft daylight"
     },
     {
       "say": "Write down every sale this month. Proof of income opens doors later. Follow for the money rules nobody taught you.",
-      "callout": "LOG EVERY SALE",
+      "callout": "",
       "visual": "a hand writing numbers in a pocket notebook next to a till drawer, warm light, shallow focus"
     }
   ],
@@ -96,12 +96,13 @@
     "accent_word": "ZERO",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }
