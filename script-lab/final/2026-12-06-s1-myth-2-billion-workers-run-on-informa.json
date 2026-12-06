@@ -1,0 +1,112 @@
+{
+  "title": "2 Billion Workers Run on Informal Work, Not Side Hustles",
+  "hook_text": "INFORMAL IS THE MAIN ECONOMY",
+  "beats": [
+    {
+      "say": "Most of the world's workers have no formal contract and no safety net.",
+      "callout": "",
+      "visual": "a lone market stall under a tarp at dawn, crates of fruit and a hand scale, warm low sun, long shadows, no people visible"
+    },
+    {
+      "say": "The International Labour Organization counted them. Two billion people in informal employment.",
+      "callout": "2 BILLION",
+      "visual": "a vast aerial view of a crowded open-air market from above, hundreds of colourful canopies, golden hour"
+    },
+    {
+      "say": "Informal means working outside legal protection. The street stall. The repair shop. The cash delivery.",
+      "callout": "OUTSIDE THE RULES",
+      "visual": "a roadside mechanic's hands covered in oil working on a motorbike engine under a hanging bulb, night"
+    },
+    {
+      "say": "They checked more than one hundred countries to get that number.",
+      "callout": "100+ COUNTRIES",
+      "visual": "a large wall map in a dim room with dozens of glowing pins, a single desk lamp, shallow focus"
+    },
+    {
+      "say": "Take farming out of the count, and it is still one job in every two.",
+      "callout": "1 IN 2",
+      "visual": "a half-lit factory floor split down the middle, one side bright and orderly, the other side dim and busy with stalls"
+    },
+    {
+      "say": "In the richest countries, about eighteen percent of work is informal.",
+      "callout": "18%",
+      "visual": "a clean glass office tower reflecting a pale sky, empty plaza, cool blue light"
+    },
+    {
+      "say": "In emerging countries, about sixty seven percent.",
+      "callout": "67%",
+      "visual": "a busy street of small shops with hand-painted signs blurred, motion of scooters, evening light"
+    },
+    {
+      "say": "In the poorest countries, about ninety percent.",
+      "callout": "90%",
+      "visual": "a long dirt road lined with makeshift roadside stands under dusty orange light, silhouettes only"
+    },
+    {
+      "say": "So informal work isn't the edge of the economy. For most people, it is the economy.",
+      "callout": "",
+      "visual": "a single coin balanced on the edge of a worn wooden market table, dramatic side light, black background"
+    },
+    {
+      "say": "Here's the part nobody tells you. Most of these workers have no sick pay, no pension, and no legal recourse.",
+      "callout": "",
+      "visual": "an empty folding chair under a flickering streetlight beside a closed stall at night, rain on the pavement"
+    },
+    {
+      "say": "Yet it is also where people start with a table, a phone and a customer.",
+      "callout": "",
+      "visual": "hands arranging goods on a plastic table, a phone propped against a crate, soft morning light, macro"
+    },
+    {
+      "say": "The skill underneath is the same everywhere. Find a need. Serve it fast. Get paid.",
+      "callout": "",
+      "visual": "a hand passing folded banknotes across a wooden counter, shallow depth of field, warm amber light"
+    },
+    {
+      "say": "So which would you learn first, the hustle or the protection? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "two doors in a long concrete corridor, one open with warm light, one closed in shadow, symmetrical"
+    }
+  ],
+  "caption": "Is informal work a side hustle or the real economy?\n\n#money #informaleconomy #business #sidehustle #economics",
+  "description": "ILO 2018: two billion workers, 61% of the world's employed, are in informal employment. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#informaleconomy",
+    "#business",
+    "#sidehustle",
+    "#economics"
+  ],
+  "first_comment": "Is informal work a side hustle or the real economy?",
+  "facts": [
+    {
+      "claim": "2 billion workers, 61%: ILO 2018, 100+ countries",
+      "basis": "ILO statistical picture, 3rd ed."
+    },
+    {
+      "claim": "18% developed, 67% emerging, 90% developing",
+      "basis": "ILO / WIEGO brief 2019"
+    },
+    {
+      "claim": "Half of employment even without agriculture",
+      "basis": "ILO 2018"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "",
+  "cover": {
+    "words": "INFORMAL IS THE MAIN ECONOMY",
+    "accent_word": "MAIN",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}

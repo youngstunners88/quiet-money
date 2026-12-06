@@ -15941,3 +15941,12 @@
 {"ts": "2026-12-04T01:31:45Z", "t": 1796347905.38, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "ms": 60853}
 {"ts": "2026-12-04T01:31:45Z", "t": 1796347905.435, "actor": "engine", "type": "VOICE_REFIT", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "speed": 0.882, "seconds": 63.28}
 {"ts": "2026-12-04T01:31:45Z", "t": 1796347905.697, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-04-s19-psychology-the-rule-that-quietly-keeps-peop", "to": "voiced", "seconds": 63.881, "provider": "edge"}
+{"ts": "2026-12-06T01:30:37Z", "t": 1796520637.13, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "pillar": "myth", "topic": "2 Billion Workers Run on Informal Work, Not Side Hustles", "slot": 1}
+{"ts": "2026-12-06T01:30:37Z", "t": 1796520637.157, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "source": "human"}
+{"ts": "2026-12-06T01:30:55Z", "t": 1796520655.869, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "ms": 18703}
+{"ts": "2026-12-06T01:30:56Z", "t": 1796520656.469, "actor": "engine", "type": "CLEF_CALL", "job": null, "model": "clef", "questions": ["safe_to_publish"], "images": 0, "input_tokens": 579}
+{"ts": "2026-12-06T01:30:56Z", "t": 1796520656.47, "actor": "engine", "type": "DECISIONS", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "backend": "clef", "ms": 600, "dry_run": true}
+{"ts": "2026-12-06T01:30:57Z", "t": 1796520657.038, "actor": "engine", "type": "CLEF_CALL", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "model": "clef", "questions": ["promises_returns", "specific_advice", "hype"], "images": 0, "input_tokens": 552}
+{"ts": "2026-12-06T01:31:11Z", "t": 1796520671.942, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "round": 0, "score": 93, "failing": ["word_count", "pillar_structure"]}
+{"ts": "2026-12-06T01:31:11Z", "t": 1796520671.943, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "to": "scripted"}
+{"ts": "2026-12-06T01:32:39Z", "t": 1796520759.552, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-06-s1-myth-2-billion-workers-run-on-informa", "ms": 87608}
