@@ -4,18 +4,27 @@
   "topic": "2 Billion Workers Run on Informal Work, Not Side Hustles",
   "day": "2026-12-06",
   "slot": 1,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-06T01:31:11Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:34:00Z",
+      "seconds": 62.189,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "2 Billion Workers Run on Informal Work, Not Side Hustles"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1026
+  },
   "notes": []
 }
