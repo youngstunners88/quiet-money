@@ -431,7 +431,9 @@ def _hermes_db(path, replies_min_ago):
 
 def test_requests_are_counted_from_an_agents_own_replies(crew):
     _hermes_db(instruments.HERMES_DB, [50, 30, 10, 5, 1])
-    text = missions.ROSTER.read_text().replace('limit = 1000\nlimit_unit = "tokens"', 'limit = 50\nlimit_unit = "requests"').replace('usage = "beats"\n\n[agents.claude]', 'usage = "hermes-db"\n\n[agents.claude]')
+    # the window resets 12 h from now, so every reply (the oldest is 50 min old) is inside it whatever the clock says (it failed daily 08:00-08:50 UTC)
+    reset = (instruments._now() + timedelta(hours=12)).strftime("%H:%M")
+    text = missions.ROSTER.read_text().replace('limit = 1000\nlimit_unit = "tokens"\nlimit_window = "day"\nreset = "08:00"', f'limit = 50\nlimit_unit = "requests"\nlimit_window = "day"\nreset = "{reset}"').replace('usage = "beats"\n\n[agents.claude]', 'usage = "hermes-db"\n\n[agents.claude]')
     missions.ROSTER.write_text(text)
     h = _rows()["hermes"]
     lim = h["limit"]
