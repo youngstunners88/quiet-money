@@ -1,0 +1,81 @@
+{
+ "id": "yap-stone",
+ "slot": 202,
+ "date": "2026-12-06",
+ "pillar": "historic money stories",
+ "look_pack": "underwater-blue",
+ "look": "underwater photography, shafts of light from the surface, floating particles, deep teal and blue, serene scale",
+ "research": "channel/research/2026-12-06-carousel-batch1.md",
+ "hook_question": "Would you accept money you can never touch?",
+ "caption_lines": [
+  "On Yap, huge carved stones were money.",
+  "When one sank on the voyage from Palau, it still counted. Everyone just remembered who owned it.",
+  "Your bank balance works the same way: money is a record everyone agrees on."
+ ],
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#financetok",
+  "#money"
+ ],
+ "slides": [
+  {
+   "subject": "a giant round carved stone disc with a hole in its centre lying on a sandy seabed, shafts of light from the surface, a tiny diver silhouette above it for scale",
+   "mode": "word",
+   "text": "SUNK",
+   "sub": "and still spent",
+   "pos": "top",
+   "variants": 2,
+   "pick": "b"
+  },
+  {
+   "subject": "an outrigger canoe at dusk on huge dark ocean swells, a massive round stone disc lashed to a bamboo raft behind it, storm clouds, seen from just below the water surface",
+   "mode": "none"
+  },
+  {
+   "subject": "a huge round stone disc with a central hole standing upright among palm trunks, seen from under a clear shallow lagoon surface, sunlight rippling",
+   "mode": "word",
+   "text": "4 METRES",
+   "sub": "the biggest stones",
+   "pos": "top"
+  },
+  {
+   "subject": "two silhouetted islanders seen from behind standing beside an enormous upright stone disc on a shoreline path, figures in the lower half, open sky above, light filtering through shallow water in the foreground",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "It's yours now.",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.42,
+      0.45
+     ]
+    },
+    {
+     "text": "Leave it right there.",
+     "tail": [
+      0.45,
+      0.46
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "schools of small silver fish circling a round stone disc on a coral seabed, light shafts, deep teal",
+   "mode": "word",
+   "text": "MEMORY",
+   "sub": "was the ledger",
+   "pos": "top"
+  },
+  {
+   "subject": "a round stone disc on the seabed seen from far above through clear blue water, a single beam of sunlight on it",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

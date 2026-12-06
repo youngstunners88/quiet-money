@@ -1,0 +1,105 @@
+{
+ "id": "drip-pricing",
+ "slot": 205,
+ "date": "2026-12-06",
+ "pillar": "hidden fees",
+ "look_pack": "neon-night-street",
+ "look": "night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast",
+ "research": "channel/research/2026-12-06-carousel-batch1.md",
+ "hook_question": "Why does the ticket price jump at checkout?",
+ "caption_lines": [
+  "In one GAO sample, ticket fees averaged 27 percent of the ticket price.",
+  "When StubHub showed fees only at checkout, buyers spent about 21 percent more.",
+  "Since 12 May 2025 US sellers of live-event tickets and short-term stays must show the total price up front. Always compare the total, not the headline price."
+ ],
+ "hashtags": [
+  "#hiddenfees",
+  "#junkfees",
+  "#moneytok",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "a giant glowing blank paper ticket stub chained to a lamppost on a wet neon street at night, the chains dripping, cyan and magenta reflections",
+   "mode": "word",
+   "text": "+27%",
+   "sub": "average ticket fees in one GAO sample",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a person seen from behind at a neon-lit box office window on a rainy night, a shadowy hand behind the glass, figures in the lower half, dark wet wall above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "That's the price, right?",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.68,
+      0.5
+     ]
+    },
+    {
+     "text": "Plus fees.",
+     "tail": [
+      0.62,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "an endless strip of blank receipt paper unrolling from a phone lying on wet asphalt, curling down a neon-lit street into the distance",
+   "mode": "none"
+  },
+  {
+   "subject": "a crowd of umbrellas seen from above outside a glowing concert venue on a rainy night, neon reflections in puddles",
+   "mode": "word",
+   "text": "21%",
+   "sub": "more spent with hidden fees",
+   "pos": "top"
+  },
+  {
+   "subject": "two hands holding a glowing phone with a blank bright screen, a wet neon street blurred behind, hands in the lower half, dark space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Wait.",
+     "at": [
+      0.08,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.62
+     ]
+    },
+    {
+     "text": "Where did that come from?",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a hotel doorway on a wet neon street at night, the door wide open and warm light spilling out onto the puddles",
+   "mode": "word",
+   "text": "TOTAL PRICE",
+   "sub": "US rule since 12 May 2025",
+   "pos": "top"
+  },
+  {
+   "subject": "a single neon-lit empty phone booth on a rainy street corner at night, puddles glowing",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

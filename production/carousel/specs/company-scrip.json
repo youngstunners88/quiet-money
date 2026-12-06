@@ -1,0 +1,95 @@
+{
+ "id": "company-scrip",
+ "slot": 203,
+ "date": "2026-12-06",
+ "pillar": "debt traps",
+ "look_pack": "noir-ink",
+ "look": "black and white ink wash illustration, heavy contrast, high-contrast shadows, a single red accent",
+ "research": "channel/research/2026-12-06-carousel-batch1.md",
+ "hook_question": "What if your pay only worked in your boss's shop?",
+ "caption_lines": [
+  "Many coal miners were paid in scrip: company money for the company store.",
+  "Outside stores took it at 10 to 30 percent off. 65 to 80 percent of miners in several coal states lived in company towns in the early 1920s.",
+  "When your money only works in one place, you lose your bargaining power. Watch for modern versions: store credit, points, pay advances with fees."
+ ],
+ "hashtags": [
+  "#moneyhistory",
+  "#debttrap",
+  "#moneytok",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "a coal-blackened hand gripping a fistful of blank stamped metal tokens, one token painted red, a coal town with smoking chimneys behind, close-up",
+   "mode": "word",
+   "text": "TRAPPED",
+   "sub": "paid in the boss's money",
+   "pos": "top",
+   "variants": 2,
+   "pick": "b"
+  },
+  {
+   "subject": "a coal company town on a steep hillside, identical rows of small houses under smoke, one large store building in the centre, wide view",
+   "mode": "none"
+  },
+  {
+   "subject": "a miner seen from behind at a store counter, a clerk in shadow behind the counter holding up a blank metal token, figures in the lower half, empty dark wall above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Scrip only.",
+     "at": [
+      0.45,
+      0.13
+     ],
+     "tail": [
+      0.8,
+      0.36
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "endless identical rows of company houses stretching up a valley, black smoke above",
+   "mode": "word",
+   "text": "65-80%",
+   "sub": "of miners in 1920s coal states lived in company towns",
+   "pos": "top"
+  },
+  {
+   "subject": "a shopkeeper's hands outside a small independent store weighing blank metal tokens on a scale, a miner's back in the foreground, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Scrip? 70 cents",
+     "at": [
+      0.08,
+      0.12
+     ],
+     "tail": [
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "text": "on the dollar.",
+     "tail": [
+      0.32,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a single red metal token lying on black coal dust, a boot print beside it, extreme close-up",
+   "mode": "none"
+  },
+  {
+   "subject": "a lone miner's lamp glowing on a dark hillside path at night, the coal town far below",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
