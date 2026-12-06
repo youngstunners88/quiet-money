@@ -9391,3 +9391,6 @@
 {"day": "2026-12-06", "t": "2026-12-06T01:42:29Z", "provider": "edge", "unit": "chars", "amount": 1094, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T01:42:34Z", "provider": "gemini", "unit": "tokens", "amount": 1127, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T01:42:35Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.8727, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:42:36Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.4582, "usd": 0.0, "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix"}
+{"day": "2026-12-06", "t": "2026-12-06T01:44:27Z", "provider": "edge", "unit": "chars", "amount": 1052, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:45:49Z", "provider": "edge", "unit": "chars", "amount": 1052, "usd": 0.0, "job": null}

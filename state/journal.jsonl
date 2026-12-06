@@ -15987,3 +15987,12 @@
 {"ts": "2026-12-06T01:42:34Z", "t": 1796521354.911, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "ms": 5296}
 {"ts": "2026-12-06T01:42:35Z", "t": 1796521355.479, "actor": "engine", "type": "CLEF_CALL", "job": null, "model": "clef", "questions": ["safe_to_publish"], "images": 0, "input_tokens": 590}
 {"ts": "2026-12-06T01:42:35Z", "t": 1796521355.48, "actor": "engine", "type": "DECISIONS", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "backend": "clef", "ms": 568, "dry_run": true}
+{"ts": "2026-12-06T01:42:36Z", "t": 1796521356.05, "actor": "engine", "type": "CLEF_CALL", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "model": "clef", "questions": ["promises_returns", "specific_advice", "hype"], "images": 0, "input_tokens": 571}
+{"ts": "2026-12-06T01:42:36Z", "t": 1796521356.664, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "round": 0, "score": 93, "failing": ["originality", "pillar_structure"]}
+{"ts": "2026-12-06T01:42:36Z", "t": 1796521356.665, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "to": "scripted"}
+{"ts": "2026-12-06T01:44:27Z", "t": 1796521467.32, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "ms": 110654}
+{"ts": "2026-12-06T01:45:49Z", "t": 1796521549.247, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "ms": 81888}
+{"ts": "2026-12-06T01:45:49Z", "t": 1796521549.298, "actor": "engine", "type": "VOICE_REFIT", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "speed": 1.091, "seconds": 62.66}
+{"ts": "2026-12-06T01:45:49Z", "t": 1796521549.537, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "to": "voiced", "seconds": 63.261, "provider": "edge"}
+{"ts": "2026-12-06T01:45:49Z", "t": 1796521549.539, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a", "pillar": "math", "topic": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real", "slot": 5}
+{"ts": "2026-12-06T01:45:49Z", "t": 1796521549.546, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a", "source": "human"}

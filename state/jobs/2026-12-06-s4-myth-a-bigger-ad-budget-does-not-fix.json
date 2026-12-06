@@ -4,10 +4,27 @@
   "topic": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test",
   "day": "2026-12-06",
   "slot": 4,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:42:36Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:45:49Z",
+      "seconds": 63.261,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1052
+  },
   "notes": []
 }

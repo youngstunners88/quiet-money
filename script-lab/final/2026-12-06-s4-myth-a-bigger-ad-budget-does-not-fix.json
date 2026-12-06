@@ -44,27 +44,27 @@
     },
     {
       "say": "Here's the part nobody tells you. The cheapest growth is rewriting the offer before you pay to show it.",
-      "callout": "REWRITE FIRST",
+      "callout": "",
       "visual": "a hand crossing out lines on a typed page with a red pen, macro, daylight"
     },
     {
       "say": "Fix three things in this order. The promise. The price. The one next step.",
-      "callout": "PROMISE. PRICE. STEP.",
+      "callout": "",
       "visual": "three identical steel doors in a row in a bright corridor, one slightly ajar"
     },
     {
       "say": "Then test on a small spend. If four in a hundred buy, the megaphone is worth turning up.",
-      "callout": "TEST SMALL",
+      "callout": "",
       "visual": "a small speaker on a desk beside a volume dial turned low, black background, rim light"
     },
     {
       "say": "These numbers are an illustration, so measure your own. The principle does not change.",
-      "callout": "MEASURE YOURS",
+      "callout": "",
       "visual": "a hand holding a pencil over a simple tally sheet of check marks, soft window light"
     },
     {
       "say": "Clarity first, volume second. Follow for the money rules nobody taught you.",
-      "callout": "CLARITY, THEN VOLUME",
+      "callout": "",
       "visual": "a clear glass of water in front of a bright window with a sharp reflection, minimalist"
     }
   ],
@@ -96,12 +96,13 @@
     "accent_word": "AMPLIFY",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }
