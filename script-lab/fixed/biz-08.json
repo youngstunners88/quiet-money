@@ -1,0 +1,112 @@
+{
+  "title": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories",
+  "hook_text": "THE 3% STAT HAS A CATCH",
+  "beats": [
+    {
+      "say": "You have heard that only three percent of family businesses survive. It came from two hundred factories.",
+      "callout": "",
+      "visual": "a long row of identical old brick factory buildings at dusk under a smoky sky, wide angle, warm amber"
+    },
+    {
+      "say": "The popular line goes thirty, thirteen, three, one number per generation.",
+      "callout": "30-13-3",
+      "visual": "three descending stone steps lit one by one from above, dark background, cinematic"
+    },
+    {
+      "say": "Its roots go back to one study by a scholar named John Ward, published in 1987.",
+      "callout": "WARD, 1987",
+      "visual": "an old hardback book open on a library desk with a brass reading lamp, dust in the beam, vintage film look"
+    },
+    {
+      "say": "He tracked two hundred manufacturers in Illinois, from 1924 to 1984.",
+      "callout": "200 FIRMS, 60 YEARS",
+      "visual": "a stack of old yellowed ledgers and a typewriter on a wooden desk, warm vintage light, no people"
+    },
+    {
+      "say": "By 1984, thirteen percent were still owned by the same family.",
+      "callout": "13% STILL FAMILY",
+      "visual": "an old shopfront sign blank and weathered above a door with fresh paint, golden hour, vintage"
+    },
+    {
+      "say": "And only three percent of the original two hundred had grown significantly.",
+      "callout": "3% GREW",
+      "visual": "a single sapling growing through cracked concrete in an old factory yard, macro, soft light"
+    },
+    {
+      "say": "But look at how the study counted. If a family sold the company, that was a failure.",
+      "callout": "A SALE = FAILURE",
+      "visual": "a hand sliding a key across a desk to another hand, shallow focus, noir lighting"
+    },
+    {
+      "say": "A merger was a failure. A bankruptcy was a failure. Any change of ownership counted as one.",
+      "callout": "ALL COUNTED AS LOSS",
+      "visual": "a signed document with a pen on a conference table, dark room, one lamp"
+    },
+    {
+      "say": "Here's the part nobody tells you. It was one state, one industry, and Ward warned about those limits himself.",
+      "callout": "ONE STATE, ONE INDUSTRY",
+      "visual": "a lone factory chimney against a flat prairie horizon at dusk, wide shot, desaturated"
+    },
+    {
+      "say": "Later researchers found it is no rule. Track whole families, not single firms, and many keep building.",
+      "callout": "NOT A RULE",
+      "visual": "a family tree of branching ink lines on aged paper with new branches in gold, macro, dark background"
+    },
+    {
+      "say": "That does not make succession easy. Many families never plan for it.",
+      "callout": "STILL HARD",
+      "visual": "a baton on the ground between two empty running lanes at dusk, cinematic"
+    },
+    {
+      "say": "So use the statistic as a warning, not as a prophecy.",
+      "callout": "WARNING, NOT FATE",
+      "visual": "a yellow caution sign on a quiet country road at dawn, mist, wide shot"
+    },
+    {
+      "say": "Next time a number sounds too clean, ask where it came from. Follow for the money rules nobody taught you.",
+      "callout": "ASK THE SOURCE",
+      "visual": "a small hand tracing a winding painted river on a globe back to its source, warm lamp light"
+    }
+  ],
+  "caption": "Where did you first hear the 3% number?\n\n#money #familybusiness #business #statistics #entrepreneur",
+  "description": "Ward (1987): 200 Illinois manufacturers tracked 1924 to 1984. Later scholars question the famous 30-13-3 figures. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#familybusiness",
+    "#business",
+    "#statistics",
+    "#entrepreneur"
+  ],
+  "first_comment": "Where did you first hear the 3% number?",
+  "facts": [
+    {
+      "claim": "200 Illinois manufacturers, 1924-1984",
+      "basis": "Ward 1987 via Oregon State and Lobet 2011"
+    },
+    {
+      "claim": "13% still owned by the same family in 1984; 3% had grown significantly",
+      "basis": "Ward 1987 Table 1 via Lobet 2011"
+    },
+    {
+      "claim": "Sale, merger or bankruptcy counted as failure",
+      "basis": "Oregon State; Grubman 2022"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "children's storybook gouache painting, soft brushstrokes, warm earth palette, whimsical scale",
+  "cover": {
+    "words": "THE 3% STAT HAS A CATCH",
+    "accent_word": "3%",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "storybook-gouache"
+}

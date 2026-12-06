@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix",
+  "pillar": "myth",
+  "topic": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test",
+  "day": "2026-12-06",
+  "slot": 4,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:42:36Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:45:49Z",
+      "seconds": 63.261,
+      "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:04:02Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:24:58Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:32:14Z",
+      "seconds": 62.962,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:33:04Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:36:41Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:36:41Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:36:41Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-06T05:36:41Z"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T06:13:22Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T06:23:16Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T06:23:16Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T06:23:16Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-06T06:23:16Z"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T07:11:45Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T07:18:46Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T07:18:46Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T07:18:46Z"
+    }
+  ],
+  "artifacts": {
+    "title": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "drift",
+      "grade": "contrast"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix/thumbnail.jpg"
+  },
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 2104
+  },
+  "notes": [
+    "held for review: originality",
+    "held for review: originality"
+  ]
+}

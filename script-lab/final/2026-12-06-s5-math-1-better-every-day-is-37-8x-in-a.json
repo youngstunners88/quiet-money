@@ -1,0 +1,112 @@
+{
+  "title": "1% Better Daily Is 37.8x in a Year. The Catch Is Real",
+  "hook_text": "1% A DAY = 37.8X",
+  "beats": [
+    {
+      "say": "Get one percent better daily for a year and the math says you end up thirty seven times better.",
+      "callout": "",
+      "visual": "a long staircase of identical stone steps climbing into a bright sky, wide angle, golden hour"
+    },
+    {
+      "say": "One point zero one, multiplied by itself three hundred and sixty five times, is thirty seven point eight.",
+      "callout": "1.01 x 365",
+      "visual": "a calculator on a dark desk with a single glowing display, macro, shallow focus"
+    },
+    {
+      "say": "After thirty days, you are only thirty five percent up. It feels like nothing.",
+      "callout": "DAY 30: +35%",
+      "visual": "a small green seedling just breaking through dark soil, macro, soft side light"
+    },
+    {
+      "say": "After ninety days, you have more than doubled.",
+      "callout": "DAY 90: 2.4X",
+      "visual": "a young tree in an open field at sunrise, long shadow, wide shot"
+    },
+    {
+      "say": "Now the other side. One percent worse every day leaves you with two and a half cents on the dollar.",
+      "callout": "0.99 = 2.5 CENTS",
+      "visual": "a candle burnt almost to nothing on a dark table, a thin wisp of smoke, black background"
+    },
+    {
+      "say": "That is the whole case for consistency. Small daily moves, repeated, beat big moves, abandoned.",
+      "callout": "SMALL, REPEATED",
+      "visual": "a single footpath worn into grass across a field, seen from above, early light"
+    },
+    {
+      "say": "In business, that one percent is a routine. Answer messages the same day. Count your numbers every Friday.",
+      "callout": "THE ROUTINE",
+      "visual": "a wall calendar with a neat column of crossed-off days, daylight, close up"
+    },
+    {
+      "say": "Customers do not pay for your best day. They pay for your usual day.",
+      "callout": "YOUR USUAL DAY",
+      "visual": "a shop shutter being pulled up at the same early hour, blue-grey dawn, empty street"
+    },
+    {
+      "say": "Here's the catch. Real progress is not smooth. Some weeks go backwards.",
+      "callout": "",
+      "visual": "a jagged line of footprints in snow climbing a hill, long shadows, cold light"
+    },
+    {
+      "say": "The math is an illustration, not a forecast. Nobody improves one percent every single day.",
+      "callout": "",
+      "visual": "a hand drawing a smooth line on a window fogged with condensation, dim light"
+    },
+    {
+      "say": "But the direction is the point. A routine you keep beats a plan you admire.",
+      "callout": "",
+      "visual": "a worn running shoe on a wet track at dawn, macro, mist"
+    },
+    {
+      "say": "Pick one small thing you can do every working day for the next ninety days.",
+      "callout": "",
+      "visual": "a single key on a table next to an open padlock, hard side light, black background"
+    },
+    {
+      "say": "Do it tomorrow, and the day after. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a sunrise through a window onto an empty desk with a notebook, quiet, golden light"
+    }
+  ],
+  "caption": "What is your one daily routine?\n\n#money #compounding #business #habits #discipline",
+  "description": "Compounding arithmetic: 1.01^365 = 37.78 and 0.99^365 = 0.026. An illustration, not a forecast. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#compounding",
+    "#business",
+    "#habits",
+    "#discipline"
+  ],
+  "first_comment": "What is your one daily routine?",
+  "facts": [
+    {
+      "claim": "1.01^365 = 37.78",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "0.99^365 = 0.0255",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "1.01^30 = 1.35; 1.01^90 = 2.45",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": "extreme macro nature photography, dew, insects, moss and seeds, razor-thin focus, soft green and gold bokeh",
+  "cover": {
+    "words": "1% A DAY = 37.8X",
+    "accent_word": "37.8X",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}

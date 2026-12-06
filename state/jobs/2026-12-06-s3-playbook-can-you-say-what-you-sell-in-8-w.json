@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w",
+  "pillar": "playbook",
+  "topic": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes",
+  "day": "2026-12-06",
+  "slot": 3,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:37:47Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T01:42:27Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:42:29Z",
+      "seconds": 61.905,
+      "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:02:59Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:17:43Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:24:57Z",
+      "seconds": 64.558,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T07:39:36Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T07:45:32Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T07:45:32Z",
+      "score": 100
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T07:45:32Z"
+    }
+  ],
+  "artifacts": {
+    "title": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "drift",
+      "grade": "clean"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w/thumbnail.jpg"
+  },
+  "scores": {
+    "gauntlet": 100,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 2188
+  },
+  "notes": []
+}
