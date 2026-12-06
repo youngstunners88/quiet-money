@@ -44,27 +44,27 @@
     },
     {
       "say": "Here's the part nobody tells you. Whoever is still standing can act when others freeze.",
-      "callout": "STILL ALIVE",
+      "callout": "",
       "visual": "a lone lit shopfront on a dark empty street after rain, reflections on the pavement, night"
     },
     {
       "say": "Boldness is not a feeling. It is a cap on the loss and a bias toward moving first.",
-      "callout": "CAP + MOVE",
+      "callout": "",
       "visual": "a runner at the start line of an empty track at dawn, long shadow, mist"
     },
     {
       "say": "The catch is that these odds are a guess. Real odds are rarely known, so keep your tests small and run many.",
-      "callout": "ODDS ARE GUESSES",
+      "callout": "",
       "visual": "a handful of small dice scattered across a dark table, one in focus, shallow depth of field"
     },
     {
       "say": "Write a number before you start. What is the most you can lose without losing sleep?",
-      "callout": "WRITE YOUR CAP",
+      "callout": "",
       "visual": "a pen over a blank index card on a clean desk, soft daylight"
     },
     {
       "say": "Then take the move others skip. Follow for the money rules nobody taught you.",
-      "callout": "THEN MOVE",
+      "callout": "",
       "visual": "an open door at the end of a long dim hallway with bright light spilling in, symmetrical"
     }
   ],
@@ -96,12 +96,13 @@
     "accent_word": "$500",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

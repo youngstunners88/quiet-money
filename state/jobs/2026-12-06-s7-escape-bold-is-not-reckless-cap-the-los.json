@@ -4,10 +4,27 @@
   "topic": "Bold Is Not Reckless: Cap the Loss at $500, Keep the Upside",
   "day": "2026-12-06",
   "slot": 7,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:53:15Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:55:42Z",
+      "seconds": 64.397,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Bold Is Not Reckless: Cap the Loss at $500, Keep the Upside"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1064
+  },
   "notes": []
 }
