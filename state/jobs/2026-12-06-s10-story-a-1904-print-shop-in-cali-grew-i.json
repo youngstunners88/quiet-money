@@ -4,10 +4,27 @@
   "topic": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook",
   "day": "2026-12-06",
   "slot": 10,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:59:34Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T02:02:12Z",
+      "seconds": 65.326,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1151
+  },
   "notes": []
 }

@@ -39,22 +39,22 @@
     },
     {
       "say": "And a smaller Family Council, to settle family matters away from the company.",
-      "callout": "FAMILY COUNCIL",
+      "callout": "",
       "visual": "a small round table with six chairs and one open folder in a quiet room, warm lamplight"
     },
     {
       "say": "Here's the part nobody tells you. Having a protocol did not guarantee success, and nobody proved it caused the growth.",
-      "callout": "NOT PROOF",
+      "callout": "",
       "visual": "a question mark made of shadows on a plain wall, hard side light, black background"
     },
     {
       "say": "What it did was draw a line between family decisions and company decisions.",
-      "callout": "THE LINE",
+      "callout": "",
       "visual": "a white chalk line running across a concrete floor in a bright warehouse, overhead shot"
     },
     {
       "say": "A business can survive a quarrel. A quarrel at the wrong table can sink it.",
-      "callout": "THE WRONG TABLE",
+      "callout": "",
       "visual": "a single raised voice-shaped ripple spreading across a still dark pond at dusk, cinematic"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "say": "So ask your own family. Would you sign a page now, or argue later? Follow for the money rules nobody taught you.",
-      "callout": "SIGN NOW, ARGUE LATER",
+      "callout": "",
       "visual": "a pen resting on a signature line on a single page, shallow focus, golden light"
     }
   ],
@@ -100,12 +100,13 @@
     "accent_word": "19",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }
