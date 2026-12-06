@@ -44,27 +44,27 @@
     },
     {
       "say": "Here's the part nobody tells you. A pivot is not a failure. It is a decision made on evidence.",
-      "callout": "PIVOT ON EVIDENCE",
+      "callout": "",
       "visual": "a signpost at a fork in a road with one arm turned, sunrise behind it, silhouette"
     },
     {
       "say": "Set the rule first. Under five yeses in fifty pitches, change one thing.",
-      "callout": "SET THE RULE FIRST",
+      "callout": "",
       "visual": "a simple wooden gate with a latch half open in a misty field, early light"
     },
     {
       "say": "Detachment is not coldness. You still care about the people you serve.",
-      "callout": "STILL CARE",
+      "callout": "",
       "visual": "two hands passing a small wrapped parcel across a counter, warm light, macro"
     },
     {
       "say": "You are only separating your worth from the outcome of one test.",
-      "callout": "WORTH VS RESULT",
+      "callout": "",
       "visual": "a plain white cup next to a hand-drawn test tube rack on a clean bench, soft light"
     },
     {
       "say": "Start your tally today. Follow for the money rules nobody taught you.",
-      "callout": "START TODAY",
+      "callout": "",
       "visual": "a hand turning to a fresh page in a notebook, golden window light, shallow focus"
     }
   ],
@@ -92,12 +92,13 @@
     "accent_word": "3 YESES",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

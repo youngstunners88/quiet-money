@@ -4,9 +4,17 @@
   "topic": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally",
   "day": "2026-12-06",
   "slot": 6,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "scripted",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:50:34Z"
+    }
+  ],
+  "artifacts": {
+    "title": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally"
+  },
   "scores": {},
   "cost": {},
   "notes": []
