@@ -47,9 +47,14 @@ metadata:
 - Never repost an id that has `posted.json`. One phone driver at a time.
 
 ## Sound rule (owner, 2026-12-06)
-- Never search for or pick music: TikTok's auto-applied sound in photo mode is kept ("let tiktok make the selection").
-- "Your brand" disclosure and the AI label stay on for every carousel.
-- Trap: with the auto-picked library track, turning the disclosure on opens the Music Usage Confirmation dialog
-  (TikTok does not swap to a commercial sound by itself). Never press Accept for the owner: Cancel, leave the post in
-  the editor, report the track name, and wait for the owner's decision. Carousel 1 (window tax) went live with
-  "Glass Rainfall" after another driver tapped Post; it is recorded in production/carousel/window-tax/posted.json.
+Owner: "dont search for music let tiktok make the selection. its got something to do with their sense of virality."
+Owner on the disclosure clash: "which everworks best" -> decided for carousels:
+- Keep the sound TikTok auto-applies in photo mode. Never open search or pick a track.
+- AI-generated content label ON.
+- "Disclose commercial content" / "Your brand" OFF for carousels, so the Music Usage Confirmation is never accepted.
+  Videos (own audio) keep the disclosure as before.
+- Condition: carousel captions stay free-only ("Link in bio for the free money rules."). Never name the paid Reset Kit or
+  any paid product in a carousel; if a carousel needs a paid mention, take the mention out instead.
+- If the Music Usage Confirmation dialog ever appears: Cancel, never Accept.
+- History: carousel 1 (window tax) went live with "Glass Rainfall" and the disclosure on after an unknown driver tapped
+  Post (production/carousel/window-tax/posted.json). It stays up unless the owner says otherwise.

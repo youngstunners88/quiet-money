@@ -21,5 +21,5 @@ Home feed never reaches uiautomator idle (video playing): drive by screenshots u
   Confirmation" dialog: accept only if you hold commercial rights to the sound, else pick from Commercial sounds.
 - Setting the disclosure first and then adding a sound does not avoid it: the post page then reads "By posting,
   you agree to our Branded Content Policy and Music Usage Confirmation".
-- Claude never accepts that confirmation on the owner's behalf. The owner's decision for this lane is recorded
-  in SKILL.md under "Sound rule".
+- Claude never accepts that confirmation. Owner decision (SKILL.md "Sound rule"): keep TikTok's auto sound, AI label on,
+  disclosure OFF for carousels, captions free-only. So step 7 is only the AI toggle; skip Content disclosure.
