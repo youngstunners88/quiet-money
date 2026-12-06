@@ -10,7 +10,7 @@
     {
       "say": "Researchers recommend a family constitution. It is just an agreement on paper.",
       "callout": "A FAMILY CONSTITUTION",
-      "visual": "a single typed page and a fountain pen on a polished wooden table, soft side light, shallow focus"
+      "visual": "a single blank parchment page and a fountain pen beneath a glowing arched window, soft side light"
     },
     {
       "say": "It starts with who counts. Who is the business family, and who is not?",
@@ -50,7 +50,7 @@
     {
       "say": "Here's the catch. A constitution cannot remove conflict. Researchers say so directly.",
       "callout": "",
-      "visual": "a cracked ceramic bowl mended with gold seams on a wooden table, macro, rim light"
+      "visual": "a cracked ceramic bowl mended with gold seams on a stone windowsill, macro, rim light"
     },
     {
       "say": "What it does is give you a place to argue before the argument is expensive.",
@@ -94,7 +94,7 @@
   ],
   "source": "human",
   "pillar": "playbook",
-  "look": "",
+  "look": "stained glass window art, jewel tones, thick black leading, backlit glow, symmetrical composition",
   "cover": {
     "words": "WRITE IT BEFORE THE FIGHT",
     "accent_word": "FIGHT",

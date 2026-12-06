@@ -25,7 +25,7 @@
     {
       "say": "At twenty five dollars a sale, you collect fifty dollars.",
       "callout": "$50",
-      "visual": "two folded twenty and a ten dollar bill on a wooden table, hard side light"
+      "visual": "two folded banknotes held by a thin steel clip, exploded cutaway of the clip spring, side light"
     },
     {
       "say": "Now fix the message first. Same ad, same two hundred visitors. Four percent buy. Eight buyers.",
@@ -90,7 +90,7 @@
   ],
   "source": "human",
   "pillar": "myth",
-  "look": "",
+  "look": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette",
   "cover": {
     "words": "ADS AMPLIFY, THEY DON'T FIX",
     "accent_word": "AMPLIFY",
