@@ -4,10 +4,27 @@
   "topic": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories",
   "day": "2026-12-06",
   "slot": 8,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:55:59Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:57:19Z",
+      "seconds": 62.826,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1086
+  },
   "notes": []
 }

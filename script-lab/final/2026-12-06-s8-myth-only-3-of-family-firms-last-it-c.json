@@ -44,27 +44,27 @@
     },
     {
       "say": "Here's the part nobody tells you. It was one state, one industry, and Ward warned about those limits himself.",
-      "callout": "ONE STATE, ONE INDUSTRY",
+      "callout": "",
       "visual": "a lone factory chimney against a flat prairie horizon at dusk, wide shot, desaturated"
     },
     {
       "say": "Later researchers found it is no rule. Track whole families, not single firms, and many keep building.",
-      "callout": "NOT A RULE",
+      "callout": "",
       "visual": "a family tree of branching ink lines on aged paper with new branches in gold, macro, dark background"
     },
     {
       "say": "That does not make succession easy. Many families never plan for it.",
-      "callout": "STILL HARD",
+      "callout": "",
       "visual": "a baton on the ground between two empty running lanes at dusk, cinematic"
     },
     {
       "say": "So use the statistic as a warning, not as a prophecy.",
-      "callout": "WARNING, NOT FATE",
+      "callout": "",
       "visual": "a yellow caution sign on a quiet country road at dawn, mist, wide shot"
     },
     {
       "say": "Next time a number sounds too clean, ask where it came from. Follow for the money rules nobody taught you.",
-      "callout": "ASK THE SOURCE",
+      "callout": "",
       "visual": "a magnifying glass over a printed page of small numbers, shallow focus, warm lamp light"
     }
   ],
@@ -100,12 +100,13 @@
     "accent_word": "3%",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }
