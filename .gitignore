@@ -91,3 +91,9 @@ state/overview.json
 outbound/drafts/*.private.md
 outbound/drafts/*.private.json
 outbound/private/
+
+.tmp/
+production/carousel/*/raw/
+production/carousel/*/slides/
+production/carousel/*/*.jpg
+production/carousel/*.jpg

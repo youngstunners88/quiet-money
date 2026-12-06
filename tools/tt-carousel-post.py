@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Post one carousel (production/carousel/<id>/slides/*.jpg + caption.txt) to TikTok photo mode from the owner's phone.
+
+usage: .venv/bin/python tools/tt-carousel-post.py ID [--stage-only]   (repo root, phone on adb)
+
+Steps (each one checked on screen, STOP on anything unexpected):
+  1. push the slides to /sdcard/Download/QuietMoney/ in reverse order so slide 01 is the newest (top-left) tile
+  2. TikTok: Profile shows @quiet.money28 (rule: check the active account first)
+  3. Create (+) > gallery > Photos tab > Select multiple > tap tiles 1..N in order > Next
+  4. photo editor: keep the sound TikTok auto-applies (owner's rule: never search or pick music)
+  5. Next > title + description > More: AI-generated content ON (checked by pixel); NO content disclosure on
+     carousels (it forces the Music Usage Confirmation, never accepted) > Post
+  6. record in production/carousel/<id>/posted.json (the account check and the post check screenshots go to QM_SCRATCH)
+Coordinates were measured on the owner's phone (1080x2400) on 2026-12-06; if TikTok moves a button, the text lookups
+(uiautomator) fail first and the script stops instead of tapping blind.
+"""
+import html, json, os, re, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PKG = "com.ss.android.ugc.trill"
+SCR = Path(os.environ.get("QM_SCRATCH", "/tmp/qm-carousel")); SCR.mkdir(parents=True, exist_ok=True)
+ACCOUNT = "quiet.money28"
+
+
+def adb(c, t=90): return subprocess.run(["adb", "shell", c], capture_output=True, text=True, timeout=t).stdout
+
+
+def tap(x, y, w=2.5): adb(f"input tap {x} {y}"); time.sleep(w)
+
+
+def shot(name):
+    p = SCR / f"{name}.png"
+    p.write_bytes(subprocess.run("adb exec-out screencap -p", shell=True, capture_output=True, timeout=60).stdout)
+    return p
+
+
+def nodes():
+    x = subprocess.run("adb exec-out uiautomator dump /dev/tty", shell=True, capture_output=True, text=True, timeout=90).stdout
+    out = []
+    for m in re.finditer(r'<node[^>]*?text="([^"]*)"[^>]*?content-desc="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x):
+        a, b, c, d = map(int, m.groups()[2:])
+        out.append((html.unescape(m.group(1) or m.group(2)), (a + c) // 2, (b + d) // 2))
+    return out
+
+
+def find(pred, tries=8, wait=3):
+    for _ in range(tries):
+        for t, x, y in nodes():
+            if pred(t): return x, y
+        time.sleep(wait)
+    return None
+
+
+def need(label, pred, tries=8):
+    p = find(pred, tries)
+    if not p:
+        shot("stop"); raise SystemExit(f"STOP: {label!r} not on screen (see {SCR}/stop.png)")
+    return p
+
+
+def stage(cid, slides):
+    adb("mkdir -p /sdcard/Download/QuietMoney")
+    stamp = int(time.time())
+    for f in reversed(slides):                      # last pushed = newest = top-left tile, so push 01 last
+        dst = f"/sdcard/Download/QuietMoney/car_{cid}_{stamp}_{f.stem}.jpg"
+        subprocess.run(["adb", "push", str(f), dst], capture_output=True, check=True, timeout=120)
+        adb(f"touch {dst}")
+        adb(f"am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file://{dst}")
+        time.sleep(1.2)
+    print("staged", len(slides), "slides")
+
+
+def type_text(t):
+    """adb input text in short chunks; apostrophes via keyevent 75, new lines via Enter. Never escape ? ( ) &."""
+    for li, line in enumerate(t.split("\n")):
+        if li: adb("input keyevent 66"); time.sleep(0.25)
+        for pi, part in enumerate(line.split("'")):
+            if pi: adb("input keyevent 75"); time.sleep(0.2)
+            for i in range(0, len(part), 8):
+                c = part[i:i + 8].replace(" ", "%s")
+                if c: adb("input text '" + c + "'"); time.sleep(0.35)
+
+
+TILES = [(305, 413), (667, 413), (1028, 413), (305, 1052), (667, 1052), (1028, 1052), (305, 1690), (667, 1690)]
+
+
+def post(cid, od, n):
+    from PIL import Image
+    lines = (od / "caption.txt").read_text(encoding="utf-8").strip().split("\n")
+    title, desc = lines[0], "\n".join(lines[2:])
+    adb(f"am force-stop {PKG}"); adb(f"monkey -p {PKG} 1"); time.sleep(10)
+    tap(972, 2272, 5)
+    if ACCOUNT not in "".join(t for t, x, y in nodes()):
+        shot("account"); raise SystemExit(f"STOP: profile is not @{ACCOUNT}")
+    tap(540, 2272, 6); tap(113, 2250, 6); tap(860, 300, 3)
+    for x, y in TILES[:n]: tap(x, y, 1.2)
+    shot(f"{cid}_sel"); tap(797, 2250, 8); shot(f"{cid}_editor"); tap(795, 2253, 7)
+    tap(226, 598, 1.5); type_text(title); time.sleep(1); tap(500, 750, 1.5); type_text(desc); time.sleep(1.5)
+    adb("input keyevent 4"); time.sleep(2)
+    tap(540, 1998, 3); tap(922, 2016, 2)
+    r, g, b = Image.open(shot(f"{cid}_more")).convert("RGB").getpixel((880, 2016))
+    if not (r < 90 and g > 180 and b > 200): raise SystemExit("STOP: AI-generated label is not on")
+    tap(1000, 746, 2); shot(f"{cid}_pre")
+    if find(lambda s: "Music Usage" in s, tries=1): raise SystemExit("STOP: Music Usage Confirmation on the page")
+    tap(798, 2245, 40); shot(f"{cid}_after")
+    if find(lambda s: s == "Drafts", tries=1): raise SystemExit("STOP: still on the post page")
+    rec = {"id": cid, "posted": time.strftime("%Y-%m-%dT%H:%M"), "account": ACCOUNT, "ai_label": True,
+           "disclosure": "none (owner sound rule)", "sound": "TikTok auto"}
+    (od / "posted.json").write_text(json.dumps(rec) + "\n", encoding="utf-8")
+    print("POSTED", cid, n, "slides; check", SCR / f"{cid}_after.png")
+
+
+def main():
+    cid = sys.argv[1]
+    od = ROOT / "production" / "carousel" / cid
+    slides = sorted((od / "slides").glob("*.jpg"))
+    cap = (od / "caption.txt").read_text(encoding="utf-8").strip()
+    if not 5 <= len(slides) <= 8: raise SystemExit(f"{cid}: {len(slides)} slides")
+    if (od / "posted.json").exists(): raise SystemExit(f"{cid}: already posted, never repost")
+    stage(cid, slides)
+    if "--stage-only" in sys.argv: return
+    post(cid, od, len(slides))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,95 @@
+{
+ "id": "window-tax",
+ "slot": 201,
+ "date": "2026-12-06",
+ "pillar": "tax quirks",
+ "look_pack": "clay-diorama",
+ "look": "tilt-shift miniature diorama, handmade clay figures without faces, pastel studio set, soft overhead light, macro depth of field",
+ "research": "channel/research/2026-12-06-carousel-batch1.md",
+ "hook_question": "Would you brick up your own windows to pay less tax?",
+ "caption_lines": [
+  "From 1696 to 1851, England and Wales taxed homes by how many windows they had.",
+  "So people bricked them up and lived in the dark.",
+  "Taxes still shape how we live. Know what you are really paying for."
+ ],
+ "hashtags": [
+  "#moneyhistory",
+  "#taxes",
+  "#moneytok",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "a row of tall Georgian townhouses where faceless clay workers on ladders brick up every window, one last window still glowing gold, dusk",
+   "mode": "word",
+   "text": "SUNLIGHT",
+   "sub": "was taxed for 155 years",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless clay tax collector in a tricorn hat counting the windows of a grand house with a long pointing stick, figure in the lower half, open sky above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "More windows. More tax.",
+     "at": [
+      0.3,
+      0.14
+     ],
+     "tail": [
+      0.3,
+      0.58
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "inside a dark clay cottage room, a single thin blade of sunlight through a gap in a bricked-up window falling on a small family of faceless clay figures",
+   "mode": "none"
+  },
+  {
+   "subject": "a whole clay street of houses with bricked-up windows painted as fake windows, empty cobbled lane, low evening light",
+   "mode": "word",
+   "text": "155 YEARS",
+   "sub": "1696 to 1851",
+   "pos": "top"
+  },
+  {
+   "subject": "a faceless clay doctor in a long coat pointing at a dark cramped sickroom with a bricked window, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "No light. No air.",
+     "at": [
+      0.06,
+      0.16
+     ],
+     "tail": [
+      0.3,
+      0.66
+     ]
+    },
+    {
+     "text": "People get sick.",
+     "tail": [
+      0.32,
+      0.68
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "bricks bursting outward from a window of a clay house as warm sunlight floods into the room, dust in the air, frozen mid-explosion",
+   "mode": "none"
+  },
+  {
+   "subject": "a tiny clay cottage at night with every window open and glowing warm, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

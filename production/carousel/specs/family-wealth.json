@@ -1,0 +1,98 @@
+{
+ "id": "family-wealth",
+ "slot": 204,
+ "date": "2026-12-06",
+ "pillar": "family wealth",
+ "look_pack": "aerial-drone",
+ "look": "high altitude aerial drone photography, straight down view, long shadows, crisp midday light, vast scale",
+ "research": "channel/research/2026-12-06-carousel-batch1.md",
+ "hook_question": "Why do most rich families lose it by the grandkids?",
+ "caption_lines": [
+  "A 2025 NBER study of American fortunes: over 90 percent of the grandchildren of top 1 percent grandfathers did not make the top 1 percent.",
+  "About 85 percent of the top 0.1 percent dropped out within ten years.",
+  "Wealth lasts when the habits are passed on, not just the money."
+ ],
+ "hashtags": [
+  "#generationalwealth",
+  "#familywealth",
+  "#moneytok",
+  "#financetok"
+ ],
+ "slides": [
+  {
+   "subject": "a grand estate mansion seen from directly above, the left half pristine with clipped gardens and a blue pool, the right half collapsed, roofless and overgrown, sharp midday shadows",
+   "mode": "word",
+   "text": "90%",
+   "sub": "of grandkids missed the top 1%",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a vast formal estate garden from high above, perfect hedge mazes, a long driveway lined with cars, crisp geometric shadows",
+   "mode": "none"
+  },
+  {
+   "subject": "a lavish lawn party seen from a low drone height, tiny guests around a long white table, champagne tower, figures in lower half, green lawn above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Grandpa built it.",
+     "at": [
+      0.08,
+      0.13
+     ],
+     "tail": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "text": "We just spend it.",
+     "tail": [
+      0.62,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "the same kind of estate from above now overgrown, an empty swimming pool full of green algae, cracked tennis court",
+   "mode": "word",
+   "text": "10 YEARS",
+   "sub": "85% of the top 0.1% drop out",
+   "pos": "top"
+  },
+  {
+   "subject": "a small family seen from above on a picnic blanket in a modest backyard, a child counting seeds into rows, figures in the lower half, grass above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Teach the habits,",
+     "at": [
+      0.08,
+      0.13
+     ],
+     "tail": [
+      0.42,
+      0.6
+     ]
+    },
+    {
+     "text": "not just the money.",
+     "tail": [
+      0.44,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a single young tree planted in a wide empty field seen from straight above, one long shadow",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
