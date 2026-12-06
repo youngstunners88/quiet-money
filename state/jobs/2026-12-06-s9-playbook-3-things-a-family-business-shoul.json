@@ -4,7 +4,7 @@
   "topic": "3 Things a Family Business Should Write Down Before a Fight",
   "day": "2026-12-06",
   "slot": 9,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,64 @@
       "ts": "2026-12-06T01:59:27Z",
       "seconds": 65.523,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:14:43Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:33:10Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:34:50Z",
+      "seconds": 64.953,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:36:50Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:43:55Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:43:55Z",
+      "score": 100
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:43:55Z"
     }
   ],
   "artifacts": {
-    "title": "3 Things a Family Business Should Write Down Before a Fight"
+    "title": "3 Things a Family Business Should Write Down Before a Fight",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "drift",
+      "grade": "clean"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s9-playbook-3-things-a-family-business-shoul/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 100,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1129
+    "tts:edge:chars": 2258
   },
   "notes": []
 }

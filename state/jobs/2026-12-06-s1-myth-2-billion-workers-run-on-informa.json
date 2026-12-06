@@ -4,7 +4,7 @@
   "topic": "2 Billion Workers Run on Informal Work, Not Side Hustles",
   "day": "2026-12-06",
   "slot": 1,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,59 @@
       "ts": "2026-12-06T01:34:00Z",
       "seconds": 62.189,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T04:58:50Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:01:46Z",
+      "seconds": 62.563,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:07:43Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:12:06Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:12:06Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:12:06Z"
     }
   ],
   "artifacts": {
-    "title": "2 Billion Workers Run on Informal Work, Not Side Hustles"
+    "title": "2 Billion Workers Run on Informal Work, Not Side Hustles",
+    "style": "cinematic",
+    "look": {
+      "composition": "center",
+      "camera": "pan",
+      "grade": "contrast"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s1-myth-2-billion-workers-run-on-informa/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1026
+    "tts:edge:chars": 2052
   },
   "notes": []
 }

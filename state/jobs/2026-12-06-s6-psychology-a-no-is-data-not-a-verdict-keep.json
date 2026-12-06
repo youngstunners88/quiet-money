@@ -4,7 +4,7 @@
   "topic": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally",
   "day": "2026-12-06",
   "slot": 6,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,59 @@
       "ts": "2026-12-06T01:53:05Z",
       "seconds": 62.596,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:08:13Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:10:05Z",
+      "seconds": 63.786,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:13:33Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:19:09Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:19:10Z",
+      "score": 97
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:19:10Z"
     }
   ],
   "artifacts": {
-    "title": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally"
+    "title": "A 'No' Is Data, Not a Verdict: Keep a 20-Pitch Tally",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "tilt",
+      "grade": "cool"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s6-psychology-a-no-is-data-not-a-verdict-keep/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 97,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1092
+    "tts:edge:chars": 2184
   },
   "notes": []
 }

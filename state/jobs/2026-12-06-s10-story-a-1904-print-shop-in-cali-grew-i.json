@@ -4,7 +4,7 @@
   "topic": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook",
   "day": "2026-12-06",
   "slot": 10,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,64 @@
       "ts": "2026-12-06T02:02:12Z",
       "seconds": 65.326,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:15:46Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:34:52Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:36:35Z",
+      "seconds": 64.964,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:38:19Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:44:57Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:44:57Z",
+      "score": 97
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:44:57Z"
     }
   ],
   "artifacts": {
-    "title": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook"
+    "title": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook",
+    "style": "cinematic",
+    "look": {
+      "composition": "wide",
+      "camera": "punch",
+      "grade": "warm"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s10-story-a-1904-print-shop-in-cali-grew-i/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 97,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1151
+    "tts:edge:chars": 2302
   },
   "notes": []
 }

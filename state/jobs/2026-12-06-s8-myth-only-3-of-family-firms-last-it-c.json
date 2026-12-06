@@ -4,7 +4,7 @@
   "topic": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories",
   "day": "2026-12-06",
   "slot": 8,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,59 @@
       "ts": "2026-12-06T01:57:19Z",
       "seconds": 62.826,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:12:34Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:14:33Z",
+      "seconds": 63.177,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:19:31Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T05:23:53Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T05:23:53Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T05:23:53Z"
     }
   ],
   "artifacts": {
-    "title": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories"
+    "title": "Only 3% of Family Firms Last? It Came From 200 Illinois Factories",
+    "style": "cinematic",
+    "look": {
+      "composition": "macro",
+      "camera": "punch",
+      "grade": "contrast"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s8-myth-only-3-of-family-firms-last-it-c/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 95,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1086
+    "tts:edge:chars": 2172
   },
   "notes": []
 }

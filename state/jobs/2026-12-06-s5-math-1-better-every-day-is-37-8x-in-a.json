@@ -4,7 +4,7 @@
   "topic": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real",
   "day": "2026-12-06",
   "slot": 5,
-  "status": "voiced",
+  "status": "packaged",
   "history": [
     {
       "from": "planned",
@@ -17,14 +17,131 @@
       "ts": "2026-12-06T01:50:28Z",
       "seconds": 64.228,
       "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:05:04Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:08:03Z",
+      "seconds": 63.66,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T05:36:50Z"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T06:16:06Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T06:24:50Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T06:24:50Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T06:24:50Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-06T06:24:50Z"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T07:05:15Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T07:07:12Z",
+      "seconds": 63.067,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T07:18:49Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T07:23:39Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T07:23:39Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T07:23:39Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-06T07:23:39Z"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T07:34:25Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T07:39:33Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T07:39:33Z",
+      "score": 98
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T07:39:33Z"
     }
   ],
   "artifacts": {
-    "title": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real"
+    "title": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "pan",
+      "grade": "gold"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a/thumbnail.jpg"
   },
-  "scores": {},
+  "scores": {
+    "gauntlet": 98,
+    "passed": true
+  },
   "cost": {
-    "tts:edge:chars": 1099
+    "tts:edge:chars": 3293
   },
-  "notes": []
+  "notes": [
+    "held for review: originality",
+    "held for review: originality"
+  ]
 }
