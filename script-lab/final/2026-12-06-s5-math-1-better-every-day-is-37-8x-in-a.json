@@ -44,27 +44,27 @@
     },
     {
       "say": "Here's the catch. Real progress is not smooth. Some weeks go backwards.",
-      "callout": "NOT SMOOTH",
+      "callout": "",
       "visual": "a jagged line of footprints in snow climbing a hill, long shadows, cold light"
     },
     {
       "say": "The math is an illustration, not a forecast. Nobody improves one percent every single day.",
-      "callout": "NOT A FORECAST",
+      "callout": "",
       "visual": "a hand drawing a smooth line on a window fogged with condensation, dim light"
     },
     {
       "say": "But the direction is the point. A routine you keep beats a plan you admire.",
-      "callout": "KEEP IT",
+      "callout": "",
       "visual": "a worn running shoe on a wet track at dawn, macro, mist"
     },
     {
       "say": "Pick one small thing you can do every working day for the next ninety days.",
-      "callout": "PICK ONE",
+      "callout": "",
       "visual": "a single key on a table next to an open padlock, hard side light, black background"
     },
     {
       "say": "Do it tomorrow, and the day after. Follow for the money rules nobody taught you.",
-      "callout": "TOMORROW",
+      "callout": "",
       "visual": "a sunrise through a window onto an empty desk with a notebook, quiet, golden light"
     }
   ],
@@ -100,12 +100,13 @@
     "accent_word": "37.8X",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

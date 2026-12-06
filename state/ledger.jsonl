@@ -9394,3 +9394,9 @@
 {"day": "2026-12-06", "t": "2026-12-06T01:42:36Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.4582, "usd": 0.0, "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix"}
 {"day": "2026-12-06", "t": "2026-12-06T01:44:27Z", "provider": "edge", "unit": "chars", "amount": 1052, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T01:45:49Z", "provider": "edge", "unit": "chars", "amount": 1052, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:45:59Z", "provider": "gemini", "unit": "tokens", "amount": 1844, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:46:00Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.7636, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:46:00Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.5236, "usd": 0.0, "job": "2026-12-06-s5-math-1-better-every-day-is-37-8x-in-a"}
+{"day": "2026-12-06", "t": "2026-12-06T01:50:28Z", "provider": "edge", "unit": "chars", "amount": 1099, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:50:33Z", "provider": "gemini", "unit": "tokens", "amount": 1094, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:50:33Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.72, "usd": 0.0, "job": null}

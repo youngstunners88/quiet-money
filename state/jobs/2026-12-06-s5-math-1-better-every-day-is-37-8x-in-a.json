@@ -4,10 +4,27 @@
   "topic": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real",
   "day": "2026-12-06",
   "slot": 5,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:46:01Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:50:28Z",
+      "seconds": 64.228,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "1% Better Every Day Is 37.8x in a Year. The Catch Is Real"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1099
+  },
   "notes": []
 }
