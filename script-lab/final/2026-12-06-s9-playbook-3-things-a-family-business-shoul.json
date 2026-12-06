@@ -44,27 +44,27 @@
     },
     {
       "say": "Outsiders do not set your values. They add a second pair of eyes.",
-      "callout": "OUTSIDE EYES",
+      "callout": "",
       "visual": "a pair of reading glasses placed on a document beside a candle, close up, vintage"
     },
     {
       "say": "Here's the catch. A constitution cannot remove conflict. Researchers say so directly.",
-      "callout": "NO CURE FOR CONFLICT",
+      "callout": "",
       "visual": "a cracked ceramic bowl mended with gold seams on a wooden table, macro, rim light"
     },
     {
       "say": "What it does is give you a place to argue before the argument is expensive.",
-      "callout": "ARGUE EARLY",
+      "callout": "",
       "visual": "two empty chairs facing each other across a small table in a quiet room, window light"
     },
     {
       "say": "Start this month. One page with those three answers, signed and dated.",
-      "callout": "ONE PAGE",
+      "callout": "",
       "visual": "a signature at the bottom of a single page with a fountain pen, macro, warm light"
     },
     {
       "say": "Write it while everyone still agrees. Follow for the money rules nobody taught you.",
-      "callout": "WHILE YOU AGREE",
+      "callout": "",
       "visual": "a family table under lamplight with the last of the dishes cleared and a single page left in the middle, quiet"
     }
   ],
@@ -100,12 +100,13 @@
     "accent_word": "FIGHT",
     "style": "outline",
     "position": "upper",
-    "font": "montserrat",
     "palette": [
       "#FFD23F",
       "#111111",
       "#FFFFFF"
     ],
-    "beat": 0
-  }
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
 }

@@ -9411,3 +9411,7 @@
 {"day": "2026-12-06", "t": "2026-12-06T01:55:58Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.7636, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T01:55:59Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.6982, "usd": 0.0, "job": "2026-12-06-s8-myth-only-3-of-family-firms-last-it-c"}
 {"day": "2026-12-06", "t": "2026-12-06T01:57:19Z", "provider": "edge", "unit": "chars", "amount": 1086, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:57:26Z", "provider": "gemini", "unit": "tokens", "amount": 1196, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:57:27Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.7636, "usd": 0.0, "job": null}
+{"day": "2026-12-06", "t": "2026-12-06T01:57:27Z", "provider": "cloudflare", "unit": "neurons", "amount": 12.5018, "usd": 0.0, "job": "2026-12-06-s9-playbook-3-things-a-family-business-shoul"}
+{"day": "2026-12-06", "t": "2026-12-06T01:59:27Z", "provider": "edge", "unit": "chars", "amount": 1129, "usd": 0.0, "job": null}

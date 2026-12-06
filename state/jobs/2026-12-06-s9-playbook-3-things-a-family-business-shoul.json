@@ -4,10 +4,27 @@
   "topic": "3 Things a Family Business Should Write Down Before a Fight",
   "day": "2026-12-06",
   "slot": 9,
-  "status": "planned",
-  "history": [],
-  "artifacts": {},
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:57:28Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:59:27Z",
+      "seconds": 65.523,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "3 Things a Family Business Should Write Down Before a Fight"
+  },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1129
+  },
   "notes": []
 }
