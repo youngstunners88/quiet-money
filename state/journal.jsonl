@@ -15974,3 +15974,16 @@
 {"ts": "2026-12-06T01:37:47Z", "t": 1796521067.661, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "round": 0, "score": 100, "failing": []}
 {"ts": "2026-12-06T01:37:47Z", "t": 1796521067.662, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "scripted"}
 {"ts": "2026-12-06T01:42:14Z", "t": 1796521334.545, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "source": "human"}
+{"ts": "2026-12-06T01:42:21Z", "t": 1796521341.912, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "ms": 7307}
+{"ts": "2026-12-06T01:42:22Z", "t": 1796521342.72, "actor": "engine", "type": "CLEF_CALL", "job": null, "model": "clef", "questions": ["safe_to_publish"], "images": 0, "input_tokens": 643}
+{"ts": "2026-12-06T01:42:22Z", "t": 1796521342.721, "actor": "engine", "type": "DECISIONS", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "backend": "clef", "ms": 808, "dry_run": true}
+{"ts": "2026-12-06T01:42:27Z", "t": 1796521347.263, "actor": "engine", "type": "CLEF_CALL", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "model": "clef", "questions": ["promises_returns", "specific_advice", "hype"], "images": 0, "input_tokens": 584}
+{"ts": "2026-12-06T01:42:27Z", "t": 1796521347.822, "actor": "engine", "type": "SCRIPT_GATES", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "round": 0, "score": 100, "failing": []}
+{"ts": "2026-12-06T01:42:27Z", "t": 1796521347.822, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "scripted"}
+{"ts": "2026-12-06T01:42:29Z", "t": 1796521349.368, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "ms": 1544}
+{"ts": "2026-12-06T01:42:29Z", "t": 1796521349.6, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "voiced", "seconds": 61.905, "provider": "edge"}
+{"ts": "2026-12-06T01:42:29Z", "t": 1796521349.602, "actor": "engine", "type": "JOB_CREATED", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "pillar": "myth", "topic": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test", "slot": 4}
+{"ts": "2026-12-06T01:42:29Z", "t": 1796521349.609, "actor": "engine", "type": "SCRIPT_LOADED", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "source": "human"}
+{"ts": "2026-12-06T01:42:34Z", "t": 1796521354.911, "actor": "engine", "type": "PROVIDER_OK", "capability": "llm", "provider": "gemini", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "ms": 5296}
+{"ts": "2026-12-06T01:42:35Z", "t": 1796521355.479, "actor": "engine", "type": "CLEF_CALL", "job": null, "model": "clef", "questions": ["safe_to_publish"], "images": 0, "input_tokens": 590}
+{"ts": "2026-12-06T01:42:35Z", "t": 1796521355.48, "actor": "engine", "type": "DECISIONS", "job": "2026-12-06-s4-myth-a-bigger-ad-budget-does-not-fix", "backend": "clef", "ms": 568, "dry_run": true}

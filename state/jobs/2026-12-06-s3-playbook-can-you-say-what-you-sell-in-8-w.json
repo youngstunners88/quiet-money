@@ -4,18 +4,32 @@
   "topic": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes",
   "day": "2026-12-06",
   "slot": 3,
-  "status": "scripted",
+  "status": "voiced",
   "history": [
     {
       "from": "planned",
       "to": "scripted",
       "ts": "2026-12-06T01:37:47Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T01:42:27Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:42:29Z",
+      "seconds": 61.905,
+      "provider": "edge"
     }
   ],
   "artifacts": {
     "title": "Can You Say What You Sell in 8 Words? Do This in 15 Minutes"
   },
   "scores": {},
-  "cost": {},
+  "cost": {
+    "tts:edge:chars": 1094
+  },
   "notes": []
 }

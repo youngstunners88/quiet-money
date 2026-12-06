@@ -1,0 +1,107 @@
+{
+  "title": "A Bigger Ad Budget Does Not Fix a Blurry Offer: The 4x Test",
+  "hook_text": "ADS AMPLIFY, THEY DON'T FIX",
+  "beats": [
+    {
+      "say": "If your offer is fuzzy, advertising just makes the fuzz louder.",
+      "callout": "",
+      "visual": "a megaphone pointed at a blurry out-of-focus street scene, dramatic backlight, cold tones"
+    },
+    {
+      "say": "Advertising is a megaphone. It carries whatever you give it, clear or confused.",
+      "callout": "A MEGAPHONE",
+      "visual": "an old brass megaphone on a stone wall at dusk, rim light, empty plaza behind"
+    },
+    {
+      "say": "Here's a simple test. Say you pay for an ad that brings two hundred visitors.",
+      "callout": "200 VISITORS",
+      "visual": "a turnstile gate with a crowd of dark silhouettes queuing behind it, high contrast, night"
+    },
+    {
+      "say": "Your message is muddy. One percent of them buy. That is two buyers.",
+      "callout": "1% = 2 BUYERS",
+      "visual": "two lit windows in a large dark apartment block at night, wide shot, moody noir"
+    },
+    {
+      "say": "At twenty five dollars a sale, you collect fifty dollars.",
+      "callout": "$50",
+      "visual": "two folded twenty and a ten dollar bill on a wooden table, hard side light"
+    },
+    {
+      "say": "Now fix the message first. Same ad, same two hundred visitors. Four percent buy. Eight buyers.",
+      "callout": "4% = 8 BUYERS",
+      "visual": "eight lit windows in a dark apartment block at night, wide shot, warm yellow glow"
+    },
+    {
+      "say": "Eight sales at twenty five dollars is two hundred dollars. Four times the result, same ad spend.",
+      "callout": "4X",
+      "visual": "a stack of banknotes four times taller beside a smaller stack, black background, rim light"
+    },
+    {
+      "say": "Double the budget on the muddy message and you double the waste, not the results.",
+      "callout": "2X THE WASTE",
+      "visual": "a leaking bucket under a tap in a dark room, water spilling over the edges, close up"
+    },
+    {
+      "say": "Here's the part nobody tells you. The cheapest growth is rewriting the offer before you pay to show it.",
+      "callout": "REWRITE FIRST",
+      "visual": "a hand crossing out lines on a typed page with a red pen, macro, daylight"
+    },
+    {
+      "say": "Fix three things in this order. The promise. The price. The one next step.",
+      "callout": "PROMISE. PRICE. STEP.",
+      "visual": "three identical steel doors in a row in a bright corridor, one slightly ajar"
+    },
+    {
+      "say": "Then test on a small spend. If four in a hundred buy, the megaphone is worth turning up.",
+      "callout": "TEST SMALL",
+      "visual": "a small speaker on a desk beside a volume dial turned low, black background, rim light"
+    },
+    {
+      "say": "These numbers are an illustration, so measure your own. The principle does not change.",
+      "callout": "MEASURE YOURS",
+      "visual": "a hand holding a pencil over a simple tally sheet of check marks, soft window light"
+    },
+    {
+      "say": "Clarity first, volume second. Follow for the money rules nobody taught you.",
+      "callout": "CLARITY, THEN VOLUME",
+      "visual": "a clear glass of water in front of a bright window with a sharp reflection, minimalist"
+    }
+  ],
+  "caption": "What would you fix before you spend on ads?\n\n#money #marketing #smallbusiness #business #advertising",
+  "description": "Arithmetic illustration: same ad spend, 1% versus 4% of visitors buying. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#marketing",
+    "#smallbusiness",
+    "#business",
+    "#advertising"
+  ],
+  "first_comment": "What would you fix before you spend on ads?",
+  "facts": [
+    {
+      "claim": "200 x 1% = 2 buyers; 200 x 4% = 8 buyers",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "2 x $25 = $50; 8 x $25 = $200",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "",
+  "cover": {
+    "words": "ADS AMPLIFY, THEY DON'T FIX",
+    "accent_word": "AMPLIFY",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  }
+}
