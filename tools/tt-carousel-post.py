@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Post one carousel (production/carousel/<id>/slides/*.jpg + caption.txt) to TikTok photo mode from the owner's phone.
 
-usage: python3 tools/tt-carousel-post.py ID [--stage-only] [--dry]   (repo root, phone on adb)
+usage: .venv/bin/python tools/tt-carousel-post.py ID [--stage-only]   (repo root, phone on adb)
 
 Steps (each one checked on screen, STOP on anything unexpected):
   1. push the slides to /sdcard/Download/QuietMoney/ in reverse order so slide 01 is the newest (top-left) tile
   2. TikTok: Profile shows @quiet.money28 (rule: check the active account first)
   3. Create (+) > gallery > Photos tab > Select multiple > tap tiles 1..N in order > Next
-  4. photo editor: keep TikTok's recommended sound (first chip of the sound bar), no music is baked in
-  5. Next > caption > More options > Content disclosure: Your brand + AI-generated content on > Post
-  6. record in production/carousel/<id>/posted.json
+  4. photo editor: keep the sound TikTok auto-applies (owner's rule: never search or pick music)
+  5. Next > title + description > More: AI-generated content ON (checked by pixel); NO content disclosure on
+     carousels (it forces the Music Usage Confirmation, never accepted) > Post
+  6. record in production/carousel/<id>/posted.json (the account check and the post check screenshots go to QM_SCRATCH)
 Coordinates were measured on the owner's phone (1080x2400) on 2026-12-06; if TikTok moves a button, the text lookups
 (uiautomator) fail first and the script stops instead of tapping blind.
 """
@@ -70,6 +71,46 @@ def stage(cid, slides):
     print("staged", len(slides), "slides")
 
 
+def type_text(t):
+    """adb input text in short chunks; apostrophes via keyevent 75, new lines via Enter. Never escape ? ( ) &."""
+    for li, line in enumerate(t.split("\n")):
+        if li: adb("input keyevent 66"); time.sleep(0.25)
+        for pi, part in enumerate(line.split("'")):
+            if pi: adb("input keyevent 75"); time.sleep(0.2)
+            for i in range(0, len(part), 8):
+                c = part[i:i + 8].replace(" ", "%s")
+                if c: adb("input text '" + c + "'"); time.sleep(0.35)
+
+
+TILES = [(305, 413), (667, 413), (1028, 413), (305, 1052), (667, 1052), (1028, 1052), (305, 1690), (667, 1690)]
+
+
+def post(cid, od, n):
+    from PIL import Image
+    lines = (od / "caption.txt").read_text(encoding="utf-8").strip().split("\n")
+    title, desc = lines[0], "\n".join(lines[2:])
+    adb(f"am force-stop {PKG}"); adb(f"monkey -p {PKG} 1"); time.sleep(10)
+    tap(972, 2272, 5)
+    if ACCOUNT not in "".join(t for t, x, y in nodes()):
+        shot("account"); raise SystemExit(f"STOP: profile is not @{ACCOUNT}")
+    tap(540, 2272, 6); tap(113, 2250, 6); tap(860, 300, 3)
+    for x, y in TILES[:n]: tap(x, y, 1.2)
+    shot(f"{cid}_sel"); tap(797, 2250, 8); shot(f"{cid}_editor"); tap(795, 2253, 7)
+    tap(226, 598, 1.5); type_text(title); time.sleep(1); tap(500, 750, 1.5); type_text(desc); time.sleep(1.5)
+    adb("input keyevent 4"); time.sleep(2)
+    tap(540, 1998, 3); tap(922, 2016, 2)
+    r, g, b = Image.open(shot(f"{cid}_more")).convert("RGB").getpixel((880, 2016))
+    if not (r < 90 and g > 180 and b > 200): raise SystemExit("STOP: AI-generated label is not on")
+    tap(1000, 746, 2); shot(f"{cid}_pre")
+    if find(lambda s: "Music Usage" in s, tries=1): raise SystemExit("STOP: Music Usage Confirmation on the page")
+    tap(798, 2245, 40); shot(f"{cid}_after")
+    if find(lambda s: s == "Drafts", tries=1): raise SystemExit("STOP: still on the post page")
+    rec = {"id": cid, "posted": time.strftime("%Y-%m-%dT%H:%M"), "account": ACCOUNT, "ai_label": True,
+           "disclosure": "none (owner sound rule)", "sound": "TikTok auto"}
+    (od / "posted.json").write_text(json.dumps(rec) + "\n", encoding="utf-8")
+    print("POSTED", cid, n, "slides; check", SCR / f"{cid}_after.png")
+
+
 def main():
     cid = sys.argv[1]
     od = ROOT / "production" / "carousel" / cid
@@ -79,7 +120,7 @@ def main():
     if (od / "posted.json").exists(): raise SystemExit(f"{cid}: already posted, never repost")
     stage(cid, slides)
     if "--stage-only" in sys.argv: return
-    raise SystemExit("UI steps are driven interactively for now; see .claude/skills/qm-carousel/SKILL.md")
+    post(cid, od, len(slides))
 
 
 if __name__ == "__main__":

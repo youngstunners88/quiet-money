@@ -40,7 +40,9 @@ metadata:
 6. Post (below), then write `production/carousel/<id>/posted.json`.
 
 ## Posting in TikTok photo mode (owner's phone, 1080x2400)
-- `python3 tools/tt-carousel-post.py ID --stage-only` pushes the slides newest-last-first so slide 01 is the top-left tile.
+- `.venv/bin/python tools/tt-carousel-post.py ID` runs the whole post (used for 3 of batch 1): stages the slides so slide 01 is the
+  top-left tile, checks @quiet.money28, ticks tiles, types title + description, checks the AI label, taps Post, writes posted.json.
+  `--stage-only` just pushes the slides. Look at the `<id>_after.png` screenshot it saves.
 - TikTok: Profile must read **@quiet.money28**. Create (540,2272) > gallery thumb (113,2250) > tick the round circles on the
   tiles in slide order (row 1 circles at y=413, x=305/667/1028; rows every ~638 px) > Next.
 - See references/photo-mode.md for the editor, sound, disclosure and AI-label taps measured on the first post.
