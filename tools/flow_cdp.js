@@ -74,7 +74,7 @@ async function drive(rows, dir, ctx, pg) {
   const start = pg.getByText('New project', { exact: true }).first();
   try { await start.waitFor({ timeout: 30000 }); } catch (e) { return stop('signed-out (no New project button)'); }
   await start.click();
-  await pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 30000 });
+  await pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 90000 });
   // The cookie banner covers the settings chip: decline it (no non-essential cookies).
   const noThanks = pg.locator('#glue-cookie-notification-bar-1').getByRole('button', { name: 'No thanks' });
   if (await noThanks.isVisible().catch(() => false)) { await noThanks.click().catch(() => {}); await pg.waitForTimeout(800); }

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-06-s2-escape-a-street-seller-can-charge-15-le",
+  "pillar": "escape",
+  "topic": "A Street Seller Can Charge 15% Less. Here's the Catch",
+  "day": "2026-12-06",
+  "slot": 2,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T01:34:16Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T01:37:36Z",
+      "seconds": 63.089,
+      "provider": "edge"
+    },
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-06T05:01:57Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:16:45Z"
+    },
+    {
+      "from": "scripted",
+      "to": "scripted",
+      "ts": "2026-12-06T05:37:00Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-06T05:41:27Z",
+      "seconds": 65.203,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-06T06:13:22Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-06T06:23:48Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-06T06:23:48Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-06T06:23:48Z"
+    }
+  ],
+  "artifacts": {
+    "title": "A Street Seller Can Charge 15% Less. Here's the Catch",
+    "style": "cinematic",
+    "look": {
+      "composition": "thirds",
+      "camera": "drift",
+      "grade": "night"
+    },
+    "video": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/final.mp4",
+    "cover": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/cover.jpg",
+    "thumbnail": "/home/kofibeatz/qm-pr88/production/output/2026-12-06/2026-12-06-s2-escape-a-street-seller-can-charge-15-le/thumbnail.jpg"
+  },
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {
+    "tts:edge:chars": 2050
+  },
+  "notes": []
+}

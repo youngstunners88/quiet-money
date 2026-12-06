@@ -1,0 +1,112 @@
+{
+  "title": "A 1904 Print Shop in Cali Grew Into 19 Countries, With a Rulebook",
+  "hook_text": "A 1904 PRINT SHOP, 19 COUNTRIES",
+  "beats": [
+    {
+      "say": "In 1904, a man in Cali, Colombia, opened a print shop. His family's company later spanned nineteen countries.",
+      "callout": "",
+      "visual": "an old letterpress printing machine in a dim workshop with rows of metal type, warm vintage light, no people"
+    },
+    {
+      "say": "His name was Manuel Carvajal Valencia. The shop was called La Imprenta Comercial.",
+      "callout": "LA IMPRENTA COMERCIAL",
+      "visual": "hands setting small metal letters into a wooden tray, macro, amber light, vintage film"
+    },
+    {
+      "say": "The family grew it into paper, school supplies, publishing and packaging.",
+      "callout": "PRINT TO PACKAGING",
+      "visual": "stacked reams of paper and rolls of packaging in a warehouse, shafts of light through high windows"
+    },
+    {
+      "say": "When the International Finance Corporation studied it, the Carvajal Group worked in twelve sectors.",
+      "callout": "12 SECTORS",
+      "visual": "twelve identical glass doors in a long modern corridor, one glowing, symmetrical"
+    },
+    {
+      "say": "Twelve sectors, one family. Who decides what?",
+      "callout": "WHO DECIDES?",
+      "visual": "a large empty boardroom table with a single microphone and dozens of chairs, wide cinematic shot"
+    },
+    {
+      "say": "The family wrote a protocol. A document with two goals, the integrity of the company and the unity of the family.",
+      "callout": "COMPANY + FAMILY",
+      "visual": "two hands holding opposite ends of a single sheet of paper, close up, soft light"
+    },
+    {
+      "say": "It created a Family Assembly, where the whole family meets.",
+      "callout": "FAMILY ASSEMBLY",
+      "visual": "rows of empty wooden chairs in an old hall lit by tall windows, wide shot, vintage"
+    },
+    {
+      "say": "And a smaller Family Council, to settle family matters away from the company.",
+      "callout": "FAMILY COUNCIL",
+      "visual": "a small round table with six chairs and one open folder in a quiet room, warm lamplight"
+    },
+    {
+      "say": "Here's the part nobody tells you. Having a protocol did not guarantee success, and nobody proved it caused the growth.",
+      "callout": "NOT PROOF",
+      "visual": "a question mark made of shadows on a plain wall, hard side light, black background"
+    },
+    {
+      "say": "What it did was draw a line between family decisions and company decisions.",
+      "callout": "THE LINE",
+      "visual": "a white chalk line running across a concrete floor in a bright warehouse, overhead shot"
+    },
+    {
+      "say": "A business can survive a quarrel. A quarrel at the wrong table can sink it.",
+      "callout": "THE WRONG TABLE",
+      "visual": "a single raised voice-shaped ripple spreading across a still dark pond at dusk, cinematic"
+    },
+    {
+      "say": "You do not need nineteen countries to use this. Even a two person family firm can write its rules down.",
+      "callout": "2 PEOPLE IS ENOUGH",
+      "visual": "a small neon-lit shop front at dusk with a hand-painted sign, empty street, warm and cool contrast"
+    },
+    {
+      "say": "So ask your own family. Would you sign a page now, or argue later? Follow for the money rules nobody taught you.",
+      "callout": "SIGN NOW, ARGUE LATER",
+      "visual": "a pen resting on a signature line on a single page, shallow focus, golden light"
+    }
+  ],
+  "caption": "Would your family sign a protocol?\n\n#money #familybusiness #business #colombia #history",
+  "description": "Carvajal Group, from the IFC Family Business Governance Handbook (case study 2). No claim that governance caused growth. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#familybusiness",
+    "#business",
+    "#colombia",
+    "#history"
+  ],
+  "first_comment": "Would your family sign a protocol?",
+  "facts": [
+    {
+      "claim": "Founded 1904 in Cali by Manuel Carvajal Valencia as La Imprenta Comercial",
+      "basis": "IFC handbook, case study 2"
+    },
+    {
+      "claim": "19 countries, 12 sectors at the time of the case study",
+      "basis": "IFC handbook"
+    },
+    {
+      "claim": "Family Protocol with a Family Assembly and a Family Council",
+      "basis": "IFC handbook, 2002 protocol"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "A 1904 PRINT SHOP, 19 COUNTRIES",
+    "accent_word": "19",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

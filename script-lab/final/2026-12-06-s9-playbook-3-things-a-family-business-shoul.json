@@ -1,0 +1,112 @@
+{
+  "title": "3 Things a Family Business Should Write Down Before a Fight",
+  "hook_text": "WRITE IT BEFORE THE FIGHT",
+  "beats": [
+    {
+      "say": "Family businesses rarely break over money. They break over rules nobody wrote down.",
+      "callout": "",
+      "visual": "a long dining table set for a large family dinner, dim, one empty chair at the head, warm tungsten light"
+    },
+    {
+      "say": "Researchers recommend a family constitution. It is just an agreement on paper.",
+      "callout": "A FAMILY CONSTITUTION",
+      "visual": "a single blank parchment page and a fountain pen beneath a glowing arched window, soft side light"
+    },
+    {
+      "say": "It starts with who counts. Who is the business family, and who is not?",
+      "callout": "1. WHO COUNTS",
+      "visual": "a row of empty hooks on a wall, three with coats, macro, warm hallway light"
+    },
+    {
+      "say": "Second, why you are in business at all. The purpose, in a sentence everyone can sign.",
+      "callout": "2. WHY WE EXIST",
+      "visual": "an old compass on a map laid across a table, brass, warm lamplight, macro"
+    },
+    {
+      "say": "Third, the work rules. Who may work in the business, in what role, and on what terms.",
+      "callout": "3. WHO MAY WORK",
+      "visual": "a hard hat, a leather briefcase and a clipboard hanging on three hooks, even daylight"
+    },
+    {
+      "say": "That third one is where nepotism lives. Written rules protect good family members as much as they limit bad hires.",
+      "callout": "NEPOTISM RULES",
+      "visual": "two identical desks, one with a name plate turned face down, bright office, no people"
+    },
+    {
+      "say": "Many families also separate the family from the company. A family council for family matters. A board for the business.",
+      "callout": "FAMILY COUNCIL + BOARD",
+      "visual": "two meeting rooms seen through glass walls, one cosy with a sofa, one formal with a long table, split composition"
+    },
+    {
+      "say": "One sixth generation family described a board of eleven. Six independent directors. Five from the family.",
+      "callout": "11 SEATS, 6 OUTSIDE",
+      "visual": "eleven leather chairs around a long dark oval table under pendant lamps, cinematic, no people"
+    },
+    {
+      "say": "Outsiders do not set your values. They add a second pair of eyes.",
+      "callout": "",
+      "visual": "a pair of reading glasses placed on a document beside a candle, close up, vintage"
+    },
+    {
+      "say": "Here's the catch. A constitution cannot remove conflict. Researchers say so directly.",
+      "callout": "",
+      "visual": "a cracked ceramic bowl mended with gold seams on a stone windowsill, macro, rim light"
+    },
+    {
+      "say": "What it does is give you a place to argue before the argument is expensive.",
+      "callout": "",
+      "visual": "two empty chairs facing each other across a small table in a quiet room, window light"
+    },
+    {
+      "say": "Start this month. One page with those three answers, signed and dated.",
+      "callout": "",
+      "visual": "a signature at the bottom of a single page with a fountain pen, macro, warm light"
+    },
+    {
+      "say": "Write it while everyone still agrees. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a family table under lamplight with the last of the dishes cleared and a single page left in the middle, quiet"
+    }
+  ],
+  "caption": "Does your family business have anything written down?\n\n#money #familybusiness #business #succession #governance",
+  "description": "Family constitution contents from the Family Business Research Foundation (Howorth and Robinson, 2020); board example from Bernstein. General education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#familybusiness",
+    "#business",
+    "#succession",
+    "#governance"
+  ],
+  "first_comment": "Does your family business have anything written down?",
+  "facts": [
+    {
+      "claim": "A constitution covers who the business family is, why they are in business, employment principles",
+      "basis": "Howorth & Robinson 2020, Box 2"
+    },
+    {
+      "claim": "Sixth-generation family: 11-person board, six independent and five family",
+      "basis": "Bernstein family governance paper"
+    },
+    {
+      "claim": "A constitution cannot negate conflict",
+      "basis": "FBRF 2019/20"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "stained glass window art, jewel tones, thick black leading, backlit glow, symmetrical composition",
+  "cover": {
+    "words": "WRITE IT BEFORE THE FIGHT",
+    "accent_word": "FIGHT",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}
