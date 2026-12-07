@@ -1,0 +1,109 @@
+{
+ "id": "flywheel-plant",
+ "slot": 212,
+ "date": "2026-12-07",
+ "pillar": "kinetic energy",
+ "look_pack": "brutalist-concrete",
+ "look": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Can 200 spinning wheels power a grid?",
+ "caption_lines": [
+  "Beacon Power opened a 20-megawatt flywheel plant in Stephentown, New York, in January 2011.",
+  "It used 200 flywheels and a $43 million US Department of Energy loan guarantee to smooth the grid. It filed for bankruptcy that October.",
+  "Storage is a business, not just a machine. The physics worked; the economics did not."
+ ],
+ "hashtags": [
+  "#kineticenergy",
+  "#energystorage",
+  "#businesshistory",
+  "#flywheel",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a vast brutalist concrete hall filled with rows of giant cylindrical flywheels, one small warm light at the far end, cold gray palette",
+   "mode": "word",
+   "text": "SPIN",
+   "sub": "a power plant with no fuel",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a massive steel flywheel in a concrete pit, close-up, cold light, cables and bolts, no people",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless engineer in a hard hat and dark jacket standing beside a giant flywheel, one hand on the casing, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "No fuel?",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Just momentum.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a long row of identical flywheel cylinders in a concrete hall, receding into darkness, one warm light",
+   "mode": "word",
+   "text": "20 MW",
+   "sub": "200 flywheels in New York",
+   "pos": "top"
+  },
+  {
+   "subject": "the exterior of a low concrete power plant in a snowy field, power lines and a substation, overcast sky, wide view",
+   "mode": "none"
+  },
+  {
+   "subject": "two faceless investors at a bare concrete table with a single document and a small model flywheel between them, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "It works.",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "It still went bankrupt.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a single flywheel cylinder standing alone in an empty concrete hall, a shaft of cold light on it, wide view",
+   "mode": "word",
+   "text": "$43M",
+   "sub": "US loan guarantee",
+   "pos": "top"
+  },
+  {
+   "subject": "a dark concrete hall with one flywheel still spinning, motion blur on the rim, a single warm light",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "epcot-city",
+ "slot": 209,
+ "date": "2026-12-07",
+ "pillar": "futuristic ideals",
+ "look_pack": "retro-70s-print",
+ "look": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why did Walt Disney's 20,000-person city become a theme park?",
+ "caption_lines": [
+  "In 1966 Walt Disney announced EPCOT: a real working city for 20,000 residents, not a theme park.",
+  "He died that December. The company decided not to run a city. EPCOT Center opened in 1982 as a theme park.",
+  "The idea outlived the plan, but not the business model. A vision still needs someone to fund and run it."
+ ],
+ "hashtags": [
+  "#epcot",
+  "#disneyhistory",
+  "#futurecity",
+  "#businesshistory",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a retro-futurist radial city model with a central dome, monorail loops and green rings, floating on a dark presentation table, 1970s print palette",
+   "mode": "word",
+   "text": "20,000",
+   "sub": "residents Walt Disney planned",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a 1960s presentation board with a glowing model city, faceless executives in suits around it, mustard and teal print, halftone dots",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless showman in a dark suit pointing at a model city with a thin pointer, other faceless figures watching, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "A real city?",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.42,
+      0.58
+     ]
+    },
+    {
+     "text": "20,000 people.",
+     "tail": [
+      0.44,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a single empty chair at the head of a boardroom table beside a model city, documents and a pen, 1970s print, warm mustard light",
+   "mode": "word",
+   "text": "1966",
+   "sub": "the year the city was announced",
+   "pos": "top"
+  },
+  {
+   "subject": "a giant geodesic sphere at the entrance of a theme park, crowds in silhouette, retro 1970s print, teal sky",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless visitor in a sun hat looking up at a giant geodesic sphere, a faceless child beside them, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "This is the city?",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "The idea, at least.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a wide theme park plaza with a geodesic sphere and a monorail, crowds in silhouette, 1970s print, dusk",
+   "mode": "word",
+   "text": "1982",
+   "sub": "EPCOT opened as a theme park",
+   "pos": "top"
+  },
+  {
+   "subject": "a small model of a radial city left on an empty table, one warm lamp, dust in the air, 1970s print",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

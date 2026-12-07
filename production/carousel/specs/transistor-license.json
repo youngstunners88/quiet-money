@@ -1,0 +1,102 @@
+{
+ "id": "transistor-license",
+ "slot": 206,
+ "date": "2026-12-07",
+ "pillar": "high tech business",
+ "look_pack": "blueprint-cyanotype",
+ "look": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why did a $25,000 licence build Silicon Valley?",
+ "caption_lines": [
+  "Bell Labs invented the transistor in 1947. AT&T's Western Electric held the patents.",
+  "In April 1952, 40 companies paid $25,000 each, an advance against royalties, for a nine-day crash course and a 792-page manual on how to make transistors.",
+  "The wide licence spread the technology into radios, computers and the companies that became Silicon Valley. Owning the invention mattered less than letting others build with it."
+ ],
+ "hashtags": [
+  "#siliconvalley",
+  "#businesshistory",
+  "#transistor",
+  "#tech",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a 1950s electronics laboratory bench seen as a technical cutaway, a tiny germanium wafer on a stand, cables and an oscilloscope, one warm desk lamp, precise drafting lines",
+   "mode": "word",
+   "text": "$25,000",
+   "sub": "the licence that built Silicon Valley",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "three faceless technicians in white coats leaning over a germanium wafer on a laboratory bench, oscilloscopes and cables, 1950s equipment, seen from behind and above",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless engineer in a white coat at a chalkboard covered in blank circuit diagrams, one hand pointing, the other holding a wafer, quiet laboratory, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "40 companies came.",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.38,
+      0.55
+     ]
+    },
+    {
+     "text": "They paid $25,000 each.",
+     "tail": [
+      0.4,
+      0.57
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a long 1950s seminar room with rows of faceless engineers taking notes, a small wafer on a projector table at the front, afternoon light",
+   "mode": "word",
+   "text": "NINE DAYS",
+   "sub": "the crash course in making transistors",
+   "pos": "top"
+  },
+  {
+   "subject": "a thick technical manual open on a workbench, dense blank diagrams and tables, a soldering iron and a germanium wafer beside it, close overhead view",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless executive at the head of a boardroom table, one hand pushing a blank licence document across the table, other faceless figures in shadow, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Licence it.",
+     "at": [
+      0.08,
+      0.14
+     ],
+     "tail": [
+      0.42,
+      0.58
+     ]
+    },
+    {
+     "text": "Let them build.",
+     "tail": [
+      0.44,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a 1950s factory floor with rows of faceless workers assembling radios, a single glowing transistor on a pedestal in the foreground, wide view",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

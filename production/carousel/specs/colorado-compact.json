@@ -1,0 +1,109 @@
+{
+ "id": "colorado-compact",
+ "slot": 215,
+ "date": "2026-12-07",
+ "pillar": "power of water",
+ "look_pack": "infrared-surreal",
+ "look": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why did 7 states split a river that wasn't that big?",
+ "caption_lines": [
+  "In 1922 seven US states signed the Colorado River Compact and divided 15 million acre-feet a year.",
+  "They assumed the river carried 16.4 million acre-feet. Long-term records later put the average closer to 14.6 million.",
+  "A deal signed in a wet decade became a century of shortage. Always check the baseline before you split the money."
+ ],
+ "hashtags": [
+  "#coloradoriver",
+  "#waterrights",
+  "#water",
+  "#history",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a wide infrared river winding through a pink desert, pale sky, dreamlike false colour, one tiny boat for scale",
+   "mode": "word",
+   "text": "16.4",
+   "sub": "million acre-feet they assumed",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a vast infrared desert basin with a river, distant dams and canals, pink foliage and pale sky, wide frame",
+   "mode": "none"
+  },
+  {
+   "subject": "faceless 1920s negotiators in dark suits around a long table with a blank map and a glass of water, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "How much water?",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "16.4 million.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "seven faceless hands reaching toward a single glass of water on a long table, infrared palette, dreamlike, wide frame",
+   "mode": "word",
+   "text": "15",
+   "sub": "million acre-feet promised",
+   "pos": "top"
+  },
+  {
+   "subject": "a dried river delta cracking into polygon shapes, infrared pink and pale blue, a single dead tree, wide view",
+   "mode": "none"
+  },
+  {
+   "subject": "two faceless farmers standing at the edge of a dry irrigation channel, one holding a shovel, infrared landscape, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "It's less.",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "A lot less.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a wide infrared river much smaller than its floodplain, dry banks on both sides, pale sky, dreamlike",
+   "mode": "word",
+   "text": "14.6",
+   "sub": "million acre-feet, long-term average",
+   "pos": "top"
+  },
+  {
+   "subject": "a single glass of water on a cracked infrared desert table, one drop left, wide frame",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

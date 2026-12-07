@@ -1,0 +1,109 @@
+{
+ "id": "antikythera",
+ "slot": 210,
+ "date": "2026-12-07",
+ "pillar": "ancient technology",
+ "look_pack": "x-ray-cutaway",
+ "look": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why was a 2,000-year-old computer in a shipwreck?",
+ "caption_lines": [
+  "Sponge divers found the Antikythera mechanism in a Greek shipwreck in 1901.",
+  "It held at least 30 hand-cut bronze gears and modelled the Sun, Moon and planets about 2,000 years ago. It predicted eclipses.",
+  "Progress is not a straight line. Knowledge can be lost, and rebuilt. Keep learning what already works."
+ ],
+ "hashtags": [
+  "#antikythera",
+  "#ancienttech",
+  "#history",
+  "#archaeology",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a scientific cutaway of a corroded bronze gear assembly inside a lump of rock, thin precise lines, muted museum palette, exploded view",
+   "mode": "word",
+   "text": "2,000 YEARS",
+   "sub": "a computer before computers",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "an ancient shipwreck on the seabed with amphorae and a faceless diver silhouette, shafts of light, wide view",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless archaeologist at a workbench with fragments of a bronze mechanism, one hand holding a gear, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "It has gears.",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "Thirty of them.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "an exploded scientific view of a large set of hand-cut bronze gears floating in precise alignment, thin lines, museum palette",
+   "mode": "word",
+   "text": "30 GEARS",
+   "sub": "cut by hand",
+   "pos": "top"
+  },
+  {
+   "subject": "a cutaway of the complete mechanism with dials and pointers, no letters or numbers, thin precise lines, muted museum palette",
+   "mode": "none"
+  },
+  {
+   "subject": "two faceless researchers leaning over a lit workbench with bronze fragments, one pointing at a gear, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Who built this?",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "We still don't know.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a faceless sponge diver on a small boat holding up a corroded bronze lump, calm sea at dawn, 1901, wide view",
+   "mode": "word",
+   "text": "1901",
+   "sub": "found by sponge divers",
+   "pos": "top"
+  },
+  {
+   "subject": "a single bronze gear resting on a museum plinth, one beam of light, dark hall, extreme close-up",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

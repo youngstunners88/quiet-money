@@ -1,0 +1,109 @@
+{
+ "id": "gyrobus",
+ "slot": 213,
+ "date": "2026-12-07",
+ "pillar": "kinetic energy",
+ "look_pack": "polaroid-flash",
+ "look": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why did a 1,500 kg flywheel bus disappear?",
+ "caption_lines": [
+  "In 1953 a Swiss bus line in Yverdon-les-Bains ran on a steel flywheel weighing about 1,500 kilograms, spinning at 3,000 rpm.",
+  "It recharged at stops for 3 to 4 minutes and ran about 6 kilometres on a charge. The service ended in 1960.",
+  "The technology worked. The waiting, weight and maintenance killed the business. A clever machine still has to fit the route."
+ ],
+ "hashtags": [
+  "#gyrobus",
+  "#kineticenergy",
+  "#transport",
+  "#1950s",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a boxy 1950s Swiss bus with a bright red and yellow livery on a cobbled alpine street, direct flash, faded film colours, slightly crooked framing",
+   "mode": "word",
+   "text": "FLYWHEEL",
+   "sub": "a bus with no overhead wires",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a 1950s bus at a charging stop with a small pantograph arm touching an overhead rail, passengers in silhouette, alpine town, direct flash",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless 1950s driver at the wheel of a bus, one hand on the large steering wheel, passengers behind in silhouette, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "How far?",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "About 6 km.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a cutaway view under a 1950s bus floor showing a massive steel flywheel in a sealed chamber, direct flash, technical but faded",
+   "mode": "word",
+   "text": "1,500 KG",
+   "sub": "spinning at 3,000 rpm",
+   "pos": "top"
+  },
+  {
+   "subject": "a close-up of a huge steel flywheel on a workshop stand, 1950s Swiss garage, tools and grease, direct flash",
+   "mode": "none"
+  },
+  {
+   "subject": "faceless passengers waiting on a 1950s alpine bus stop, one looking at a watch, the bus behind them, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Three minutes?",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Every few stops.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "an empty 1950s bus depot with one Gyrobus under a single light, tools on the floor, direct flash, faded colours",
+   "mode": "word",
+   "text": "1960",
+   "sub": "the year the service ended",
+   "pos": "top"
+  },
+  {
+   "subject": "a 1950s bus ticket and a small steel model flywheel on a table, direct flash, nostalgic still life",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

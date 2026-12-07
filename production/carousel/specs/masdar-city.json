@@ -1,0 +1,109 @@
+{
+ "id": "masdar-city",
+ "slot": 208,
+ "date": "2026-12-07",
+ "pillar": "futuristic ideals",
+ "look_pack": "desert-golden-hour",
+ "look": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why is a $22 billion city still half empty?",
+ "caption_lines": [
+  "Masdar City in Abu Dhabi launched in 2006 with a $22 billion plan: 50,000 residents, no cars, zero carbon.",
+  "Completion slipped from 2016 to 2030. By 2023 about 15,000 people lived and worked there, only about 5,000 of them residents. Less than a sixth of the planned area was built.",
+  "A perfect plan still has to survive real prices, real demand and real time. Check the demand before you build the dream."
+ ],
+ "hashtags": [
+  "#masdar",
+  "#futurecity",
+  "#realestate",
+  "#urbanplanning",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a gleaming solar-powered city rising from an empty desert at golden hour, shaded walkways and white towers, one tiny lone figure in the foreground, heat haze",
+   "mode": "word",
+   "text": "$22 BILLION",
+   "sub": "a city designed from zero",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a vast empty desert with a small cluster of modern buildings and a field of solar panels, long shadows, wide view",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless planner in a light suit pointing at a detailed model city on a table, solar panels and shaded streets in miniature, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "No cars?",
+     "at": [
+      0.07,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "No carbon.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "an architect's model of a dense car-free desert city on a wide table, thousands of tiny homes, golden window light, no people",
+   "mode": "word",
+   "text": "50,000",
+   "sub": "residents planned",
+   "pos": "top"
+  },
+  {
+   "subject": "a pristine empty street in a modern desert city, shaded walkways, no people, a single palm tree, golden hour",
+   "mode": "none"
+  },
+  {
+   "subject": "a modern apartment courtyard in a desert city, two faceless residents standing apart, empty chairs and unused walkways, warm evening light",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Where is everyone?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Still coming.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a half-built desert city skyline at dusk, cranes on one side, finished towers on the other, empty sand between them",
+   "mode": "word",
+   "text": "2030",
+   "sub": "the new completion date",
+   "pos": "top"
+  },
+  {
+   "subject": "a single finished tower in a wide empty desert at golden hour, one lit window, long shadow",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

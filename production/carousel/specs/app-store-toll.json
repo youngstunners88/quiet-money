@@ -1,0 +1,102 @@
+{
+ "id": "app-store-toll",
+ "slot": 207,
+ "date": "2026-12-07",
+ "pillar": "high tech business",
+ "look_pack": "isometric-3d",
+ "look": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why does Apple take 30% of app sales?",
+ "caption_lines": [
+  "Apple's App Store charges a 30 percent commission on most paid apps and in-app purchases.",
+  "In 2020 it cut the rate to 15 percent for developers earning up to $1 million a year. That August, Apple removed Fortnite after Epic added a direct payment option.",
+  "A platform is a toll road. The price is not always on the sign, so read the commission before you build on someone else's road."
+ ],
+ "hashtags": [
+  "#appstore",
+  "#techbusiness",
+  "#apple",
+  "#hiddenfees",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a tiny smartphone standing upright as a toll booth on a clean isometric highway, a queue of miniature cars paying coins, an oversized glowing toll arch above, playful clay shading",
+   "mode": "word",
+   "text": "30%",
+   "sub": "the toll on most app sales",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "an isometric grid of tiny colourful app tiles on a floating phone screen, a small toll gate in front of each row, soft shadows",
+   "mode": "none"
+  },
+  {
+   "subject": "a miniature developer at a tiny desk beside a giant phone, holding up a coin, a toll arm across the screen, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "That's 30%?",
+     "at": [
+      0.07,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Every sale.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a clean isometric phone with a small toll gate beside a large toll gate, tiny developers walking through the small gate",
+   "mode": "word",
+   "text": "15%",
+   "sub": "small developers, under $1 million",
+   "pos": "top"
+  },
+  {
+   "subject": "a miniature battle-royale game character being lifted off a phone screen by a tiny crane, the phone's screen dark, isometric tabletop set",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless executive at a tiny desk pressing a button that closes a gate on a phone, a miniature developer outside with a direct-payment sign, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Direct payments?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "Then you're out.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a lone miniature phone on a wide clean table, a single toll gate open, tiny cars driving away into a bright flat background",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

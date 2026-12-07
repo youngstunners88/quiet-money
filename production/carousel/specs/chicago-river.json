@@ -1,0 +1,109 @@
+{
+ "id": "chicago-river",
+ "slot": 214,
+ "date": "2026-12-07",
+ "pillar": "power of water",
+ "look_pack": "cut-paper",
+ "look": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why did Chicago make its river run backwards?",
+ "caption_lines": [
+  "Chicago dumped its sewage into the Chicago River, which flowed into Lake Michigan, the city's drinking water.",
+  "In 1900 it opened a 28-mile canal and reversed the river away from the lake, toward the Mississippi. It took eight years and cost about $33.5 million.",
+  "Water is infrastructure, and infrastructure is power. Follow the water and you find who pays."
+ ],
+ "hashtags": [
+  "#chicago",
+  "#water",
+  "#infrastructure",
+  "#history",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a layered cut-paper river curling backwards through a paper city, bold crimson and cream, a small paper arrow shape in the water, crisp shadows",
+   "mode": "word",
+   "text": "BACKWARDS",
+   "sub": "a river made to run the other way",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "a cut-paper Chicago skyline beside a wide paper lake, a river cutting inland, layered cream and crimson, long shadows",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless 1890s city official in a top hat pointing at a paper map of a river and a lake, figures in the lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Where does it go?",
+     "at": [
+      0.07,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "Into the lake.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a cut-paper canal cutting a straight line across a paper landscape, tiny paper workers with shovels along the edge, bold flat colours",
+   "mode": "word",
+   "text": "28 MILES",
+   "sub": "the canal they dug",
+   "pos": "top"
+  },
+  {
+   "subject": "a cut-paper cross-section of a canal gate opening, layered blue paper water flowing away from a paper city, crisp shadows",
+   "mode": "none"
+  },
+  {
+   "subject": "two faceless paper workers in flat caps beside a cut-paper canal, one holding a shovel, the other a pocket watch, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Eight years.",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "$33.5 million.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a cut-paper river bending sharply away from a paper lake, a small paper city on the bank, bold crimson and cream, 1900",
+   "mode": "word",
+   "text": "1900",
+   "sub": "the river changed direction",
+   "pos": "top"
+  },
+  {
+   "subject": "a single cut-paper water drop falling into a layered paper river, concentric paper rings, bold flat colours",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

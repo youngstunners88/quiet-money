@@ -1,0 +1,109 @@
+{
+ "id": "clay-tokens",
+ "slot": 211,
+ "date": "2026-12-07",
+ "pillar": "ancient technology",
+ "look_pack": "toy-macro",
+ "look": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set",
+ "research": "channel/research/2026-12-07-carousel-batch2.md",
+ "hook_question": "Why are the first written words receipts?",
+ "caption_lines": [
+  "For about 5,000 years, people in the ancient Near East counted goods with small clay tokens.",
+  "Around 3500 BCE they sealed tokens inside clay envelopes and pressed marks into the outside. That record-keeping became cuneiform writing around 3200 BCE.",
+  "The first texts were accounts: grain, livestock, labour. Writing started as a way to remember who owed what."
+ ],
+ "hashtags": [
+  "#ancienttech",
+  "#writing",
+  "#accounting",
+  "#moneyhistory",
+  "#moneytok"
+ ],
+ "slides": [
+  {
+   "subject": "a macro view of tiny clay tokens shaped like cones, spheres and discs beside a sealed clay envelope on a clay slab, window light, tabletop set",
+   "mode": "word",
+   "text": "DEBT",
+   "sub": "came before writing",
+   "pos": "top",
+   "variants": 2
+  },
+  {
+   "subject": "rows of small clay tokens in different shapes, macro photography, shallow depth of field, warm window light",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless scribe's hands pressing a row of clay tokens into a wet clay envelope, tiny tools beside them, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "How many sheep?",
+     "at": [
+      0.06,
+      0.13
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Seal it.",
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a round clay envelope with small token impressions on its surface, one token half-pressed into the clay, macro, tabletop set",
+   "mode": "word",
+   "text": "3500 BCE",
+   "sub": "tokens sealed in clay",
+   "pos": "top"
+  },
+  {
+   "subject": "a cuneiform tablet with rows of wedge marks, no readable words, beside a handful of clay tokens, macro, warm light",
+   "mode": "none"
+  },
+  {
+   "subject": "two faceless merchants in simple robes looking down at a clay tablet and tokens on a low table, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "This is writing?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.58
+     ]
+    },
+    {
+     "text": "It's a receipt.",
+     "tail": [
+      0.42,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a long row of clay tokens stretching across a clay slab, each shape slightly different, macro, soft window light",
+   "mode": "word",
+   "text": "5,000 YEARS",
+   "sub": "of counting before writing",
+   "pos": "top"
+  },
+  {
+   "subject": "a single clay token resting on a modern ledger page, old and new accounting side by side, macro, shallow focus",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

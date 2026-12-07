@@ -1,0 +1,691 @@
+{
+ "kind": "carousel",
+ "videos": [
+  {
+   "slot": 210,
+   "job": "carousel-antikythera",
+   "look_pack": "x-ray-cutaway",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a scientific cutaway of a corroded bronze gear assembly inside a lump of rock, thin precise lines, muted museum palette, exploded view. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a scientific cutaway of a corroded bronze gear assembly inside a lump of rock, thin precise lines, muted museum palette, exploded view. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. an ancient shipwreck on the seabed with amphorae and a faceless diver silhouette, shafts of light, wide view. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a faceless archaeologist at a workbench with fragments of a bronze mechanism, one hand holding a gear, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. an exploded scientific view of a large set of hand-cut bronze gears floating in precise alignment, thin lines, museum palette. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a cutaway of the complete mechanism with dials and pointers, no letters or numbers, thin precise lines, muted museum palette. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. two faceless researchers leaning over a lit workbench with bronze fragments, one pointing at a gear, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a faceless sponge diver on a small boat holding up a corroded bronze lump, calm sea at dawn, 1901, wide view. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "scientific cutaway illustration, labeled-free exploded view, thin precise lines, muted museum palette. a single bronze gear resting on a museum plinth, one beam of light, dark hall, extreme close-up. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/antikythera/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 207,
+   "job": "carousel-app-store-toll",
+   "look_pack": "isometric-3d",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a tiny smartphone standing upright as a toll booth on a clean isometric highway, a queue of miniature cars paying coins, an oversized glowing toll arch above, playful clay shading. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a tiny smartphone standing upright as a toll booth on a clean isometric highway, a queue of miniature cars paying coins, an oversized glowing toll arch above, playful clay shading. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. an isometric grid of tiny colourful app tiles on a floating phone screen, a small toll gate in front of each row, soft shadows. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a miniature developer at a tiny desk beside a giant phone, holding up a coin, a toll arm across the screen, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a clean isometric phone with a small toll gate beside a large toll gate, tiny developers walking through the small gate. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a miniature battle-royale game character being lifted off a phone screen by a tiny crane, the phone's screen dark, isometric tabletop set. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a faceless executive at a tiny desk pressing a button that closes a gate on a phone, a miniature developer outside with a direct-payment sign, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry. a lone miniature phone on a wide clean table, a single toll gate open, tiny cars driving away into a bright flat background. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/app-store-toll/raw/07.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 214,
+   "job": "carousel-chicago-river",
+   "look_pack": "cut-paper",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a layered cut-paper river curling backwards through a paper city, bold crimson and cream, a small paper arrow shape in the water, crisp shadows. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a layered cut-paper river curling backwards through a paper city, bold crimson and cream, a small paper arrow shape in the water, crisp shadows. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a cut-paper Chicago skyline beside a wide paper lake, a river cutting inland, layered cream and crimson, long shadows. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a faceless 1890s city official in a top hat pointing at a paper map of a river and a lake, figures in the lower half, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a cut-paper canal cutting a straight line across a paper landscape, tiny paper workers with shovels along the edge, bold flat colours. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a cut-paper cross-section of a canal gate opening, layered blue paper water flowing away from a paper city, crisp shadows. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. two faceless paper workers in flat caps beside a cut-paper canal, one holding a shovel, the other a pocket watch, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a cut-paper river bending sharply away from a paper lake, a small paper city on the bank, bold crimson and cream, 1900. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted. a single cut-paper water drop falling into a layered paper river, concentric paper rings, bold flat colours. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/chicago-river/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 211,
+   "job": "carousel-clay-tokens",
+   "look_pack": "toy-macro",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a macro view of tiny clay tokens shaped like cones, spheres and discs beside a sealed clay envelope on a clay slab, window light, tabletop set. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a macro view of tiny clay tokens shaped like cones, spheres and discs beside a sealed clay envelope on a clay slab, window light, tabletop set. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. rows of small clay tokens in different shapes, macro photography, shallow depth of field, warm window light. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a faceless scribe's hands pressing a row of clay tokens into a wet clay envelope, tiny tools beside them, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a round clay envelope with small token impressions on its surface, one token half-pressed into the clay, macro, tabletop set. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a cuneiform tablet with rows of wedge marks, no readable words, beside a handful of clay tokens, macro, warm light. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. two faceless merchants in simple robes looking down at a clay tablet and tokens on a low table, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a long row of clay tokens stretching across a clay slab, each shape slightly different, macro, soft window light. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "macro photography of small toys and tabletop figures, playful scale, window light, shallow depth of field, tabletop set. a single clay token resting on a modern ledger page, old and new accounting side by side, macro, shallow focus. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/clay-tokens/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 215,
+   "job": "carousel-colorado-compact",
+   "look_pack": "infrared-surreal",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a wide infrared river winding through a pink desert, pale sky, dreamlike false colour, one tiny boat for scale. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a wide infrared river winding through a pink desert, pale sky, dreamlike false colour, one tiny boat for scale. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a vast infrared desert basin with a river, distant dams and canals, pink foliage and pale sky, wide frame. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. faceless 1920s negotiators in dark suits around a long table with a blank map and a glass of water, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. seven faceless hands reaching toward a single glass of water on a long table, infrared palette, dreamlike, wide frame. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a dried river delta cracking into polygon shapes, infrared pink and pale blue, a single dead tree, wide view. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. two faceless farmers standing at the edge of a dry irrigation channel, one holding a shovel, infrared landscape, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a wide infrared river much smaller than its floodplain, dry banks on both sides, pale sky, dreamlike. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "false color infrared landscape, pink foliage, pale sky, dreamlike, wide frame, calm. a single glass of water on a cracked infrared desert table, one drop left, wide frame. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/colorado-compact/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 209,
+   "job": "carousel-epcot-city",
+   "look_pack": "retro-70s-print",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a retro-futurist radial city model with a central dome, monorail loops and green rings, floating on a dark presentation table, 1970s print palette. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a retro-futurist radial city model with a central dome, monorail loops and green rings, floating on a dark presentation table, 1970s print palette. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a 1960s presentation board with a glowing model city, faceless executives in suits around it, mustard and teal print, halftone dots. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a faceless showman in a dark suit pointing at a model city with a thin pointer, other faceless figures watching, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a single empty chair at the head of a boardroom table beside a model city, documents and a pen, 1970s print, warm mustard light. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a giant geodesic sphere at the entrance of a theme park, crowds in silhouette, retro 1970s print, teal sky. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a faceless visitor in a sun hat looking up at a giant geodesic sphere, a faceless child beside them, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a wide theme park plaza with a geodesic sphere and a monorail, crowds in silhouette, 1970s print, dusk. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture. a small model of a radial city left on an empty table, one warm lamp, dust in the air, 1970s print. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/epcot-city/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 212,
+   "job": "carousel-flywheel-plant",
+   "look_pack": "brutalist-concrete",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a vast brutalist concrete hall filled with rows of giant cylindrical flywheels, one small warm light at the far end, cold gray palette. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a vast brutalist concrete hall filled with rows of giant cylindrical flywheels, one small warm light at the far end, cold gray palette. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a massive steel flywheel in a concrete pit, close-up, cold light, cables and bolts, no people. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a faceless engineer in a hard hat and dark jacket standing beside a giant flywheel, one hand on the casing, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a long row of identical flywheel cylinders in a concrete hall, receding into darkness, one warm light. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. the exterior of a low concrete power plant in a snowy field, power lines and a substation, overcast sky, wide view. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. two faceless investors at a bare concrete table with a single document and a small model flywheel between them, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a single flywheel cylinder standing alone in an empty concrete hall, a shaft of cold light on it, wide view. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "brutalist concrete architecture, overcast sky, stark geometry, cold gray palette, one small warm light. a dark concrete hall with one flywheel still spinning, motion blur on the rim, a single warm light. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/flywheel-plant/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 213,
+   "job": "carousel-gyrobus",
+   "look_pack": "polaroid-flash",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a boxy 1950s Swiss bus with a bright red and yellow livery on a cobbled alpine street, direct flash, faded film colours, slightly crooked framing. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a boxy 1950s Swiss bus with a bright red and yellow livery on a cobbled alpine street, direct flash, faded film colours, slightly crooked framing. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a 1950s bus at a charging stop with a small pantograph arm touching an overhead rail, passengers in silhouette, alpine town, direct flash. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a faceless 1950s driver at the wheel of a bus, one hand on the large steering wheel, passengers behind in silhouette, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a cutaway view under a 1950s bus floor showing a massive steel flywheel in a sealed chamber, direct flash, technical but faded. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a close-up of a huge steel flywheel on a workshop stand, 1950s Swiss garage, tools and grease, direct flash. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. faceless passengers waiting on a 1950s alpine bus stop, one looking at a watch, the bus behind them, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. an empty 1950s bus depot with one Gyrobus under a single light, tools on the floor, direct flash, faded colours. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing. a 1950s bus ticket and a small steel model flywheel on a table, direct flash, nostalgic still life. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/gyrobus/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 208,
+   "job": "carousel-masdar-city",
+   "look_pack": "desert-golden-hour",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a gleaming solar-powered city rising from an empty desert at golden hour, shaded walkways and white towers, one tiny lone figure in the foreground, heat haze. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a gleaming solar-powered city rising from an empty desert at golden hour, shaded walkways and white towers, one tiny lone figure in the foreground, heat haze. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a vast empty desert with a small cluster of modern buildings and a field of solar panels, long shadows, wide view. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a faceless planner in a light suit pointing at a detailed model city on a table, solar panels and shaded streets in miniature, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. an architect's model of a dense car-free desert city on a wide table, thousands of tiny homes, golden window light, no people. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a pristine empty street in a modern desert city, shaded walkways, no people, a single palm tree, golden hour. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a modern apartment courtyard in a desert city, two faceless residents standing apart, empty chairs and unused walkways, warm evening light. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a half-built desert city skyline at dusk, cranes on one side, finished towers on the other, empty sand between them. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/07.jpg"
+    },
+    {
+     "beat": 9,
+     "slide": 8,
+     "variant": "",
+     "prompt": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects. a single finished tower in a wide empty desert at golden hour, one lit window, long shadow. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/masdar-city/raw/08.jpg"
+    }
+   ]
+  },
+  {
+   "slot": 206,
+   "job": "carousel-transistor-license",
+   "look_pack": "blueprint-cyanotype",
+   "beats": [
+    {
+     "beat": 1,
+     "slide": 1,
+     "variant": "a",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a 1950s electronics laboratory bench seen as a technical cutaway, a tiny germanium wafer on a stand, cables and an oscilloscope, one warm desk lamp, precise drafting lines. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/01a.jpg"
+    },
+    {
+     "beat": 2,
+     "slide": 1,
+     "variant": "b",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a 1950s electronics laboratory bench seen as a technical cutaway, a tiny germanium wafer on a stand, cables and an oscilloscope, one warm desk lamp, precise drafting lines. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/01b.jpg"
+    },
+    {
+     "beat": 3,
+     "slide": 2,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. three faceless technicians in white coats leaning over a germanium wafer on a laboratory bench, oscilloscopes and cables, 1950s equipment, seen from behind and above. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/02.jpg"
+    },
+    {
+     "beat": 4,
+     "slide": 3,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a faceless engineer in a white coat at a chalkboard covered in blank circuit diagrams, one hand pointing, the other holding a wafer, quiet laboratory, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/03.jpg"
+    },
+    {
+     "beat": 5,
+     "slide": 4,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a long 1950s seminar room with rows of faceless engineers taking notes, a small wafer on a projector table at the front, afternoon light. Keep the top third calm and empty for a title. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/04.jpg"
+    },
+    {
+     "beat": 6,
+     "slide": 5,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a thick technical manual open on a workbench, dense blank diagrams and tables, a soldering iron and a germanium wafer beside it, close overhead view. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/05.jpg"
+    },
+    {
+     "beat": 7,
+     "slide": 6,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a faceless executive at the head of a boardroom table, one hand pushing a blank licence document across the table, other faceless figures in shadow, space above. Keep the upper third empty for a speech bubble. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/06.jpg"
+    },
+    {
+     "beat": 8,
+     "slide": 7,
+     "variant": "",
+     "prompt": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers. a 1950s factory floor with rows of faceless workers assembling radios, a single glowing transistor on a pedestal in the foreground, wide view. Keep the top third calm and empty. No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette.",
+     "file": "/home/kofibeatz/Work/quiet-money-carousel/production/carousel/transistor-license/raw/07.jpg"
+    }
+   ]
+  }
+ ]
+}
