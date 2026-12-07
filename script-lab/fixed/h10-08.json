@@ -1,0 +1,116 @@
+{
+ "title": "The Bank With Branches in Nine Cities Still Collapsed",
+ "hook_text": "9 CITIES. STILL COLLAPSED.",
+ "beats": [
+  {
+   "say": "The Medici Bank had branches in nine cities across Europe. It still collapsed.",
+   "callout": "",
+   "visual": "Extreme wide of a Renaissance city skyline at dusk under storm clouds, dome silhouetted, fog cutting the rooftops, no people."
+  },
+  {
+   "say": "Giovanni di Bicci de' Medici founded the bank in Florence in 1397.",
+   "callout": "1397",
+   "visual": "A heavy wooden counting table with coins and a quill in a dark vaulted room, single candle, low angle."
+  },
+  {
+   "say": "It grew branches in Rome, Venice, Milan, Geneva, Lyon, London, Bruges and more.",
+   "callout": "9 CITIES",
+   "visual": "Nine small candles in a loose arc across a dark map table, overhead shot."
+  },
+  {
+   "say": "Each branch was set up as its own separate partnership.",
+   "callout": "",
+   "visual": "Nine locked wooden chests in a row along a stone wall, cold light, low angle."
+  },
+  {
+   "say": "That spread the business across Europe. It looked safe, and for a long time it worked.",
+   "callout": "",
+   "visual": "A glowing wide window in a stone palace at blue hour, a tiny silhouette in front."
+  },
+  {
+   "say": "But more branches cannot fix one huge bad bet.",
+   "callout": "",
+   "visual": "A huge boulder balanced on a thin ridge line, extreme wide, dusk, tiny figure below."
+  },
+  {
+   "say": "The bank lent heavily to powerful rulers. Some of those royal loans went unpaid.",
+   "callout": "ROYAL LOANS",
+   "visual": "A heavy iron-banded chest with a broken lock, side light, deep shadows."
+  },
+  {
+   "say": "Mismanagement piled on top. Then the Pazzi conspiracy shook Florence itself.",
+   "callout": "",
+   "visual": "A dark narrow stone alley at night, wet cobbles, a single lantern, low angle."
+  },
+  {
+   "say": "In 1494, the Medici family was expelled from Florence. The bank collapsed.",
+   "callout": "1494",
+   "visual": "A heavy wooden gate closing on an empty street, rain-slick stone, sodium glow."
+  },
+  {
+   "say": "From 1397 to 1494 is 97 years. Nearly a century, then gone.",
+   "callout": "97 YEARS",
+   "visual": "A long row of candles burned down to stubs on a dark table, extreme close-up."
+  },
+  {
+   "say": "The lesson: spreading out cuts some risks. It does not cure one oversized bet on one borrower.",
+   "callout": "ONE BIG BET",
+   "visual": "A single tall tower of stacked coins leaning at dusk, tilt shot, hard light."
+  },
+  {
+   "say": "Check your own plan. Is one employer, one app, or one person holding up everything else?",
+   "callout": "",
+   "visual": "One thin wooden pillar holding a heavy stone roof, low angle, cold fluorescent."
+  },
+  {
+   "say": "Spread real risk, not just locations. Ask what happens if the biggest piece fails.",
+   "callout": "SPREAD REAL RISK",
+   "visual": "A wide river delta splitting into many channels at sunrise, high angle."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single candle lit in a stone window at night, rain outside."
+  }
+ ],
+ "caption": "Nine cities of branches could not save the Medici Bank. The real lesson on risk. #money #personalfinance #history #investing101 #moneytok",
+ "description": "The Medici Bank spread branches across Europe but collapsed in 1494 after risky royal loans, mismanagement and political upheaval. Spreading out is not the same as removing one big bet. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#investing101",
+  "#moneytok"
+ ],
+ "first_comment": "Is one thing holding up your whole money plan?",
+ "facts": [
+  {
+   "claim": "Medici Bank founded 1397 by Giovanni di Bicci de' Medici; branches in Rome, Venice, Milan, Pisa, Geneva, Lyon, Avignon, London, Bruges (nine)",
+   "basis": "Owner research doc [16][17]"
+  },
+  {
+   "claim": "Branch network diversified but did not insulate; risky sovereign lending, Pazzi conspiracy, 1494 expulsion contributed to collapse",
+   "basis": "Owner research doc [17][18][19]"
+  },
+  {
+   "claim": "1494 - 1397 = 97 years",
+   "basis": "arithmetic"
+  }
+ ],
+ "source": "human",
+ "pillar": "myth",
+ "look": "",
+ "cover": {
+  "words": "9 CITIES. STILL COLLAPSED.",
+  "accent_word": "9 CITIES",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#7A1F2B",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

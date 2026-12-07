@@ -1,0 +1,116 @@
+{
+ "title": "The 1602 Company That Sold Shares to a Whole City",
+ "hook_text": "A COMPANY SOLD SHARES IN 1602",
+ "beats": [
+  {
+   "say": "In 1602, a company let a broad public own a piece of its risky ocean voyages.",
+   "callout": "",
+   "visual": "Extreme wide of a wooden sailing ship leaving a harbor into a storm-grey dawn, low angle, no people."
+  },
+  {
+   "say": "The Dutch East India Company. The VOC.",
+   "callout": "1602",
+   "visual": "A heavy sea chest with iron bands on a wet dock, sodium lamp light, low angle."
+  },
+  {
+   "say": "Trade by sea to Asia was risky. Ships sank. Cargo spoiled.",
+   "callout": "",
+   "visual": "A huge wave breaking over a ship's bow in a black storm, tiny human against huge structure."
+  },
+  {
+   "say": "One lost ship could ruin one rich owner.",
+   "callout": "",
+   "visual": "A single broken mast floating on dark water at dawn, wide shot."
+  },
+  {
+   "say": "So the VOC sold shares. About 358 people signed up in Amsterdam.",
+   "callout": "358 SHAREHOLDERS",
+   "visual": "A long wooden table with hundreds of small wax-sealed papers, overhead shot, cold window light."
+  },
+  {
+   "say": "Each owned a small slice, so each carried a small part of the risk.",
+   "callout": "SMALL SLICES",
+   "visual": "A round loaf of dark bread cut into many equal slices on slate, overhead shot, hard light."
+  },
+  {
+   "say": "Then came the big shift. Shares could be traded.",
+   "callout": "TRADABLE",
+   "visual": "Two pairs of hands swapping a folded paper over a market table, rain on the awning, extreme close-up."
+  },
+  {
+   "say": "Owners were no longer locked into a single voyage. They could sell their slice to someone else.",
+   "callout": "",
+   "visual": "A chained gate swinging open onto a wet quay at dusk, low angle."
+  },
+  {
+   "say": "Math: a $100,000 voyage is lost. One owner loses $100,000. Ten owners lose $10,000 each.",
+   "callout": "$100,000 VS $10,000",
+   "visual": "Ten small identical lanterns in a row beside one huge dark lantern, overhead shot."
+  },
+  {
+   "say": "That is why many call it one of the first joint-stock companies.",
+   "callout": "",
+   "visual": "A crowd of silhouettes on a harbor at dawn watching a ship depart, wide shot."
+  },
+  {
+   "say": "The catch: it was not the modern corporation. Limited liability was not fully modern.",
+   "callout": "NOT MODERN YET",
+   "visual": "A weathered stone warehouse wall with one barred window, side light, cold."
+  },
+  {
+   "say": "Today the idea is simple. Own a small slice of many things, not all of one. Not advice. Just the idea.",
+   "callout": "",
+   "visual": "A wide scatter of small glowing lights over a dark harbor at night, high angle."
+  },
+  {
+   "say": "Sharing the risk also means sharing the reward. Read every term before you join.",
+   "callout": "READ THE TERMS",
+   "visual": "A sealed document with a wax stamp beside a quill, steep angle, candle glow."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A ship's lantern burning on a dark harbor at night, reflected on water."
+  }
+ ],
+ "caption": "One lost ship could ruin an owner. So in 1602 they sold shares. The math. #money #personalfinance #history #investing101 #moneytok",
+ "description": "The Dutch East India Company (1602) sold shares to a broad public, spreading the risk of sea trade across many owners and letting shares be traded. It was one of the first joint-stock companies, not the modern corporation. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#investing101",
+  "#moneytok"
+ ],
+ "first_comment": "Would you rather own all of one thing or a slice of many?",
+ "facts": [
+  {
+   "claim": "VOC established 1602; shares issued to a broad public; about 358 initial shareholders in the Amsterdam registration",
+   "basis": "Owner research doc [20][21]"
+  },
+  {
+   "claim": "Shares tradable; one of the first joint-stock companies; limited liability not fully modern",
+   "basis": "Owner research doc [22][23]"
+  },
+  {
+   "claim": "$100,000 loss: one owner $100,000; ten owners $10,000 each (illustration)",
+   "basis": "arithmetic"
+  }
+ ],
+ "source": "human",
+ "pillar": "escape",
+ "look": "",
+ "cover": {
+  "words": "A COMPANY SOLD SHARES IN 1602",
+  "accent_word": "1602",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#E07A1F",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}
