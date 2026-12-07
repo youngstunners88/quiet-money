@@ -118,6 +118,9 @@ def main():
     cap = (od / "caption.txt").read_text(encoding="utf-8").strip()
     if not 5 <= len(slides) <= 8: raise SystemExit(f"{cid}: {len(slides)} slides")
     if (od / "posted.json").exists(): raise SystemExit(f"{cid}: already posted, never repost")
+    # '&' in the caption does not survive `adb input text` (2026-12-07: "AT&T's" posted as "AT&It's" on
+    # transistor-license, fixed with Edit post the same day). Reword the line; never post through it.
+    if "&" in cap: raise SystemExit(f"{cid}: caption.txt contains '&' - adb types it wrong; reword the line first")
     stage(cid, slides)
     if "--stage-only" in sys.argv: return
     post(cid, od, len(slides))

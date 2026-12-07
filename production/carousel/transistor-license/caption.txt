@@ -1,6 +1,6 @@
 Why did a $25,000 licence build Silicon Valley?
 
-Bell Labs invented the transistor in 1947. AT&T's Western Electric held the patents.
+Bell Labs invented the transistor in 1947. Its parent, American Telephone and Telegraph, held the patents through Western Electric.
 In April 1952, 40 companies paid $25,000 each, an advance against royalties, for a nine-day crash course and a 792-page manual on how to make transistors.
 The wide licence spread the technology into radios, computers and the companies that became Silicon Valley. Owning the invention mattered less than letting others build with it.
 

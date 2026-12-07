@@ -47,6 +47,9 @@ metadata:
   tiles in slide order (row 1 circles at y=413, x=305/667/1028; rows every ~638 px) > Next.
 - See references/photo-mode.md for the editor, sound, disclosure and AI-label taps measured on the first post.
 - Never repost an id that has `posted.json`. One phone driver at a time.
+- `adb input text` mangles `&`: "AT&T's" posted as "AT&It's" (2026-12-07, transistor-license). The poster now
+  refuses a caption containing `&`; reword the line. Fixing a live caption is Share > Edit post (once a day,
+  within 7 days), then select-all + delete in the description and retype; type `#` as keyevent 18.
 
 ## Sound rule (owner, 2026-12-06)
 Owner: "dont search for music let tiktok make the selection. its got something to do with their sense of virality."
