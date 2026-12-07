@@ -1,0 +1,112 @@
+{
+ "title": "No One in History Built Wealth Alone",
+ "hook_text": "NO ONE BUILT WEALTH ALONE",
+ "beats": [
+  {
+   "say": "Almost nobody in history built wealth alone, no matter what the stories say.",
+   "callout": "",
+   "visual": "Extreme wide of a lone silhouette on a huge empty plain at dusk, then a faint line of other silhouettes behind, low angle."
+  },
+  {
+   "say": "We checked nine stories from the research. The same pattern kept showing up.",
+   "callout": "9 STORIES",
+   "visual": "Nine closed wooden doors in a stone corridor, one light under each, cold light, low angle."
+  },
+  {
+   "say": "Family supplied the start. Kongō Gumi. Nishiyama. Eliza Pinckney. Each had family behind it.",
+   "callout": "FAMILY",
+   "visual": "A stone family crest above a dark doorway, side light, extreme close-up."
+  },
+  {
+   "say": "Pooling let people join. Esusu circles in Yoruba trade, and the kongsi of Borneo.",
+   "callout": "POOLING",
+   "visual": "Many hands around one shared pot of coins over a fire, close-up, no faces."
+  },
+  {
+   "say": "Power and privilege made money too. Ajuran tribute and the VOC's charter.",
+   "callout": "POWER",
+   "visual": "A towering stone gate under a stormy sky, tiny human at its base, wide shot."
+  },
+  {
+   "say": "Smart structures handled risk after the money existed. The Medici. The VOC.",
+   "callout": "",
+   "visual": "A heavy iron chest with several locks on a dark table, hard light."
+  },
+  {
+   "say": "None of these were teenagers raising money alone, in the modern sense.",
+   "callout": "",
+   "visual": "A lone teenager's silhouette at a crossroads at blue hour, seen from behind, mist."
+  },
+  {
+   "say": "Even sixteen-year-old Eliza Pinckney ran land her family already owned.",
+   "callout": "",
+   "visual": "A ring of keys hanging on a hook in a dim hallway, shallow focus, single practical light."
+  },
+  {
+   "say": "That is not a bad message. It is a useful one, and it is good news.",
+   "callout": "",
+   "visual": "Dawn light spilling over a ridge line onto a wet valley, wide shot."
+  },
+  {
+   "say": "It means the lone genius story is the myth. The people behind them just get left out.",
+   "callout": "THE LONE GENIUS MYTH",
+   "visual": "A cracked statue of a single figure on a plinth in fog, low angle, cold light."
+  },
+  {
+   "say": "Your first capital is people. A mentor. Trusted friends. A savings circle.",
+   "callout": "PEOPLE FIRST",
+   "visual": "Four mismatched chairs around a small table under one lamp, overhead shot."
+  },
+  {
+   "say": "The catch: pooled systems often carry debt and hierarchy. Always read the terms.",
+   "callout": "READ THE TERMS",
+   "visual": "A heavy iron chain coiled on a wet stone floor, cold light, close-up."
+  },
+  {
+   "say": "Find your pool. Get the terms in writing. Then give it time to work.",
+   "callout": "",
+   "visual": "A long road at sunrise with several small silhouettes walking together, tiny against huge sky."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A lit window row in a dark street at night, each window warmly glowing, rain on the road."
+  }
+ ],
+ "caption": "Almost nobody built wealth alone. Nine stories, one pattern. #money #personalfinance #history #wealth #moneytok",
+ "description": "Across nine historical cases, capital came from family, pooling, state power or risk-sharing structures, rarely from one person alone. The lesson: your first capital is people. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#wealth",
+  "#moneytok"
+ ],
+ "first_comment": "Who is in your money circle?",
+ "facts": [
+  {
+   "claim": "Pattern across cases: family start, collective pooling, state or monopoly power, financial innovation managing risk",
+   "basis": "Owner research doc, synthesis section"
+  },
+  {
+   "claim": "No teenager independently secured capital in the modern sense",
+   "basis": "Owner research doc, intro + synthesis"
+  }
+ ],
+ "source": "human",
+ "pillar": "myth",
+ "look": "",
+ "cover": {
+  "words": "NO ONE BUILT WEALTH ALONE",
+  "accent_word": "ALONE",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#2D3047",
+   "#E0A458",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

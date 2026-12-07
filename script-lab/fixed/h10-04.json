@@ -1,0 +1,112 @@
+{
+ "title": "The Savings Circle Yoruba Traders Used: Esusu",
+ "hook_text": "A SAVINGS CIRCLE, NO BANK",
+ "beats": [
+  {
+   "say": "Long before modern banking, traders in Yoruba communities used a money trick that needed no bank.",
+   "callout": "",
+   "visual": "A bustling West African night market seen from a high angle, sodium lamps glowing, wet ground, blurred silhouettes."
+  },
+  {
+   "say": "It's called esusu. A rotating savings circle.",
+   "callout": "ESUSU",
+   "visual": "A ring of ten empty wooden stools around a small fire at dusk, overhead shot."
+  },
+  {
+   "say": "Ten people each put in $100 a month.",
+   "callout": "10 × $100",
+   "visual": "Ten pairs of hands placing coins into one shared clay pot, extreme close-up, warm firelight, no faces."
+  },
+  {
+   "say": "That makes a pot of $1,000. One person takes all of it home.",
+   "callout": "$1,000 POT",
+   "visual": "A heavy clay pot overflowing with coins on a woven mat, low angle, single practical light."
+  },
+  {
+   "say": "Next month, same deposits. A different person takes the whole pot.",
+   "callout": "",
+   "visual": "A clay pot being handed from one pair of hands to another over a fire, dusk, close-up."
+  },
+  {
+   "say": "After ten months, everyone has put in $1,000 and taken out $1,000, with no bank involved.",
+   "callout": "$1,000 IN, $1,000 OUT",
+   "visual": "Ten small neat stacks of coins in a row on a dark cloth, overhead shot, cold light."
+  },
+  {
+   "say": "So what is the point? Timing.",
+   "callout": "",
+   "visual": "An hourglass on a stone ledge with sand running, blue hour, extreme close-up."
+  },
+  {
+   "say": "The first person gets $1,000 in month one. Saving alone would take ten months.",
+   "callout": "MONTH ONE VS TEN",
+   "visual": "A tiny human silhouette on a long empty road with a distant glowing town at dusk, extreme wide."
+  },
+  {
+   "say": "Your word is the collateral. People pay in because the whole group is watching.",
+   "callout": "",
+   "visual": "A circle of silhouettes seated around a fire, seen from behind, heat haze, wide shot."
+  },
+  {
+   "say": "That is also the catch. If someone takes the pot and quits, the rest lose.",
+   "callout": "TRUST IS THE RISK",
+   "visual": "One empty stool left in a circle of occupied stools, dim light, low angle."
+  },
+  {
+   "say": "Guild elders set the rules and apprentices learned the trade. Cowrie shells were a widely used currency.",
+   "callout": "COWRIE SHELLS",
+   "visual": "A handful of white cowrie shells in an open palm, extreme close-up, dark background, single light."
+  },
+  {
+   "say": "Try a small circle with people you trust. Same amount, same date, every rule written down.",
+   "callout": "",
+   "visual": "A notebook page seen at a steep angle with pen beside it, blurred writing, warm lamp, close-up."
+  },
+  {
+   "say": "Start with five people and $20 each. See how it feels before you go bigger.",
+   "callout": "",
+   "visual": "Five small piles of coins on a wooden table, overhead shot, window light."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A lit doorway at dusk with a long shadow stretching outward on dirt ground, wide shot."
+  }
+ ],
+ "caption": "Ten people. $100 each. One pot. The old savings circle called esusu. #money #personalfinance #savings #esusu #moneytok",
+ "description": "Esusu is a rotating savings circle used in Yoruba trading communities: members pool equal deposits and take turns receiving the pot. The numbers are an illustration. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#savings",
+  "#esusu",
+  "#moneytok"
+ ],
+ "first_comment": "Would you join a savings circle? Who would you ask?",
+ "facts": [
+  {
+   "claim": "Yoruba guilds trained apprentices; elders (Iyaloja, Babaloja) set rules; esusu rotating savings; cowries widely used",
+   "basis": "Owner research doc [9][10]"
+  },
+  {
+   "claim": "10 x $100 = $1,000 pot; each member puts in $1,000 and takes out $1,000 (illustration)",
+   "basis": "arithmetic"
+  }
+ ],
+ "source": "human",
+ "pillar": "playbook",
+ "look": "",
+ "cover": {
+  "words": "A SAVINGS CIRCLE, NO BANK",
+  "accent_word": "NO BANK",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#0E7C4A",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "title": "The Company That Built Temples for 1,400 Years",
+ "hook_text": "1,400 YEARS OF TEMPLES",
+ "beats": [
+  {
+   "say": "One family firm built temples for fourteen centuries.",
+   "callout": "",
+   "visual": "Extreme wide of a vast wooden Buddhist temple roof against a storm-grey dawn sky, low angle, mist curling around the eaves, no people."
+  },
+  {
+   "say": "Kongō Gumi began in 578, when craftsmen from the Korean kingdom of Baekje were brought to help build a temple in Osaka.",
+   "callout": "578 AD",
+   "visual": "Hand-hewn cedar beams being joined by weathered carpenters' hands, extreme close-up, single shaft of sodium-orange lantern light in a dark workshop."
+  },
+  {
+   "say": "Its craft was narrow. Temples and shrines. Nothing else, for generation after generation.",
+   "callout": "",
+   "visual": "A single carpenter's chisel and mallet on a raw timber, blue hour light through a paper screen, cold fluorescent edge."
+  },
+  {
+   "say": "That sounds risky. One kind of customer. One kind of skill. One bad decade could end it.",
+   "callout": "",
+   "visual": "Silhouette of a lone craftsman standing on a ridge line overlooking a rain-slick temple town at dusk."
+  },
+  {
+   "say": "But rare skills hold their price, and building a temple that lasts was a rare skill.",
+   "callout": "RARE SKILL",
+   "visual": "A towering pagoda silhouetted against a fog-cut skyline, tiny human figure at its base, blue hour."
+  },
+  {
+   "say": "Then the Second World War hit, and demand for new temples collapsed.",
+   "callout": "ORDERS GONE",
+   "visual": "An empty construction yard at night, rain on wet asphalt, a single bare bulb over stacked idle timber."
+  },
+  {
+   "say": "So the firm adapted. It reportedly turned to making coffins, just to keep its builders working.",
+   "callout": "ADAPT TO SURVIVE",
+   "visual": "Low angle on rows of plain pale wooden boards stacked in a workshop, cold fluorescent light, stark shadows."
+  },
+  {
+   "say": "It also kept an unusual rule. Leadership was not strictly handed to the eldest son.",
+   "callout": "",
+   "visual": "A heavy wooden door half open on a dim tatami room, one practical lamp glowing inside, shot from a low angle."
+  },
+  {
+   "say": "Leaders were chosen on talent. The best builder, not the oldest heir, ran the firm.",
+   "callout": "TALENT FIRST",
+   "visual": "Close-up of weathered hands passing a carpenter's square across a worn workbench, warm side light."
+  },
+  {
+   "say": "In 2006, after more than fourteen centuries, Kongō Gumi became part of the Takamatsu Construction Group.",
+   "callout": "2006",
+   "visual": "A glass office tower reflecting a grey morning sky beside a single old wooden gate, extreme contrast of old and new, wide shot."
+  },
+  {
+   "say": "That is the honest catch. Even fourteen centuries is not forever.",
+   "callout": "NOT FOREVER",
+   "visual": "A fallen autumn leaf resting on a mossy temple stone step, shallow focus, cold overcast light."
+  },
+  {
+   "say": "Your version: get good at one thing people always need.",
+   "callout": "",
+   "visual": "Hands gripping a hand plane smoothing a pale board, wood shavings curling in a shaft of window light."
+  },
+  {
+   "say": "Then stay ready to change when the world does.",
+   "callout": "",
+   "visual": "Empty highway at night, one pair of taillights vanishing round a bend, wet asphalt, long exposure."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single warmly lit window in a wooden house on a quiet street at blue hour, rain on the glass."
+  }
+ ],
+ "caption": "A family firm built temples for 1,400 years. How it lasted, and where it ended. #money #personalfinance #history #wealth #moneytok",
+ "description": "Kongō Gumi, founded in 578, built temples for more than fourteen centuries by owning one rare craft and adapting when demand collapsed. In 2006 it became part of a larger group. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#wealth",
+  "#moneytok"
+ ],
+ "first_comment": "What is the one skill people will always pay for?",
+ "facts": [
+  {
+   "claim": "Kongō Gumi founded 578 CE to help build Shitennō-ji, Osaka",
+   "basis": "Owner research doc [1][2][3]"
+  },
+  {
+   "claim": "Family-led for more than 1,400 years; part of Takamatsu Construction Group in 2006",
+   "basis": "Owner research doc [1][2][3]"
+  },
+  {
+   "claim": "Coffin-making in WWII; leaders chosen on talent (single source: essay part of the doc)",
+   "basis": "Owner research doc, essay section"
+  }
+ ],
+ "source": "human",
+ "pillar": "story",
+ "look": "",
+ "cover": {
+  "words": "1,400 YEARS OF TEMPLES",
+  "accent_word": "1,400",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#C8102E",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

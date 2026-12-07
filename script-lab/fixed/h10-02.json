@@ -1,0 +1,116 @@
+{
+ "title": "The Hotel One Family Ran for 52 Generations",
+ "hook_text": "OPEN SINCE 705",
+ "beats": [
+  {
+   "say": "A hot spring hotel in the mountains of Japan has been open since the year 705.",
+   "callout": "",
+   "visual": "Steam rising from a mountain hot spring at dawn, snow on the ridge line, a single lantern glowing, no people, extreme wide."
+  },
+  {
+   "say": "One family ran it through fifty-two generations, handing it down again and again.",
+   "callout": "52 GENERATIONS",
+   "visual": "A long dim wooden corridor lined with sliding paper doors, one practical lamp at the end, low angle."
+  },
+  {
+   "say": "Do the math. 2017 minus 705 is 1,312 years.",
+   "callout": "1,312 YEARS",
+   "visual": "A weathered stone lantern covered in moss beside a steaming pool, blue hour, fog cutting the pine trees behind."
+  },
+  {
+   "say": "Divide that by fifty-two generations. About 25 years each.",
+   "callout": "25 YEARS EACH",
+   "visual": "Fifty-two small wooden stools in a precise row on a stone floor, overhead shot, cold light."
+  },
+  {
+   "say": "No single owner built it. Each one just kept it going, then passed it on.",
+   "callout": "",
+   "visual": "Hands wringing a cloth beside a wooden bath, steam, warm side light, extreme close-up."
+  },
+  {
+   "say": "It is Nishiyama Onsen Keiunkan, in the mountains of Yamanashi, and it is widely recognized as the oldest hotel in the world.",
+   "callout": "",
+   "visual": "A mountain valley in Yamanashi under low cloud, a tiny wooden inn on a river bank, tiny human against a huge landscape."
+  },
+  {
+   "say": "The core asset never moved. A spring that keeps flowing.",
+   "callout": "ONE ASSET",
+   "visual": "Close-up of hot water pouring over a dark rock into a pool, steam in cold air, single practical light."
+  },
+  {
+   "say": "Slow is a strategy. Small, steady gains, handed down from one generation to the next, add up.",
+   "callout": "",
+   "visual": "A snowball being rolled slowly up a ridge line in the first light, silhouette, wide shot."
+  },
+  {
+   "say": "In 2017, the chain changed. A general manager from outside the family took over.",
+   "callout": "2017",
+   "visual": "A heavy wooden key hanging on a hook beside an open door, rain-slick stone path outside, blue hour."
+  },
+  {
+   "say": "Even a thirteen-hundred-year streak eventually needed new hands to carry it forward.",
+   "callout": "",
+   "visual": "Two pairs of hands passing a lacquered box in dim lantern light, extreme close-up, no faces."
+  },
+  {
+   "say": "Now the money version. $200 a month at 8% a year for 40 years is about $698,000.",
+   "callout": "$698,000",
+   "visual": "A tall glass jar of coins on a frosty windowsill, sunrise glowing through it, low angle."
+  },
+  {
+   "say": "Not a promise. Just math. Time does the heavy lifting if you let it.",
+   "callout": "TIME DOES THE WORK",
+   "visual": "A sundial in a snowy garden with a long shadow at golden hour, extreme wide."
+  },
+  {
+   "say": "The biggest asset a family can hand down is time, and you can start handing it down today.",
+   "callout": "",
+   "visual": "A silhouette of a small child and an older adult walking toward a lit inn through falling snow, seen from behind."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single lantern-lit window on a mountain inn at night, falling snow, deep blue shadows."
+  }
+ ],
+ "caption": "52 generations of one family ran this hotel for 1,312 years. The math behind it. #money #personalfinance #compounding #history #moneytok",
+ "description": "Nishiyama Onsen Keiunkan has operated since 705 under 52 generations of one family before a non-family manager took over in 2017. About 25 years per generation, and a time lesson. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#compounding",
+  "#history",
+  "#moneytok"
+ ],
+ "first_comment": "Would you rather inherit a business or a savings habit?",
+ "facts": [
+  {
+   "claim": "Nishiyama Onsen Keiunkan founded 705 CE, Hayakawa, Yamanashi; 52 generations; non-family manager from 2017",
+   "basis": "Owner research doc [1][2][4]"
+  },
+  {
+   "claim": "2017 - 705 = 1,312 years; 1,312 / 52 = 25.2 years a generation",
+   "basis": "arithmetic"
+  },
+  {
+   "claim": "$200/month at 8%/yr for 40 years = $698,202",
+   "basis": "faceless.moneymath.future_value_monthly"
+  }
+ ],
+ "source": "human",
+ "pillar": "math",
+ "look": "",
+ "cover": {
+  "words": "OPEN SINCE 705",
+  "accent_word": "705",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#0B3C5D",
+   "#F5F1E6",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}
