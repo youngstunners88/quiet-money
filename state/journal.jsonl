@@ -16360,3 +16360,4 @@
 {"ts": "2026-12-06T07:45:32Z", "t": 1796543132.61, "actor": "engine", "type": "GAUNTLET", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "score": 100, "passed": true, "hard": []}
 {"ts": "2026-12-06T07:45:32Z", "t": 1796543132.611, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "gated", "score": 100}
 {"ts": "2026-12-06T07:45:32Z", "t": 1796543132.618, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "packaged"}
+{"ts": "2026-12-08T03:10:10Z", "t": 1796699410.172, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
