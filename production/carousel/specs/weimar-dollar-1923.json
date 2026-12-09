@@ -1,0 +1,86 @@
+{
+ "id": "weimar-dollar-1923",
+ "slot": 225,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "ukiyo-woodblock",
+ "look": "Japanese ukiyo-e woodblock print, flat color planes, bold ink outlines, textured paper, muted indigo and vermilion",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "What did one dollar cost in Germany in 1923?",
+ "caption_lines": [
+  "In November 1923 one US dollar cost 4.2 trillion marks.",
+  "The Rentenmark arrived on November 15, 1923, at 4.20 Rentenmark to the dollar."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a woodcut street scene of a crowded German market, faceless figures, tall buildings, dusk",
+   "mode": "word",
+   "text": "4.2 TRILLION",
+   "sub": "marks for one US dollar in November 1923",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless woodcut figure holding a dollar bill and staring at it, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Wait, that's trillions?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a woodcut wheelbarrow piled high with paper notes on an empty street, dusk",
+   "mode": "none"
+  },
+  {
+   "subject": "a woodcut of a stack of new banknotes tied with string, bright paper, empty background",
+   "mode": "word",
+   "text": "4.20",
+   "sub": "one dollar equalled 4.20 Rentenmark",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless woodcut official stamping a new banknote at a desk, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "New money: 15 Nov 1923.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

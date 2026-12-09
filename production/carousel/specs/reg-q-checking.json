@@ -1,0 +1,86 @@
+{
+ "id": "reg-q-checking",
+ "slot": 230,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "clay-diorama",
+ "look": "tilt-shift miniature diorama, handmade clay figures without faces, pastel studio set, soft overhead light, macro depth of field",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "Could your checking account ever pay you interest?",
+ "caption_lines": [
+  "Regulation Q barred banks from paying interest on checking accounts from 1933.",
+  "Dodd-Frank lifted that ban effective July 21, 2011."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a clay bank teller window with a closed sign, empty counter, tiny clay coins",
+   "mode": "word",
+   "text": "BANNED",
+   "sub": "interest on checking accounts, 1933 to 2011",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless clay customer at an empty bank counter, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Checking paid no interest?",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "tail": [
+      0.71,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a clay miniature of a checkbook and pen on a grey stone, soft overhead light",
+   "mode": "none"
+  },
+  {
+   "subject": "a clay calendar page with a red circle and nothing written, soft overhead light, empty background",
+   "mode": "word",
+   "text": "JULY 21",
+   "sub": "2011, when Dodd-Frank lifted the ban",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless clay banker in a cardigan at a small desk, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Banks may pay interest now.",
+     "at": [
+      0.15,
+      0.3
+     ],
+     "tail": [
+      0.49,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

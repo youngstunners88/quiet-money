@@ -1,0 +1,98 @@
+{
+ "id": "gold-window-1971",
+ "slot": 229,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "underwater-blue",
+ "look": "underwater photography, shafts of light from the surface, floating particles, deep teal and blue, serene scale",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "When did the US stop swapping dollars for gold?",
+ "caption_lines": [
+  "On the evening of August 15, 1971, a plan was announced that closed the gold window.",
+  "Foreign governments could no longer exchange their dollars for gold.",
+  "In effect, the international money system turned into a fiat one."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "gold bars sinking slowly through blue water, bubbles rising, no labels",
+   "mode": "word",
+   "text": "AUG 15",
+   "sub": "1971: the gold window closes",
+   "pos": "top",
+   "variants": 2,
+   "pick": "b"
+  },
+  {
+   "subject": "a scuba diver with mask, fins and an air tank swimming calmly in blue water, reaching toward sinking gold bars, seen from behind, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "No gold for dollars?",
+     "at": [
+      0.1,
+      0.33
+     ],
+     "tail": [
+      0.55,
+      0.57
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a row of gold bars sinking slowly through blue water, bubbles rising, no labels",
+   "mode": "none"
+  },
+  {
+   "subject": "a deep blue ocean floor with a sunken chest, faint light from above, no labels",
+   "mode": "word",
+   "text": "FIAT MONEY",
+   "sub": "in effect, the international money system turned fiat",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a scuba diver in a black wetsuit with mask and air tank, seen from behind, holding a single paper dollar bill in one gloved hand in clear blue water, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Who couldn't swap any more?",
+     "at": [
+      0.06,
+      0.12
+     ],
+     "tail": [
+      0.45,
+      0.55
+     ]
+    },
+    {
+     "text": "Foreign governments.",
+     "at": [
+      0.3,
+      0.26
+     ],
+     "tail": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

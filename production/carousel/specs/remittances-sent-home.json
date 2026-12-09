@@ -1,0 +1,97 @@
+{
+ "id": "remittances-sent-home",
+ "slot": 223,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "aerial-drone",
+ "look": "high altitude aerial drone photography, geometric patterns seen from above, long shadows, crisp midday light, vast scale",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "Where does the money migrants send home actually go?",
+ "caption_lines": [
+  "Officially recorded remittances to low- and middle-income countries reached an estimated $656 billion in 2023.",
+  "That surpassed foreign direct investment and official aid."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "aerial view of a busy port with stacked shipping containers, tiny figures far below, space above",
+   "mode": "word",
+   "text": "$656 BILLION",
+   "sub": "sent to low- and middle-income countries in 2023",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "aerial view of a long rail line crossing green hills at dawn, a tiny train, sky above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Bigger than foreign aid?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.42,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "aerial view of a river delta with fishing boats and footpaths, morning haze",
+   "mode": "none"
+  },
+  {
+   "subject": "aerial view of an airport runway at dusk, planes parked in rows, space above",
+   "mode": "word",
+   "text": "BEATS AID",
+   "sub": "in 2023, surpassing aid and investment",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "aerial view of a village market square, tiny stalls, faceless shoppers",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Sent to poorer countries.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.3,
+      0.6
+     ]
+    },
+    {
+     "text": "Officially recorded.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.32,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

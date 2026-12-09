@@ -1,0 +1,86 @@
+{
+ "id": "paper-money-life",
+ "slot": 222,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "cut-paper",
+ "look": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "How long does a $100 bill last in your pocket?",
+ "caption_lines": [
+  "The Federal Reserve estimates a $1 bill lasts about 7.2 years and a $100 about 24 years.",
+  "Big bills change hands less, so they last longer."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a cut-paper figure holding one paper dollar bill, worn at the corners, figure lower half",
+   "mode": "word",
+   "text": "$1 BILL",
+   "sub": "lasts about 7.2 years",
+   "pos": "top",
+   "variants": 2,
+   "pick": "b"
+  },
+  {
+   "subject": "a cut-paper figure in profile holding a worn paper bill, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Mine is only a dollar.",
+     "at": [
+      0.4,
+      0.14
+     ],
+     "tail": [
+      0.7,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a stack of cut-paper banknotes, worn at the corners and frayed edges, lit from the side",
+   "mode": "none"
+  },
+  {
+   "subject": "a cut-paper banknote lying on a cut-paper table in a paper cityscape, empty space above",
+   "mode": "word",
+   "text": "24 YEARS",
+   "sub": "is the estimated life of a $100 bill",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless cut-paper figure holding a large paper bill up to the light, figure lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Big bills change hands less.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.33,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

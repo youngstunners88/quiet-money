@@ -1,0 +1,86 @@
+{
+ "id": "gold-order-1933",
+ "slot": 224,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "noir-ink",
+ "look": "black and white ink wash illustration, heavy contrast, high-contrast shadows, a single red accent",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "In 1933 hoarding gold coins could land you in prison.",
+ "caption_lines": [
+  "Executive Order 6102 required gold to be handed in by May 1, 1933.",
+  "Holdings up to $100 were exempt."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "an ink drawing of a bank vault door, half open, no figures, dark sky",
+   "mode": "word",
+   "text": "SURRENDER",
+   "sub": "gold coins, bullion and certificates",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless ink figure clutching a gold coin close to the chest, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Keep it and go to prison?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.62,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "an ink drawing of a bank counter with a cash drawer open and empty, shadows, no figures",
+   "mode": "none"
+  },
+  {
+   "subject": "an ink drawing of a heavy iron safe with the door swung open, dramatic light, no figures",
+   "mode": "word",
+   "text": "$10,000",
+   "sub": "maximum fine for hoarding gold",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless ink judge's bench in an empty courtroom, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Up to ten years in prison.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.6,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
