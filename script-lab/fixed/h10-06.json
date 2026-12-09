@@ -1,0 +1,116 @@
+{
+ "title": "How the Swahili Coast Turned Trust Into Trade",
+ "hook_text": "A COAST BUILT ON TRUST",
+ "beats": [
+  {
+   "say": "Picture a coastline where ships from Arabia, Persia and India all docked in the same harbors.",
+   "callout": "",
+   "visual": "Extreme wide of an East African harbor at blue hour, wooden dhows with triangular sails, coral stone buildings, no faces."
+  },
+  {
+   "say": "That was the Swahili coast of East Africa, a string of busy port towns.",
+   "callout": "EAST AFRICA",
+   "visual": "Low angle on a carved wooden door in a coral stone wall, sodium lamp glow, wet ground."
+  },
+  {
+   "say": "Its towns sat inside the Indian Ocean trade. Gold. Ivory. Textiles. All moving through its ports.",
+   "callout": "GOLD IVORY CLOTH",
+   "visual": "Close-up of a hand sorting folded colorful cloth beside a stack of raw ivory-colored tusks, warm side light, no faces."
+  },
+  {
+   "say": "But ships and goods are not capital. Relationships are.",
+   "callout": "",
+   "visual": "Silhouettes of two merchants shaking hands on a wooden pier at dusk, seen from behind."
+  },
+  {
+   "say": "Wealth ran through family and clan networks that linked East Africa to Arabia and India.",
+   "callout": "FAMILY NETWORKS",
+   "visual": "A dense map of ropes tied between dhow masts at sunrise, high angle, fog on the water."
+  },
+  {
+   "say": "Councils of elders from the leading clans governed the towns, so trust and status mattered.",
+   "callout": "COUNCIL OF ELDERS",
+   "visual": "A circle of empty carved stools under a lone lamp in a stone courtyard at night, overhead shot."
+  },
+  {
+   "say": "In a network like that, your name is your credit. A broken promise is expensive.",
+   "callout": "",
+   "visual": "A cracked clay pot on a stone step, single light, shallow focus."
+  },
+  {
+   "say": "A popular claim says merchant families banded together to fund whole fleets.",
+   "callout": "THE CLAIM",
+   "visual": "A fleet of dhows silhouetted on a glowing horizon, wide shot, golden hour."
+  },
+  {
+   "say": "Historians say the evidence is thin. So we stick to what is documented.",
+   "callout": "NOT PROVEN",
+   "visual": "A sealed ledger book with a heavy clasp closed on a dark table, close-up."
+  },
+  {
+   "say": "What is documented: merchant capital, ports and politics all worked together to make trade possible.",
+   "callout": "",
+   "visual": "A wooden pier stretching into dark water under a stormy sky, tiny human at the end, low angle."
+  },
+  {
+   "say": "Trade needed three things. Money, a safe port, and friends in power.",
+   "callout": "3 THINGS",
+   "visual": "Three coins on a stone ledge in a row, cold side light, extreme close-up."
+  },
+  {
+   "say": "That is true for a side business today. Money alone is never enough to make it last.",
+   "callout": "",
+   "visual": "A rain-slick street with a lit shop window glowing at blue hour."
+  },
+  {
+   "say": "Build relationships before you need them. Trust takes years to earn and one day to lose.",
+   "callout": "",
+   "visual": "Two cups on a wooden table with steam rising, window light, extreme close-up, no faces."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single dhow lantern glowing on dark water at night, long reflection."
+  }
+ ],
+ "caption": "A whole coast ran on trust. Here is what the record shows, and what it does not. #money #personalfinance #history #business #moneytok",
+ "description": "Swahili coastal towns took part in Indian Ocean trade in gold, ivory and textiles through family and clan networks. One popular claim about fleet financing lacks a source, so it is left out. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#business",
+  "#moneytok"
+ ],
+ "first_comment": "Whose trust is your biggest asset?",
+ "facts": [
+  {
+   "claim": "Swahili coastal towns part of Indian Ocean trade linking East Africa with Arabia, Persia, India",
+   "basis": "Owner research doc, corrected section"
+  },
+  {
+   "claim": "Gold, ivory, textiles; family and lineage networks; councils of elders from leading clans",
+   "basis": "Owner research doc, essay section"
+  },
+  {
+   "claim": "'Merchant families financed fleets' lacks a source: stated as not proven",
+   "basis": "Owner research doc, corrected section"
+  }
+ ],
+ "source": "human",
+ "pillar": "story",
+ "look": "",
+ "cover": {
+  "words": "A COAST BUILT ON TRUST",
+  "accent_word": "TRUST",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#006D77",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}

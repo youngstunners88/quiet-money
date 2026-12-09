@@ -1,0 +1,112 @@
+{
+ "title": "The Empire That Won by Managing Two Rivers",
+ "hook_text": "AN EMPIRE BUILT ON TWO RIVERS",
+ "beats": [
+  {
+   "say": "An African sultanate became powerful by managing two rivers.",
+   "callout": "",
+   "visual": "Extreme wide of two muddy rivers merging in the Horn of Africa at golden hour, low angle, dust haze, no people."
+  },
+  {
+   "say": "The Ajuran Sultanate, in the Horn of Africa. The Jubba and the Shabelle.",
+   "callout": "TWO RIVERS",
+   "visual": "A dry riverbed cracked into hexagons under a harsh sun, extreme close-up, long shadows."
+  },
+  {
+   "say": "Rivers flood, then dry. Farms live or die by them.",
+   "callout": "",
+   "visual": "A single withered stalk beside a half-dry canal, shallow focus, hard light."
+  },
+  {
+   "say": "So the Ajuran built hydraulic works. Canals and irrigation ditches to carry water to the fields.",
+   "callout": "IRRIGATION",
+   "visual": "Hands piling earth to shape a canal bank, wide golden light, extreme close-up, no faces."
+  },
+  {
+   "say": "Reliable water meant bigger harvests, and a bigger surplus to store and trade.",
+   "callout": "BIGGER SURPLUS",
+   "visual": "A field of tall sorghum swaying under a low sun, extreme wide, silhouettes of tiny workers."
+  },
+  {
+   "say": "That surplus became revenue. Sorghum, cattle and other goods came in as tribute.",
+   "callout": "SURPLUS = REVENUE",
+   "visual": "A long line of cattle crossing a river at sunset, silhouettes against dust, wide shot."
+  },
+  {
+   "say": "Historians describe administrative capacity, not a modern tax system.",
+   "callout": "",
+   "visual": "A weathered stone watchtower at dusk above a river bend, low angle, cold wind."
+  },
+  {
+   "say": "Inland trade networks grew on top of that foundation, and so did the state's power.",
+   "callout": "",
+   "visual": "A caravan of silhouettes on a ridge line under a huge orange sky, tiny humans against vast land."
+  },
+  {
+   "say": "Notice the order. Infrastructure first. Income second. That order is the whole lesson.",
+   "callout": "BUILD FIRST",
+   "visual": "An empty canal waiting for water, a single shovel in the mud, blue hour, low angle."
+  },
+  {
+   "say": "Now the catch. Farmers and herders paid it whether they liked it or not.",
+   "callout": "NOT VOLUNTARY",
+   "visual": "A heavy grain basket on a dusty path, long shadow, hard side light."
+  },
+  {
+   "say": "Your version is voluntary. Build the thing that makes every month easier.",
+   "callout": "",
+   "visual": "A tap releasing a clear stream into a stone channel in sunrise light, extreme close-up."
+  },
+  {
+   "say": "An automatic transfer to savings. A skill. A tool that saves you an hour a day.",
+   "callout": "",
+   "visual": "A single hand pressing a worn light switch in a dark room, a bright room beyond, close-up."
+  },
+  {
+   "say": "Spend your first hour on the system, not the sprint. The system keeps working after the sprint ends.",
+   "callout": "SYSTEM OVER SPRINT",
+   "visual": "A long straight road to a distant glowing horizon at dawn, wide shot, mist."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A calm river reflecting a pink sunrise, one silhouette on the bank."
+  }
+ ],
+ "caption": "An empire got rich by managing two rivers. Infrastructure first, income second. #money #personalfinance #history #habits #moneytok",
+ "description": "The Ajuran Sultanate of the Horn of Africa built hydraulic works on the Jubba and Shabelle rivers, which supported farming, tribute and inland trade. The lesson: build the system first. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#habits",
+  "#moneytok"
+ ],
+ "first_comment": "What is the one system that would make your month easier?",
+ "facts": [
+  {
+   "claim": "Ajuran Sultanate associated with the Jubba and Shabelle river systems, hydraulic works (Kelliyo ditches), inland trade",
+   "basis": "Owner research doc [15]"
+  },
+  {
+   "claim": "Tribute in sorghum, cattle and other goods; framed as administrative capacity, not a modern fiscal system",
+   "basis": "Owner research doc, essay + corrected section"
+  }
+ ],
+ "source": "human",
+ "pillar": "playbook",
+ "look": "",
+ "cover": {
+  "words": "AN EMPIRE BUILT ON TWO RIVERS",
+  "accent_word": "RIVERS",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#1B4965",
+   "#F2D388",
+   "#111111"
+  ],
+  "beat": 0
+ }
+}

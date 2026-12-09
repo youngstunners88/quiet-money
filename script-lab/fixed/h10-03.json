@@ -1,0 +1,120 @@
+{
+ "title": "At 16 She Ran Three Plantations. Here's the Catch.",
+ "hook_text": "AT 16 SHE RAN THREE PLANTATIONS",
+ "beats": [
+  {
+   "say": "At sixteen, Eliza Lucas was handed three family plantations in South Carolina to run.",
+   "callout": "",
+   "visual": "Extreme wide of a South Carolina plantation oak avenue at dawn, fog on the ground, a lone silhouette on the porch, tiny human against huge trees."
+  },
+  {
+   "say": "It was around 1739, and her father was away in Antigua.",
+   "callout": "AGE 16",
+   "visual": "A sealed letter and a brass inkwell on a dark wooden desk, single candle, close-up, deep shadows."
+  },
+  {
+   "say": "She began experimenting with a crop that makes a deep blue dye. Indigo.",
+   "callout": "",
+   "visual": "Hands holding a handful of deep blue indigo-stained leaves over a wooden tub, extreme close-up, low raking light."
+  },
+  {
+   "say": "It took years. By 1744 she had produced a high-grade crop she could sell.",
+   "callout": "1744",
+   "visual": "Dark blue dye swirling in a wooden vat seen from above, golden hour light on the surface."
+  },
+  {
+   "say": "She did not do it alone. An experienced indigo maker helped her perfect the dye.",
+   "callout": "EXPERT HELP",
+   "visual": "Two pairs of hands working a wooden paddle in a dye vat, steam, dusk light, no faces."
+  },
+  {
+   "say": "Her father also sent seeds from the Caribbean.",
+   "callout": "",
+   "visual": "A small cloth pouch of seeds spilling onto a worn map, candlelight, extreme close-up."
+  },
+  {
+   "say": "Indigo went on to become one of South Carolina's major exports.",
+   "callout": "MAJOR EXPORT",
+   "visual": "A port at blue hour, wooden crates stacked on a wet dock, masts silhouetted against a fog-cut sky."
+  },
+  {
+   "say": "Now the honest catch. The capital was her family's land.",
+   "callout": "FAMILY LAND",
+   "visual": "A huge field of green plants stretching to the horizon at sunrise, extreme wide, low angle."
+  },
+  {
+   "say": "And the labor came from enslaved people, who built that wealth without choice or pay.",
+   "callout": "ENSLAVED LABOR",
+   "visual": "Silhouettes of workers' hands in a dark indigo vat, cold blue light, somber, close-up on the hands only."
+  },
+  {
+   "say": "So she did not raise money from nothing. She used the land and wealth her family already held.",
+   "callout": "",
+   "visual": "A heavy iron key on an old ledger, side light, deep shadow."
+  },
+  {
+   "say": "Her real skill was finding the one person who knew more than she did, and listening.",
+   "callout": "",
+   "visual": "A narrow wooden doorway with a lamp lit inside, a silhouette beckoning, dusk, low angle."
+  },
+  {
+   "say": "Test small. Find the expert. Then scale only what works.",
+   "callout": "TEST SMALL",
+   "visual": "A single seedling in a tiny clay pot on a wooden sill, soft morning light, extreme close-up."
+  },
+  {
+   "say": "Starting advantages are real. Know yours, be honest about them, and use them well.",
+   "callout": "",
+   "visual": "A rain-slick road at blue hour leading toward a lit house, wide shot."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single candle in a window of an old Southern house at night, rain on the glass."
+  }
+ ],
+ "caption": "At 16 she ran three plantations. The full story, including the part history books skip. #money #personalfinance #history #wealth #moneytok",
+ "description": "Eliza Lucas Pinckney managed three family plantations at sixteen and helped develop indigo into a major export. Her capital was inherited land and enslaved labor, and she relied on an expert. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#wealth",
+  "#moneytok"
+ ],
+ "first_comment": "What advantage did you start with that you never counted?",
+ "facts": [
+  {
+   "claim": "At 16 managed her father's three SC plantations; he returned to Antigua",
+   "basis": "Owner research doc [5][6][7][8]"
+  },
+  {
+   "claim": "Experiments from about 1739; high-grade commercial crop 1744 with an experienced indigo maker",
+   "basis": "Owner research doc [5][6]"
+  },
+  {
+   "claim": "Indigo became a major SC export; she helped establish it, not alone",
+   "basis": "Owner research doc [7][8]"
+  },
+  {
+   "claim": "Capital was family land; labor was enslaved",
+   "basis": "Owner research doc, essay section"
+  }
+ ],
+ "source": "human",
+ "pillar": "story",
+ "look": "",
+ "cover": {
+  "words": "AT 16 SHE RAN THREE PLANTATIONS",
+  "accent_word": "16",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#1F3A93",
+   "#111111",
+   "#F2C94C"
+  ],
+  "beat": 0
+ }
+}

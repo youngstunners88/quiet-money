@@ -6,3 +6,4 @@
 {"ts": "2026-10-22T00:09:30+00:00", "model": "recursive/flint-v1.0:free", "task": "seeds", "ok": true, "json_ok": true, "attempts": 1, "ms": 54550, "tokens": 9661}
 {"ts": "2026-10-22T00:10:23+00:00", "model": "recursive/flint-v1.0:free", "task": "seeds", "ok": true, "json_ok": true, "attempts": 1, "ms": 48160, "tokens": 7596}
 {"ts": "2026-10-22T00:11:09+00:00", "model": "recursive/flint-v1.0:free", "task": "seeds", "ok": true, "json_ok": true, "attempts": 1, "ms": 40173, "tokens": 6502}
+{"ts": "2026-12-07T00:54:08+00:00", "model": "recursive/flint-v1.0:free", "task": "seeds", "ok": false, "json_ok": null, "error": "404", "attempts": 3, "ms": 359}

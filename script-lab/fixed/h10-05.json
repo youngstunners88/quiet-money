@@ -1,0 +1,116 @@
+{
+ "title": "Miners Pooled Their Money and Ran Their Own Government",
+ "hook_text": "MINERS RAN A GOVERNMENT",
+ "beats": [
+  {
+   "say": "Gold miners in Borneo built their own government, and it lasted for 107 years.",
+   "callout": "",
+   "visual": "A misty jungle valley in West Borneo with a scarred red mining pit, extreme wide, low angle, fog cutting the ridge line."
+  },
+  {
+   "say": "A Hakka man from Guangdong, Luo Fangbo, formed the Lanfang kongsi in 1777.",
+   "callout": "1777",
+   "visual": "Hands sifting wet gravel in a wooden pan beside a muddy river, cold light, extreme close-up."
+  },
+  {
+   "say": "A kongsi is a cooperative. The miners pooled their labor and their money.",
+   "callout": "",
+   "visual": "Many pairs of hands holding shovels at the edge of a pit at dawn, silhouette against fog."
+  },
+  {
+   "say": "Gold mining is expensive. Few people could afford a mine alone.",
+   "callout": "",
+   "visual": "A lone tiny figure at the bottom of a huge earthen pit, high angle, rain-slick clay."
+  },
+  {
+   "say": "So shares were split by what each person put in.",
+   "callout": "SHARES BY INPUT",
+   "visual": "A wooden table with piles of rough metal tools and coins divided into portions, overhead shot, cold lamp."
+  },
+  {
+   "say": "The kongsi collected taxes, built infrastructure, provided security and settled disputes.",
+   "callout": "",
+   "visual": "A narrow plank bridge over a flooded channel, lanterns glowing at blue hour."
+  },
+  {
+   "say": "It lasted until the Dutch took control in 1884.",
+   "callout": "1777 TO 1884",
+   "visual": "A wooden fort gate at dusk under heavy storm clouds, low angle, no people."
+  },
+  {
+   "say": "1884 minus 1777 is 107 years of shared mining.",
+   "callout": "107 YEARS",
+   "visual": "A long row of candles burning down in the dark, extreme close-up."
+  },
+  {
+   "say": "Now the catch. Workers who owed debts for their passage held no shares at all.",
+   "callout": "NO SHARES",
+   "visual": "A heavy rope coiled on a wet dock, rain-slick boards, sodium light."
+  },
+  {
+   "say": "Historians also argue about calling it a republic, because power often stayed with a few families.",
+   "callout": "",
+   "visual": "A row of carved wooden chairs facing one larger chair in a dim hall, low angle."
+  },
+  {
+   "say": "And it did not rival giant European trading companies like the VOC. Its reach was local.",
+   "callout": "LOCAL, NOT GLOBAL",
+   "visual": "A tiny village on a huge river bend seen from far above, fog, extreme wide."
+  },
+  {
+   "say": "Still, the idea holds. Pooling lets people join what none of them could afford alone.",
+   "callout": "",
+   "visual": "Many hands lifting one large wooden beam together, golden hour, close-up."
+  },
+  {
+   "say": "Before you pool money with anyone, get your share in writing, in plain words.",
+   "callout": "GET IT IN WRITING",
+   "visual": "A pen resting across a blurred document on a dark table, steep angle, single lamp."
+  },
+  {
+   "say": "Follow Quiet Money for the money rules nobody taught you.",
+   "callout": "",
+   "visual": "A single lit lantern on a riverbank at night, reflected on dark water."
+  }
+ ],
+ "caption": "Gold miners pooled money and ran a government for 107 years. The catch is real. #money #personalfinance #history #investing101 #moneytok",
+ "description": "The Lanfang kongsi in West Borneo (1777 to 1884) pooled labor and capital in shares, collected taxes and ran settlements, but some workers were bonded by debt and held no shares. General education, not financial advice.",
+ "hashtags": [
+  "#money",
+  "#personalfinance",
+  "#history",
+  "#investing101",
+  "#moneytok"
+ ],
+ "first_comment": "Would you pool money with a group? What would you need in writing?",
+ "facts": [
+  {
+   "claim": "Luo Fangbo, Hakka from Guangdong, formed Lanfang kongsi at Mandor in 1777; lasted to Dutch occupation in 1884",
+   "basis": "Owner research doc [11][12][13]"
+  },
+  {
+   "claim": "1884 - 1777 = 107 years",
+   "basis": "arithmetic"
+  },
+  {
+   "claim": "Capital and labor shared in acknowledged portions; indebted laborers held no shares; 'republic' contested; local scale",
+   "basis": "Owner research doc [12][13][14]"
+  }
+ ],
+ "source": "human",
+ "pillar": "escape",
+ "look": "",
+ "cover": {
+  "words": "MINERS RAN A GOVERNMENT",
+  "accent_word": "107",
+  "style": "outline",
+  "position": "upper",
+  "font": "montserrat",
+  "palette": [
+   "#B8860B",
+   "#111111",
+   "#FFFFFF"
+  ],
+  "beat": 0
+ }
+}
