@@ -1,0 +1,123 @@
+{
+  "title": "AI Writes Emails. It Can't Crawl Under a House: The Trades Gap in Numbers",
+  "hook_text": "AI CAN'T CRAWL UNDER A HOUSE",
+  "beats": [
+    {
+      "say": "AI can write an email in a second. It can't crawl under a house and fix a pipe.",
+      "callout": "",
+      "visual": "a narrow crawlspace under a house lit by one hanging work lamp, a pipe wrench resting on old copper pipes, dust in the beam, extreme low angle"
+    },
+    {
+      "say": "The Labor Department projects about eighty one thousand electrician openings a year through 2034.",
+      "callout": "81,000 / YEAR",
+      "visual": "an endless row of electrical panels in a bright corridor, doors open, wires neatly dressed, vanishing point, cold white light"
+    },
+    {
+      "say": "Plumbers, about forty four thousand a year. Heating and cooling techs, about forty thousand.",
+      "callout": "44K · 40K",
+      "visual": "rooftop HVAC units on a flat roof at dusk, steam rising, city lights behind, wide"
+    },
+    {
+      "say": "Most of those openings come from people retiring or leaving the trade, not only from growth.",
+      "callout": "RETIREMENTS",
+      "visual": "a worn leather tool belt hanging on a hook in an empty workshop, afternoon light through a dusty window"
+    },
+    {
+      "say": "Then add data centers. In a 2026 survey of eighteen hundred contractors, fifty eight percent said those projects pull workers away.",
+      "callout": "58% FEEL IT",
+      "visual": "a massive windowless data center building under construction at night, cranes and work lights, tiny figures of workers for scale"
+    },
+    {
+      "say": "A data center is mostly power and cooling. That means electricians and HVAC crews.",
+      "callout": "POWER + COOLING",
+      "visual": "inside a data center hall, endless rows of server racks, thick bundles of cable overhead, cold blue and sodium orange light"
+    },
+    {
+      "say": "Meanwhile homes keep aging, and old pipes and panels don't wait.",
+      "callout": "OLD HOMES",
+      "visual": "a rusted old breaker panel in a basement, a flashlight beam hitting it, cobwebs, deep shadows"
+    },
+    {
+      "say": "Here's the catch. A licensed electrician usually trains four to five years as an apprentice. No shortcut.",
+      "callout": "4-5 YEARS",
+      "visual": "an apprentice pulling wire through a wall frame on a building site at dawn, an invented adult not based on any real person, early twenties, hard hat and hi-vis vest, expression: concentration"
+    },
+    {
+      "say": "The upside: registered apprenticeships pay you while you train.",
+      "callout": "PAID TO LEARN",
+      "visual": "two workers bent over a blueprint on a tailgate at sunrise, one pointing, coffee cups, long shadows, an invented adult not based on any real persons, one in her fifties and one in his twenties"
+    },
+    {
+      "say": "The smallest version is a local service call. A clogged drain. A broken outlet. A noisy furnace.",
+      "callout": "SERVICE CALL",
+      "visual": "a plumber's van parked on a quiet suburban street in winter rain, rear doors open, organized tool bins inside, warm interior light"
+    },
+    {
+      "say": "Here's the move this week. Find your state's apprenticeship list, and call one local contractor or union hall.",
+      "callout": "CALL ONE",
+      "visual": "a person on a phone outside a union hall building at dusk, breath visible in the cold, an invented adult not based on any real person, thirties, work jacket, expression: hopeful"
+    },
+    {
+      "say": "Ask one question. What does a first year apprentice actually do on day one?",
+      "callout": "ASK THIS",
+      "visual": "a gloved hand holding a voltage tester against an outlet, macro, single work light, sparks of dust"
+    },
+    {
+      "say": "Would you trade four years of training for work AI can't do? Follow for the money rules nobody taught you.",
+      "callout": "4 YEARS FOR THIS?",
+      "visual": "an empty job site at golden hour, tools laid out on a sawhorse, the frame of a house against the sky"
+    }
+  ],
+  "caption": "Would you trade four years of training for work AI can't do?\n\n#trades #electrician #plumber #careers #money",
+  "description": "US Bureau of Labor Statistics Occupational Outlook, 2024-34: about 81,000 openings a year for electricians, about 44,000 for plumbers, pipefitters and steamfitters, about 40,100 for HVAC mechanics (VERIFY each on bls.gov). AGC and NCCER 2026 workforce survey (1,830 firms): 58% say data center projects raise competition for workers. Electrician apprenticeship is typically 4-5 years. General education, not career or financial advice.",
+  "hashtags": [
+    "#trades",
+    "#electrician",
+    "#plumber",
+    "#careers",
+    "#money"
+  ],
+  "first_comment": "Would you trade four years of training for work AI can't do?",
+  "facts": [
+    {
+      "claim": "About 81,000 electrician openings a year, 2024-34",
+      "basis": "BLS Occupational Outlook Handbook, Electricians"
+    },
+    {
+      "claim": "About 44,000 plumber/pipefitter openings a year",
+      "basis": "BLS OOH, Plumbers, Pipefitters, and Steamfitters"
+    },
+    {
+      "claim": "About 40,100 HVAC openings a year (VERIFY on bls.gov)",
+      "basis": "BLS OOH, HVAC mechanics; HR Dive summary"
+    },
+    {
+      "claim": "Most openings come from workers who retire or leave the occupation",
+      "basis": "BLS OOH projections note"
+    },
+    {
+      "claim": "58% of firms say data center projects raise competition for workers (1,830 respondents, Jul-Aug 2026)",
+      "basis": "AGC and NCCER 2026 Workforce Survey"
+    },
+    {
+      "claim": "Electrician apprenticeship usually 4-5 years, paid",
+      "basis": "BLS OOH, Electricians: How to become one"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain",
+  "cover": {
+    "words": "81,000 OPENINGS A YEAR",
+    "accent_word": "81,000",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  }
+}

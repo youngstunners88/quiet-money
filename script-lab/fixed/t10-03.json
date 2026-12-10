@@ -1,0 +1,116 @@
+{
+  "title": "Prediction Markets: What a 63-Cent Price Means, and Who Gets Paid",
+  "hook_text": "63 CENTS IS A GUESS",
+  "beats": [
+    {
+      "say": "A contract on tonight's game costs sixty three cents. That's not a price. It's a guess.",
+      "callout": "",
+      "visual": "a stadium at night seen from the empty top row, floodlights blazing, wet seats, neon reflections, a phone screen glowing in the foreground out of focus"
+    },
+    {
+      "say": "That's a prediction market. Each contract pays one dollar if the event happens, and nothing if it doesn't.",
+      "callout": "$1 OR $0",
+      "visual": "a single coin spinning on its edge on a glossy black bar counter, neon reflections, frozen motion"
+    },
+    {
+      "say": "So sixty three cents means the crowd puts the chance at about sixty three percent.",
+      "callout": "63¢ = 63%",
+      "visual": "a dense crowd seen from behind as silhouettes facing a giant glowing scoreboard with no readable digits, wide, mist in the lights"
+    },
+    {
+      "say": "Pew Research found trading on the two biggest platforms roughly doubled between May and July this year.",
+      "callout": "2X IN 3 MONTHS",
+      "visual": "a city skyline at night where every window glows the same magenta, long exposure traffic trails below"
+    },
+    {
+      "say": "Most of it was sports.",
+      "callout": "MOSTLY SPORTS",
+      "visual": "a bar at night with rows of screens showing a blurred green pitch, empty stools, wet street visible through the window"
+    },
+    {
+      "say": "In the US, Kalshi is regulated by the CFTC as an exchange. That changes the paperwork, not the math.",
+      "callout": "EXCHANGE ≠ SAFE",
+      "visual": "a glass trading floor at night, empty, cold cyan light from rows of dark monitors, extreme wide"
+    },
+    {
+      "say": "Who's the house? The platform takes a fee. Across from you is often a pro with faster data.",
+      "callout": "WHO'S ACROSS",
+      "visual": "a person alone at three glowing monitors in a dark room at night, seen from behind, face hidden, cables everywhere, magenta rim light"
+    },
+    {
+      "say": "A Wall Street Journal analysis of one point six million Polymarket accounts reported more than seventy percent lost money.",
+      "callout": "70%+ LOST",
+      "visual": "a wet street at night covered in scattered paper betting-slip shapes with no readable text, neon puddles, low angle"
+    },
+    {
+      "say": "Before fees, every trade is zero-sum. Your win is somebody else's loss.",
+      "callout": "ZERO-SUM",
+      "visual": "two hands on opposite sides of a narrow table pulling one coin in opposite directions, hard overhead light, black background"
+    },
+    {
+      "say": "Here's the check before anyone taps buy. Write the price as a percent.",
+      "callout": "PRICE = %",
+      "visual": "a person at a bus stop at night looking down at a phone, thumb hovering, neon on wet glass, an invented adult not based on any real person, early twenties, puffer jacket, expression: hesitating"
+    },
+    {
+      "say": "Then ask: do I know something the pros don't? If not, the price is fair, and the fee is your loss.",
+      "callout": "WHAT'S YOUR EDGE?",
+      "visual": "the same person pocketing the phone and walking away down a glowing wet street, seen from behind, long shadow"
+    },
+    {
+      "say": "If you can't name your edge, you might be the edge.",
+      "callout": "",
+      "visual": "a lone chess piece on the edge of a glossy table under a single spotlight, everything else in darkness"
+    },
+    {
+      "say": "Investing or gambling, what would you call it? Follow for the money rules nobody taught you.",
+      "callout": "INVESTING OR GAMBLING?",
+      "visual": "an empty stadium at dawn after the game, floodlights switching off, mist, calm"
+    }
+  ],
+  "caption": "Is a prediction market investing or gambling? Say which in the comments.\n\n#predictionmarkets #money #personalfinance #moneytips #sports",
+  "description": "Pew Research Center, Sept 2026: combined monthly trading on Kalshi and Polymarket roughly doubled between May and July 2026, mostly sports. Kalshi is a CFTC-regulated exchange. Wall Street Journal analysis of 1.6 million Polymarket accounts, May 2026: more than 70% lost money. General education, not financial advice; this is not a recommendation to trade.",
+  "hashtags": [
+    "#predictionmarkets",
+    "#money",
+    "#personalfinance",
+    "#moneytips",
+    "#sports"
+  ],
+  "first_comment": "Is a prediction market investing or gambling? Say which in the comments.",
+  "facts": [
+    {
+      "claim": "Each event contract pays $1 if the event happens and $0 if not; price reads as the crowd's probability",
+      "basis": "how binary event contracts work (Kalshi, Polymarket rules)"
+    },
+    {
+      "claim": "Combined monthly volume on Kalshi and Polymarket roughly doubled May to July 2026, driven by sports",
+      "basis": "Pew Research Center short read, 2026-09-23"
+    },
+    {
+      "claim": "Kalshi is regulated by the CFTC",
+      "basis": "Pew; CFTC designated contract market list"
+    },
+    {
+      "claim": "More than 70% of 1.6 million Polymarket accounts lost money",
+      "basis": "Wall Street Journal analysis, May 2026 (VERIFY on render day)"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast",
+  "cover": {
+    "words": "WHO'S ON THE OTHER SIDE?",
+    "accent_word": "OTHER",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "neon-night-street"
+}

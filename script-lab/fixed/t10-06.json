@@ -1,0 +1,116 @@
+{
+  "title": "Record Business Filings, Few Real Businesses: The 1-in-10 Number",
+  "hook_text": "A FILING IS NOT A BUSINESS",
+  "beats": [
+    {
+      "say": "More Americans filed to start a business in 2025 than in any year on record.",
+      "callout": "RECORD YEAR",
+      "visual": "a towering stack of paper application forms reaching up past the frame, a tiny paper figure at the bottom looking up, layered paper shadows"
+    },
+    {
+      "say": "The Census Bureau counted about five and a half million new business applications.",
+      "callout": "5.5 MILLION",
+      "visual": "an aerial paper map of a country covered in thousands of tiny paper shopfront pop-ups, vast scale"
+    },
+    {
+      "say": "Most US small businesses have no employees at all. About four in five, says the Small Business Administration.",
+      "callout": "4 IN 5 SOLO",
+      "visual": "five paper shop buildings in a row, four with a single paper chair inside and no one else, one with several chairs"
+    },
+    {
+      "say": "AI made the solo version easier. One person can now do the writing, the books and the scheduling.",
+      "callout": "1 PERSON, 3 JOBS",
+      "visual": "a single paper figure at a paper desk with three paper robotic arms helping, one holding a pen, one a calculator shape, one a calendar shape"
+    },
+    {
+      "say": "Here's the myth. A filing isn't a business. It's a form.",
+      "callout": "A FORM ≠ A BUSINESS",
+      "visual": "a single paper form blowing away across an empty paper landscape in the wind, long drop shadow"
+    },
+    {
+      "say": "Census tracks how many applications become businesses with payroll within a year. Historically, about one in ten.",
+      "callout": "1 IN 10",
+      "visual": "ten paper doors in a row, only one of them open with warm light spilling out, the rest shut"
+    },
+    {
+      "say": "And of new businesses with staff, about one in five closes in year one, says the Bureau of Labor Statistics.",
+      "callout": "1 IN 5 CLOSE",
+      "visual": "a row of five paper shopfronts, one with its paper shutters pulled down, dusk light"
+    },
+    {
+      "say": "The ones that last have three things before a logo. A paying customer. A price that covers costs. Cash for slow months.",
+      "callout": "CUSTOMER · PRICE · CASH",
+      "visual": "three paper objects on a pedestal under a spotlight: a paper hand holding a coin, a paper price tag, a paper jar"
+    },
+    {
+      "say": "AI shrinks the work. It doesn't create the customer.",
+      "callout": "AI ≠ CUSTOMER",
+      "visual": "a paper robot standing at an empty paper shop counter, no customers, a bell on the counter"
+    },
+    {
+      "say": "Here's the move this week. Write a one page cost sheet. Every monthly cost, even small subscriptions.",
+      "callout": "1-PAGE COST SHEET",
+      "visual": "a single paper sheet with stacked paper bars of different lengths, a paper pencil beside it, overhead view, crisp shadows"
+    },
+    {
+      "say": "Then work out how many sales a month cover it. That's break-even.",
+      "callout": "BREAK-EVEN",
+      "visual": "a paper see-saw perfectly balanced with paper coins on one side and paper bills on the other"
+    },
+    {
+      "say": "If you can't name who buys first, keep the paycheck and test on weekends.",
+      "callout": "TEST ON WEEKENDS",
+      "visual": "a paper figure at a small folding paper table at a weekend market, one paper customer arriving, warm light"
+    },
+    {
+      "say": "File first, or find the first customer first? Follow for the money rules nobody taught you.",
+      "callout": "FORM OR CUSTOMER?",
+      "visual": "a paper fork in a road, one path leading to a paper filing cabinet, the other to a paper figure waving"
+    }
+  ],
+  "caption": "File first, or find your first customer first?\n\n#smallbusiness #entrepreneur #solopreneur #money #business",
+  "description": "US Census Bureau Business Formation Statistics: about 5.6 million business applications in 2025, a record (VERIFY the annual total on census.gov/econ/bfs). Census projects historically about 1 in 10 applications become employer businesses within four quarters (VERIFY). SBA Office of Advocacy: about 4 in 5 US small businesses have no employees. BLS Business Employment Dynamics: about 1 in 5 new establishments close in the first year. General education, not financial advice.",
+  "hashtags": [
+    "#smallbusiness",
+    "#entrepreneur",
+    "#solopreneur",
+    "#money",
+    "#business"
+  ],
+  "first_comment": "File first, or find your first customer first?",
+  "facts": [
+    {
+      "claim": "About 5.6 million business applications in 2025, a record (VERIFY exact annual total)",
+      "basis": "Census Bureau Business Formation Statistics"
+    },
+    {
+      "claim": "About 1 in 10 applications become employer businesses within 4 quarters (VERIFY)",
+      "basis": "Census BFS projected business formations"
+    },
+    {
+      "claim": "About 4 in 5 US small businesses have no employees",
+      "basis": "SBA Office of Advocacy, Frequently Asked Questions"
+    },
+    {
+      "claim": "About 1 in 5 new establishments close within the first year",
+      "basis": "BLS Business Employment Dynamics, establishment survival"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted",
+  "cover": {
+    "words": "RECORD FILINGS. 1 IN 10.",
+    "accent_word": "1 IN 10",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cut-paper"
+}
