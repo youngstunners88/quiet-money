@@ -1,0 +1,86 @@
+{
+ "id": "cash-400-emergency",
+ "slot": 227,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "polaroid-flash",
+ "look": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "Could you cover a $400 emergency with cash today?",
+ "caption_lines": [
+  "In the Fed's 2024 survey, 63% of adults said they would cover a hypothetical $400 emergency with cash or its equivalent.",
+  "These are survey answers about a hypothetical expense."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a polaroid photo of a fold of banknotes on a windowsill, flash glare, empty background",
+   "mode": "word",
+   "text": "63%",
+   "sub": "of US adults would cover a $400 emergency with cash or its equivalent",
+   "pos": "top",
+   "variants": 2,
+   "pick": "b"
+  },
+  {
+   "subject": "a person in a plaid flannel shirt seen from behind, standing in a wood paneled room, holding a bank card and a folded note in one hand, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Sixty-three percent? Really?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.3,
+      0.34
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a polaroid of a fold of banknotes next to a closed wallet, flash glare on the paper",
+   "mode": "none"
+  },
+  {
+   "subject": "a polaroid of an emergency sign-in card with no text and blank white space, flash glare",
+   "mode": "word",
+   "text": "$400",
+   "sub": "a hypothetical expense in the Fed's 2024 survey",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a person in a grey jacket standing upright in a hallway seen from behind, holding a closed envelope at chest height, calm and steady posture, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Hypothetical answers only.",
+     "at": [
+      0.08,
+      0.2
+     ],
+     "tail": [
+      0.46,
+      0.37
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

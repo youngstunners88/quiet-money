@@ -243,7 +243,9 @@ def bubble_slide(img, sl):
 
 
 def caption(s):
-    parts = [s["hook_question"], "", *s["caption_lines"], "", "Link in bio for the free money rules.",
+    # caption_tail: the line before the disclaimer. Default is the old free-money link line; "" drops it (batch 3: no link in bio)
+    tail = s.get("caption_tail", "Link in bio for the free money rules.")
+    parts = [s["hook_question"], "", *s["caption_lines"], "", *([tail] if tail else []),
              "Education, not financial advice.", " ".join(s["hashtags"])]
     return "\n".join(parts).strip() + "\n"
 

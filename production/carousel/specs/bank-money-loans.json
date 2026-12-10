@@ -1,0 +1,86 @@
+{
+ "id": "bank-money-loans",
+ "slot": 221,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "blueprint-cyanotype",
+ "look": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "Who creates most of the money in your bank?",
+ "caption_lines": [
+  "The Bank of England says the majority of money is created when commercial banks make loans.",
+  "Banks do not simply lend out the deposits savers place with them."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a blueprint drawing of a bank building with a faceless figure standing in front of it, figure in lower half, open space above",
+   "mode": "word",
+   "text": "A MAJORITY",
+   "sub": "of money is created by bank loans",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless blueprint-line figure looking at a bank ledger, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Banks lend my savings?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.36,
+      0.46
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a blueprint diagram: one arrow from a loan document to a new deposit box, drawn in lines and ticks",
+   "mode": "none"
+  },
+  {
+   "subject": "a faceless figure pointing at a blueprint diagram of a bank with two arrows, figure in lower half",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Not just savers' cash.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.36,
+      0.63
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a blueprint of a bank counter with a loan form being stamped, faceless hands only, space above",
+   "mode": "word",
+   "text": "CREATED",
+   "sub": "when a bank says yes to a loan",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
