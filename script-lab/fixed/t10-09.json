@@ -1,0 +1,112 @@
+{
+  "title": "58% Bought Secondhand Clothes. The 4 Numbers Behind a Real Reseller",
+  "hook_text": "HOBBY OR OPERATOR?",
+  "beats": [
+    {
+      "say": "Fifty eight percent of Americans bought secondhand clothes last year. Most people selling them are still guessing.",
+      "callout": "",
+      "visual": "a crowded thrift store rail packed with colourful jackets, warm afternoon light through the window, hands flicking through hangers"
+    },
+    {
+      "say": "ThredUp's resale report says secondhand clothing sales grew about fourteen percent in 2024, about five times faster than clothing overall.",
+      "callout": "+14% · 5X",
+      "visual": "an outdoor flea market street from above, hundreds of colourful clothing stalls, saturated colour, wide"
+    },
+    {
+      "say": "And the shelf moved online. Live selling shows, and checks that verify pricey items are real.",
+      "callout": "LIVE + VERIFIED",
+      "visual": "a phone on a small tripod filming a jacket held up to the camera in a bright bedroom, ring light glow, face out of frame"
+    },
+    {
+      "say": "Here's the line between a closet clean out and an operator. The operator knows four numbers for every item.",
+      "callout": "4 NUMBERS",
+      "visual": "four colourful price tags laid out in a row on a wooden table, no readable text, warm light"
+    },
+    {
+      "say": "One. What you paid for it.",
+      "callout": "1 · COST",
+      "visual": "a hand paying coins across a thrift shop counter for a folded denim jacket, saturated colour"
+    },
+    {
+      "say": "Two. The platform's cut. Look it up on the fee page, don't guess.",
+      "callout": "2 · FEE %",
+      "visual": "a pair of scissors cutting a slice off a paper price tag, macro, bright colour"
+    },
+    {
+      "say": "Three. Shipping and supplies.",
+      "callout": "3 · SHIPPING",
+      "visual": "a stack of mailer bags, tape and a small scale on a cluttered table, afternoon light"
+    },
+    {
+      "say": "Four. Days to sell. Money hanging on a rack isn't money yet.",
+      "callout": "4 · DAYS TO SELL",
+      "visual": "a single jacket left alone on an otherwise empty clothing rail in a bright room, long shadow"
+    },
+    {
+      "say": "Example. Buy a jacket for eight dollars, sell it for forty. A twenty percent fee is eight. Supplies, two. Twenty two is left.",
+      "callout": "$40 - $8 - $8 - $2 = $22",
+      "visual": "a reseller at a packing table folding a jacket into a mailer, an invented adult not based on any real person, thirties, bright yellow beanie, expression: satisfied"
+    },
+    {
+      "say": "If it took ninety days to sell, that's how slow your cash really moves.",
+      "callout": "90 DAYS = SLOW CASH",
+      "visual": "a wall calendar beside a clothing rail, a pencil line running across many weeks, daylight"
+    },
+    {
+      "say": "Here's the move this week. List five things you already own. Track all four numbers in one note.",
+      "callout": "5 ITEMS",
+      "visual": "five items of clothing laid flat on a bed and photographed from above, colourful, phone in the corner of the frame"
+    },
+    {
+      "say": "After thirty days, keep sourcing only the kind of item that sold fastest.",
+      "callout": "FASTEST WINS",
+      "visual": "a person at a market stall holding up one item and smiling at a customer, an invented adult not based on any real person, fifties, colourful scarf, expression: warm"
+    },
+    {
+      "say": "Do you know all four numbers on the last thing you sold? Follow for the money rules nobody taught you.",
+      "callout": "KNOW YOUR 4?",
+      "visual": "a tidy rail of sorted clothes by colour at golden hour, a single empty hanger in front"
+    }
+  ],
+  "caption": "Do you know all four numbers on the last thing you sold?\n\n#thrifting #reselling #secondhand #money #sidebusiness",
+  "description": "ThredUp 2025 Resale Report (GlobalData): US secondhand apparel grew about 14% in 2024, roughly five times faster than the broader clothing market; a record 58% of US consumers bought secondhand apparel in 2024. The jacket example is illustrative arithmetic, not a typical result. Check each platform's own fee page. General education, not financial advice.",
+  "hashtags": [
+    "#thrifting",
+    "#reselling",
+    "#secondhand",
+    "#money",
+    "#sidebusiness"
+  ],
+  "first_comment": "Do you know all four numbers on the last thing you sold?",
+  "facts": [
+    {
+      "claim": "US secondhand apparel +14% in 2024, about 5x broader apparel",
+      "basis": "ThredUp 2025 Resale Report"
+    },
+    {
+      "claim": "Record 58% of US consumers bought secondhand apparel in 2024",
+      "basis": "ThredUp 2025 Resale Report, via Fashion Dive"
+    },
+    {
+      "claim": "Example: $8 cost, $40 sale, 20% fee = $8, $2 supplies, $22 left",
+      "basis": "arithmetic (moneymath), illustrative; some platforms charge 20% on sales over $15"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing",
+  "cover": {
+    "words": "4 NUMBERS PER ITEM",
+    "accent_word": "4",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "market-street-color"
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Brands Buy Videos, Not Followers: How UGC Deals Actually Work",
+  "hook_text": "THEY WANT YOUR FOOTAGE",
+  "beats": [
+    {
+      "say": "Some brands now pay for videos from people with almost no followers.",
+      "callout": "",
+      "visual": "a phone on a small tripod pointed at a product on a kitchen counter, ring light glowing, nobody in frame, morning window light"
+    },
+    {
+      "say": "It's called UGC, user generated content. The brand doesn't want your audience. It wants your footage.",
+      "callout": "FOOTAGE, NOT FANS",
+      "visual": "hands unboxing a plain unbranded skincare bottle in front of a phone camera, macro, soft light, an invented adult not based on any real person, twenties, painted nails, face out of frame"
+    },
+    {
+      "say": "In a 2026 Aspire survey of nearly nine hundred marketers and creators, seventy seven percent of brands reuse creator videos as ads.",
+      "callout": "77% → ADS",
+      "visual": "a wall of dozens of vertical phone screens all showing the same blurred kitchen video, dark room, glow"
+    },
+    {
+      "say": "So follower count matters less. The ad runs on the brand's account.",
+      "callout": "THEIR ACCOUNT",
+      "visual": "a billboard at night on a city street showing a blurred vertical frame of hands holding a product, wet street reflections"
+    },
+    {
+      "say": "So treat it as a delivery job, not a fame lottery. Brief in, video out, on time.",
+      "callout": "DELIVERY JOB",
+      "visual": "a neat desk with a printed brief, a phone, a small product and a clock, top-down, clean light"
+    },
+    {
+      "say": "Three terms decide the deal. One, deliverables. How many videos, how long, how many hook versions.",
+      "callout": "1 · DELIVERABLES",
+      "visual": "three phones in a row on a table, each standing on a small stand, soft ring light reflections"
+    },
+    {
+      "say": "Two, usage rights. How long the brand runs it as an ad. Thirty to ninety days is common.",
+      "callout": "2 · USAGE 30-90 DAYS",
+      "visual": "a desk calendar with a span of weeks highlighted in yellow marker, phone resting on it, shallow focus"
+    },
+    {
+      "say": "Three, whitelisting. The ad runs from your handle. That's a separate permission with a separate price.",
+      "callout": "3 · WHITELISTING",
+      "visual": "a hand holding a key over a phone lying on a table, macro, warm light"
+    },
+    {
+      "say": "Two thirds of those brands fold ad usage into the first contract. Read that line before you sign.",
+      "callout": "READ THE USAGE LINE",
+      "visual": "a person reading a contract on a laptop at night, finger on the trackpad, an invented adult not based on any real person, thirties, glasses, expression: skeptical"
+    },
+    {
+      "say": "Disclosure stays on. Paid means labeled as an ad, every time.",
+      "callout": "#AD, ALWAYS",
+      "visual": "a small paper tag tied with string to a phone, blank tag, macro, soft studio light"
+    },
+    {
+      "say": "This week, film three short videos of things you already own. Hook, use, result, under thirty seconds.",
+      "callout": "3 SAMPLE VIDEOS",
+      "visual": "a person filming themselves using a kitchen gadget in a bright small kitchen, an invented adult not based on any real person, forties, rolled sleeves, expression: playful"
+    },
+    {
+      "say": "Then write one page: what you deliver, how long usage lasts, whitelisting extra.",
+      "callout": "1-PAGE TERMS",
+      "visual": "a single printed page with three short paragraphs out of focus, a pen across it, morning light"
+    },
+    {
+      "say": "Would you sell the video, or chase the followers? Follow for the money rules nobody taught you.",
+      "callout": "VIDEO OR FOLLOWERS?",
+      "visual": "a quiet home studio at dusk, ring light switched off, a phone resting face down, calm"
+    }
+  ],
+  "caption": "Would you sell the video, or chase the followers?\n\n#ugc #ugccreator #contentcreator #marketing #money",
+  "description": "Aspire survey of nearly 900 marketers and creators, 2026: 77% of brands repurpose creator content in paid ads; 67% include paid usage in the creator's first contract or rate. Usage terms of 30-90 days are common in industry guides (VERIFY per deal). US FTC endorsement rules require clear disclosure of paid content. No earnings claim. General education, not financial advice.",
+  "hashtags": [
+    "#ugc",
+    "#ugccreator",
+    "#contentcreator",
+    "#marketing",
+    "#money"
+  ],
+  "first_comment": "Would you sell the video, or chase the followers?",
+  "facts": [
+    {
+      "claim": "77% of brands repurpose creator content in paid ads",
+      "basis": "Aspire, 'How brands and creators are navigating content usage rights in 2026'"
+    },
+    {
+      "claim": "67% include paid usage in the first contract or rate",
+      "basis": "same"
+    },
+    {
+      "claim": "30-90 day usage windows are common",
+      "basis": "industry guides (Influencer Marketing Factory, 2026) - VERIFY"
+    },
+    {
+      "claim": "Paid posts must be disclosed",
+      "basis": "FTC Endorsement Guides, 16 CFR 255"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture",
+  "cover": {
+    "words": "77% REUSE IT AS ADS",
+    "accent_word": "77%",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  }
+}

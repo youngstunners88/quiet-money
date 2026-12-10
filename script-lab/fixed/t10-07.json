@@ -1,0 +1,116 @@
+{
+  "title": "Households on GLP-1 Drugs Cut Grocery Spending 5.3%. Who Feels It",
+  "hook_text": "THE RECEIPT IS CHANGING",
+  "beats": [
+    {
+      "say": "A class of weight loss drugs is quietly rewriting the grocery receipt.",
+      "callout": "",
+      "visual": "a long crumpled grocery receipt lying on a supermarket checkout belt, harsh direct flash, items blurred around it, no readable text"
+    },
+    {
+      "say": "Researchers at Cornell studied purchases from about one hundred and fifty thousand households in a shopping panel.",
+      "callout": "150,000 HOMES",
+      "visual": "a supermarket parking lot at night seen from above, rows of cars and trolleys under sodium lights, vast scale"
+    },
+    {
+      "say": "When someone in the home started a GLP-1 drug, grocery spending fell five point three percent within six months.",
+      "callout": "-5.3%",
+      "visual": "a half-empty shopping trolley in a bright supermarket aisle, direct flash, slightly crooked framing"
+    },
+    {
+      "say": "In higher income homes, the drop was more than eight percent.",
+      "callout": "-8%+",
+      "visual": "a large modern kitchen fridge open with only a few items inside, cold light spilling out, direct flash"
+    },
+    {
+      "say": "Savory snacks fell about ten percent. Fast food and coffee shop spending, about eight.",
+      "callout": "SNACKS -10%",
+      "visual": "a supermarket snack aisle with gaps on the shelves, a single bag left on the bottom shelf, fluorescent and flash"
+    },
+    {
+      "say": "This isn't health advice. It's a demand shift. And demand shifts move money.",
+      "callout": "DEMAND SHIFT",
+      "visual": "a shopper's hand returning a large family-size box to a shelf and picking a small one, an invented adult not based on any real person, forties, knit cardigan sleeve visible, face out of frame"
+    },
+    {
+      "say": "The study found a few things went up, like yogurt and fresh fruit.",
+      "callout": "UP: YOGURT, FRUIT",
+      "visual": "a market stall overflowing with fresh fruit under a striped awning, a hand reaching in, afternoon light, flash fill"
+    },
+    {
+      "say": "Less volume per shopper means smaller portions and single serve packs fight for shelf space.",
+      "callout": "SMALLER PORTIONS",
+      "visual": "a row of small single-serve containers lined up on a deli counter, direct flash, macro"
+    },
+    {
+      "say": "If you sell food, the question is simple. Is your smallest size small enough for someone who eats less?",
+      "callout": "SMALLEST SIZE?",
+      "visual": "a home baker at a market table arranging tiny boxed portions, an invented adult not based on any real person, fifties, flour-dusted apron, expression: thoughtful"
+    },
+    {
+      "say": "If you only buy food, check the unit price on the shelf tag, not the pack price.",
+      "callout": "UNIT PRICE",
+      "visual": "close-up of a finger pointing at a shelf tag in a supermarket, the tag out of focus, flash, crooked framing"
+    },
+    {
+      "say": "Here's the move this week. Sellers, add one smaller size at a fair price, and count how many sell in seven days.",
+      "callout": "1 SMALLER SIZE",
+      "visual": "a small chalkboard-free price card next to a tray of mini portions at a café counter, morning light, people blurred behind"
+    },
+    {
+      "say": "Buyers, compare unit prices on your five most bought items.",
+      "callout": "5 ITEMS",
+      "visual": "a person in a supermarket aisle comparing two products in their hands, an invented adult not based on any real person, twenties, denim jacket, expression: focused"
+    },
+    {
+      "say": "Who feels this shift where you live? Follow for the money rules nobody taught you.",
+      "callout": "WHO FEELS IT?",
+      "visual": "an empty supermarket at closing time, lights half off, one trolley left in the aisle, direct flash"
+    }
+  ],
+  "caption": "If you sell food, is your smallest size small enough?\n\n#glp1 #groceries #money #smallbusiness #food",
+  "description": "Hristakeva, Liaukonyte and Feler, 'The No-Hunger Games', Journal of Marketing Research (Cornell, 2025): Numerator panel of about 150,000 US households; grocery spending fell 5.3% within six months of a household member starting a GLP-1 drug, more than 8% in higher-income homes; savory snacks about -10%; limited-service restaurants about -8%. Not medical advice. General education, not financial advice.",
+  "hashtags": [
+    "#glp1",
+    "#groceries",
+    "#money",
+    "#smallbusiness",
+    "#food"
+  ],
+  "first_comment": "If you sell food, is your smallest size small enough?",
+  "facts": [
+    {
+      "claim": "About 150,000-household Numerator purchase panel",
+      "basis": "Hristakeva, Liaukonyte, Feler, Journal of Marketing Research, 2025"
+    },
+    {
+      "claim": "Grocery spending -5.3% within 6 months of GLP-1 adoption; >8% in higher-income homes",
+      "basis": "same; Cornell Chronicle, Dec 2025"
+    },
+    {
+      "claim": "Savory snacks about -10%; fast food and coffee shops about -8%",
+      "basis": "same"
+    },
+    {
+      "claim": "Yogurt and fresh fruit rose (VERIFY in the paper before render)",
+      "basis": "same"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing",
+  "cover": {
+    "words": "GROCERY BILL -5.3%",
+    "accent_word": "-5.3%",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "polaroid-flash"
+}

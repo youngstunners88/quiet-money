@@ -1,0 +1,112 @@
+{
+  "title": "The Great Lock In, With Numbers: 3 Money Figures to Check by March",
+  "hook_text": "LOCK IN, THEN MEASURE",
+  "beats": [
+    {
+      "say": "Everyone on this app is locking in. Almost nobody is measuring anything.",
+      "callout": "",
+      "visual": "a single lit window in a dark apartment block during heavy snowfall at night, everything else black, vast scale"
+    },
+    {
+      "say": "The Great Lock In started in late summer 2025. Pick your goals, commit until the year ends.",
+      "callout": "THE GREAT LOCK IN",
+      "visual": "a heavy steel padlock closed on a frozen chain-link gate, snowflakes on it, macro, cold blue light"
+    },
+    {
+      "say": "It's back for 2026. And the money version often fades in January, because nothing was written down.",
+      "callout": "FADES BY JANUARY",
+      "visual": "footprints in fresh snow leading across an empty field and disappearing under new snowfall, overcast, white on white"
+    },
+    {
+      "say": "So turn the vibe into three numbers you can check on the first of March.",
+      "callout": "3 NUMBERS",
+      "visual": "three dark stones placed in a row on a vast untouched snowfield, soft overcast light"
+    },
+    {
+      "say": "Number one. Your cash buffer: what's in your account the day before payday. Write today's figure.",
+      "callout": "1 · BUFFER",
+      "visual": "a person at a kitchen table at dawn writing on a sticky note, frost on the window, an invented adult not based on any real person, late twenties, oversized knit sweater, expression: determined"
+    },
+    {
+      "say": "Goal: that number a little higher every payday, even by ten dollars.",
+      "callout": "+$10 IS A WIN",
+      "visual": "a glass jar on a snowy windowsill with a few coins inside, morning sun hitting it, steam from a mug beside it"
+    },
+    {
+      "say": "Number two. No spend days. Mark every day you spend nothing beyond bills. Count them each Sunday.",
+      "callout": "2 · NO-SPEND DAYS",
+      "visual": "a paper wall calendar with simple pencil crosses on several days, pinned to a white wall, a single shadow of a window frame"
+    },
+    {
+      "say": "Number three. One bill cut. Call one provider this month and ask for a lower rate, or cancel.",
+      "callout": "3 · ONE BILL CUT",
+      "visual": "a person on the phone by a frosted window holding a paper bill, an invented adult not based on any real person, forties, scarf indoors, expression: firm"
+    },
+    {
+      "say": "Winter makes this harder. Heating, holidays, shorter days. That's why the numbers matter more than the mood.",
+      "callout": "NUMBERS > MOOD",
+      "visual": "a small house alone in a snowstorm at dusk with one warm window, chimney smoke, vast white landscape"
+    },
+    {
+      "say": "Put all three on one card on the fridge. Update it every Sunday. Two minutes.",
+      "callout": "SUNDAY · 2 MIN",
+      "visual": "a single white index card held by a magnet on a plain white fridge, a pencil tied on a string, soft daylight"
+    },
+    {
+      "say": "By spring you won't need to say you locked in. The card will show it.",
+      "callout": "THE CARD SHOWS IT",
+      "visual": "the same snowfield in early spring, snow melting around the three dark stones, first green grass, low sun"
+    },
+    {
+      "say": "Start tonight. Write your buffer number on a sticky note.",
+      "callout": "START TONIGHT",
+      "visual": "a bright yellow sticky note on a white desk in a dark room, one lamp, pen beside it, extreme minimal"
+    },
+    {
+      "say": "Which number would you track first? Follow for the money rules nobody taught you.",
+      "callout": "WHICH ONE FIRST?",
+      "visual": "a quiet snowy street at night under one streetlight, fresh snow, nobody, calm"
+    }
+  ],
+  "caption": "Which number would you track first: buffer, no-spend days, or one bill cut?\n\n#greatlockin #lockin #budgeting #money #moneyhabits",
+  "description": "The Great Lock In is a social media trend that began in late summer 2025 (pick goals, commit until Dec 31) and returned in 2026. The three numbers are a habit framework, not a promise of savings. General education, not financial advice.",
+  "hashtags": [
+    "#greatlockin",
+    "#lockin",
+    "#budgeting",
+    "#money",
+    "#moneyhabits"
+  ],
+  "first_comment": "Which number would you track first: buffer, no-spend days, or one bill cut?",
+  "facts": [
+    {
+      "claim": "The Great Lock In started in August 2025 and ran to Dec 31",
+      "basis": "Know Your Meme; Fast Company; CBC coverage"
+    },
+    {
+      "claim": "A 2026 version has returned",
+      "basis": "BuzzFeed, 2026"
+    },
+    {
+      "claim": "Framework: buffer, no-spend days, one bill cut",
+      "basis": "Quiet Money habit framework, no outcome claimed"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space",
+  "cover": {
+    "words": "3 NUMBERS BY MARCH",
+    "accent_word": "3",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "snow-minimal"
+}

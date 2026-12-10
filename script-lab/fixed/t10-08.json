@@ -1,0 +1,120 @@
+{
+  "title": "A Digital Dollar Under New US Law: What Sending Money Really Costs",
+  "hook_text": "$200 HOME COSTS ~$13",
+  "beats": [
+    {
+      "say": "Sending two hundred dollars home costs about thirteen dollars on average.",
+      "callout": "",
+      "visual": "light trails streaking across a dark world map from one continent to another, long exposure, deep black background"
+    },
+    {
+      "say": "That's the World Bank's global average, about six and a half percent.",
+      "callout": "≈6.5% FEE",
+      "visual": "a busy money transfer counter at night seen through a rainy window, neon light streaks of passing traffic"
+    },
+    {
+      "say": "Some freelancers now use stablecoins instead. Tokens built to stay worth one dollar, sent in minutes.",
+      "callout": "1 TOKEN = $1",
+      "visual": "a single glowing coin of light moving along a thin bright line through darkness, long exposure"
+    },
+    {
+      "say": "In July 2025 the US signed the GENIUS Act, its first federal law for them.",
+      "callout": "GENIUS ACT · 2025",
+      "visual": "a grand government building at night, long exposure light trails of cars sweeping past its steps"
+    },
+    {
+      "say": "Issuers must back every coin one to one with cash or short term government debt, and publish the reserves monthly.",
+      "callout": "1:1 RESERVES",
+      "visual": "a vault door slightly open with warm light spilling out onto a dark floor, light trails circling it"
+    },
+    {
+      "say": "Regulators are still writing the rules. Full effect comes by January 2027 at the latest.",
+      "callout": "RULES IN PROGRESS",
+      "visual": "a dark office with one desk lamp, piles of documents, a long exposure of a hand moving across the papers"
+    },
+    {
+      "say": "Here's what the hype skips. It's not a bank deposit. There's no deposit insurance.",
+      "callout": "NOT INSURED",
+      "visual": "an umbrella with no fabric, only the bare frame, standing in heavy rain at night, streetlight streaks"
+    },
+    {
+      "say": "Getting in and out costs money. A fee to buy, a network fee to send, a spread to cash out.",
+      "callout": "3 FEES",
+      "visual": "three separate toll booths on a dark highway at night, long exposure car light trails slowing through each"
+    },
+    {
+      "say": "So the cheap part is usually the middle. The ends are where the cost sits.",
+      "callout": "COST AT THE ENDS",
+      "visual": "a bright light trail across a dark bridge, with two dim, congested ends where the trails bunch up"
+    },
+    {
+      "say": "This week, take your last transfer. Add the fee and the exchange rate gap, then divide by the amount sent.",
+      "callout": "YOUR REAL %",
+      "visual": "a person at a small table at night with a phone and a paper notepad, a calculator beside it, an invented adult not based on any real person, thirties, headscarf, expression: concentrating"
+    },
+    {
+      "say": "Compare that across two other ways to send, counting both ends.",
+      "callout": "COMPARE 3 WAYS",
+      "visual": "three parallel light trails of different colours racing across a dark plain, long exposure"
+    },
+    {
+      "say": "This isn't a buy signal. It's a price check on moving your own money.",
+      "callout": "PRICE CHECK",
+      "visual": "a freelancer at a laptop by a window at dawn, a city waking up behind, an invented adult not based on any real person, forties, cardigan, expression: calm"
+    },
+    {
+      "say": "What did your last transfer really cost? Follow for the money rules nobody taught you.",
+      "callout": "WHAT DID IT COST?",
+      "visual": "a single light trail ending gently at a small house with one lit window, long exposure, deep night"
+    }
+  ],
+  "caption": "What did your last money transfer really cost, all in?\n\n#remittance #stablecoin #money #freelancer #personalfinance",
+  "description": "World Bank Remittance Prices Worldwide, Q1 2025: the global average cost of sending $200 was 6.49%. GENIUS Act, signed July 18, 2025: payment stablecoin issuers must hold 1:1 reserves in cash, deposits and short-term US Treasuries and publish monthly reserve reports; stablecoins are not deposit-insured. Implementing rules are still being written in 2026. General education, not financial advice; no recommendation to buy or hold any asset.",
+  "hashtags": [
+    "#remittance",
+    "#stablecoin",
+    "#money",
+    "#freelancer",
+    "#personalfinance"
+  ],
+  "first_comment": "What did your last money transfer really cost, all in?",
+  "facts": [
+    {
+      "claim": "Global average cost of sending $200: 6.49% (Q1 2025)",
+      "basis": "World Bank Remittance Prices Worldwide, Issue 53"
+    },
+    {
+      "claim": "GENIUS Act signed July 18, 2025",
+      "basis": "Public Law 119-27"
+    },
+    {
+      "claim": "1:1 reserves, monthly public reserve reports",
+      "basis": "GENIUS Act; Paul Hastings and MoFo summaries"
+    },
+    {
+      "claim": "Stablecoins are not deposit-insured",
+      "basis": "GENIUS Act text"
+    },
+    {
+      "claim": "Takes effect the earlier of 18 months after enactment or 120 days after final rules (January 2027 at the latest)",
+      "basis": "GENIUS Act effective-date section (VERIFY)"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color",
+  "cover": {
+    "words": "WHAT $200 REALLY COSTS",
+    "accent_word": "$13",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "long-exposure-light"
+}
