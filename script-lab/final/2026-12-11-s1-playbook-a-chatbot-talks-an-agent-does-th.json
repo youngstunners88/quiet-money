@@ -1,0 +1,108 @@
+{
+  "title": "A Chatbot Talks. An Agent Does the Chores. Test One This Week",
+  "hook_text": "CHATBOT TALKS. AGENT DOES",
+  "beats": [
+    {
+      "say": "Most small business owners already know what an AI agent is. Very few have let one do a single job.",
+      "callout": "",
+      "visual": "a cluttered one-person office at night, stacks of paper invoices, a glowing laptop and a phone face down, single desk lamp, empty chair, extreme wide to show the mess"
+    },
+    {
+      "say": "In a May survey of three hundred fifty owners, seventy nine percent knew about agents.",
+      "callout": "79% KNOW",
+      "visual": "a crowd of tiny identical desk figures all facing one giant glowing screen, huge scale contrast, low angle"
+    },
+    {
+      "say": "Only sixteen percent had put one to work.",
+      "callout": "16% USE ONE",
+      "visual": "the same crowd of tiny desk figures, but only a small group of them walking toward a lit doorway, the rest standing still in shadow"
+    },
+    {
+      "say": "Here's the difference. A chatbot answers a question. An agent takes a goal and works through the steps.",
+      "callout": "ANSWER VS ACTION",
+      "visual": "split frame: on the left a single speech bubble shape floating in empty space, on the right a small robot arm moving folders along a conveyor, hard side light"
+    },
+    {
+      "say": "It reads the email. Finds the invoice. Fills the form. Drafts the reply. Then it stops and asks you.",
+      "callout": "",
+      "visual": "a tiny robot carrying an envelope across a desk past a stack of folders toward a stop sign shape, macro, single practical light"
+    },
+    {
+      "say": "The best first jobs are boring. Chasing invoices. Booking calls. Sorting receipts.",
+      "callout": "BORING FIRST",
+      "visual": "a mountain of crumpled receipts on a kitchen table being sorted into three neat trays by a small mechanical hand, overhead view"
+    },
+    {
+      "say": "Goldman Sachs surveyed over twelve hundred owners early this year. Seventy six percent use AI.",
+      "callout": "76% USE AI",
+      "visual": "rows of small shopfronts seen from above at dusk, almost every window glowing blue from a screen, vast scale"
+    },
+    {
+      "say": "But only fourteen percent said it was built into how the business actually runs.",
+      "callout": "14% BUILT IN",
+      "visual": "a single shopfront where glowing cables run from the screen into every machine in the room, the rest of the street dark"
+    },
+    {
+      "say": "That gap is the opening. Not a smarter tool. A written process the tool can follow.",
+      "callout": "WRITE THE PROCESS",
+      "visual": "close-up of hands writing numbered steps on a blank index card, the pen catching a hard beam of window light, edge of a laptop out of focus, an invented adult not based on any real person, forties, rolled flannel sleeves"
+    },
+    {
+      "say": "Here's the move this week. Write down one task you repeat every week, step by step, in plain words.",
+      "callout": "",
+      "visual": "a person at a small table at dawn sticking one index card on the wall above a laptop, an invented adult not based on any real person, late twenties, grey hoodie, expression: focused, backlit by a cold window"
+    },
+    {
+      "say": "Time it by hand. Then give those steps to an agent and time it again.",
+      "callout": "",
+      "visual": "two kitchen timers side by side on a wooden desk, one large and one small, dramatic low angle, single lamp"
+    },
+    {
+      "say": "Never let it send money or sign anything without you. Approval stays human.",
+      "callout": "",
+      "visual": "a hand resting flat on a closed laptop beside a pen and an unsigned paper, rain on the window behind, blue hour, an invented adult not based on any real person, fifties, wedding ring, calm"
+    },
+    {
+      "say": "Which weekly chore would you hand over first? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a tidy desk at sunrise with one empty tray and one full tray, long golden shadows, a single plant"
+    }
+  ],
+  "caption": "Which weekly chore would you hand to an AI agent first?\n\n#ai #smallbusiness #aiagents #productivity #money",
+  "description": "Bluehost survey of 350 US small business owners, May 2026: 79% aware of AI agents, 16% had deployed one. Goldman Sachs 10,000 Small Businesses Voices survey, Jan-Feb 2026, 1,256 owners: 76% use AI, 14% say it is fully embedded. General education, not financial advice.",
+  "hashtags": [
+    "#ai",
+    "#smallbusiness",
+    "#aiagents",
+    "#productivity",
+    "#money"
+  ],
+  "first_comment": "Which weekly chore would you hand to an AI agent first?",
+  "facts": [
+    {
+      "claim": "79% aware of AI agents, 16% deployed (350 US owners, May 2026)",
+      "basis": "Bluehost, State of Small Business AI Confidence 2026"
+    },
+    {
+      "claim": "76% use AI, 14% fully embedded (1,256 owners, Jan-Feb 2026)",
+      "basis": "Goldman Sachs 10,000 Small Businesses Voices, 2026"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry",
+  "cover": {
+    "words": "79% KNOW. 16% USE ONE.",
+    "accent_word": "16%",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}

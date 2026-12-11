@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-11-s3-myth-prediction-markets-what-a-63-cen",
+  "pillar": "myth",
+  "topic": "Prediction Markets: What a 63-Cent Price Means, and Who Gets Paid",
+  "day": "2026-12-11",
+  "slot": 3,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-11T01:01:01Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-11T01:02:50Z",
+      "seconds": 64.164,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "Prediction Markets: What a 63-Cent Price Means, and Who Gets Paid"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1107
+  },
+  "notes": []
+}

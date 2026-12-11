@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc",
+  "pillar": "playbook",
+  "topic": "A Debt Collector Calls: 4 Sentences That Protect Your Cash",
+  "day": "2026-12-11",
+  "slot": 2,
+  "status": "voiced",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-11T00:57:11Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-11T00:59:58Z",
+      "seconds": 63.077,
+      "provider": "edge"
+    }
+  ],
+  "artifacts": {
+    "title": "A Debt Collector Calls: 4 Sentences That Protect Your Cash"
+  },
+  "scores": {},
+  "cost": {
+    "tts:edge:chars": 1087
+  },
+  "notes": []
+}

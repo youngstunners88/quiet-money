@@ -1,0 +1,124 @@
+{
+  "title": "A Debt Collector Calls: 4 Sentences That Protect Your Cash",
+  "hook_text": "SAY THIS TO A COLLECTOR",
+  "beats": [
+    {
+      "say": "A debt collector calls. The first thing you say can cost you money, or protect it.",
+      "callout": "",
+      "visual": "a phone buzzing face up on a kitchen table at night, unknown number glow lighting a stack of unopened envelopes, extreme close-up, rain on the window"
+    },
+    {
+      "say": "In the US, a federal rule called Regulation F has set how collectors must behave since November 2021.",
+      "callout": "",
+      "visual": "a thick bound rulebook lying open on a dark wooden desk under a single brass lamp, dust in the beam, low angle"
+    },
+    {
+      "say": "More than seven calls in seven days about one debt is presumed to break that rule.",
+      "callout": "7 CALLS / 7 DAYS",
+      "visual": "a wall calendar with seven days circled in red pen, a phone resting below it, hard side light, shallow focus"
+    },
+    {
+      "say": "Sentence one. Please send me the validation notice in writing.",
+      "callout": "SENTENCE 1",
+      "visual": "a person holding a phone to their ear standing by a window at dusk, an invented adult not based on any real person, mid thirties, work uniform polo, expression: steady and calm"
+    },
+    {
+      "say": "They must send it within five days of first contact. It shows who they are, who you owe, and how much.",
+      "callout": "5 DAYS",
+      "visual": "a single envelope sliding through a brass mail slot into a dim hallway, a beam of morning light catching it"
+    },
+    {
+      "say": "Sentence two. I dispute this debt, and you'll have that in writing.",
+      "callout": "SENTENCE 2",
+      "visual": "hands signing a short typed letter at a kitchen table, a stamped envelope beside it, a single overhead bulb, macro"
+    },
+    {
+      "say": "Send it inside the thirty day window on that notice, and they must pause collecting until they verify the debt.",
+      "callout": "30-DAY WINDOW",
+      "visual": "a mailbox at the end of a long empty road at dawn, its red flag raised, mist, vast flat landscape"
+    },
+    {
+      "say": "Sentence three. I'm not agreeing to pay anything on this call.",
+      "callout": "SENTENCE 3",
+      "visual": "a hand placing a phone face down on a table next to a closed wallet, long shadow, low angle"
+    },
+    {
+      "say": "Why? On an old debt, in some states, even a small payment can restart the clock on how long you can be sued.",
+      "callout": "",
+      "visual": "an antique clock on a bare wall with its hands being pushed back by a single finger, dramatic chiaroscuro"
+    },
+    {
+      "say": "Sentence four. Please contact me only in writing.",
+      "callout": "SENTENCE 4",
+      "visual": "a person at a desk sliding a folder of letters into a drawer marked only by colour, warm lamp, an invented adult not based on any real person, fifties, reading glasses on head, expression: quiet relief"
+    },
+    {
+      "say": "Then keep a log. Date, time, name, and what they said. A log is evidence.",
+      "callout": "",
+      "visual": "an open notebook with neat handwritten rows out of focus, a pencil and a mug of tea, top-down, morning window light"
+    },
+    {
+      "say": "Real debts still get paid. This just makes sure you pay the right person the right amount.",
+      "callout": "",
+      "visual": "two hands exchanging a sealed envelope across a counter, shallow depth of field, warm amber light"
+    },
+    {
+      "say": "Screenshot these four sentences tonight. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a quiet kitchen at night with the phone now dark on the table, one lamp on, a cup of tea steaming, calm"
+    }
+  ],
+  "caption": "Screenshot these four sentences before the next collector calls.\n\n#debt #debtcollector #money #moneytips #personalfinance",
+  "description": "US rules: Regulation F (12 CFR 1006, effective Nov 30, 2021) and the Fair Debt Collection Practices Act. More than 7 calls in 7 days about one debt is presumed to break the rule; the validation notice comes within 5 days of first contact; a written dispute inside the validation period pauses collection until the debt is verified; collectors may not sue or threaten to sue on time-barred debt. State rules vary. General education, not legal or financial advice.",
+  "hashtags": [
+    "#debt",
+    "#debtcollector",
+    "#money",
+    "#moneytips",
+    "#personalfinance"
+  ],
+  "first_comment": "Screenshot these four sentences before the next collector calls.",
+  "facts": [
+    {
+      "claim": "Regulation F took effect Nov 30, 2021",
+      "basis": "CFPB, 12 CFR 1006"
+    },
+    {
+      "claim": "More than 7 calls in 7 days about one debt is a presumed violation",
+      "basis": "12 CFR 1006.14(b)(2)"
+    },
+    {
+      "claim": "Validation notice within 5 days of the first contact",
+      "basis": "FDCPA 809(a), 15 USC 1692g(a)"
+    },
+    {
+      "claim": "A written dispute inside the 30-day validation period pauses collection until verification",
+      "basis": "15 USC 1692g(b); 12 CFR 1006.34"
+    },
+    {
+      "claim": "In some states a payment on an old debt can restart the limitations period",
+      "basis": "CFPB, time-barred debt guidance; 12 CFR 1006.26"
+    },
+    {
+      "claim": "A consumer can ask a collector in writing to stop contact or to use one medium",
+      "basis": "15 USC 1692c(c); 12 CFR 1006.14(h)"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "4 SENTENCES TO SAY",
+    "accent_word": "4",
+    "style": "outline",
+    "position": "upper",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0,
+    "font": "montserrat"
+  },
+  "loop_map": {}
+}
