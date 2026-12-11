@@ -1,71 +1,71 @@
 {
- "day": "2026-12-10",
+ "day": "2026-12-11",
  "videos": [
   {
    "script": "script-lab/fixed/t10-01.json",
    "pillar": "playbook",
    "slot": 1,
-   "job": "2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th",
+   "job": "2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th",
    "title": "A Chatbot Talks. An Agent Does the Chores. Test One This Week",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat01.jpg",
      "prompt": "a cluttered one-person office at night, stacks of paper invoices, a glowing laptop and a phone face down, single desk lamp, empty chair, extreme wide to show the mess. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat02.jpg",
      "prompt": "a crowd of tiny identical desk figures all facing one giant glowing screen, huge scale contrast, low angle. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat03.jpg",
      "prompt": "the same crowd of tiny desk figures, but only a small group of them walking toward a lit doorway, the rest standing still in shadow. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat05.jpg",
      "prompt": "a tiny robot carrying an envelope across a desk past a stack of folders toward a stop sign shape, macro, single practical light. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat06.jpg",
      "prompt": "a mountain of crumpled receipts on a kitchen table being sorted into three neat trays by a small mechanical hand, overhead view. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat07.jpg",
      "prompt": "rows of small shopfronts seen from above at dusk, almost every window glowing blue from a screen, vast scale. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat08.jpg",
      "prompt": "a single shopfront where glowing cables run from the screen into every machine in the room, the rest of the street dark. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat09.jpg",
      "prompt": "close-up of hands writing numbered steps on a blank index card, the pen catching a hard beam of window light, edge of a laptop out of focus, an invented adult not based on any real person, forties, rolled flannel sleeves. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat10.jpg",
      "prompt": "a person at a small table at dawn sticking one index card on the wall above a laptop, an invented adult not based on any real person, late twenties, grey hoodie, expression: focused, backlit by a cold window. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat11.jpg",
      "prompt": "two kitchen timers side by side on a wooden desk, one large and one small, dramatic low angle, single lamp. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat12.jpg",
      "prompt": "a hand resting flat on a closed laptop beside a pen and an unsigned paper, rain on the window behind, blue hour, an invented adult not based on any real person, fifties, wedding ring, calm. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s1-playbook-a-chatbot-talks-an-agent-does-th/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s1-playbook-a-chatbot-talks-an-agent-does-th/beat13.jpg",
      "prompt": "a tidy desk at sunrise with one empty tray and one full tray, long golden shadows, a single plant. clean isometric 3D render, soft clay shading, bright flat background, tiny scale details, playful geometry, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -74,72 +74,72 @@
    "script": "script-lab/fixed/t10-02.json",
    "pillar": "playbook",
    "slot": 2,
-   "job": "2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc",
+   "job": "2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc",
    "title": "A Debt Collector Calls: 4 Sentences That Protect Your Cash",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat01.jpg",
      "prompt": "a phone buzzing face up on a kitchen table at night, unknown number glow lighting a stack of unopened envelopes, extreme close-up, rain on the window. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat02.jpg",
      "prompt": "a thick bound rulebook lying open on a dark wooden desk under a single brass lamp, dust in the beam, low angle. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat03.jpg",
      "prompt": "a wall calendar with seven days circled in red pen, a phone resting below it, hard side light, shallow focus. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat04.jpg",
      "prompt": "a person holding a phone to their ear standing by a window at dusk, an invented adult not based on any real person, mid thirties, work uniform polo, expression: steady and calm. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat05.jpg",
      "prompt": "a single envelope sliding through a brass mail slot into a dim hallway, a beam of morning light catching it. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat06.jpg",
      "prompt": "hands signing a short typed letter at a kitchen table, a stamped envelope beside it, a single overhead bulb, macro. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat07.jpg",
      "prompt": "a mailbox at the end of a long empty road at dawn, its red flag raised, mist, vast flat landscape. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat08.jpg",
      "prompt": "a hand placing a phone face down on a table next to a closed wallet, long shadow, low angle. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat09.jpg",
      "prompt": "an antique clock on a bare wall with its hands being pushed back by a single finger, dramatic chiaroscuro. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat10.jpg",
      "prompt": "a person at a desk sliding a folder of letters into a drawer marked only by colour, warm lamp, an invented adult not based on any real person, fifties, reading glasses on head, expression: quiet relief. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat11.jpg",
      "prompt": "an open notebook with neat handwritten rows out of focus, a pencil and a mug of tea, top-down, morning window light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat12.jpg",
      "prompt": "two hands exchanging a sealed envelope across a counter, shallow depth of field, warm amber light. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s2-playbook-a-debt-collector-calls-4-sentenc/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s2-playbook-a-debt-collector-calls-4-sentenc/beat13.jpg",
      "prompt": "a quiet kitchen at night with the phone now dark on the table, one lamp on, a cup of tea steaming, calm. cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -148,72 +148,72 @@
    "script": "script-lab/fixed/t10-03.json",
    "pillar": "myth",
    "slot": 3,
-   "job": "2026-12-10-s3-myth-prediction-markets-what-a-63-cen",
+   "job": "2026-12-11-s3-myth-prediction-markets-what-a-63-cen",
    "title": "Prediction Markets: What a 63-Cent Price Means, and Who Gets Paid",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat01.jpg",
      "prompt": "a stadium at night seen from the empty top row, floodlights blazing, wet seats, neon reflections, a phone screen glowing in the foreground out of focus. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat02.jpg",
      "prompt": "a single coin spinning on its edge on a glossy black bar counter, neon reflections, frozen motion. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat03.jpg",
      "prompt": "a dense crowd seen from behind as silhouettes facing a giant glowing scoreboard with no readable digits, wide, mist in the lights. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat04.jpg",
      "prompt": "a city skyline at night where every window glows the same magenta, long exposure traffic trails below. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat05.jpg",
      "prompt": "a bar at night with rows of screens showing a blurred green pitch, empty stools, wet street visible through the window. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat06.jpg",
      "prompt": "a glass trading floor at night, empty, cold cyan light from rows of dark monitors, extreme wide. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat07.jpg",
      "prompt": "a person alone at three glowing monitors in a dark room at night, seen from behind, face hidden, cables everywhere, magenta rim light. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat08.jpg",
      "prompt": "a wet street at night covered in scattered paper betting-slip shapes with no readable text, neon puddles, low angle. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat09.jpg",
      "prompt": "two hands on opposite sides of a narrow table pulling one coin in opposite directions, hard overhead light, black background. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat10.jpg",
      "prompt": "a person at a bus stop at night looking down at a phone, thumb hovering, neon on wet glass, an invented adult not based on any real person, early twenties, puffer jacket, expression: hesitating. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat11.jpg",
      "prompt": "the same person pocketing the phone and walking away down a glowing wet street, seen from behind, long shadow. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat12.jpg",
      "prompt": "a lone chess piece on the edge of a glossy table under a single spotlight, everything else in darkness. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s3-myth-prediction-markets-what-a-63-cen/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s3-myth-prediction-markets-what-a-63-cen/beat13.jpg",
      "prompt": "an empty stadium at dawn after the game, floodlights switching off, mist, calm. night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -222,72 +222,72 @@
    "script": "script-lab/fixed/t10-04.json",
    "pillar": "myth",
    "slot": 4,
-   "job": "2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl",
+   "job": "2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl",
    "title": "AI Writes Emails. It Can't Crawl Under a House: The Trades Gap in Numbers",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat01.jpg",
      "prompt": "a narrow crawlspace under a house lit by one hanging work lamp, a pipe wrench resting on old copper pipes, dust in the beam, extreme low angle. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat02.jpg",
      "prompt": "an endless row of electrical panels in a bright corridor, doors open, wires neatly dressed, vanishing point, cold white light. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat03.jpg",
      "prompt": "rooftop HVAC units on a flat roof at dusk, steam rising, city lights behind, wide. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat04.jpg",
      "prompt": "a worn leather tool belt hanging on a hook in an empty workshop, afternoon light through a dusty window. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat05.jpg",
      "prompt": "a massive windowless data center building under construction at night, cranes and work lights, tiny figures of workers for scale. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat06.jpg",
      "prompt": "inside a data center hall, endless rows of server racks, thick bundles of cable overhead, cold blue and sodium orange light. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat07.jpg",
      "prompt": "a rusted old breaker panel in a basement, a flashlight beam hitting it, cobwebs, deep shadows. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat08.jpg",
      "prompt": "an apprentice pulling wire through a wall frame on a building site at dawn, an invented adult not based on any real person, early twenties, hard hat and hi-vis vest, expression: concentration. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat09.jpg",
      "prompt": "two workers bent over a blueprint on a tailgate at sunrise, one pointing, coffee cups, long shadows, an invented adult not based on any real persons, one in her fifties and one in his twenties. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat10.jpg",
      "prompt": "a plumber's van parked on a quiet suburban street in winter rain, rear doors open, organized tool bins inside, warm interior light. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat11.jpg",
      "prompt": "a person on a phone outside a union hall building at dusk, breath visible in the cold, an invented adult not based on any real person, thirties, work jacket, expression: hopeful. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat12.jpg",
      "prompt": "a gloved hand holding a voltage tester against an outlet, macro, single work light, sparks of dust. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s4-myth-ai-writes-emails-it-can-t-crawl/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s4-myth-ai-writes-emails-it-can-t-crawl/beat13.jpg",
      "prompt": "an empty job site at golden hour, tools laid out on a sawhorse, the frame of a house against the sky. gritty industrial documentary photography, sodium work lights, dust in the air, hard rim light, worn textures, 35mm grain, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -296,72 +296,72 @@
    "script": "script-lab/fixed/t10-05.json",
    "pillar": "psychology",
    "slot": 5,
-   "job": "2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3",
+   "job": "2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3",
    "title": "The Great Lock In, With Numbers: 3 Money Figures to Check by March",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat01.jpg",
      "prompt": "a single lit window in a dark apartment block during heavy snowfall at night, everything else black, vast scale. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat02.jpg",
      "prompt": "a heavy steel padlock closed on a frozen chain-link gate, snowflakes on it, macro, cold blue light. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat03.jpg",
      "prompt": "footprints in fresh snow leading across an empty field and disappearing under new snowfall, overcast, white on white. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat04.jpg",
      "prompt": "three dark stones placed in a row on a vast untouched snowfield, soft overcast light. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat05.jpg",
      "prompt": "a person at a kitchen table at dawn writing on a sticky note, frost on the window, an invented adult not based on any real person, late twenties, oversized knit sweater, expression: determined. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat06.jpg",
      "prompt": "a glass jar on a snowy windowsill with a few coins inside, morning sun hitting it, steam from a mug beside it. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat07.jpg",
      "prompt": "a paper wall calendar with simple pencil crosses on several days, pinned to a white wall, a single shadow of a window frame. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat08.jpg",
      "prompt": "a person on the phone by a frosted window holding a paper bill, an invented adult not based on any real person, forties, scarf indoors, expression: firm. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat09.jpg",
      "prompt": "a small house alone in a snowstorm at dusk with one warm window, chimney smoke, vast white landscape. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat10.jpg",
      "prompt": "a single white index card held by a magnet on a plain white fridge, a pencil tied on a string, soft daylight. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat11.jpg",
      "prompt": "the same snowfield in early spring, snow melting around the three dark stones, first green grass, low sun. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat12.jpg",
      "prompt": "a bright yellow sticky note on a white desk in a dark room, one lamp, pen beside it, extreme minimal. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s5-psychology-the-great-lock-in-with-numbers-3/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s5-psychology-the-great-lock-in-with-numbers-3/beat13.jpg",
      "prompt": "a quiet snowy street at night under one streetlight, fresh snow, nobody, calm. minimalist snowfield photography, white on white, one dark object, soft overcast light, vast empty space, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -370,72 +370,72 @@
    "script": "script-lab/fixed/t10-06.json",
    "pillar": "myth",
    "slot": 6,
-   "job": "2026-12-10-s6-myth-record-business-filings-few-real",
+   "job": "2026-12-11-s6-myth-record-business-filings-few-real",
    "title": "Record Business Filings, Few Real Businesses: The 1-in-10 Number",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat01.jpg",
      "prompt": "a towering stack of paper application forms reaching up past the frame, a tiny paper figure at the bottom looking up, layered paper shadows. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat02.jpg",
      "prompt": "an aerial paper map of a country covered in thousands of tiny paper shopfront pop-ups, vast scale. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat03.jpg",
      "prompt": "five paper shop buildings in a row, four with a single paper chair inside and no one else, one with several chairs. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat04.jpg",
      "prompt": "a single paper figure at a paper desk with three paper robotic arms helping, one holding a pen, one a calculator shape, one a calendar shape. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat05.jpg",
      "prompt": "a single paper form blowing away across an empty paper landscape in the wind, long drop shadow. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat06.jpg",
      "prompt": "ten paper doors in a row, only one of them open with warm light spilling out, the rest shut. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat07.jpg",
      "prompt": "a row of five paper shopfronts, one with its paper shutters pulled down, dusk light. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat08.jpg",
      "prompt": "three paper objects on a pedestal under a spotlight: a paper hand holding a coin, a paper price tag, a paper jar. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat09.jpg",
      "prompt": "a paper robot standing at an empty paper shop counter, no customers, a bell on the counter. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat10.jpg",
      "prompt": "a single paper sheet with stacked paper bars of different lengths, a paper pencil beside it, overhead view, crisp shadows. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat11.jpg",
      "prompt": "a paper see-saw perfectly balanced with paper coins on one side and paper bills on the other. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat12.jpg",
      "prompt": "a paper figure at a small folding paper table at a weekend market, one paper customer arriving, warm light. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s6-myth-record-business-filings-few-real/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s6-myth-record-business-filings-few-real/beat13.jpg",
      "prompt": "a paper fork in a road, one path leading to a paper filing cabinet, the other to a paper figure waving. layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -444,72 +444,72 @@
    "script": "script-lab/fixed/t10-07.json",
    "pillar": "story",
    "slot": 7,
-   "job": "2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr",
+   "job": "2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr",
    "title": "Households on GLP-1 Drugs Cut Grocery Spending 5.3%. Who Feels It",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat01.jpg",
      "prompt": "a long crumpled grocery receipt lying on a supermarket checkout belt, harsh direct flash, items blurred around it, no readable text. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat02.jpg",
      "prompt": "a supermarket parking lot at night seen from above, rows of cars and trolleys under sodium lights, vast scale. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat03.jpg",
      "prompt": "a half-empty shopping trolley in a bright supermarket aisle, direct flash, slightly crooked framing. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat04.jpg",
      "prompt": "a large modern kitchen fridge open with only a few items inside, cold light spilling out, direct flash. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat05.jpg",
      "prompt": "a supermarket snack aisle with gaps on the shelves, a single bag left on the bottom shelf, fluorescent and flash. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat06.jpg",
      "prompt": "a shopper's hand returning a large family-size box to a shelf and picking a small one, an invented adult not based on any real person, forties, knit cardigan sleeve visible, face out of frame. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat07.jpg",
      "prompt": "a market stall overflowing with fresh fruit under a striped awning, a hand reaching in, afternoon light, flash fill. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat08.jpg",
      "prompt": "a row of small single-serve containers lined up on a deli counter, direct flash, macro. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat09.jpg",
      "prompt": "a home baker at a market table arranging tiny boxed portions, an invented adult not based on any real person, fifties, flour-dusted apron, expression: thoughtful. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat10.jpg",
      "prompt": "close-up of a finger pointing at a shelf tag in a supermarket, the tag out of focus, flash, crooked framing. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat11.jpg",
      "prompt": "a small chalkboard-free price card next to a tray of mini portions at a caf\u00e9 counter, morning light, people blurred behind. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat12.jpg",
      "prompt": "a person in a supermarket aisle comparing two products in their hands, an invented adult not based on any real person, twenties, denim jacket, expression: focused. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s7-story-households-on-glp-1-drugs-cut-gr/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s7-story-households-on-glp-1-drugs-cut-gr/beat13.jpg",
      "prompt": "an empty supermarket at closing time, lights half off, one trolley left in the aisle, direct flash. 1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -518,72 +518,72 @@
    "script": "script-lab/fixed/t10-08.json",
    "pillar": "myth",
    "slot": 8,
-   "job": "2026-12-10-s8-myth-a-digital-dollar-under-new-us-la",
+   "job": "2026-12-11-s8-myth-a-digital-dollar-under-new-us-la",
    "title": "A Digital Dollar Under New US Law: What Sending Money Really Costs",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat01.jpg",
      "prompt": "light trails streaking across a dark world map from one continent to another, long exposure, deep black background. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat02.jpg",
      "prompt": "a busy money transfer counter at night seen through a rainy window, neon light streaks of passing traffic. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat03.jpg",
      "prompt": "a single glowing coin of light moving along a thin bright line through darkness, long exposure. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat04.jpg",
      "prompt": "a grand government building at night, long exposure light trails of cars sweeping past its steps. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat05.jpg",
      "prompt": "a vault door slightly open with warm light spilling out onto a dark floor, light trails circling it. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat06.jpg",
      "prompt": "a dark office with one desk lamp, piles of documents, a long exposure of a hand moving across the papers. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat07.jpg",
      "prompt": "an umbrella with no fabric, only the bare frame, standing in heavy rain at night, streetlight streaks. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat08.jpg",
      "prompt": "three separate toll booths on a dark highway at night, long exposure car light trails slowing through each. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat09.jpg",
      "prompt": "a bright light trail across a dark bridge, with two dim, congested ends where the trails bunch up. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat10.jpg",
      "prompt": "a person at a small table at night with a phone and a paper notepad, a calculator beside it, an invented adult not based on any real person, thirties, headscarf, expression: concentrating. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat11.jpg",
      "prompt": "three parallel light trails of different colours racing across a dark plain, long exposure. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat12.jpg",
      "prompt": "a freelancer at a laptop by a window at dawn, a city waking up behind, an invented adult not based on any real person, forties, cardigan, expression: calm. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s8-myth-a-digital-dollar-under-new-us-la/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s8-myth-a-digital-dollar-under-new-us-la/beat13.jpg",
      "prompt": "a single light trail ending gently at a small house with one lit window, long exposure, deep night. long exposure light painting, streaking lights in the dark, motion blur trails, deep black background, saturated color, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -592,72 +592,72 @@
    "script": "script-lab/fixed/t10-09.json",
    "pillar": "playbook",
    "slot": 9,
-   "job": "2026-12-10-s9-playbook-58-bought-secondhand-clothes-the",
+   "job": "2026-12-11-s9-playbook-58-bought-secondhand-clothes-the",
    "title": "58% Bought Secondhand Clothes. The 4 Numbers Behind a Real Reseller",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat01.jpg",
      "prompt": "a crowded thrift store rail packed with colourful jackets, warm afternoon light through the window, hands flicking through hangers. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat02.jpg",
      "prompt": "an outdoor flea market street from above, hundreds of colourful clothing stalls, saturated colour, wide. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 3,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat03.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat03.jpg",
      "prompt": "a phone on a small tripod filming a jacket held up to the camera in a bright bedroom, ring light glow, face out of frame. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat04.jpg",
      "prompt": "four colourful price tags laid out in a row on a wooden table, no readable text, warm light. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat05.jpg",
      "prompt": "a hand paying coins across a thrift shop counter for a folded denim jacket, saturated colour. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat06.jpg",
      "prompt": "a pair of scissors cutting a slice off a paper price tag, macro, bright colour. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat07.jpg",
      "prompt": "a stack of mailer bags, tape and a small scale on a cluttered table, afternoon light. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat08.jpg",
      "prompt": "a single jacket left alone on an otherwise empty clothing rail in a bright room, long shadow. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat09.jpg",
      "prompt": "a reseller at a packing table folding a jacket into a mailer, an invented adult not based on any real person, thirties, bright yellow beanie, expression: satisfied. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat10.jpg",
      "prompt": "a wall calendar beside a clothing rail, a pencil line running across many weeks, daylight. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat11.jpg",
      "prompt": "five items of clothing laid flat on a bed and photographed from above, colourful, phone in the corner of the frame. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat12.jpg",
      "prompt": "a person at a market stall holding up one item and smiling at a customer, an invented adult not based on any real person, fifties, colourful scarf, expression: warm. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s9-playbook-58-bought-secondhand-clothes-the/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s9-playbook-58-bought-secondhand-clothes-the/beat13.jpg",
      "prompt": "a tidy rail of sorted clothes by colour at golden hour, a single empty hanger in front. vivid street market photography, saturated color, crowded stalls without readable faces, warm afternoon light, candid framing, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
@@ -666,67 +666,67 @@
    "script": "script-lab/fixed/t10-10.json",
    "pillar": "psychology",
    "slot": 10,
-   "job": "2026-12-10-s10-psychology-brands-buy-videos-not-followers",
+   "job": "2026-12-11-s10-psychology-brands-buy-videos-not-followers",
    "title": "Brands Buy Videos, Not Followers: How UGC Deals Actually Work",
    "beats": [
     {
      "beat": 1,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat01.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat01.jpg",
      "prompt": "a phone on a small tripod pointed at a product on a kitchen counter, ring light glowing, nobody in frame, morning window light. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 2,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat02.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat02.jpg",
      "prompt": "hands unboxing a plain unbranded skincare bottle in front of a phone camera, macro, soft light, an invented adult not based on any real person, twenties, painted nails, face out of frame. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 4,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat04.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat04.jpg",
      "prompt": "a billboard at night on a city street showing a blurred vertical frame of hands holding a product, wet street reflections. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 5,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat05.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat05.jpg",
      "prompt": "a neat desk with a printed brief, a phone, a small product and a clock, top-down, clean light. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 6,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat06.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat06.jpg",
      "prompt": "three phones in a row on a table, each standing on a small stand, soft ring light reflections. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 7,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat07.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat07.jpg",
      "prompt": "a desk calendar with a span of weeks highlighted in yellow marker, phone resting on it, shallow focus. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 8,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat08.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat08.jpg",
      "prompt": "a hand holding a key over a phone lying on a table, macro, warm light. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 9,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat09.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat09.jpg",
      "prompt": "a person reading a contract on a laptop at night, finger on the trackpad, an invented adult not based on any real person, thirties, glasses, expression: skeptical. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 10,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat10.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat10.jpg",
      "prompt": "a small paper tag tied with string to a phone, blank tag, macro, soft studio light. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 11,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat11.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat11.jpg",
      "prompt": "a person filming themselves using a kitchen gadget in a bright small kitchen, an invented adult not based on any real person, forties, rolled sleeves, expression: playful. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 12,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat12.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat12.jpg",
      "prompt": "a single printed page with three short paragraphs out of focus, a pen across it, morning light. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     },
     {
      "beat": 13,
-     "file": "/home/user/quiet-money/production/cache/flow/2026-12-10/2026-12-10-s10-psychology-brands-buy-videos-not-followers/beat13.jpg",
+     "file": "/home/user/quiet-money/production/cache/flow/2026-12-11/2026-12-11-s10-psychology-brands-buy-videos-not-followers/beat13.jpg",
      "prompt": "a quiet home studio at dusk, ring light switched off, a phone resting face down, calm. bright phone-camera lifestyle photography, soft ring light glow, clean small home studio, candid vertical framing, natural skin texture, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]

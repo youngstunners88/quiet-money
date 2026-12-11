@@ -28,8 +28,8 @@
       "visual": "a vault door slightly open with warm light spilling out onto a dark floor, light trails circling it"
     },
     {
-      "say": "Regulators are still writing the rules. Full effect comes by January 2027 at the latest.",
-      "callout": "RULES IN PROGRESS",
+      "say": "Regulators have been writing the rules, and the law takes full effect in January 2027.",
+      "callout": "IN FORCE JAN 2027",
       "visual": "a dark office with one desk lamp, piles of documents, a long exposure of a hand moving across the papers"
     },
     {
@@ -69,7 +69,7 @@
     }
   ],
   "caption": "What did your last money transfer really cost, all in?\n\n#remittance #stablecoin #money #freelancer #personalfinance",
-  "description": "World Bank Remittance Prices Worldwide, Q1 2025: the global average cost of sending $200 was 6.49%. GENIUS Act, signed July 18, 2025: payment stablecoin issuers must hold 1:1 reserves in cash, deposits and short-term US Treasuries and publish monthly reserve reports; stablecoins are not deposit-insured. Implementing rules are still being written in 2026. General education, not financial advice; no recommendation to buy or hold any asset.",
+  "description": "World Bank Remittance Prices Worldwide, Q1 2025: the global average cost of sending $200 was 6.49%. GENIUS Act, signed July 18, 2025: payment stablecoin issuers must hold 1:1 reserves in cash, deposits and short-term US Treasuries and publish monthly reserve reports; stablecoins are not deposit-insured. The Act takes effect January 18, 2027 (18 months after enactment); the OCC's final implementing rule (October 2026) is effective the same day. General education, not financial advice; no recommendation to buy or hold any asset.",
   "hashtags": [
     "#remittance",
     "#stablecoin",
@@ -96,8 +96,8 @@
       "basis": "GENIUS Act text"
     },
     {
-      "claim": "Takes effect the earlier of 18 months after enactment or 120 days after final rules (January 2027 at the latest)",
-      "basis": "GENIUS Act effective-date section (VERIFY)"
+      "claim": "Takes effect January 18, 2027 (earlier of 18 months after enactment or 120 days after final rules); OCC final rule effective the same day (checked 2026-12-11)",
+      "basis": "GENIUS Act sec. 20; Federal Register 2026-21706"
     }
   ],
   "source": "human",

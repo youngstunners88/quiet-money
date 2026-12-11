@@ -8,13 +8,13 @@
       "visual": "a narrow crawlspace under a house lit by one hanging work lamp, a pipe wrench resting on old copper pipes, dust in the beam, extreme low angle"
     },
     {
-      "say": "The Labor Department projects about eighty one thousand electrician openings a year through 2034.",
-      "callout": "81,000 / YEAR",
+      "say": "The Labor Department projects about seventy three thousand electrician openings a year through 2035.",
+      "callout": "73,000 / YEAR",
       "visual": "an endless row of electrical panels in a bright corridor, doors open, wires neatly dressed, vanishing point, cold white light"
     },
     {
-      "say": "Plumbers, about forty four thousand a year. Heating and cooling techs, about forty thousand.",
-      "callout": "44K · 40K",
+      "say": "Plumbers, about forty two thousand a year. Heating and cooling techs, about forty thousand.",
+      "callout": "42K · 40K",
       "visual": "rooftop HVAC units on a flat roof at dusk, steam rising, city lights behind, wide"
     },
     {
@@ -23,7 +23,7 @@
       "visual": "a worn leather tool belt hanging on a hook in an empty workshop, afternoon light through a dusty window"
     },
     {
-      "say": "Then add data centers. In a 2026 survey of eighteen hundred contractors, fifty eight percent said those projects pull workers away.",
+      "say": "Then add data centers. In a 2026 contractor survey, fifty eight percent of firms that felt their effect said they raised competition for skilled workers.",
       "callout": "58% FEEL IT",
       "visual": "a massive windowless data center building under construction at night, cranes and work lights, tiny figures of workers for scale"
     },
@@ -69,7 +69,7 @@
     }
   ],
   "caption": "Would you trade four years of training for work AI can't do?\n\n#trades #electrician #plumber #careers #money",
-  "description": "US Bureau of Labor Statistics Occupational Outlook, 2024-34: about 81,000 openings a year for electricians, about 44,000 for plumbers, pipefitters and steamfitters, about 40,100 for HVAC mechanics (VERIFY each on bls.gov). AGC and NCCER 2026 workforce survey (1,830 firms): 58% say data center projects raise competition for workers. Electrician apprenticeship is typically 4-5 years. General education, not career or financial advice.",
+  "description": "US Bureau of Labor Statistics Occupational Outlook Handbook, 2025-35 projections: about 72,700 openings a year for electricians, about 42,000 for plumbers, pipefitters and steamfitters, about 40,600 for HVAC mechanics and installers; many openings replace workers who retire or leave. AGC and NCCER 2026 Workforce Survey (1,830 responses, Jul-Aug 2026): among firms reporting on the workforce effects of data center projects, 58% say those projects increased competition for skilled workers. Electrician apprenticeships typically last 4-5 years and are paid. General education, not career or financial advice.",
   "hashtags": [
     "#trades",
     "#electrician",
@@ -80,24 +80,24 @@
   "first_comment": "Would you trade four years of training for work AI can't do?",
   "facts": [
     {
-      "claim": "About 81,000 electrician openings a year, 2024-34",
-      "basis": "BLS Occupational Outlook Handbook, Electricians"
+      "claim": "About 72,700 electrician openings a year, 2025-35 (checked 2026-12-11)",
+      "basis": "BLS OOH, Electricians, Job Outlook"
     },
     {
-      "claim": "About 44,000 plumber/pipefitter openings a year",
+      "claim": "About 42,000 plumber/pipefitter/steamfitter openings a year, 2025-35 (checked 2026-12-11)",
       "basis": "BLS OOH, Plumbers, Pipefitters, and Steamfitters"
     },
     {
-      "claim": "About 40,100 HVAC openings a year (VERIFY on bls.gov)",
-      "basis": "BLS OOH, HVAC mechanics; HR Dive summary"
+      "claim": "About 40,600 HVAC openings a year, 2025-35 (checked 2026-12-11)",
+      "basis": "BLS OOH, HVAC mechanics and installers"
     },
     {
-      "claim": "Most openings come from workers who retire or leave the occupation",
-      "basis": "BLS OOH projections note"
+      "claim": "Many openings come from workers who retire or leave the occupation",
+      "basis": "BLS OOH Job Outlook wording"
     },
     {
-      "claim": "58% of firms say data center projects raise competition for workers (1,830 respondents, Jul-Aug 2026)",
-      "basis": "AGC and NCCER 2026 Workforce Survey"
+      "claim": "58% of firms reporting on data-center workforce effects say those projects increased competition for skilled workers (217 answered; 1,830 total responses)",
+      "basis": "AGC-NCCER 2026 Workforce Survey Results, Q22, and Survey Analysis"
     },
     {
       "claim": "Electrician apprenticeship usually 4-5 years, paid",

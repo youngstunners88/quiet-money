@@ -8,8 +8,8 @@
       "visual": "a towering stack of paper application forms reaching up past the frame, a tiny paper figure at the bottom looking up, layered paper shadows"
     },
     {
-      "say": "The Census Bureau counted about five and a half million new business applications.",
-      "callout": "5.5 MILLION",
+      "say": "The Census Bureau counted about five point seven million new business applications.",
+      "callout": "5.7 MILLION",
       "visual": "an aerial paper map of a country covered in thousands of tiny paper shopfront pop-ups, vast scale"
     },
     {
@@ -28,8 +28,8 @@
       "visual": "a single paper form blowing away across an empty paper landscape in the wind, long drop shadow"
     },
     {
-      "say": "Census tracks how many applications become businesses with payroll within a year. Historically, about one in ten.",
-      "callout": "1 IN 10",
+      "say": "Census tracks how many applications become businesses with payroll within a year. Lately, about six in a hundred.",
+      "callout": "6 IN 100",
       "visual": "ten paper doors in a row, only one of them open with warm light spilling out, the rest shut"
     },
     {
@@ -69,7 +69,7 @@
     }
   ],
   "caption": "File first, or find your first customer first?\n\n#smallbusiness #entrepreneur #solopreneur #money #business",
-  "description": "US Census Bureau Business Formation Statistics: about 5.6 million business applications in 2025, a record (VERIFY the annual total on census.gov/econ/bfs). Census projects historically about 1 in 10 applications become employer businesses within four quarters (VERIFY). SBA Office of Advocacy: about 4 in 5 US small businesses have no employees. BLS Business Employment Dynamics: about 1 in 5 new establishments close in the first year. General education, not financial advice.",
+  "description": "US Census Bureau Business Formation Statistics: 5,671,836 business applications in 2025, the most since the series began in 2005. Of 2022 applications, 5.9% became employer businesses within four quarters (the latest complete count); Census projects about 5.5% for 2025. SBA Office of Advocacy: about 4 in 5 US small businesses have no employees. BLS Business Employment Dynamics: about 1 in 5 new establishments close in the first year. General education, not financial advice.",
   "hashtags": [
     "#smallbusiness",
     "#entrepreneur",
@@ -80,12 +80,12 @@
   "first_comment": "File first, or find your first customer first?",
   "facts": [
     {
-      "claim": "About 5.6 million business applications in 2025, a record (VERIFY exact annual total)",
-      "basis": "Census Bureau Business Formation Statistics"
+      "claim": "5,671,836 business applications in 2025, a record since 2005 (checked 2026-12-11)",
+      "basis": "Census BFS, BA_BA series, sum of NSA months"
     },
     {
-      "claim": "About 1 in 10 applications become employer businesses within 4 quarters (VERIFY)",
-      "basis": "Census BFS projected business formations"
+      "claim": "5.9% of 2022 applications became employer businesses within 4 quarters; 5.5% projected for 2025",
+      "basis": "Census BFS, BF4Q / SBF4Q series"
     },
     {
       "claim": "About 4 in 5 US small businesses have no employees",
