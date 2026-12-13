@@ -9440,3 +9440,15 @@
 {"day": "2026-12-06", "t": "2026-12-06T07:07:12Z", "provider": "edge", "unit": "chars", "amount": 1095, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T07:09:21Z", "provider": "edge", "unit": "chars", "amount": 1053, "usd": 0.0, "job": null}
 {"day": "2026-12-06", "t": "2026-12-06T07:11:37Z", "provider": "edge", "unit": "chars", "amount": 1053, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:06:26Z", "provider": "edge", "unit": "chars", "amount": 62, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:08:11Z", "provider": "edge", "unit": "chars", "amount": 890, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:09:09Z", "provider": "edge", "unit": "chars", "amount": 1010, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:10:37Z", "provider": "edge", "unit": "chars", "amount": 1012, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:11:45Z", "provider": "edge", "unit": "chars", "amount": 1032, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:12:49Z", "provider": "edge", "unit": "chars", "amount": 1134, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:14:20Z", "provider": "edge", "unit": "chars", "amount": 967, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:15:37Z", "provider": "edge", "unit": "chars", "amount": 1084, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:18:11Z", "provider": "edge", "unit": "chars", "amount": 995, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:19:49Z", "provider": "edge", "unit": "chars", "amount": 994, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:21:02Z", "provider": "edge", "unit": "chars", "amount": 900, "usd": 0.0, "job": null}
+{"day": "2026-12-13", "t": "2026-12-13T04:22:16Z", "provider": "edge", "unit": "chars", "amount": 1047, "usd": 0.0, "job": null}
