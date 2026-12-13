@@ -1,0 +1,952 @@
+{
+ "provider": "edge",
+ "seconds": 61.82,
+ "words": [
+  {
+   "w": "In 1920",
+   "start": 0.077,
+   "end": 0.91
+  },
+  {
+   "w": "a",
+   "start": 1.118,
+   "end": 1.162
+  },
+  {
+   "w": "man",
+   "start": 1.162,
+   "end": 1.425
+  },
+  {
+   "w": "in",
+   "start": 1.425,
+   "end": 1.502
+  },
+  {
+   "w": "Boston",
+   "start": 1.513,
+   "end": 1.963
+  },
+  {
+   "w": "promised",
+   "start": 1.963,
+   "end": 2.335
+  },
+  {
+   "w": "investors",
+   "start": 2.336,
+   "end": 2.763
+  },
+  {
+   "w": "a",
+   "start": 2.774,
+   "end": 2.807
+  },
+  {
+   "w": "50 percent",
+   "start": 2.818,
+   "end": 3.564
+  },
+  {
+   "w": "return",
+   "start": 3.575,
+   "end": 4.024
+  },
+  {
+   "w": "in",
+   "start": 4.145,
+   "end": 4.232
+  },
+  {
+   "w": "45 days",
+   "start": 4.243,
+   "end": 5.263
+  },
+  {
+   "w": "Charles",
+   "start": 5.625,
+   "end": 5.866
+  },
+  {
+   "w": "Ponzi's",
+   "start": 5.866,
+   "end": 6.25
+  },
+  {
+   "w": "firm",
+   "start": 6.25,
+   "end": 6.623
+  },
+  {
+   "w": "was",
+   "start": 6.798,
+   "end": 6.941
+  },
+  {
+   "w": "the",
+   "start": 6.952,
+   "end": 7.039
+  },
+  {
+   "w": "Securities",
+   "start": 7.039,
+   "end": 7.522
+  },
+  {
+   "w": "Exchange",
+   "start": 7.522,
+   "end": 7.895
+  },
+  {
+   "w": "Company",
+   "start": 7.895,
+   "end": 8.246
+  },
+  {
+   "w": "The",
+   "start": 8.607,
+   "end": 8.673
+  },
+  {
+   "w": "pitch",
+   "start": 8.673,
+   "end": 8.947
+  },
+  {
+   "w": "was",
+   "start": 8.958,
+   "end": 9.134
+  },
+  {
+   "w": "international",
+   "start": 9.145,
+   "end": 9.715
+  },
+  {
+   "w": "postal",
+   "start": 9.715,
+   "end": 10.153
+  },
+  {
+   "w": "reply",
+   "start": 10.164,
+   "end": 10.57
+  },
+  {
+   "w": "coupons",
+   "start": 10.57,
+   "end": 11.25
+  },
+  {
+   "w": "Buy",
+   "start": 11.623,
+   "end": 11.7
+  },
+  {
+   "w": "them",
+   "start": 11.7,
+   "end": 11.82
+  },
+  {
+   "w": "cheap",
+   "start": 11.82,
+   "end": 12.018
+  },
+  {
+   "w": "abroad",
+   "start": 12.018,
+   "end": 12.368
+  },
+  {
+   "w": "redeem",
+   "start": 12.752,
+   "end": 13.037
+  },
+  {
+   "w": "them",
+   "start": 13.037,
+   "end": 13.18
+  },
+  {
+   "w": "for",
+   "start": 13.18,
+   "end": 13.289
+  },
+  {
+   "w": "more",
+   "start": 13.289,
+   "end": 13.553
+  },
+  {
+   "w": "in",
+   "start": 13.553,
+   "end": 13.629
+  },
+  {
+   "w": "America",
+   "start": 13.64,
+   "end": 14.156
+  },
+  {
+   "w": "The",
+   "start": 14.507,
+   "end": 14.561
+  },
+  {
+   "w": "coupons",
+   "start": 14.561,
+   "end": 15.077
+  },
+  {
+   "w": "were",
+   "start": 15.088,
+   "end": 15.307
+  },
+  {
+   "w": "real",
+   "start": 15.307,
+   "end": 15.691
+  },
+  {
+   "w": "but",
+   "start": 16.064,
+   "end": 16.162
+  },
+  {
+   "w": "the",
+   "start": 16.173,
+   "end": 16.261
+  },
+  {
+   "w": "profit",
+   "start": 16.272,
+   "end": 16.601
+  },
+  {
+   "w": "on",
+   "start": 16.612,
+   "end": 16.732
+  },
+  {
+   "w": "each",
+   "start": 16.864,
+   "end": 17.05
+  },
+  {
+   "w": "one",
+   "start": 17.05,
+   "end": 17.314
+  },
+  {
+   "w": "was",
+   "start": 17.555,
+   "end": 17.686
+  },
+  {
+   "w": "a",
+   "start": 17.686,
+   "end": 17.73
+  },
+  {
+   "w": "fraction",
+   "start": 17.73,
+   "end": 18.202
+  },
+  {
+   "w": "of",
+   "start": 18.202,
+   "end": 18.257
+  },
+  {
+   "w": "a",
+   "start": 18.257,
+   "end": 18.3
+  },
+  {
+   "w": "penny",
+   "start": 18.311,
+   "end": 18.651
+  },
+  {
+   "w": "So",
+   "start": 19.024,
+   "end": 19.178
+  },
+  {
+   "w": "how",
+   "start": 19.178,
+   "end": 19.276
+  },
+  {
+   "w": "did",
+   "start": 19.276,
+   "end": 19.353
+  },
+  {
+   "w": "he",
+   "start": 19.353,
+   "end": 19.43
+  },
+  {
+   "w": "pay",
+   "start": 19.43,
+   "end": 19.66
+  },
+  {
+   "w": "the",
+   "start": 19.66,
+   "end": 19.726
+  },
+  {
+   "w": "promised",
+   "start": 19.726,
+   "end": 20.066
+  },
+  {
+   "w": "return",
+   "start": 20.066,
+   "end": 20.428
+  },
+  {
+   "w": "He",
+   "start": 20.768,
+   "end": 20.822
+  },
+  {
+   "w": "paid",
+   "start": 20.822,
+   "end": 21.162
+  },
+  {
+   "w": "early",
+   "start": 21.239,
+   "end": 21.469
+  },
+  {
+   "w": "investors",
+   "start": 21.469,
+   "end": 21.908
+  },
+  {
+   "w": "with",
+   "start": 21.919,
+   "end": 22.05
+  },
+  {
+   "w": "money",
+   "start": 22.05,
+   "end": 22.445
+  },
+  {
+   "w": "from",
+   "start": 22.445,
+   "end": 22.599
+  },
+  {
+   "w": "new",
+   "start": 22.599,
+   "end": 22.796
+  },
+  {
+   "w": "ones",
+   "start": 22.796,
+   "end": 23.235
+  },
+  {
+   "w": "That",
+   "start": 23.596,
+   "end": 23.739
+  },
+  {
+   "w": "method",
+   "start": 23.739,
+   "end": 24.035
+  },
+  {
+   "w": "is",
+   "start": 24.046,
+   "end": 24.123
+  },
+  {
+   "w": "now",
+   "start": 24.123,
+   "end": 24.375
+  },
+  {
+   "w": "called",
+   "start": 24.375,
+   "end": 24.539
+  },
+  {
+   "w": "a",
+   "start": 24.539,
+   "end": 24.572
+  },
+  {
+   "w": "Ponzi",
+   "start": 24.583,
+   "end": 24.923
+  },
+  {
+   "w": "scheme",
+   "start": 24.934,
+   "end": 25.34
+  },
+  {
+   "w": "By",
+   "start": 25.713,
+   "end": 25.844
+  },
+  {
+   "w": "July 1920",
+   "start": 25.844,
+   "end": 26.787
+  },
+  {
+   "w": "the",
+   "start": 27.039,
+   "end": 27.138
+  },
+  {
+   "w": "company",
+   "start": 27.138,
+   "end": 27.456
+  },
+  {
+   "w": "had",
+   "start": 27.467,
+   "end": 27.588
+  },
+  {
+   "w": "taken",
+   "start": 27.588,
+   "end": 27.906
+  },
+  {
+   "w": "in",
+   "start": 27.917,
+   "end": 27.993
+  },
+  {
+   "w": "almost",
+   "start": 28.004,
+   "end": 28.432
+  },
+  {
+   "w": "ten",
+   "start": 28.443,
+   "end": 28.728
+  },
+  {
+   "w": "million",
+   "start": 28.728,
+   "end": 29.068
+  },
+  {
+   "w": "dollars",
+   "start": 29.079,
+   "end": 29.452
+  },
+  {
+   "w": "from",
+   "start": 29.452,
+   "end": 29.627
+  },
+  {
+   "w": "thousands",
+   "start": 29.638,
+   "end": 30.077
+  },
+  {
+   "w": "of",
+   "start": 30.077,
+   "end": 30.143
+  },
+  {
+   "w": "people",
+   "start": 30.154,
+   "end": 30.548
+  },
+  {
+   "w": "The",
+   "start": 30.91,
+   "end": 30.954
+  },
+  {
+   "w": "Boston",
+   "start": 30.954,
+   "end": 31.316
+  },
+  {
+   "w": "Post",
+   "start": 31.327,
+   "end": 31.667
+  },
+  {
+   "w": "questioned",
+   "start": 31.678,
+   "end": 32.116
+  },
+  {
+   "w": "the",
+   "start": 32.116,
+   "end": 32.16
+  },
+  {
+   "w": "numbers",
+   "start": 32.16,
+   "end": 32.675
+  },
+  {
+   "w": "He",
+   "start": 33.026,
+   "end": 33.092
+  },
+  {
+   "w": "agreed",
+   "start": 33.092,
+   "end": 33.443
+  },
+  {
+   "w": "to",
+   "start": 33.443,
+   "end": 33.52
+  },
+  {
+   "w": "pause",
+   "start": 33.52,
+   "end": 33.936
+  },
+  {
+   "w": "new",
+   "start": 33.936,
+   "end": 34.145
+  },
+  {
+   "w": "deposits",
+   "start": 34.156,
+   "end": 34.649
+  },
+  {
+   "w": "for",
+   "start": 34.649,
+   "end": 34.792
+  },
+  {
+   "w": "an",
+   "start": 34.792,
+   "end": 34.836
+  },
+  {
+   "w": "audit",
+   "start": 34.846,
+   "end": 35.186
+  },
+  {
+   "w": "The",
+   "start": 35.537,
+   "end": 35.625
+  },
+  {
+   "w": "audit",
+   "start": 35.625,
+   "end": 35.932
+  },
+  {
+   "w": "found",
+   "start": 35.932,
+   "end": 36.206
+  },
+  {
+   "w": "his",
+   "start": 36.217,
+   "end": 36.316
+  },
+  {
+   "w": "obligations",
+   "start": 36.316,
+   "end": 36.952
+  },
+  {
+   "w": "exceeded",
+   "start": 37.039,
+   "end": 37.489
+  },
+  {
+   "w": "his",
+   "start": 37.5,
+   "end": 37.61
+  },
+  {
+   "w": "assets",
+   "start": 37.621,
+   "end": 38.191
+  },
+  {
+   "w": "by",
+   "start": 38.311,
+   "end": 38.454
+  },
+  {
+   "w": "about",
+   "start": 38.465,
+   "end": 38.739
+  },
+  {
+   "w": "three",
+   "start": 38.805,
+   "end": 39.189
+  },
+  {
+   "w": "million",
+   "start": 39.189,
+   "end": 39.572
+  },
+  {
+   "w": "dollars",
+   "start": 39.572,
+   "end": 40.11
+  },
+  {
+   "w": "Investors",
+   "start": 40.461,
+   "end": 40.899
+  },
+  {
+   "w": "who",
+   "start": 40.899,
+   "end": 40.965
+  },
+  {
+   "w": "got",
+   "start": 40.965,
+   "end": 41.162
+  },
+  {
+   "w": "money",
+   "start": 41.162,
+   "end": 41.524
+  },
+  {
+   "w": "back",
+   "start": 41.524,
+   "end": 41.82
+  },
+  {
+   "w": "in",
+   "start": 41.82,
+   "end": 41.908
+  },
+  {
+   "w": "the",
+   "start": 41.908,
+   "end": 41.974
+  },
+  {
+   "w": "end",
+   "start": 41.985,
+   "end": 42.423
+  },
+  {
+   "w": "recovered",
+   "start": 42.566,
+   "end": 42.961
+  },
+  {
+   "w": "about",
+   "start": 42.961,
+   "end": 43.18
+  },
+  {
+   "w": "37 cents",
+   "start": 43.18,
+   "end": 44.156
+  },
+  {
+   "w": "on",
+   "start": 44.156,
+   "end": 44.221
+  },
+  {
+   "w": "the",
+   "start": 44.232,
+   "end": 44.287
+  },
+  {
+   "w": "dollar",
+   "start": 44.287,
+   "end": 44.682
+  },
+  {
+   "w": "after",
+   "start": 45.088,
+   "end": 45.241
+  },
+  {
+   "w": "years",
+   "start": 45.252,
+   "end": 45.537
+  },
+  {
+   "w": "of",
+   "start": 45.537,
+   "end": 45.592
+  },
+  {
+   "w": "court",
+   "start": 45.592,
+   "end": 45.822
+  },
+  {
+   "w": "work",
+   "start": 45.833,
+   "end": 46.14
+  },
+  {
+   "w": "The",
+   "start": 46.502,
+   "end": 46.546
+  },
+  {
+   "w": "psychology",
+   "start": 46.546,
+   "end": 47.292
+  },
+  {
+   "w": "is",
+   "start": 47.303,
+   "end": 47.401
+  },
+  {
+   "w": "the",
+   "start": 47.412,
+   "end": 47.478
+  },
+  {
+   "w": "promise",
+   "start": 47.478,
+   "end": 48.081
+  },
+  {
+   "w": "A",
+   "start": 48.443,
+   "end": 48.564
+  },
+  {
+   "w": "big",
+   "start": 48.575,
+   "end": 48.98
+  },
+  {
+   "w": "fast",
+   "start": 49.221,
+   "end": 49.572
+  },
+  {
+   "w": "number",
+   "start": 49.583,
+   "end": 49.89
+  },
+  {
+   "w": "makes",
+   "start": 50.132,
+   "end": 50.351
+  },
+  {
+   "w": "people",
+   "start": 50.351,
+   "end": 50.658
+  },
+  {
+   "w": "stop",
+   "start": 50.658,
+   "end": 51.031
+  },
+  {
+   "w": "checking",
+   "start": 51.042,
+   "end": 51.316
+  },
+  {
+   "w": "the",
+   "start": 51.327,
+   "end": 51.371
+  },
+  {
+   "w": "mechanism",
+   "start": 51.371,
+   "end": 51.864
+  },
+  {
+   "w": "Test",
+   "start": 52.204,
+   "end": 52.445
+  },
+  {
+   "w": "any",
+   "start": 52.566,
+   "end": 52.708
+  },
+  {
+   "w": "pitch",
+   "start": 52.708,
+   "end": 53.158
+  },
+  {
+   "w": "with",
+   "start": 53.169,
+   "end": 53.333
+  },
+  {
+   "w": "one",
+   "start": 53.344,
+   "end": 53.629
+  },
+  {
+   "w": "question",
+   "start": 53.64,
+   "end": 54.09
+  },
+  {
+   "w": "where",
+   "start": 54.583,
+   "end": 54.671
+  },
+  {
+   "w": "does",
+   "start": 54.671,
+   "end": 54.781
+  },
+  {
+   "w": "the",
+   "start": 54.781,
+   "end": 54.846
+  },
+  {
+   "w": "return",
+   "start": 54.857,
+   "end": 55.153
+  },
+  {
+   "w": "come",
+   "start": 55.164,
+   "end": 55.351
+  },
+  {
+   "w": "from",
+   "start": 55.362,
+   "end": 55.603
+  },
+  {
+   "w": "and",
+   "start": 55.954,
+   "end": 56.02
+  },
+  {
+   "w": "who",
+   "start": 56.031,
+   "end": 56.173
+  },
+  {
+   "w": "pays",
+   "start": 56.173,
+   "end": 56.48
+  },
+  {
+   "w": "it",
+   "start": 56.48,
+   "end": 56.623
+  },
+  {
+   "w": "If",
+   "start": 56.974,
+   "end": 57.05
+  },
+  {
+   "w": "the",
+   "start": 57.061,
+   "end": 57.149
+  },
+  {
+   "w": "honest",
+   "start": 57.149,
+   "end": 57.456
+  },
+  {
+   "w": "answer",
+   "start": 57.456,
+   "end": 57.763
+  },
+  {
+   "w": "is",
+   "start": 57.763,
+   "end": 57.884
+  },
+  {
+   "w": "new",
+   "start": 57.884,
+   "end": 58.114
+  },
+  {
+   "w": "investors",
+   "start": 58.114,
+   "end": 58.717
+  },
+  {
+   "w": "don't",
+   "start": 58.794,
+   "end": 58.969
+  },
+  {
+   "w": "join",
+   "start": 58.969,
+   "end": 59.254
+  },
+  {
+   "w": "A",
+   "start": 59.616,
+   "end": 59.66
+  },
+  {
+   "w": "real",
+   "start": 59.66,
+   "end": 59.901
+  },
+  {
+   "w": "return",
+   "start": 59.901,
+   "end": 60.34
+  },
+  {
+   "w": "has",
+   "start": 60.515,
+   "end": 60.702
+  },
+  {
+   "w": "a",
+   "start": 60.702,
+   "end": 60.746
+  },
+  {
+   "w": "source",
+   "start": 60.746,
+   "end": 61.075
+  },
+  {
+   "w": "you",
+   "start": 61.075,
+   "end": 61.151
+  },
+  {
+   "w": "can",
+   "start": 61.151,
+   "end": 61.25
+  },
+  {
+   "w": "name",
+   "start": 61.261,
+   "end": 61.513
+  }
+ ],
+ "text": "In 1920, a man in Boston promised investors a 50 percent return in 45 days. Charles Ponzi's firm was the Securities Exchange Company. The pitch was international postal reply coupons. Buy them cheap abroad, redeem them for more in America. The coupons were real, but the profit on each one was a fraction of a penny. So how did he pay the promised return? He paid early investors with money from new ones. That method is now called a Ponzi scheme. By July 1920, the company had taken in almost ten million dollars from thousands of people. The Boston Post questioned the numbers. He agreed to pause new deposits for an audit. The audit found his obligations exceeded his assets by about three million dollars. Investors who got money back in the end recovered about 37 cents on the dollar, after years of court work. The psychology is the promise. A big, fast number makes people stop checking the mechanism. Test any pitch with one question: where does the return come from, and who pays it? If the honest answer is new investors, don't join. A real return has a source you can name."
+}
