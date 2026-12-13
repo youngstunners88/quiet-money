@@ -27,6 +27,7 @@
 | **remotion-dev/remotion** (`npx create-video@latest`) | Phase 2: motion | React video for animated number counters/charts in the math pillar; adds Node render stack to CI |
 | **HeyGen API** (video catalog, edit scenes) | Phase 3: avatar/presenter | Paid per minute; not needed for a faceless format yet |
 | heygen-com/liveavatar-gpt-live-demos | Phase 3 | Live avatars: not part of the short-form pipeline |
+| **QwenLM/Qwen-SVG** (arXiv 2612.15631) | Vector lane trial (SVG drawing, timed motion, synthesized speech in one file) | Pending intake, 2026-12-13: README read through the public web only; repo code, licence and weights not readable from this session. Skill `faceless-qwen-svg`; no install. Trial test is in the skill. |
 | Bingeljell/image-to-3dlab | Phase 2 | Image → 3D/depth for 2.5D parallax shots from stills (cheap motion upgrade) |
 | Veo 3.1 (via Gemini API) | Phase 2 | Text/image → short clips for hook shots; paid |
 | transcriptx.ai | Phase 2 | Transcribe competitor/top videos for hook research |
