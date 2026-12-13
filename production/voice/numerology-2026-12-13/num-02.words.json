@@ -1,0 +1,957 @@
+{
+ "provider": "edge",
+ "seconds": 58.58,
+ "words": [
+  {
+   "w": "On",
+   "start": 0.066,
+   "end": 0.143
+  },
+  {
+   "w": "the",
+   "start": 0.143,
+   "end": 0.219
+  },
+  {
+   "w": "eighth",
+   "start": 0.23,
+   "end": 0.45
+  },
+  {
+   "w": "of",
+   "start": 0.45,
+   "end": 0.526
+  },
+  {
+   "w": "August",
+   "start": 0.537,
+   "end": 0.965
+  },
+  {
+   "w": "2008",
+   "start": 0.998,
+   "end": 1.689
+  },
+  {
+   "w": "Beijing",
+   "start": 1.908,
+   "end": 2.346
+  },
+  {
+   "w": "opened",
+   "start": 2.423,
+   "end": 2.653
+  },
+  {
+   "w": "the",
+   "start": 2.654,
+   "end": 2.708
+  },
+  {
+   "w": "Olympic",
+   "start": 2.708,
+   "end": 3.07
+  },
+  {
+   "w": "Games",
+   "start": 3.07,
+   "end": 3.377
+  },
+  {
+   "w": "at",
+   "start": 3.388,
+   "end": 3.476
+  },
+  {
+   "w": "8:08",
+   "start": 3.64,
+   "end": 4.43
+  },
+  {
+   "w": "in",
+   "start": 4.507,
+   "end": 4.594
+  },
+  {
+   "w": "the",
+   "start": 4.594,
+   "end": 4.638
+  },
+  {
+   "w": "evening",
+   "start": 4.649,
+   "end": 5.055
+  },
+  {
+   "w": "In",
+   "start": 5.406,
+   "end": 5.493
+  },
+  {
+   "w": "Cantonese",
+   "start": 5.493,
+   "end": 6.14
+  },
+  {
+   "w": "eight",
+   "start": 6.535,
+   "end": 6.787
+  },
+  {
+   "w": "is",
+   "start": 6.974,
+   "end": 7.149
+  },
+  {
+   "w": "baat",
+   "start": 7.149,
+   "end": 7.555
+  },
+  {
+   "w": "which",
+   "start": 7.807,
+   "end": 7.939
+  },
+  {
+   "w": "sounds",
+   "start": 7.939,
+   "end": 8.169
+  },
+  {
+   "w": "close",
+   "start": 8.169,
+   "end": 8.399
+  },
+  {
+   "w": "to",
+   "start": 8.41,
+   "end": 8.476
+  },
+  {
+   "w": "faat",
+   "start": 8.476,
+   "end": 8.882
+  },
+  {
+   "w": "the",
+   "start": 9.276,
+   "end": 9.364
+  },
+  {
+   "w": "word",
+   "start": 9.364,
+   "end": 9.616
+  },
+  {
+   "w": "for",
+   "start": 9.616,
+   "end": 9.726
+  },
+  {
+   "w": "prosperity",
+   "start": 9.726,
+   "end": 10.406
+  },
+  {
+   "w": "Many",
+   "start": 10.757,
+   "end": 10.987
+  },
+  {
+   "w": "outlets",
+   "start": 10.987,
+   "end": 11.36
+  },
+  {
+   "w": "at",
+   "start": 11.36,
+   "end": 11.403
+  },
+  {
+   "w": "the",
+   "start": 11.403,
+   "end": 11.458
+  },
+  {
+   "w": "time",
+   "start": 11.458,
+   "end": 11.875
+  },
+  {
+   "w": "described",
+   "start": 12.007,
+   "end": 12.456
+  },
+  {
+   "w": "the",
+   "start": 12.456,
+   "end": 12.511
+  },
+  {
+   "w": "start",
+   "start": 12.511,
+   "end": 12.84
+  },
+  {
+   "w": "time",
+   "start": 12.851,
+   "end": 13.257
+  },
+  {
+   "w": "as",
+   "start": 13.498,
+   "end": 13.629
+  },
+  {
+   "w": "deliberate",
+   "start": 13.629,
+   "end": 14.189
+  },
+  {
+   "w": "Treat",
+   "start": 14.539,
+   "end": 14.781
+  },
+  {
+   "w": "that",
+   "start": 14.781,
+   "end": 14.901
+  },
+  {
+   "w": "as",
+   "start": 14.901,
+   "end": 15.011
+  },
+  {
+   "w": "reported",
+   "start": 15.022,
+   "end": 15.471
+  },
+  {
+   "w": "not",
+   "start": 15.888,
+   "end": 16.107
+  },
+  {
+   "w": "proven",
+   "start": 16.107,
+   "end": 16.502
+  },
+  {
+   "w": "A",
+   "start": 16.842,
+   "end": 16.886
+  },
+  {
+   "w": "lucky",
+   "start": 16.897,
+   "end": 17.149
+  },
+  {
+   "w": "number",
+   "start": 17.149,
+   "end": 17.368
+  },
+  {
+   "w": "works",
+   "start": 17.379,
+   "end": 17.719
+  },
+  {
+   "w": "like",
+   "start": 17.73,
+   "end": 17.862
+  },
+  {
+   "w": "shared",
+   "start": 17.862,
+   "end": 18.18
+  },
+  {
+   "w": "shorthand",
+   "start": 18.191,
+   "end": 18.761
+  },
+  {
+   "w": "When",
+   "start": 19.123,
+   "end": 19.21
+  },
+  {
+   "w": "everyone",
+   "start": 19.211,
+   "end": 19.616
+  },
+  {
+   "w": "reads",
+   "start": 19.616,
+   "end": 19.868
+  },
+  {
+   "w": "the",
+   "start": 19.868,
+   "end": 19.956
+  },
+  {
+   "w": "same",
+   "start": 19.956,
+   "end": 20.241
+  },
+  {
+   "w": "meaning",
+   "start": 20.252,
+   "end": 20.559
+  },
+  {
+   "w": "a",
+   "start": 20.954,
+   "end": 21.02
+  },
+  {
+   "w": "date",
+   "start": 21.02,
+   "end": 21.327
+  },
+  {
+   "w": "carries",
+   "start": 21.338,
+   "end": 21.721
+  },
+  {
+   "w": "it",
+   "start": 21.721,
+   "end": 21.787
+  },
+  {
+   "w": "without",
+   "start": 21.787,
+   "end": 22.072
+  },
+  {
+   "w": "a",
+   "start": 22.083,
+   "end": 22.105
+  },
+  {
+   "w": "sales",
+   "start": 22.116,
+   "end": 22.522
+  },
+  {
+   "w": "pitch",
+   "start": 22.522,
+   "end": 23.004
+  },
+  {
+   "w": "So",
+   "start": 23.355,
+   "end": 23.454
+  },
+  {
+   "w": "what",
+   "start": 23.454,
+   "end": 23.542
+  },
+  {
+   "w": "can",
+   "start": 23.542,
+   "end": 23.607
+  },
+  {
+   "w": "the",
+   "start": 23.607,
+   "end": 23.662
+  },
+  {
+   "w": "Games",
+   "start": 23.673,
+   "end": 23.904
+  },
+  {
+   "w": "show",
+   "start": 23.904,
+   "end": 24.232
+  },
+  {
+   "w": "Reach",
+   "start": 24.572,
+   "end": 24.978
+  },
+  {
+   "w": "attention",
+   "start": 25.197,
+   "end": 25.724
+  },
+  {
+   "w": "and",
+   "start": 25.735,
+   "end": 25.822
+  },
+  {
+   "w": "confidence",
+   "start": 25.822,
+   "end": 26.502
+  },
+  {
+   "w": "on",
+   "start": 26.623,
+   "end": 26.71
+  },
+  {
+   "w": "a",
+   "start": 26.711,
+   "end": 26.743
+  },
+  {
+   "w": "global",
+   "start": 26.754,
+   "end": 27.105
+  },
+  {
+   "w": "stage",
+   "start": 27.116,
+   "end": 27.643
+  },
+  {
+   "w": "What",
+   "start": 28.004,
+   "end": 28.059
+  },
+  {
+   "w": "it",
+   "start": 28.059,
+   "end": 28.114
+  },
+  {
+   "w": "cannot",
+   "start": 28.114,
+   "end": 28.388
+  },
+  {
+   "w": "show",
+   "start": 28.388,
+   "end": 28.86
+  },
+  {
+   "w": "is",
+   "start": 29.013,
+   "end": 29.123
+  },
+  {
+   "w": "that",
+   "start": 29.123,
+   "end": 29.221
+  },
+  {
+   "w": "the",
+   "start": 29.221,
+   "end": 29.287
+  },
+  {
+   "w": "start",
+   "start": 29.287,
+   "end": 29.561
+  },
+  {
+   "w": "time",
+   "start": 29.561,
+   "end": 29.89
+  },
+  {
+   "w": "caused",
+   "start": 29.901,
+   "end": 30.263
+  },
+  {
+   "w": "the",
+   "start": 30.263,
+   "end": 30.34
+  },
+  {
+   "w": "decade",
+   "start": 30.34,
+   "end": 30.669
+  },
+  {
+   "w": "of",
+   "start": 30.669,
+   "end": 30.735
+  },
+  {
+   "w": "growth",
+   "start": 30.735,
+   "end": 31.118
+  },
+  {
+   "w": "that",
+   "start": 31.118,
+   "end": 31.272
+  },
+  {
+   "w": "followed",
+   "start": 31.272,
+   "end": 31.721
+  },
+  {
+   "w": "So",
+   "start": 32.083,
+   "end": 32.182
+  },
+  {
+   "w": "the",
+   "start": 32.182,
+   "end": 32.281
+  },
+  {
+   "w": "honest",
+   "start": 32.292,
+   "end": 32.577
+  },
+  {
+   "w": "claim",
+   "start": 32.577,
+   "end": 32.95
+  },
+  {
+   "w": "is",
+   "start": 33.059,
+   "end": 33.147
+  },
+  {
+   "w": "smaller",
+   "start": 33.158,
+   "end": 33.728
+  },
+  {
+   "w": "a",
+   "start": 34.156,
+   "end": 34.189
+  },
+  {
+   "w": "country",
+   "start": 34.2,
+   "end": 34.561
+  },
+  {
+   "w": "picked",
+   "start": 34.561,
+   "end": 34.781
+  },
+  {
+   "w": "a",
+   "start": 34.781,
+   "end": 34.825
+  },
+  {
+   "w": "lucky",
+   "start": 34.825,
+   "end": 35.208
+  },
+  {
+   "w": "time",
+   "start": 35.208,
+   "end": 35.57
+  },
+  {
+   "w": "for",
+   "start": 35.68,
+   "end": 35.833
+  },
+  {
+   "w": "a",
+   "start": 35.844,
+   "end": 35.888
+  },
+  {
+   "w": "big",
+   "start": 35.899,
+   "end": 36.118
+  },
+  {
+   "w": "stage",
+   "start": 36.118,
+   "end": 36.667
+  },
+  {
+   "w": "A",
+   "start": 37.018,
+   "end": 37.061
+  },
+  {
+   "w": "lucky",
+   "start": 37.061,
+   "end": 37.336
+  },
+  {
+   "w": "date",
+   "start": 37.336,
+   "end": 37.61
+  },
+  {
+   "w": "is",
+   "start": 37.719,
+   "end": 37.796
+  },
+  {
+   "w": "not",
+   "start": 37.807,
+   "end": 37.961
+  },
+  {
+   "w": "a",
+   "start": 37.961,
+   "end": 37.993
+  },
+  {
+   "w": "plan",
+   "start": 37.993,
+   "end": 38.355
+  },
+  {
+   "w": "It",
+   "start": 38.717,
+   "end": 38.772
+  },
+  {
+   "w": "can't",
+   "start": 38.783,
+   "end": 38.991
+  },
+  {
+   "w": "fix",
+   "start": 38.991,
+   "end": 39.178
+  },
+  {
+   "w": "a",
+   "start": 39.178,
+   "end": 39.232
+  },
+  {
+   "w": "weak",
+   "start": 39.232,
+   "end": 39.474
+  },
+  {
+   "w": "offer",
+   "start": 39.561,
+   "end": 40.0
+  },
+  {
+   "w": "a",
+   "start": 40.362,
+   "end": 40.395
+  },
+  {
+   "w": "thin",
+   "start": 40.406,
+   "end": 40.691
+  },
+  {
+   "w": "budget",
+   "start": 40.702,
+   "end": 41.086
+  },
+  {
+   "w": "or",
+   "start": 41.096,
+   "end": 41.206
+  },
+  {
+   "w": "a",
+   "start": 41.217,
+   "end": 41.261
+  },
+  {
+   "w": "plan",
+   "start": 41.261,
+   "end": 41.579
+  },
+  {
+   "w": "with",
+   "start": 41.579,
+   "end": 41.678
+  },
+  {
+   "w": "no",
+   "start": 41.689,
+   "end": 41.809
+  },
+  {
+   "w": "numbers",
+   "start": 41.809,
+   "end": 42.281
+  },
+  {
+   "w": "If",
+   "start": 42.643,
+   "end": 42.719
+  },
+  {
+   "w": "you",
+   "start": 42.719,
+   "end": 42.785
+  },
+  {
+   "w": "pick",
+   "start": 42.785,
+   "end": 42.917
+  },
+  {
+   "w": "a",
+   "start": 42.917,
+   "end": 42.982
+  },
+  {
+   "w": "date",
+   "start": 42.982,
+   "end": 43.191
+  },
+  {
+   "w": "for",
+   "start": 43.191,
+   "end": 43.3
+  },
+  {
+   "w": "a",
+   "start": 43.3,
+   "end": 43.344
+  },
+  {
+   "w": "launch",
+   "start": 43.355,
+   "end": 43.893
+  },
+  {
+   "w": "a",
+   "start": 44.09,
+   "end": 44.134
+  },
+  {
+   "w": "move",
+   "start": 44.145,
+   "end": 44.737
+  },
+  {
+   "w": "or",
+   "start": 44.901,
+   "end": 44.989
+  },
+  {
+   "w": "a",
+   "start": 45.0,
+   "end": 45.044
+  },
+  {
+   "w": "purchase",
+   "start": 45.055,
+   "end": 45.702
+  },
+  {
+   "w": "use",
+   "start": 45.899,
+   "end": 46.096
+  },
+  {
+   "w": "it",
+   "start": 46.096,
+   "end": 46.162
+  },
+  {
+   "w": "to",
+   "start": 46.162,
+   "end": 46.217
+  },
+  {
+   "w": "focus",
+   "start": 46.217,
+   "end": 46.831
+  },
+  {
+   "w": "then",
+   "start": 47.029,
+   "end": 47.182
+  },
+  {
+   "w": "test",
+   "start": 47.182,
+   "end": 47.423
+  },
+  {
+   "w": "the",
+   "start": 47.434,
+   "end": 47.5
+  },
+  {
+   "w": "plan",
+   "start": 47.511,
+   "end": 47.741
+  },
+  {
+   "w": "on",
+   "start": 47.741,
+   "end": 47.796
+  },
+  {
+   "w": "the",
+   "start": 47.807,
+   "end": 47.851
+  },
+  {
+   "w": "numbers",
+   "start": 47.862,
+   "end": 48.377
+  },
+  {
+   "w": "Eight",
+   "start": 48.739,
+   "end": 48.849
+  },
+  {
+   "w": "may",
+   "start": 48.849,
+   "end": 48.936
+  },
+  {
+   "w": "be",
+   "start": 48.936,
+   "end": 49.046
+  },
+  {
+   "w": "lucky",
+   "start": 49.046,
+   "end": 49.485
+  },
+  {
+   "w": "in",
+   "start": 49.496,
+   "end": 49.627
+  },
+  {
+   "w": "one",
+   "start": 49.627,
+   "end": 49.857
+  },
+  {
+   "w": "culture",
+   "start": 49.857,
+   "end": 50.384
+  },
+  {
+   "w": "Your",
+   "start": 50.735,
+   "end": 50.822
+  },
+  {
+   "w": "budget",
+   "start": 50.833,
+   "end": 51.118
+  },
+  {
+   "w": "arithmetic",
+   "start": 51.118,
+   "end": 51.721
+  },
+  {
+   "w": "works",
+   "start": 51.765,
+   "end": 52.039
+  },
+  {
+   "w": "the",
+   "start": 52.05,
+   "end": 52.127
+  },
+  {
+   "w": "same",
+   "start": 52.127,
+   "end": 52.577
+  },
+  {
+   "w": "in",
+   "start": 52.807,
+   "end": 52.928
+  },
+  {
+   "w": "every",
+   "start": 52.982,
+   "end": 53.213
+  },
+  {
+   "w": "one",
+   "start": 53.224,
+   "end": 53.542
+  },
+  {
+   "w": "Before",
+   "start": 53.882,
+   "end": 54.09
+  },
+  {
+   "w": "you",
+   "start": 54.09,
+   "end": 54.167
+  },
+  {
+   "w": "choose",
+   "start": 54.178,
+   "end": 54.616
+  },
+  {
+   "w": "any",
+   "start": 54.737,
+   "end": 54.923
+  },
+  {
+   "w": "lucky",
+   "start": 54.923,
+   "end": 55.219
+  },
+  {
+   "w": "date",
+   "start": 55.219,
+   "end": 55.526
+  },
+  {
+   "w": "ask",
+   "start": 55.877,
+   "end": 56.107
+  },
+  {
+   "w": "one",
+   "start": 56.107,
+   "end": 56.239
+  },
+  {
+   "w": "question",
+   "start": 56.25,
+   "end": 56.689
+  },
+  {
+   "w": "what",
+   "start": 57.127,
+   "end": 57.182
+  },
+  {
+   "w": "does",
+   "start": 57.182,
+   "end": 57.281
+  },
+  {
+   "w": "the",
+   "start": 57.281,
+   "end": 57.346
+  },
+  {
+   "w": "spreadsheet",
+   "start": 57.357,
+   "end": 57.829
+  },
+  {
+   "w": "say",
+   "start": 57.829,
+   "end": 58.224
+  }
+ ],
+ "text": "On the eighth of August, 2008, Beijing opened the Olympic Games at 8:08 in the evening. In Cantonese, eight is baat, which sounds close to faat, the word for prosperity. Many outlets at the time described the start time as deliberate. Treat that as reported, not proven. A lucky number works like shared shorthand. When everyone reads the same meaning, a date carries it without a sales pitch. So what can the Games show? Reach, attention and confidence on a global stage. What it cannot show is that the start time caused the decade of growth that followed. So the honest claim is smaller: a country picked a lucky time for a big stage. A lucky date is not a plan. It can't fix a weak offer, a thin budget or a plan with no numbers. If you pick a date for a launch, a move or a purchase, use it to focus, then test the plan on the numbers. Eight may be lucky in one culture. Your budget arithmetic works the same in every one. Before you choose any lucky date, ask one question: what does the spreadsheet say?"
+}

@@ -1,0 +1,952 @@
+{
+ "provider": "edge",
+ "seconds": 58.13,
+ "words": [
+  {
+   "w": "In 1949",
+   "start": 0.077,
+   "end": 1.075
+  },
+  {
+   "w": "a",
+   "start": 1.403,
+   "end": 1.447
+  },
+  {
+   "w": "psychologist",
+   "start": 1.458,
+   "end": 2.226
+  },
+  {
+   "w": "gave",
+   "start": 2.39,
+   "end": 2.577
+  },
+  {
+   "w": "39",
+   "start": 2.588,
+   "end": 3.18
+  },
+  {
+   "w": "students",
+   "start": 3.18,
+   "end": 3.564
+  },
+  {
+   "w": "the",
+   "start": 3.575,
+   "end": 3.662
+  },
+  {
+   "w": "same",
+   "start": 3.662,
+   "end": 4.035
+  },
+  {
+   "w": "personality",
+   "start": 4.035,
+   "end": 4.561
+  },
+  {
+   "w": "description",
+   "start": 4.572,
+   "end": 5.066
+  },
+  {
+   "w": "Each",
+   "start": 5.428,
+   "end": 5.537
+  },
+  {
+   "w": "one",
+   "start": 5.537,
+   "end": 5.658
+  },
+  {
+   "w": "thought",
+   "start": 5.658,
+   "end": 5.877
+  },
+  {
+   "w": "it",
+   "start": 5.877,
+   "end": 5.921
+  },
+  {
+   "w": "was",
+   "start": 5.921,
+   "end": 6.02
+  },
+  {
+   "w": "about",
+   "start": 6.02,
+   "end": 6.261
+  },
+  {
+   "w": "them",
+   "start": 6.261,
+   "end": 6.447
+  },
+  {
+   "w": "The",
+   "start": 6.798,
+   "end": 6.853
+  },
+  {
+   "w": "description",
+   "start": 6.853,
+   "end": 7.325
+  },
+  {
+   "w": "came",
+   "start": 7.336,
+   "end": 7.577
+  },
+  {
+   "w": "largely",
+   "start": 7.577,
+   "end": 8.037
+  },
+  {
+   "w": "from",
+   "start": 8.037,
+   "end": 8.136
+  },
+  {
+   "w": "a",
+   "start": 8.147,
+   "end": 8.169
+  },
+  {
+   "w": "newsstand",
+   "start": 8.169,
+   "end": 8.695
+  },
+  {
+   "w": "astrology",
+   "start": 8.695,
+   "end": 9.156
+  },
+  {
+   "w": "book",
+   "start": 9.167,
+   "end": 9.441
+  },
+  {
+   "w": "identical",
+   "start": 9.781,
+   "end": 10.23
+  },
+  {
+   "w": "for",
+   "start": 10.241,
+   "end": 10.482
+  },
+  {
+   "w": "every",
+   "start": 10.636,
+   "end": 10.91
+  },
+  {
+   "w": "student",
+   "start": 10.91,
+   "end": 11.371
+  },
+  {
+   "w": "They",
+   "start": 11.732,
+   "end": 11.809
+  },
+  {
+   "w": "rated",
+   "start": 11.809,
+   "end": 12.094
+  },
+  {
+   "w": "it",
+   "start": 12.094,
+   "end": 12.248
+  },
+  {
+   "w": "on",
+   "start": 12.456,
+   "end": 12.588
+  },
+  {
+   "w": "average",
+   "start": 12.599,
+   "end": 13.114
+  },
+  {
+   "w": "4.26",
+   "start": 13.289,
+   "end": 14.232
+  },
+  {
+   "w": "out",
+   "start": 14.243,
+   "end": 14.342
+  },
+  {
+   "w": "of",
+   "start": 14.342,
+   "end": 14.397
+  },
+  {
+   "w": "5",
+   "start": 14.397,
+   "end": 14.846
+  },
+  {
+   "w": "for",
+   "start": 14.857,
+   "end": 15.0
+  },
+  {
+   "w": "accuracy",
+   "start": 15.0,
+   "end": 15.548
+  },
+  {
+   "w": "On",
+   "start": 15.888,
+   "end": 16.031
+  },
+  {
+   "w": "average",
+   "start": 16.042,
+   "end": 16.425
+  },
+  {
+   "w": "they",
+   "start": 16.425,
+   "end": 16.557
+  },
+  {
+   "w": "agreed",
+   "start": 16.557,
+   "end": 17.007
+  },
+  {
+   "w": "with",
+   "start": 17.105,
+   "end": 17.259
+  },
+  {
+   "w": "about",
+   "start": 17.259,
+   "end": 17.511
+  },
+  {
+   "w": "ten",
+   "start": 17.511,
+   "end": 17.708
+  },
+  {
+   "w": "of",
+   "start": 17.708,
+   "end": 17.752
+  },
+  {
+   "w": "the",
+   "start": 17.752,
+   "end": 17.818
+  },
+  {
+   "w": "thirteen",
+   "start": 17.818,
+   "end": 18.333
+  },
+  {
+   "w": "statements",
+   "start": 18.333,
+   "end": 18.958
+  },
+  {
+   "w": "One",
+   "start": 19.32,
+   "end": 19.485
+  },
+  {
+   "w": "line",
+   "start": 19.485,
+   "end": 19.77
+  },
+  {
+   "w": "says",
+   "start": 20.0,
+   "end": 20.197
+  },
+  {
+   "w": "you",
+   "start": 20.197,
+   "end": 20.263
+  },
+  {
+   "w": "have",
+   "start": 20.263,
+   "end": 20.373
+  },
+  {
+   "w": "a",
+   "start": 20.373,
+   "end": 20.439
+  },
+  {
+   "w": "great",
+   "start": 20.45,
+   "end": 20.855
+  },
+  {
+   "w": "need",
+   "start": 20.866,
+   "end": 21.053
+  },
+  {
+   "w": "to",
+   "start": 21.053,
+   "end": 21.096
+  },
+  {
+   "w": "be",
+   "start": 21.107,
+   "end": 21.206
+  },
+  {
+   "w": "liked",
+   "start": 21.206,
+   "end": 21.59
+  },
+  {
+   "w": "Most",
+   "start": 21.941,
+   "end": 22.116
+  },
+  {
+   "w": "of",
+   "start": 22.116,
+   "end": 22.16
+  },
+  {
+   "w": "us",
+   "start": 22.16,
+   "end": 22.292
+  },
+  {
+   "w": "would",
+   "start": 22.292,
+   "end": 22.39
+  },
+  {
+   "w": "nod",
+   "start": 22.39,
+   "end": 22.741
+  },
+  {
+   "w": "This",
+   "start": 23.092,
+   "end": 23.29
+  },
+  {
+   "w": "is",
+   "start": 23.344,
+   "end": 23.476
+  },
+  {
+   "w": "the",
+   "start": 23.476,
+   "end": 23.564
+  },
+  {
+   "w": "Barnum",
+   "start": 23.575,
+   "end": 23.882
+  },
+  {
+   "w": "effect",
+   "start": 23.882,
+   "end": 24.353
+  },
+  {
+   "w": "named",
+   "start": 24.715,
+   "end": 24.956
+  },
+  {
+   "w": "as",
+   "start": 24.956,
+   "end": 25.055
+  },
+  {
+   "w": "a",
+   "start": 25.055,
+   "end": 25.099
+  },
+  {
+   "w": "joke",
+   "start": 25.11,
+   "end": 25.461
+  },
+  {
+   "w": "after",
+   "start": 25.669,
+   "end": 25.855
+  },
+  {
+   "w": "the",
+   "start": 25.866,
+   "end": 25.921
+  },
+  {
+   "w": "showman",
+   "start": 25.932,
+   "end": 26.217
+  },
+  {
+   "w": "P.T.",
+   "start": 26.228,
+   "end": 26.524
+  },
+  {
+   "w": "Barnum",
+   "start": 26.524,
+   "end": 26.853
+  },
+  {
+   "w": "Vague",
+   "start": 27.182,
+   "end": 27.423
+  },
+  {
+   "w": "praise",
+   "start": 27.434,
+   "end": 27.917
+  },
+  {
+   "w": "plus",
+   "start": 28.059,
+   "end": 28.322
+  },
+  {
+   "w": "a",
+   "start": 28.322,
+   "end": 28.366
+  },
+  {
+   "w": "little",
+   "start": 28.366,
+   "end": 28.575
+  },
+  {
+   "w": "truth",
+   "start": 28.586,
+   "end": 29.046
+  },
+  {
+   "w": "feels",
+   "start": 29.189,
+   "end": 29.452
+  },
+  {
+   "w": "like",
+   "start": 29.452,
+   "end": 29.605
+  },
+  {
+   "w": "insight",
+   "start": 29.616,
+   "end": 30.132
+  },
+  {
+   "w": "Now",
+   "start": 30.482,
+   "end": 30.603
+  },
+  {
+   "w": "look",
+   "start": 30.603,
+   "end": 30.713
+  },
+  {
+   "w": "at",
+   "start": 30.713,
+   "end": 30.768
+  },
+  {
+   "w": "money",
+   "start": 30.768,
+   "end": 31.14
+  },
+  {
+   "w": "A",
+   "start": 31.48,
+   "end": 31.535
+  },
+  {
+   "w": "wealth",
+   "start": 31.535,
+   "end": 31.732
+  },
+  {
+   "w": "profile",
+   "start": 31.732,
+   "end": 32.237
+  },
+  {
+   "w": "says",
+   "start": 32.248,
+   "end": 32.445
+  },
+  {
+   "w": "you",
+   "start": 32.445,
+   "end": 32.511
+  },
+  {
+   "w": "are",
+   "start": 32.511,
+   "end": 32.653
+  },
+  {
+   "w": "underpaid",
+   "start": 32.697,
+   "end": 33.158
+  },
+  {
+   "w": "for",
+   "start": 33.169,
+   "end": 33.268
+  },
+  {
+   "w": "your",
+   "start": 33.279,
+   "end": 33.377
+  },
+  {
+   "w": "talent",
+   "start": 33.377,
+   "end": 33.783
+  },
+  {
+   "w": "and",
+   "start": 34.057,
+   "end": 34.123
+  },
+  {
+   "w": "hold",
+   "start": 34.134,
+   "end": 34.397
+  },
+  {
+   "w": "back",
+   "start": 34.397,
+   "end": 34.594
+  },
+  {
+   "w": "from",
+   "start": 34.594,
+   "end": 34.704
+  },
+  {
+   "w": "asking",
+   "start": 34.704,
+   "end": 35.11
+  },
+  {
+   "w": "You",
+   "start": 35.461,
+   "end": 35.559
+  },
+  {
+   "w": "feel",
+   "start": 35.57,
+   "end": 35.789
+  },
+  {
+   "w": "seen",
+   "start": 35.789,
+   "end": 36.173
+  },
+  {
+   "w": "And",
+   "start": 36.502,
+   "end": 36.557
+  },
+  {
+   "w": "the",
+   "start": 36.557,
+   "end": 36.623
+  },
+  {
+   "w": "feeling",
+   "start": 36.623,
+   "end": 36.952
+  },
+  {
+   "w": "of",
+   "start": 36.952,
+   "end": 37.028
+  },
+  {
+   "w": "being",
+   "start": 37.029,
+   "end": 37.248
+  },
+  {
+   "w": "seen",
+   "start": 37.248,
+   "end": 37.686
+  },
+  {
+   "w": "is",
+   "start": 37.917,
+   "end": 38.037
+  },
+  {
+   "w": "what",
+   "start": 38.037,
+   "end": 38.147
+  },
+  {
+   "w": "gets",
+   "start": 38.147,
+   "end": 38.311
+  },
+  {
+   "w": "the",
+   "start": 38.322,
+   "end": 38.388
+  },
+  {
+   "w": "sale",
+   "start": 38.399,
+   "end": 38.849
+  },
+  {
+   "w": "In",
+   "start": 39.178,
+   "end": 39.221
+  },
+  {
+   "w": "the",
+   "start": 39.221,
+   "end": 39.276
+  },
+  {
+   "w": "Chinese",
+   "start": 39.276,
+   "end": 39.693
+  },
+  {
+   "w": "zodiac",
+   "start": 39.704,
+   "end": 40.11
+  },
+  {
+   "w": "tradition",
+   "start": 40.121,
+   "end": 40.548
+  },
+  {
+   "w": "the",
+   "start": 40.866,
+   "end": 40.943
+  },
+  {
+   "w": "Dragon",
+   "start": 40.954,
+   "end": 41.491
+  },
+  {
+   "w": "and",
+   "start": 41.59,
+   "end": 41.678
+  },
+  {
+   "w": "the",
+   "start": 41.678,
+   "end": 41.732
+  },
+  {
+   "w": "Monkey",
+   "start": 41.732,
+   "end": 42.127
+  },
+  {
+   "w": "sit",
+   "start": 42.127,
+   "end": 42.489
+  },
+  {
+   "w": "in",
+   "start": 42.489,
+   "end": 42.588
+  },
+  {
+   "w": "the",
+   "start": 42.588,
+   "end": 42.653
+  },
+  {
+   "w": "same",
+   "start": 42.654,
+   "end": 42.993
+  },
+  {
+   "w": "friendly",
+   "start": 42.993,
+   "end": 43.322
+  },
+  {
+   "w": "group",
+   "start": 43.322,
+   "end": 43.618
+  },
+  {
+   "w": "with",
+   "start": 43.783,
+   "end": 43.882
+  },
+  {
+   "w": "the",
+   "start": 43.882,
+   "end": 43.947
+  },
+  {
+   "w": "Rat",
+   "start": 43.958,
+   "end": 44.331
+  },
+  {
+   "w": "That",
+   "start": 44.693,
+   "end": 44.781
+  },
+  {
+   "w": "is",
+   "start": 44.781,
+   "end": 44.846
+  },
+  {
+   "w": "tradition",
+   "start": 44.857,
+   "end": 45.318
+  },
+  {
+   "w": "not",
+   "start": 45.559,
+   "end": 45.811
+  },
+  {
+   "w": "data",
+   "start": 45.822,
+   "end": 46.228
+  },
+  {
+   "w": "So",
+   "start": 46.579,
+   "end": 46.765
+  },
+  {
+   "w": "ask",
+   "start": 46.776,
+   "end": 47.039
+  },
+  {
+   "w": "the",
+   "start": 47.039,
+   "end": 47.138
+  },
+  {
+   "w": "test",
+   "start": 47.138,
+   "end": 47.423
+  },
+  {
+   "w": "question",
+   "start": 47.423,
+   "end": 47.774
+  },
+  {
+   "w": "before",
+   "start": 47.774,
+   "end": 48.026
+  },
+  {
+   "w": "you",
+   "start": 48.037,
+   "end": 48.125
+  },
+  {
+   "w": "trust",
+   "start": 48.136,
+   "end": 48.553
+  },
+  {
+   "w": "any",
+   "start": 48.695,
+   "end": 48.893
+  },
+  {
+   "w": "reading",
+   "start": 48.904,
+   "end": 49.221
+  },
+  {
+   "w": "would",
+   "start": 49.627,
+   "end": 49.726
+  },
+  {
+   "w": "this",
+   "start": 49.737,
+   "end": 49.879
+  },
+  {
+   "w": "fit",
+   "start": 49.879,
+   "end": 50.011
+  },
+  {
+   "w": "a",
+   "start": 50.011,
+   "end": 50.044
+  },
+  {
+   "w": "stranger",
+   "start": 50.055,
+   "end": 50.581
+  },
+  {
+   "w": "just",
+   "start": 50.746,
+   "end": 50.921
+  },
+  {
+   "w": "as",
+   "start": 50.921,
+   "end": 50.987
+  },
+  {
+   "w": "well",
+   "start": 50.987,
+   "end": 51.272
+  },
+  {
+   "w": "If",
+   "start": 51.634,
+   "end": 51.7
+  },
+  {
+   "w": "the",
+   "start": 51.7,
+   "end": 51.765
+  },
+  {
+   "w": "answer",
+   "start": 51.776,
+   "end": 52.072
+  },
+  {
+   "w": "is",
+   "start": 52.072,
+   "end": 52.182
+  },
+  {
+   "w": "yes",
+   "start": 52.182,
+   "end": 52.654
+  },
+  {
+   "w": "it's",
+   "start": 52.862,
+   "end": 52.96
+  },
+  {
+   "w": "a",
+   "start": 52.961,
+   "end": 52.993
+  },
+  {
+   "w": "mirror",
+   "start": 52.993,
+   "end": 53.498
+  },
+  {
+   "w": "not",
+   "start": 53.86,
+   "end": 53.958
+  },
+  {
+   "w": "a",
+   "start": 53.958,
+   "end": 53.991
+  },
+  {
+   "w": "plan",
+   "start": 53.991,
+   "end": 54.309
+  },
+  {
+   "w": "Use",
+   "start": 54.66,
+   "end": 54.825
+  },
+  {
+   "w": "it",
+   "start": 54.825,
+   "end": 54.879
+  },
+  {
+   "w": "to",
+   "start": 54.89,
+   "end": 54.956
+  },
+  {
+   "w": "notice",
+   "start": 54.956,
+   "end": 55.318
+  },
+  {
+   "w": "habits",
+   "start": 55.329,
+   "end": 55.888
+  },
+  {
+   "w": "then",
+   "start": 56.096,
+   "end": 56.338
+  },
+  {
+   "w": "check",
+   "start": 56.414,
+   "end": 56.689
+  },
+  {
+   "w": "them",
+   "start": 56.7,
+   "end": 56.919
+  },
+  {
+   "w": "with",
+   "start": 56.93,
+   "end": 57.061
+  },
+  {
+   "w": "your",
+   "start": 57.061,
+   "end": 57.171
+  },
+  {
+   "w": "own",
+   "start": 57.171,
+   "end": 57.325
+  },
+  {
+   "w": "numbers",
+   "start": 57.325,
+   "end": 57.807
+  }
+ ],
+ "text": "In 1949, a psychologist gave 39 students the same personality description. Each one thought it was about them. The description came largely from a newsstand astrology book, identical for every student. They rated it, on average, 4.26 out of 5 for accuracy. On average they agreed with about ten of the thirteen statements. One line says you have a great need to be liked. Most of us would nod. This is the Barnum effect, named as a joke after the showman P.T. Barnum. Vague praise plus a little truth feels like insight. Now look at money. A wealth profile says you are underpaid for your talent and hold back from asking. You feel seen. And the feeling of being seen is what gets the sale. In the Chinese zodiac tradition, the Dragon and the Monkey sit in the same friendly group, with the Rat. That is tradition, not data. So ask the test question before you trust any reading: would this fit a stranger just as well? If the answer is yes, it's a mirror, not a plan. Use it to notice habits, then check them with your own numbers."
+}

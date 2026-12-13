@@ -1,0 +1,947 @@
+{
+ "provider": "edge",
+ "seconds": 66.17,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.066,
+   "end": 0.11
+  },
+  {
+   "w": "large",
+   "start": 0.11,
+   "end": 0.406
+  },
+  {
+   "w": "study",
+   "start": 0.417,
+   "end": 0.713
+  },
+  {
+   "w": "of",
+   "start": 0.713,
+   "end": 0.789
+  },
+  {
+   "w": "Finnish",
+   "start": 0.8,
+   "end": 1.151
+  },
+  {
+   "w": "men",
+   "start": 1.162,
+   "end": 1.436
+  },
+  {
+   "w": "found",
+   "start": 1.579,
+   "end": 1.875
+  },
+  {
+   "w": "that",
+   "start": 1.875,
+   "end": 1.952
+  },
+  {
+   "w": "the",
+   "start": 1.952,
+   "end": 2.018
+  },
+  {
+   "w": "physically",
+   "start": 2.018,
+   "end": 2.478
+  },
+  {
+   "w": "active",
+   "start": 2.489,
+   "end": 2.818
+  },
+  {
+   "w": "ones",
+   "start": 2.818,
+   "end": 3.125
+  },
+  {
+   "w": "had",
+   "start": 3.136,
+   "end": 3.278
+  },
+  {
+   "w": "14",
+   "start": 3.289,
+   "end": 4.046
+  },
+  {
+   "w": "to",
+   "start": 4.232,
+   "end": 4.32
+  },
+  {
+   "w": "17 percent",
+   "start": 4.331,
+   "end": 5.307
+  },
+  {
+   "w": "higher",
+   "start": 5.307,
+   "end": 5.625
+  },
+  {
+   "w": "long-term",
+   "start": 5.625,
+   "end": 6.042
+  },
+  {
+   "w": "income",
+   "start": 6.053,
+   "end": 6.393
+  },
+  {
+   "w": "The",
+   "start": 6.743,
+   "end": 6.787
+  },
+  {
+   "w": "researchers",
+   "start": 6.787,
+   "end": 7.314
+  },
+  {
+   "w": "studied",
+   "start": 7.325,
+   "end": 7.708
+  },
+  {
+   "w": "5,042",
+   "start": 7.884,
+   "end": 9.32
+  },
+  {
+   "w": "male",
+   "start": 9.441,
+   "end": 9.737
+  },
+  {
+   "w": "twins",
+   "start": 9.748,
+   "end": 10.395
+  },
+  {
+   "w": "Comparing",
+   "start": 10.724,
+   "end": 11.129
+  },
+  {
+   "w": "twins",
+   "start": 11.14,
+   "end": 11.524
+  },
+  {
+   "w": "controls",
+   "start": 11.535,
+   "end": 12.072
+  },
+  {
+   "w": "for",
+   "start": 12.072,
+   "end": 12.204
+  },
+  {
+   "w": "shared",
+   "start": 12.215,
+   "end": 12.577
+  },
+  {
+   "w": "genes",
+   "start": 12.577,
+   "end": 13.059
+  },
+  {
+   "w": "and",
+   "start": 13.289,
+   "end": 13.41
+  },
+  {
+   "w": "much",
+   "start": 13.421,
+   "end": 13.662
+  },
+  {
+   "w": "of",
+   "start": 13.662,
+   "end": 13.717
+  },
+  {
+   "w": "family",
+   "start": 13.717,
+   "end": 14.035
+  },
+  {
+   "w": "background",
+   "start": 14.035,
+   "end": 14.605
+  },
+  {
+   "w": "Income",
+   "start": 14.956,
+   "end": 15.296
+  },
+  {
+   "w": "came",
+   "start": 15.296,
+   "end": 15.537
+  },
+  {
+   "w": "from",
+   "start": 15.537,
+   "end": 15.669
+  },
+  {
+   "w": "register",
+   "start": 15.669,
+   "end": 15.998
+  },
+  {
+   "w": "data",
+   "start": 15.998,
+   "end": 16.261
+  },
+  {
+   "w": "for",
+   "start": 16.272,
+   "end": 16.403
+  },
+  {
+   "w": "1990 to 2004",
+   "start": 16.414,
+   "end": 18.388
+  },
+  {
+   "w": "averaged",
+   "start": 18.805,
+   "end": 19.331
+  },
+  {
+   "w": "over",
+   "start": 19.474,
+   "end": 19.649
+  },
+  {
+   "w": "those",
+   "start": 19.649,
+   "end": 19.868
+  },
+  {
+   "w": "fifteen",
+   "start": 19.868,
+   "end": 20.307
+  },
+  {
+   "w": "years",
+   "start": 20.318,
+   "end": 20.746
+  },
+  {
+   "w": "Within",
+   "start": 21.107,
+   "end": 21.36
+  },
+  {
+   "w": "each",
+   "start": 21.371,
+   "end": 21.535
+  },
+  {
+   "w": "twin",
+   "start": 21.535,
+   "end": 21.809
+  },
+  {
+   "w": "pair",
+   "start": 21.809,
+   "end": 22.149
+  },
+  {
+   "w": "the",
+   "start": 22.467,
+   "end": 22.511
+  },
+  {
+   "w": "more",
+   "start": 22.522,
+   "end": 22.763
+  },
+  {
+   "w": "active",
+   "start": 22.774,
+   "end": 23.07
+  },
+  {
+   "w": "twin",
+   "start": 23.07,
+   "end": 23.432
+  },
+  {
+   "w": "tended",
+   "start": 23.509,
+   "end": 23.728
+  },
+  {
+   "w": "to",
+   "start": 23.739,
+   "end": 23.783
+  },
+  {
+   "w": "earn",
+   "start": 23.783,
+   "end": 23.958
+  },
+  {
+   "w": "more",
+   "start": 23.969,
+   "end": 24.243
+  },
+  {
+   "w": "over",
+   "start": 24.243,
+   "end": 24.397
+  },
+  {
+   "w": "that",
+   "start": 24.408,
+   "end": 24.572
+  },
+  {
+   "w": "period",
+   "start": 24.583,
+   "end": 25.0
+  },
+  {
+   "w": "Here's",
+   "start": 25.351,
+   "end": 25.493
+  },
+  {
+   "w": "the",
+   "start": 25.493,
+   "end": 25.559
+  },
+  {
+   "w": "catch",
+   "start": 25.559,
+   "end": 25.998
+  },
+  {
+   "w": "Exercise",
+   "start": 26.338,
+   "end": 26.831
+  },
+  {
+   "w": "wasn't",
+   "start": 26.831,
+   "end": 27.072
+  },
+  {
+   "w": "assigned",
+   "start": 27.072,
+   "end": 27.39
+  },
+  {
+   "w": "at",
+   "start": 27.39,
+   "end": 27.456
+  },
+  {
+   "w": "random",
+   "start": 27.467,
+   "end": 27.818
+  },
+  {
+   "w": "Nobody",
+   "start": 28.169,
+   "end": 28.41
+  },
+  {
+   "w": "can",
+   "start": 28.421,
+   "end": 28.553
+  },
+  {
+   "w": "run",
+   "start": 28.564,
+   "end": 28.739
+  },
+  {
+   "w": "that",
+   "start": 28.739,
+   "end": 28.849
+  },
+  {
+   "w": "experiment",
+   "start": 28.86,
+   "end": 29.441
+  },
+  {
+   "w": "Twins",
+   "start": 29.77,
+   "end": 30.011
+  },
+  {
+   "w": "still",
+   "start": 30.011,
+   "end": 30.252
+  },
+  {
+   "w": "differ",
+   "start": 30.252,
+   "end": 30.559
+  },
+  {
+   "w": "in",
+   "start": 30.57,
+   "end": 30.647
+  },
+  {
+   "w": "injuries",
+   "start": 30.658,
+   "end": 31.305
+  },
+  {
+   "w": "jobs",
+   "start": 31.524,
+   "end": 31.985
+  },
+  {
+   "w": "and",
+   "start": 31.985,
+   "end": 32.072
+  },
+  {
+   "w": "personality",
+   "start": 32.083,
+   "end": 32.763
+  },
+  {
+   "w": "The",
+   "start": 33.125,
+   "end": 33.169
+  },
+  {
+   "w": "gap",
+   "start": 33.18,
+   "end": 33.41
+  },
+  {
+   "w": "may",
+   "start": 33.41,
+   "end": 33.542
+  },
+  {
+   "w": "not",
+   "start": 33.553,
+   "end": 33.783
+  },
+  {
+   "w": "come",
+   "start": 33.783,
+   "end": 34.046
+  },
+  {
+   "w": "from",
+   "start": 34.046,
+   "end": 34.167
+  },
+  {
+   "w": "exercise",
+   "start": 34.178,
+   "end": 34.649
+  },
+  {
+   "w": "at",
+   "start": 34.649,
+   "end": 34.693
+  },
+  {
+   "w": "all",
+   "start": 34.693,
+   "end": 34.923
+  },
+  {
+   "w": "The",
+   "start": 35.274,
+   "end": 35.351
+  },
+  {
+   "w": "authors",
+   "start": 35.362,
+   "end": 35.724
+  },
+  {
+   "w": "suggest",
+   "start": 35.724,
+   "end": 36.228
+  },
+  {
+   "w": "a",
+   "start": 36.327,
+   "end": 36.414
+  },
+  {
+   "w": "different",
+   "start": 36.535,
+   "end": 36.798
+  },
+  {
+   "w": "mechanism",
+   "start": 36.798,
+   "end": 37.303
+  },
+  {
+   "w": "persistence",
+   "start": 37.654,
+   "end": 38.355
+  },
+  {
+   "w": "and",
+   "start": 38.684,
+   "end": 38.772
+  },
+  {
+   "w": "a",
+   "start": 38.772,
+   "end": 38.838
+  },
+  {
+   "w": "taste",
+   "start": 38.838,
+   "end": 39.156
+  },
+  {
+   "w": "for",
+   "start": 39.156,
+   "end": 39.254
+  },
+  {
+   "w": "competition",
+   "start": 39.254,
+   "end": 39.847
+  },
+  {
+   "w": "The",
+   "start": 40.197,
+   "end": 40.252
+  },
+  {
+   "w": "study",
+   "start": 40.252,
+   "end": 40.559
+  },
+  {
+   "w": "covered",
+   "start": 40.57,
+   "end": 40.844
+  },
+  {
+   "w": "men",
+   "start": 40.855,
+   "end": 41.031
+  },
+  {
+   "w": "in",
+   "start": 41.031,
+   "end": 41.118
+  },
+  {
+   "w": "Finland",
+   "start": 41.118,
+   "end": 41.601
+  },
+  {
+   "w": "so",
+   "start": 41.919,
+   "end": 42.05
+  },
+  {
+   "w": "it",
+   "start": 42.05,
+   "end": 42.105
+  },
+  {
+   "w": "doesn't",
+   "start": 42.116,
+   "end": 42.379
+  },
+  {
+   "w": "prove",
+   "start": 42.379,
+   "end": 42.719
+  },
+  {
+   "w": "the",
+   "start": 42.73,
+   "end": 42.807
+  },
+  {
+   "w": "same",
+   "start": 42.807,
+   "end": 43.191
+  },
+  {
+   "w": "gap",
+   "start": 43.191,
+   "end": 43.52
+  },
+  {
+   "w": "for",
+   "start": 43.531,
+   "end": 43.728
+  },
+  {
+   "w": "everyone",
+   "start": 43.728,
+   "end": 44.178
+  },
+  {
+   "w": "What",
+   "start": 44.518,
+   "end": 44.583
+  },
+  {
+   "w": "it",
+   "start": 44.594,
+   "end": 44.715
+  },
+  {
+   "w": "does",
+   "start": 44.715,
+   "end": 44.923
+  },
+  {
+   "w": "support",
+   "start": 44.923,
+   "end": 45.373
+  },
+  {
+   "w": "health",
+   "start": 45.822,
+   "end": 45.998
+  },
+  {
+   "w": "is",
+   "start": 45.998,
+   "end": 46.096
+  },
+  {
+   "w": "part",
+   "start": 46.096,
+   "end": 46.294
+  },
+  {
+   "w": "of",
+   "start": 46.294,
+   "end": 46.338
+  },
+  {
+   "w": "your",
+   "start": 46.338,
+   "end": 46.425
+  },
+  {
+   "w": "earning",
+   "start": 46.425,
+   "end": 46.634
+  },
+  {
+   "w": "capacity",
+   "start": 46.645,
+   "end": 47.193
+  },
+  {
+   "w": "like",
+   "start": 47.588,
+   "end": 47.697
+  },
+  {
+   "w": "sleep",
+   "start": 47.697,
+   "end": 48.059
+  },
+  {
+   "w": "and",
+   "start": 48.07,
+   "end": 48.136
+  },
+  {
+   "w": "focus",
+   "start": 48.147,
+   "end": 48.728
+  },
+  {
+   "w": "The",
+   "start": 49.09,
+   "end": 49.134
+  },
+  {
+   "w": "practical",
+   "start": 49.134,
+   "end": 49.539
+  },
+  {
+   "w": "version",
+   "start": 49.55,
+   "end": 49.956
+  },
+  {
+   "w": "is",
+   "start": 50.088,
+   "end": 50.186
+  },
+  {
+   "w": "small",
+   "start": 50.186,
+   "end": 50.614
+  },
+  {
+   "w": "For",
+   "start": 50.998,
+   "end": 51.195
+  },
+  {
+   "w": "four",
+   "start": 51.195,
+   "end": 51.425
+  },
+  {
+   "w": "weeks",
+   "start": 51.425,
+   "end": 51.853
+  },
+  {
+   "w": "log",
+   "start": 52.171,
+   "end": 52.423
+  },
+  {
+   "w": "your",
+   "start": 52.423,
+   "end": 52.533
+  },
+  {
+   "w": "sleep",
+   "start": 52.544,
+   "end": 52.95
+  },
+  {
+   "w": "and",
+   "start": 53.114,
+   "end": 53.191
+  },
+  {
+   "w": "training",
+   "start": 53.202,
+   "end": 53.64
+  },
+  {
+   "w": "in",
+   "start": 53.651,
+   "end": 53.739
+  },
+  {
+   "w": "one",
+   "start": 53.75,
+   "end": 53.969
+  },
+  {
+   "w": "column",
+   "start": 53.969,
+   "end": 54.353
+  },
+  {
+   "w": "your",
+   "start": 54.737,
+   "end": 54.825
+  },
+  {
+   "w": "work",
+   "start": 54.825,
+   "end": 55.022
+  },
+  {
+   "w": "output",
+   "start": 55.033,
+   "end": 55.417
+  },
+  {
+   "w": "in",
+   "start": 55.428,
+   "end": 55.537
+  },
+  {
+   "w": "another",
+   "start": 55.548,
+   "end": 55.921
+  },
+  {
+   "w": "Then",
+   "start": 56.283,
+   "end": 56.425
+  },
+  {
+   "w": "check",
+   "start": 56.436,
+   "end": 56.689
+  },
+  {
+   "w": "whether",
+   "start": 56.7,
+   "end": 56.908
+  },
+  {
+   "w": "your",
+   "start": 56.908,
+   "end": 57.028
+  },
+  {
+   "w": "output",
+   "start": 57.029,
+   "end": 57.456
+  },
+  {
+   "w": "moves",
+   "start": 57.456,
+   "end": 57.873
+  },
+  {
+   "w": "with",
+   "start": 57.884,
+   "end": 58.004
+  },
+  {
+   "w": "your",
+   "start": 58.015,
+   "end": 58.092
+  },
+  {
+   "w": "training",
+   "start": 58.092,
+   "end": 58.509
+  },
+  {
+   "w": "Your",
+   "start": 58.871,
+   "end": 58.969
+  },
+  {
+   "w": "own",
+   "start": 58.969,
+   "end": 59.101
+  },
+  {
+   "w": "data",
+   "start": 59.101,
+   "end": 59.408
+  },
+  {
+   "w": "beats",
+   "start": 59.529,
+   "end": 59.792
+  },
+  {
+   "w": "a",
+   "start": 59.792,
+   "end": 59.836
+  },
+  {
+   "w": "headline",
+   "start": 59.846,
+   "end": 60.296
+  },
+  {
+   "w": "Treat",
+   "start": 60.647,
+   "end": 60.844
+  },
+  {
+   "w": "fitness",
+   "start": 60.855,
+   "end": 61.294
+  },
+  {
+   "w": "as",
+   "start": 61.491,
+   "end": 61.612
+  },
+  {
+   "w": "capacity",
+   "start": 61.612,
+   "end": 62.226
+  },
+  {
+   "w": "It",
+   "start": 62.588,
+   "end": 62.643
+  },
+  {
+   "w": "doesn't",
+   "start": 62.643,
+   "end": 62.873
+  },
+  {
+   "w": "guarantee",
+   "start": 62.873,
+   "end": 63.246
+  },
+  {
+   "w": "a",
+   "start": 63.246,
+   "end": 63.311
+  },
+  {
+   "w": "raise",
+   "start": 63.322,
+   "end": 63.893
+  },
+  {
+   "w": "but",
+   "start": 64.079,
+   "end": 64.178
+  },
+  {
+   "w": "it",
+   "start": 64.178,
+   "end": 64.232
+  },
+  {
+   "w": "protects",
+   "start": 64.232,
+   "end": 64.671
+  },
+  {
+   "w": "the",
+   "start": 64.671,
+   "end": 64.77
+  },
+  {
+   "w": "work",
+   "start": 64.77,
+   "end": 65.022
+  },
+  {
+   "w": "you",
+   "start": 65.022,
+   "end": 65.197
+  },
+  {
+   "w": "already",
+   "start": 65.208,
+   "end": 65.482
+  },
+  {
+   "w": "do",
+   "start": 65.493,
+   "end": 65.833
+  }
+ ],
+ "text": "A large study of Finnish men found that the physically active ones had 14 to 17 percent higher long-term income. The researchers studied 5,042 male twins. Comparing twins controls for shared genes and much of family background. Income came from register data for 1990 to 2004, averaged over those fifteen years. Within each twin pair, the more active twin tended to earn more over that period. Here's the catch. Exercise wasn't assigned at random. Nobody can run that experiment. Twins still differ in injuries, jobs and personality. The gap may not come from exercise at all. The authors suggest a different mechanism: persistence, and a taste for competition. The study covered men in Finland, so it doesn't prove the same gap for everyone. What it does support: health is part of your earning capacity, like sleep and focus. The practical version is small. For four weeks, log your sleep and training in one column, your work output in another. Then check whether your output moves with your training. Your own data beats a headline. Treat fitness as capacity. It doesn't guarantee a raise, but it protects the work you already do."
+}
