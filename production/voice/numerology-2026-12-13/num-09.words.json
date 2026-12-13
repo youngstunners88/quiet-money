@@ -1,0 +1,812 @@
+{
+ "provider": "edge",
+ "seconds": 56.42,
+ "words": [
+  {
+   "w": "A",
+   "start": 0.077,
+   "end": 0.11
+  },
+  {
+   "w": "jar",
+   "start": 0.11,
+   "end": 0.34
+  },
+  {
+   "w": "of",
+   "start": 0.34,
+   "end": 0.417
+  },
+  {
+   "w": "loose",
+   "start": 0.417,
+   "end": 0.647
+  },
+  {
+   "w": "change",
+   "start": 0.647,
+   "end": 1.107
+  },
+  {
+   "w": "looks",
+   "start": 1.118,
+   "end": 1.261
+  },
+  {
+   "w": "like",
+   "start": 1.261,
+   "end": 1.371
+  },
+  {
+   "w": "free",
+   "start": 1.371,
+   "end": 1.7
+  },
+  {
+   "w": "money",
+   "start": 1.7,
+   "end": 2.05
+  },
+  {
+   "w": "A",
+   "start": 2.401,
+   "end": 2.434
+  },
+  {
+   "w": "coin",
+   "start": 2.434,
+   "end": 2.643
+  },
+  {
+   "w": "machine",
+   "start": 2.643,
+   "end": 2.993
+  },
+  {
+   "w": "can",
+   "start": 3.004,
+   "end": 3.081
+  },
+  {
+   "w": "take",
+   "start": 3.081,
+   "end": 3.246
+  },
+  {
+   "w": "a",
+   "start": 3.246,
+   "end": 3.311
+  },
+  {
+   "w": "bigger",
+   "start": 3.41,
+   "end": 3.673
+  },
+  {
+   "w": "share",
+   "start": 3.673,
+   "end": 3.893
+  },
+  {
+   "w": "than",
+   "start": 3.893,
+   "end": 3.991
+  },
+  {
+   "w": "you'd",
+   "start": 3.991,
+   "end": 4.145
+  },
+  {
+   "w": "guess",
+   "start": 4.156,
+   "end": 4.594
+  },
+  {
+   "w": "Coinstar",
+   "start": 4.945,
+   "end": 5.537
+  },
+  {
+   "w": "the",
+   "start": 5.548,
+   "end": 5.603
+  },
+  {
+   "w": "US",
+   "start": 5.614,
+   "end": 5.987
+  },
+  {
+   "w": "supermarket",
+   "start": 5.998,
+   "end": 6.491
+  },
+  {
+   "w": "coin",
+   "start": 6.491,
+   "end": 6.732
+  },
+  {
+   "w": "kiosk",
+   "start": 6.743,
+   "end": 7.336
+  },
+  {
+   "w": "lists",
+   "start": 7.522,
+   "end": 7.774
+  },
+  {
+   "w": "its",
+   "start": 7.774,
+   "end": 7.884
+  },
+  {
+   "w": "cash",
+   "start": 7.884,
+   "end": 8.235
+  },
+  {
+   "w": "fee",
+   "start": 8.246,
+   "end": 8.673
+  },
+  {
+   "w": "at",
+   "start": 8.794,
+   "end": 8.903
+  },
+  {
+   "w": "up",
+   "start": 8.903,
+   "end": 9.035
+  },
+  {
+   "w": "to",
+   "start": 9.167,
+   "end": 9.243
+  },
+  {
+   "w": "15.9 percent",
+   "start": 9.243,
+   "end": 10.559
+  },
+  {
+   "w": "plus",
+   "start": 10.8,
+   "end": 11.075
+  },
+  {
+   "w": "up",
+   "start": 11.075,
+   "end": 11.206
+  },
+  {
+   "w": "to",
+   "start": 11.217,
+   "end": 11.294
+  },
+  {
+   "w": "99 cents",
+   "start": 11.294,
+   "end": 12.368
+  },
+  {
+   "w": "Take",
+   "start": 12.719,
+   "end": 12.829
+  },
+  {
+   "w": "a",
+   "start": 12.829,
+   "end": 12.873
+  },
+  {
+   "w": "10 dollars",
+   "start": 12.884,
+   "end": 13.443
+  },
+  {
+   "w": "jar",
+   "start": 13.443,
+   "end": 13.794
+  },
+  {
+   "w": "At",
+   "start": 14.145,
+   "end": 14.222
+  },
+  {
+   "w": "that",
+   "start": 14.232,
+   "end": 14.386
+  },
+  {
+   "w": "top",
+   "start": 14.386,
+   "end": 14.638
+  },
+  {
+   "w": "rate",
+   "start": 14.638,
+   "end": 14.879
+  },
+  {
+   "w": "the",
+   "start": 15.11,
+   "end": 15.186
+  },
+  {
+   "w": "fee",
+   "start": 15.186,
+   "end": 15.471
+  },
+  {
+   "w": "is",
+   "start": 15.482,
+   "end": 15.614
+  },
+  {
+   "w": "2.58 dollars",
+   "start": 15.625,
+   "end": 17.061
+  },
+  {
+   "w": "Fifteen",
+   "start": 17.478,
+   "end": 17.84
+  },
+  {
+   "w": "point",
+   "start": 17.84,
+   "end": 18.114
+  },
+  {
+   "w": "nine",
+   "start": 18.114,
+   "end": 18.355
+  },
+  {
+   "w": "percent",
+   "start": 18.355,
+   "end": 18.728
+  },
+  {
+   "w": "of",
+   "start": 18.739,
+   "end": 18.805
+  },
+  {
+   "w": "10 dollars",
+   "start": 18.805,
+   "end": 19.485
+  },
+  {
+   "w": "is",
+   "start": 19.66,
+   "end": 19.77
+  },
+  {
+   "w": "1.59 dollars",
+   "start": 19.781,
+   "end": 21.261
+  },
+  {
+   "w": "Add",
+   "start": 21.623,
+   "end": 21.732
+  },
+  {
+   "w": "the",
+   "start": 21.732,
+   "end": 21.776
+  },
+  {
+   "w": "99 cents",
+   "start": 21.776,
+   "end": 22.851
+  },
+  {
+   "w": "and",
+   "start": 23.081,
+   "end": 23.158
+  },
+  {
+   "w": "the",
+   "start": 23.169,
+   "end": 23.235
+  },
+  {
+   "w": "total",
+   "start": 23.235,
+   "end": 23.64
+  },
+  {
+   "w": "is",
+   "start": 23.728,
+   "end": 23.827
+  },
+  {
+   "w": "2.58 dollars",
+   "start": 23.827,
+   "end": 25.493
+  },
+  {
+   "w": "That's",
+   "start": 25.844,
+   "end": 25.965
+  },
+  {
+   "w": "25.8 percent",
+   "start": 25.965,
+   "end": 27.226
+  },
+  {
+   "w": "because",
+   "start": 27.456,
+   "end": 27.708
+  },
+  {
+   "w": "the",
+   "start": 27.719,
+   "end": 27.796
+  },
+  {
+   "w": "flat",
+   "start": 27.796,
+   "end": 28.081
+  },
+  {
+   "w": "99 cents",
+   "start": 28.081,
+   "end": 28.903
+  },
+  {
+   "w": "weighs",
+   "start": 28.904,
+   "end": 29.265
+  },
+  {
+   "w": "most",
+   "start": 29.265,
+   "end": 29.704
+  },
+  {
+   "w": "on",
+   "start": 29.704,
+   "end": 29.846
+  },
+  {
+   "w": "small",
+   "start": 29.857,
+   "end": 30.208
+  },
+  {
+   "w": "jars",
+   "start": 30.219,
+   "end": 30.768
+  },
+  {
+   "w": "Scale",
+   "start": 31.129,
+   "end": 31.447
+  },
+  {
+   "w": "up",
+   "start": 31.458,
+   "end": 31.535
+  },
+  {
+   "w": "to",
+   "start": 31.535,
+   "end": 31.645
+  },
+  {
+   "w": "1,000 dollars",
+   "start": 31.656,
+   "end": 32.675
+  },
+  {
+   "w": "in",
+   "start": 32.675,
+   "end": 32.752
+  },
+  {
+   "w": "coins",
+   "start": 32.752,
+   "end": 33.279
+  },
+  {
+   "w": "and",
+   "start": 33.542,
+   "end": 33.64
+  },
+  {
+   "w": "the",
+   "start": 33.64,
+   "end": 33.695
+  },
+  {
+   "w": "share",
+   "start": 33.695,
+   "end": 33.991
+  },
+  {
+   "w": "settles",
+   "start": 33.991,
+   "end": 34.419
+  },
+  {
+   "w": "near",
+   "start": 34.55,
+   "end": 34.748
+  },
+  {
+   "w": "16 percent",
+   "start": 34.759,
+   "end": 35.647
+  },
+  {
+   "w": "The",
+   "start": 36.02,
+   "end": 36.075
+  },
+  {
+   "w": "fee",
+   "start": 36.075,
+   "end": 36.261
+  },
+  {
+   "w": "is",
+   "start": 36.261,
+   "end": 36.338
+  },
+  {
+   "w": "shown",
+   "start": 36.349,
+   "end": 36.579
+  },
+  {
+   "w": "on",
+   "start": 36.579,
+   "end": 36.634
+  },
+  {
+   "w": "the",
+   "start": 36.634,
+   "end": 36.689
+  },
+  {
+   "w": "screen",
+   "start": 36.689,
+   "end": 37.094
+  },
+  {
+   "w": "before",
+   "start": 37.105,
+   "end": 37.39
+  },
+  {
+   "w": "you",
+   "start": 37.39,
+   "end": 37.434
+  },
+  {
+   "w": "start",
+   "start": 37.445,
+   "end": 37.807
+  },
+  {
+   "w": "Read",
+   "start": 38.158,
+   "end": 38.257
+  },
+  {
+   "w": "it",
+   "start": 38.257,
+   "end": 38.344
+  },
+  {
+   "w": "there",
+   "start": 38.355,
+   "end": 38.596
+  },
+  {
+   "w": "every",
+   "start": 38.629,
+   "end": 38.816
+  },
+  {
+   "w": "time",
+   "start": 38.827,
+   "end": 39.156
+  },
+  {
+   "w": "Most",
+   "start": 39.496,
+   "end": 39.704
+  },
+  {
+   "w": "US",
+   "start": 39.704,
+   "end": 39.967
+  },
+  {
+   "w": "kiosks",
+   "start": 39.967,
+   "end": 40.504
+  },
+  {
+   "w": "offer",
+   "start": 40.603,
+   "end": 40.91
+  },
+  {
+   "w": "a",
+   "start": 40.91,
+   "end": 40.954
+  },
+  {
+   "w": "0 percent",
+   "start": 40.954,
+   "end": 41.798
+  },
+  {
+   "w": "eGift",
+   "start": 41.963,
+   "end": 42.281
+  },
+  {
+   "w": "card",
+   "start": 42.281,
+   "end": 42.599
+  },
+  {
+   "w": "Spend",
+   "start": 42.961,
+   "end": 43.147
+  },
+  {
+   "w": "it",
+   "start": 43.147,
+   "end": 43.224
+  },
+  {
+   "w": "only",
+   "start": 43.289,
+   "end": 43.607
+  },
+  {
+   "w": "at",
+   "start": 43.607,
+   "end": 43.684
+  },
+  {
+   "w": "listed",
+   "start": 43.695,
+   "end": 43.947
+  },
+  {
+   "w": "stores",
+   "start": 43.947,
+   "end": 44.419
+  },
+  {
+   "w": "so",
+   "start": 44.682,
+   "end": 44.814
+  },
+  {
+   "w": "pick",
+   "start": 44.825,
+   "end": 45.011
+  },
+  {
+   "w": "one",
+   "start": 45.011,
+   "end": 45.164
+  },
+  {
+   "w": "you'd",
+   "start": 45.164,
+   "end": 45.329
+  },
+  {
+   "w": "use",
+   "start": 45.34,
+   "end": 45.592
+  },
+  {
+   "w": "anyway",
+   "start": 45.592,
+   "end": 46.02
+  },
+  {
+   "w": "So",
+   "start": 46.36,
+   "end": 46.447
+  },
+  {
+   "w": "you",
+   "start": 46.447,
+   "end": 46.535
+  },
+  {
+   "w": "have",
+   "start": 46.535,
+   "end": 46.721
+  },
+  {
+   "w": "three",
+   "start": 46.732,
+   "end": 46.963
+  },
+  {
+   "w": "choices",
+   "start": 46.963,
+   "end": 47.588
+  },
+  {
+   "w": "keep",
+   "start": 47.928,
+   "end": 48.103
+  },
+  {
+   "w": "the",
+   "start": 48.103,
+   "end": 48.18
+  },
+  {
+   "w": "coins",
+   "start": 48.18,
+   "end": 48.662
+  },
+  {
+   "w": "take",
+   "start": 48.794,
+   "end": 48.958
+  },
+  {
+   "w": "the",
+   "start": 48.969,
+   "end": 49.024
+  },
+  {
+   "w": "eGift",
+   "start": 49.035,
+   "end": 49.386
+  },
+  {
+   "w": "card",
+   "start": 49.397,
+   "end": 49.693
+  },
+  {
+   "w": "or",
+   "start": 49.89,
+   "end": 50.033
+  },
+  {
+   "w": "ask",
+   "start": 50.11,
+   "end": 50.329
+  },
+  {
+   "w": "your",
+   "start": 50.329,
+   "end": 50.417
+  },
+  {
+   "w": "bank",
+   "start": 50.417,
+   "end": 50.691
+  },
+  {
+   "w": "whether",
+   "start": 50.691,
+   "end": 50.877
+  },
+  {
+   "w": "it",
+   "start": 50.877,
+   "end": 50.921
+  },
+  {
+   "w": "counts",
+   "start": 50.932,
+   "end": 51.151
+  },
+  {
+   "w": "coins",
+   "start": 51.151,
+   "end": 51.634
+  },
+  {
+   "w": "Before",
+   "start": 52.007,
+   "end": 52.27
+  },
+  {
+   "w": "you",
+   "start": 52.27,
+   "end": 52.346
+  },
+  {
+   "w": "pour",
+   "start": 52.346,
+   "end": 52.741
+  },
+  {
+   "w": "do",
+   "start": 52.971,
+   "end": 53.081
+  },
+  {
+   "w": "the",
+   "start": 53.081,
+   "end": 53.136
+  },
+  {
+   "w": "math",
+   "start": 53.136,
+   "end": 53.443
+  },
+  {
+   "w": "on",
+   "start": 53.443,
+   "end": 53.498
+  },
+  {
+   "w": "the",
+   "start": 53.509,
+   "end": 53.553
+  },
+  {
+   "w": "screen",
+   "start": 53.564,
+   "end": 53.936
+  },
+  {
+   "w": "Then",
+   "start": 54.298,
+   "end": 54.397
+  },
+  {
+   "w": "decide",
+   "start": 54.397,
+   "end": 54.825
+  },
+  {
+   "w": "whether",
+   "start": 54.825,
+   "end": 55.0
+  },
+  {
+   "w": "the",
+   "start": 55.0,
+   "end": 55.055
+  },
+  {
+   "w": "fee",
+   "start": 55.055,
+   "end": 55.515
+  },
+  {
+   "w": "is",
+   "start": 55.526,
+   "end": 55.647
+  },
+  {
+   "w": "worth",
+   "start": 55.658,
+   "end": 55.954
+  },
+  {
+   "w": "it",
+   "start": 55.954,
+   "end": 56.096
+  }
+ ],
+ "text": "A jar of loose change looks like free money. A coin machine can take a bigger share than you'd guess. Coinstar, the US supermarket coin kiosk, lists its cash fee at up to 15.9 percent, plus up to 99 cents. Take a 10 dollars jar. At that top rate, the fee is 2.58 dollars. Fifteen point nine percent of 10 dollars is 1.59 dollars. Add the 99 cents, and the total is 2.58 dollars. That's 25.8 percent, because the flat 99 cents weighs most on small jars. Scale up to 1,000 dollars in coins and the share settles near 16 percent. The fee is shown on the screen before you start. Read it there, every time. Most US kiosks offer a 0 percent eGift card. Spend it only at listed stores, so pick one you'd use anyway. So you have three choices: keep the coins, take the eGift card, or ask your bank whether it counts coins. Before you pour, do the math on the screen. Then decide whether the fee is worth it."
+}

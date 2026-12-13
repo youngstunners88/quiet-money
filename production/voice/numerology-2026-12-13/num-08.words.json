@@ -1,0 +1,852 @@
+{
+ "provider": "edge",
+ "seconds": 63.43,
+ "words": [
+  {
+   "w": "Rent-to-own",
+   "start": 0.077,
+   "end": 0.537
+  },
+  {
+   "w": "stores",
+   "start": 0.537,
+   "end": 0.965
+  },
+  {
+   "w": "sell",
+   "start": 1.107,
+   "end": 1.403
+  },
+  {
+   "w": "TVs",
+   "start": 1.403,
+   "end": 1.974
+  },
+  {
+   "w": "for",
+   "start": 1.974,
+   "end": 2.105
+  },
+  {
+   "w": "small",
+   "start": 2.105,
+   "end": 2.39
+  },
+  {
+   "w": "payments",
+   "start": 2.39,
+   "end": 2.917
+  },
+  {
+   "w": "The",
+   "start": 3.279,
+   "end": 3.322
+  },
+  {
+   "w": "sticker",
+   "start": 3.333,
+   "end": 3.662
+  },
+  {
+   "w": "looks",
+   "start": 3.662,
+   "end": 3.925
+  },
+  {
+   "w": "gentle",
+   "start": 3.936,
+   "end": 4.386
+  },
+  {
+   "w": "Here's",
+   "start": 4.748,
+   "end": 4.879
+  },
+  {
+   "w": "a",
+   "start": 4.879,
+   "end": 4.934
+  },
+  {
+   "w": "simple",
+   "start": 4.934,
+   "end": 5.252
+  },
+  {
+   "w": "example",
+   "start": 5.252,
+   "end": 5.669
+  },
+  {
+   "w": "not",
+   "start": 6.129,
+   "end": 6.305
+  },
+  {
+   "w": "any",
+   "start": 6.382,
+   "end": 6.513
+  },
+  {
+   "w": "one",
+   "start": 6.524,
+   "end": 6.787
+  },
+  {
+   "w": "store's",
+   "start": 6.798,
+   "end": 7.16
+  },
+  {
+   "w": "terms",
+   "start": 7.171,
+   "end": 7.697
+  },
+  {
+   "w": "A",
+   "start": 8.059,
+   "end": 8.125
+  },
+  {
+   "w": "1,000 dollars",
+   "start": 8.125,
+   "end": 9.024
+  },
+  {
+   "w": "TV",
+   "start": 9.024,
+   "end": 9.518
+  },
+  {
+   "w": "at",
+   "start": 9.759,
+   "end": 9.836
+  },
+  {
+   "w": "60 dollars",
+   "start": 9.847,
+   "end": 10.493
+  },
+  {
+   "w": "a",
+   "start": 10.504,
+   "end": 10.526
+  },
+  {
+   "w": "month",
+   "start": 10.537,
+   "end": 11.031
+  },
+  {
+   "w": "for",
+   "start": 11.195,
+   "end": 11.36
+  },
+  {
+   "w": "36",
+   "start": 11.371,
+   "end": 11.93
+  },
+  {
+   "w": "months",
+   "start": 11.93,
+   "end": 12.434
+  },
+  {
+   "w": "Sixty",
+   "start": 12.785,
+   "end": 13.114
+  },
+  {
+   "w": "times",
+   "start": 13.114,
+   "end": 13.487
+  },
+  {
+   "w": "thirty-six",
+   "start": 13.498,
+   "end": 14.221
+  },
+  {
+   "w": "is",
+   "start": 14.419,
+   "end": 14.55
+  },
+  {
+   "w": "2,160 dollars",
+   "start": 14.55,
+   "end": 16.393
+  },
+  {
+   "w": "That's",
+   "start": 16.754,
+   "end": 16.875
+  },
+  {
+   "w": "more",
+   "start": 16.886,
+   "end": 17.05
+  },
+  {
+   "w": "than",
+   "start": 17.05,
+   "end": 17.138
+  },
+  {
+   "w": "twice",
+   "start": 17.149,
+   "end": 17.632
+  },
+  {
+   "w": "the",
+   "start": 17.643,
+   "end": 17.719
+  },
+  {
+   "w": "sticker",
+   "start": 17.719,
+   "end": 18.015
+  },
+  {
+   "w": "price",
+   "start": 18.026,
+   "end": 18.531
+  },
+  {
+   "w": "In",
+   "start": 18.882,
+   "end": 18.98
+  },
+  {
+   "w": "this",
+   "start": 18.98,
+   "end": 19.134
+  },
+  {
+   "w": "example",
+   "start": 19.134,
+   "end": 19.616
+  },
+  {
+   "w": "the",
+   "start": 19.792,
+   "end": 19.879
+  },
+  {
+   "w": "extra",
+   "start": 19.934,
+   "end": 20.307
+  },
+  {
+   "w": "1,160 dollars",
+   "start": 20.318,
+   "end": 21.974
+  },
+  {
+   "w": "is",
+   "start": 22.029,
+   "end": 22.094
+  },
+  {
+   "w": "the",
+   "start": 22.094,
+   "end": 22.171
+  },
+  {
+   "w": "cost",
+   "start": 22.171,
+   "end": 22.599
+  },
+  {
+   "w": "of",
+   "start": 22.599,
+   "end": 22.664
+  },
+  {
+   "w": "getting",
+   "start": 22.675,
+   "end": 22.884
+  },
+  {
+   "w": "the",
+   "start": 22.884,
+   "end": 22.939
+  },
+  {
+   "w": "TV",
+   "start": 22.939,
+   "end": 23.344
+  },
+  {
+   "w": "now",
+   "start": 23.355,
+   "end": 23.772
+  },
+  {
+   "w": "instead",
+   "start": 23.925,
+   "end": 24.232
+  },
+  {
+   "w": "of",
+   "start": 24.232,
+   "end": 24.287
+  },
+  {
+   "w": "later",
+   "start": 24.298,
+   "end": 24.66
+  },
+  {
+   "w": "Read",
+   "start": 25.022,
+   "end": 25.252
+  },
+  {
+   "w": "the",
+   "start": 25.252,
+   "end": 25.34
+  },
+  {
+   "w": "early-return",
+   "start": 25.351,
+   "end": 25.932
+  },
+  {
+   "w": "terms",
+   "start": 25.932,
+   "end": 26.425
+  },
+  {
+   "w": "Many",
+   "start": 26.776,
+   "end": 26.996
+  },
+  {
+   "w": "agreements",
+   "start": 26.996,
+   "end": 27.423
+  },
+  {
+   "w": "let",
+   "start": 27.434,
+   "end": 27.522
+  },
+  {
+   "w": "you",
+   "start": 27.522,
+   "end": 27.588
+  },
+  {
+   "w": "stop",
+   "start": 27.599,
+   "end": 28.07
+  },
+  {
+   "w": "but",
+   "start": 28.3,
+   "end": 28.41
+  },
+  {
+   "w": "the",
+   "start": 28.41,
+   "end": 28.487
+  },
+  {
+   "w": "rules",
+   "start": 28.487,
+   "end": 28.816
+  },
+  {
+   "w": "differ",
+   "start": 28.816,
+   "end": 29.101
+  },
+  {
+   "w": "by",
+   "start": 29.101,
+   "end": 29.232
+  },
+  {
+   "w": "contract",
+   "start": 29.243,
+   "end": 29.901
+  },
+  {
+   "w": "Compare",
+   "start": 30.252,
+   "end": 30.537
+  },
+  {
+   "w": "it",
+   "start": 30.537,
+   "end": 30.592
+  },
+  {
+   "w": "with",
+   "start": 30.592,
+   "end": 30.702
+  },
+  {
+   "w": "saving",
+   "start": 30.702,
+   "end": 31.042
+  },
+  {
+   "w": "first",
+   "start": 31.053,
+   "end": 31.568
+  },
+  {
+   "w": "and",
+   "start": 31.721,
+   "end": 31.842
+  },
+  {
+   "w": "paying",
+   "start": 31.853,
+   "end": 32.193
+  },
+  {
+   "w": "cash",
+   "start": 32.204,
+   "end": 32.807
+  },
+  {
+   "w": "Saving",
+   "start": 33.169,
+   "end": 33.476
+  },
+  {
+   "w": "60 dollars",
+   "start": 33.487,
+   "end": 34.068
+  },
+  {
+   "w": "a",
+   "start": 34.079,
+   "end": 34.101
+  },
+  {
+   "w": "month",
+   "start": 34.101,
+   "end": 34.507
+  },
+  {
+   "w": "you'd",
+   "start": 34.846,
+   "end": 34.978
+  },
+  {
+   "w": "have",
+   "start": 34.978,
+   "end": 35.153
+  },
+  {
+   "w": "the",
+   "start": 35.154,
+   "end": 35.23
+  },
+  {
+   "w": "full",
+   "start": 35.23,
+   "end": 35.647
+  },
+  {
+   "w": "1,000 dollars",
+   "start": 35.735,
+   "end": 36.842
+  },
+  {
+   "w": "in",
+   "start": 36.842,
+   "end": 36.974
+  },
+  {
+   "w": "about",
+   "start": 36.974,
+   "end": 37.171
+  },
+  {
+   "w": "17",
+   "start": 37.182,
+   "end": 37.719
+  },
+  {
+   "w": "months",
+   "start": 37.719,
+   "end": 38.18
+  },
+  {
+   "w": "with",
+   "start": 38.41,
+   "end": 38.531
+  },
+  {
+   "w": "no",
+   "start": 38.542,
+   "end": 38.75
+  },
+  {
+   "w": "extra",
+   "start": 38.761,
+   "end": 39.079
+  },
+  {
+   "w": "1,160 dollars",
+   "start": 39.09,
+   "end": 40.757
+  },
+  {
+   "w": "Saving",
+   "start": 41.118,
+   "end": 41.425
+  },
+  {
+   "w": "takes",
+   "start": 41.425,
+   "end": 41.678
+  },
+  {
+   "w": "longer",
+   "start": 41.689,
+   "end": 42.083
+  },
+  {
+   "w": "Renting",
+   "start": 42.445,
+   "end": 42.675
+  },
+  {
+   "w": "gets",
+   "start": 42.675,
+   "end": 42.829
+  },
+  {
+   "w": "you",
+   "start": 42.84,
+   "end": 42.95
+  },
+  {
+   "w": "the",
+   "start": 42.961,
+   "end": 43.026
+  },
+  {
+   "w": "TV",
+   "start": 43.037,
+   "end": 43.41
+  },
+  {
+   "w": "sooner",
+   "start": 43.41,
+   "end": 43.805
+  },
+  {
+   "w": "at",
+   "start": 44.178,
+   "end": 44.21
+  },
+  {
+   "w": "a",
+   "start": 44.221,
+   "end": 44.243
+  },
+  {
+   "w": "higher",
+   "start": 44.254,
+   "end": 44.572
+  },
+  {
+   "w": "cost",
+   "start": 44.572,
+   "end": 45.077
+  },
+  {
+   "w": "Neither",
+   "start": 45.428,
+   "end": 45.669
+  },
+  {
+   "w": "is",
+   "start": 45.669,
+   "end": 45.811
+  },
+  {
+   "w": "always",
+   "start": 45.822,
+   "end": 46.195
+  },
+  {
+   "w": "right",
+   "start": 46.206,
+   "end": 46.557
+  },
+  {
+   "w": "Is",
+   "start": 46.908,
+   "end": 46.996
+  },
+  {
+   "w": "the",
+   "start": 46.996,
+   "end": 47.072
+  },
+  {
+   "w": "TV",
+   "start": 47.072,
+   "end": 47.423
+  },
+  {
+   "w": "worth",
+   "start": 47.423,
+   "end": 47.719
+  },
+  {
+   "w": "1,160 dollars",
+   "start": 47.73,
+   "end": 49.814
+  },
+  {
+   "w": "extra",
+   "start": 49.814,
+   "end": 50.077
+  },
+  {
+   "w": "today",
+   "start": 50.077,
+   "end": 50.428
+  },
+  {
+   "w": "Ask",
+   "start": 50.779,
+   "end": 50.965
+  },
+  {
+   "w": "the",
+   "start": 50.976,
+   "end": 51.042
+  },
+  {
+   "w": "store",
+   "start": 51.042,
+   "end": 51.447
+  },
+  {
+   "w": "for",
+   "start": 51.458,
+   "end": 51.535
+  },
+  {
+   "w": "the",
+   "start": 51.546,
+   "end": 51.623
+  },
+  {
+   "w": "total",
+   "start": 51.634,
+   "end": 51.952
+  },
+  {
+   "w": "cost",
+   "start": 51.952,
+   "end": 52.368
+  },
+  {
+   "w": "in",
+   "start": 52.379,
+   "end": 52.5
+  },
+  {
+   "w": "writing",
+   "start": 52.511,
+   "end": 52.796
+  },
+  {
+   "w": "before",
+   "start": 52.796,
+   "end": 53.136
+  },
+  {
+   "w": "you",
+   "start": 53.136,
+   "end": 53.213
+  },
+  {
+   "w": "sign",
+   "start": 53.224,
+   "end": 53.575
+  },
+  {
+   "w": "anything",
+   "start": 53.717,
+   "end": 54.112
+  },
+  {
+   "w": "Multiply",
+   "start": 54.463,
+   "end": 54.835
+  },
+  {
+   "w": "the",
+   "start": 54.846,
+   "end": 54.923
+  },
+  {
+   "w": "payment",
+   "start": 54.934,
+   "end": 55.373
+  },
+  {
+   "w": "by",
+   "start": 55.537,
+   "end": 55.647
+  },
+  {
+   "w": "the",
+   "start": 55.647,
+   "end": 55.713
+  },
+  {
+   "w": "number",
+   "start": 55.724,
+   "end": 56.02
+  },
+  {
+   "w": "of",
+   "start": 56.031,
+   "end": 56.096
+  },
+  {
+   "w": "payments",
+   "start": 56.096,
+   "end": 56.689
+  },
+  {
+   "w": "Then",
+   "start": 57.039,
+   "end": 57.16
+  },
+  {
+   "w": "put",
+   "start": 57.171,
+   "end": 57.335
+  },
+  {
+   "w": "that",
+   "start": 57.336,
+   "end": 57.522
+  },
+  {
+   "w": "total",
+   "start": 57.522,
+   "end": 57.862
+  },
+  {
+   "w": "in",
+   "start": 57.873,
+   "end": 57.928
+  },
+  {
+   "w": "your",
+   "start": 57.939,
+   "end": 58.004
+  },
+  {
+   "w": "monthly",
+   "start": 58.004,
+   "end": 58.246
+  },
+  {
+   "w": "plan",
+   "start": 58.246,
+   "end": 58.596
+  },
+  {
+   "w": "A",
+   "start": 58.958,
+   "end": 59.002
+  },
+  {
+   "w": "small",
+   "start": 59.013,
+   "end": 59.309
+  },
+  {
+   "w": "payment",
+   "start": 59.32,
+   "end": 59.682
+  },
+  {
+   "w": "can",
+   "start": 59.693,
+   "end": 59.781
+  },
+  {
+   "w": "still",
+   "start": 59.792,
+   "end": 60.0
+  },
+  {
+   "w": "be",
+   "start": 60.0,
+   "end": 60.077
+  },
+  {
+   "w": "a",
+   "start": 60.077,
+   "end": 60.121
+  },
+  {
+   "w": "long",
+   "start": 60.121,
+   "end": 60.406
+  },
+  {
+   "w": "debt",
+   "start": 60.406,
+   "end": 60.724
+  },
+  {
+   "w": "Count",
+   "start": 61.086,
+   "end": 61.283
+  },
+  {
+   "w": "the",
+   "start": 61.283,
+   "end": 61.36
+  },
+  {
+   "w": "total",
+   "start": 61.36,
+   "end": 61.689
+  },
+  {
+   "w": "before",
+   "start": 61.689,
+   "end": 62.083
+  },
+  {
+   "w": "you",
+   "start": 62.083,
+   "end": 62.226
+  },
+  {
+   "w": "count",
+   "start": 62.237,
+   "end": 62.511
+  },
+  {
+   "w": "the",
+   "start": 62.511,
+   "end": 62.566
+  },
+  {
+   "w": "monthly",
+   "start": 62.577,
+   "end": 63.081
+  }
+ ],
+ "text": "Rent-to-own stores sell TVs for small payments. The sticker looks gentle. Here's a simple example, not any one store's terms. A 1,000 dollars TV at 60 dollars a month, for 36 months. Sixty times thirty-six is 2,160 dollars. That's more than twice the sticker price. In this example, the extra 1,160 dollars is the cost of getting the TV now instead of later. Read the early-return terms. Many agreements let you stop, but the rules differ by contract. Compare it with saving first and paying cash. Saving 60 dollars a month, you'd have the full 1,000 dollars in about 17 months, with no extra 1,160 dollars. Saving takes longer. Renting gets you the TV sooner, at a higher cost. Neither is always right. Is the TV worth 1,160 dollars extra today? Ask the store for the total cost in writing before you sign anything. Multiply the payment by the number of payments. Then put that total in your monthly plan. A small payment can still be a long debt. Count the total before you count the monthly."
+}
