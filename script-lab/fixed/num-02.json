@@ -1,0 +1,106 @@
+{
+  "source": "human",
+  "title": "8:08 on 8/8/08: The Olympic Timing Was a Choice, and Its Limits",
+  "hook_text": "8:08 ON 8/8/08",
+  "beats": [
+    {
+      "say": "On the eighth of August, 2008, Beijing opened the Olympic Games at 8:08 in the evening.",
+      "callout": "8:08 PM · 8/8/08",
+      "visual": "a vast stadium bowl at night lit red and gold, faint evening haze, wide shot, empty seats"
+    },
+    {
+      "say": "In Cantonese, eight is baat, which sounds close to faat, the word for prosperity.",
+      "callout": "BAAT SOUNDS LIKE FAAT",
+      "visual": "two brass bells hung side by side, one slightly larger, warm light, shallow focus"
+    },
+    {
+      "say": "Many outlets at the time described the start time as deliberate. Treat that as reported, not proven.",
+      "callout": "REPORTED, NOT PROVEN",
+      "visual": "an old newspaper page folded open beside a red pencil, morning window light"
+    },
+    {
+      "say": "A lucky number works like shared shorthand. When everyone reads the same meaning, a date carries it without a sales pitch.",
+      "callout": "SHARED SHORTHAND",
+      "visual": "an old paper ticket with a row of printed eights, held between two fingers, tight macro"
+    },
+    {
+      "say": "So what can the Games show? Reach, attention and confidence on a global stage.",
+      "callout": "WHAT IT SHOWS",
+      "visual": "a single spotlight on an empty podium in a dark hall, wide shot"
+    },
+    {
+      "say": "What it cannot show is that the start time caused the decade of growth that followed.",
+      "callout": "WHAT IT CANNOT PROVE",
+      "visual": "a line of shipping containers at a port at dusk, cranes silhouetted, long exposure"
+    },
+    {
+      "say": "So the honest claim is smaller: a country picked a lucky time for a big stage.",
+      "callout": "THE HONEST CLAIM",
+      "visual": "a clean stage floor reflecting one light, minimalist, cool grey tones"
+    },
+    {
+      "say": "A lucky date is not a plan. It can't fix a weak offer, a thin budget or a plan with no numbers.",
+      "callout": "NO SUBSTITUTE",
+      "visual": "a clay mug half full of coins on a cold windowsill, flat grey light"
+    },
+    {
+      "say": "If you pick a date for a launch, a move or a purchase, use it to focus, then test the plan on the numbers.",
+      "callout": "PICK THE DATE, TEST THE PLAN",
+      "visual": "a wall calendar with one red circle and a pencil resting on it, shallow focus"
+    },
+    {
+      "say": "Eight may be lucky in one culture. Your budget arithmetic works the same in every one.",
+      "callout": "THE MATH TRAVELS",
+      "visual": "an open ledger with neat columns of figures, warm lamp, close framing"
+    },
+    {
+      "say": "Before you choose any lucky date, ask one question: what does the spreadsheet say?",
+      "callout": "WHAT DOES THE SHEET SAY?",
+      "visual": "a single pencil on a blank sheet of graph paper, soft morning light"
+    }
+  ],
+  "caption": "A lucky date is a tool. The budget is the plan. Which one are you trusting?\n\n#money #china #history #personalfinance #moneytips",
+  "description": "Education only, not financial or investment advice. The 8:08 p.m. start on 8 August 2008 is public record. Reports describing the timing as deliberate are cited as reports. No claim is made that the number caused any economic outcome.",
+  "hashtags": [
+    "#money",
+    "#china",
+    "#history",
+    "#personalfinance",
+    "#moneytips"
+  ],
+  "first_comment": "Lucky numbers can focus you. What do the spreadsheet numbers say about your next date?",
+  "facts": [
+    {
+      "claim": "The Beijing Olympic opening ceremony began at 8:08 p.m. on 8 August 2008",
+      "basis": "public record (Beijing 2008 Olympic Games)"
+    },
+    {
+      "claim": "In Cantonese, eight (baat) sounds close to the word for prosperity (faat)",
+      "basis": "standard linguistic description of Cantonese"
+    },
+    {
+      "claim": "Many outlets at the time reported the timing as deliberate",
+      "basis": "contemporary press coverage; stated as reported"
+    },
+    {
+      "claim": "Four is often avoided because its sound is close to the word for death",
+      "basis": "standard cultural description of Chinese number symbolism"
+    }
+  ],
+  "pillar": "story",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "8:08 ON 8/8/08",
+    "accent_word": "8:08",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

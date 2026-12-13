@@ -1,0 +1,109 @@
+{
+  "source": "human",
+  "title": "Gates, Musk, Jobs: The 28 Only Shows Up If You Pick the Date",
+  "hook_text": "THE 28 ONLY SHOWS UP SOMETIMES",
+  "beats": [
+    {
+      "say": "Three famous builders share a number. Here's how it's found.",
+      "callout": "",
+      "visual": "three empty glass desks in a row in a dark studio, each lit by one warm lamp, faint haze, no people"
+    },
+    {
+      "say": "Bill Gates was born on the 28th of October, 1955. Elon Musk was born on the 28th of June, 1971.",
+      "callout": "BORN ON THE 28TH",
+      "visual": "two handwritten birthday cards on a worn wooden desk, dates in blue ink, fountain pen beside them, macro, warm light"
+    },
+    {
+      "say": "Steve Jobs was born on the 24th of February, 1955. Add up his full date digit by digit, and you get 28.",
+      "callout": "2+4+0+2+1+9+5+5 = 28",
+      "visual": "a yellowed paper calendar page with the 24 circled in red pencil, dusty window light, close up"
+    },
+    {
+      "say": "Now run the same method on Gates's full date. It gives 31. Musk's full date gives 34.",
+      "callout": "GATES 31 · MUSK 34",
+      "visual": "a grey desk calculator with its display lit, a pencil resting beside it, cool blue light, shallow focus"
+    },
+    {
+      "say": "So for Gates and Musk the number only shows up if you use the day alone. For Jobs, you use the whole date.",
+      "callout": "PICK THE METHOD",
+      "visual": "two brass keys on a dark wooden table, one larger, soft side light, shallow depth of field"
+    },
+    {
+      "say": "Apple's founding date, April 1st, 1976, also adds to 28. Microsoft's, April 4th, 1975, adds to 30.",
+      "callout": "APPLE 28 · MICROSOFT 30",
+      "visual": "an old wall clock stopped at four o'clock in an empty office, dust drifting in a shaft of light"
+    },
+    {
+      "say": "You only notice the 28s. The 30s and 35s never make headlines.",
+      "callout": "WHAT GETS NOTICED",
+      "visual": "one bright coin on a table covered in dim coins, shallow focus, dark background"
+    },
+    {
+      "say": "The useful move: write down three of your own dates, reduce each two ways, and see which result you only kept because it fit.",
+      "callout": "TEST YOUR OWN DATES",
+      "visual": "a notebook page with three handwritten dates in a neat column and a red pen beside it"
+    },
+    {
+      "say": "A number can be a lens. It should never be a lever for your money decisions.",
+      "callout": "A LENS, NOT A LEVER",
+      "visual": "a magnifying glass resting on a printed page of figures, golden hour light through venetian blinds"
+    },
+    {
+      "say": "Next time a number feels lucky, ask one question: what did I leave out?",
+      "callout": "WHAT DID YOU LEAVE OUT?",
+      "visual": "a single chalk question mark on a dark slate board, soft light, empty room"
+    }
+  ],
+  "caption": "Two methods, two answers, same three founders. Which one did you pick?\n\n#money #moneymindset #personalfinance #mathcheck #finance",
+  "description": "Education only, not financial or investment advice. Birth and founding dates are public record. Digit sums are arithmetic, and the same method gives different results for the same people, which is the point of the video.",
+  "hashtags": [
+    "#money",
+    "#moneymindset",
+    "#personalfinance",
+    "#mathcheck",
+    "#finance"
+  ],
+  "first_comment": "Add up your own birth date. Then add the day alone. Which one did you keep?",
+  "facts": [
+    {
+      "claim": "Bill Gates was born 28 October 1955 (digit sum 31)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Elon Musk was born 28 June 1971 (digit sum 34)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Steve Jobs was born 24 February 1955 (digit sum 28)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Apple was founded 1 April 1976 (digit sum 28)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Microsoft was founded 4 April 1975 (digit sum 30)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Apophenia is the tendency to see patterns in random data",
+      "basis": "standard psychology definition"
+    }
+  ],
+  "pillar": "myth",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "THE 28 TRICK",
+    "accent_word": "THE",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

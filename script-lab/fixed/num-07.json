@@ -1,0 +1,115 @@
+{
+  "source": "human",
+  "title": "The 50% in 45 Days Promise: How One Boston Pitch Took $10 Million",
+  "hook_text": "50% IN 45 DAYS",
+  "beats": [
+    {
+      "say": "In 1920, a man in Boston promised investors a 50 percent return in 45 days.",
+      "callout": "50% IN 45 DAYS",
+      "visual": "a stack of cream-coloured promissory notes tied with red ribbon, warm lamp, shallow focus"
+    },
+    {
+      "say": "Charles Ponzi's firm was the Securities Exchange Company.",
+      "callout": "SECURITIES EXCHANGE CO.",
+      "visual": "a brass nameplate on a dark wooden office door, faded gold letters, dim hallway"
+    },
+    {
+      "say": "The pitch was international postal reply coupons. Buy them cheap abroad, redeem them for more in America.",
+      "callout": "POSTAL COUPONS",
+      "visual": "small paper reply coupons spread across an old map, close up, vintage"
+    },
+    {
+      "say": "The coupons were real, but the profit on each one was a fraction of a penny.",
+      "callout": "A FRACTION OF A PENNY",
+      "visual": "a single copper penny on a huge sheet of blank paper, overhead, dramatic"
+    },
+    {
+      "say": "So how did he pay the promised return? He paid early investors with money from new ones. That method is now called a Ponzi scheme.",
+      "callout": "NEW MONEY PAYS OLD",
+      "visual": "a row of buckets chained together, water passing from one to the next, dim light"
+    },
+    {
+      "say": "By July 1920, the company had taken in almost ten million dollars from thousands of people.",
+      "callout": "ALMOST $10 MILLION",
+      "visual": "a dense pile of banknotes stacked in a dim bank vault, warm light"
+    },
+    {
+      "say": "The Boston Post questioned the numbers. He agreed to pause new deposits for an audit.",
+      "callout": "THE AUDIT",
+      "visual": "a newspaper front page folded on a desk beside a red pencil, morning light"
+    },
+    {
+      "say": "The audit found his obligations exceeded his assets by about three million dollars.",
+      "callout": "$3 MILLION SHORT",
+      "visual": "a ledger column of figures, the last line circled in red, desk lamp"
+    },
+    {
+      "say": "Investors who got money back in the end recovered about 37 cents on the dollar, after years of court work.",
+      "callout": "37 CENTS ON THE DOLLAR",
+      "visual": "a coin on a scale with a small weight on the other side, low light"
+    },
+    {
+      "say": "The psychology is the promise. A big, fast number makes people stop checking the mechanism.",
+      "callout": "THE PROMISE IS THE HOOK",
+      "visual": "a glowing golden fishing lure hanging over dark water, wide shot"
+    },
+    {
+      "say": "Test any pitch with one question: where does the return come from, and who pays it?",
+      "callout": "WHERE DOES IT COME FROM?",
+      "visual": "a pencil tracing one line across a blank page, close up, soft light"
+    },
+    {
+      "say": "If the honest answer is new investors, don't join. A real return has a source you can name.",
+      "callout": "NAME THE SOURCE",
+      "visual": "a single open door with light spilling down a pale corridor"
+    }
+  ],
+  "caption": "50% in 45 days. Almost $10 million in months. Where did the return come from?\n\n#money #moneyhistory #personalfinance #scam #moneytips",
+  "description": "Education only, not legal or investment advice. Charles Ponzi, Boston, 1920: the Securities Exchange Company promised 50 percent in 45 days. Figures from the US Social Security Administration historian's account and contemporary records.",
+  "hashtags": [
+    "#money",
+    "#moneyhistory",
+    "#personalfinance",
+    "#scam",
+    "#moneytips"
+  ],
+  "first_comment": "Where does the return come from? If the answer is 'new people', that is the whole story.",
+  "facts": [
+    {
+      "claim": "Ponzi promised 50 percent interest in 45 days in 1920",
+      "basis": "US Social Security Administration historian (Larry DeWitt, 2009)"
+    },
+    {
+      "claim": "The actual profit on the postal coupons was a fraction of a penny each",
+      "basis": "SSA historian account"
+    },
+    {
+      "claim": "Almost $10,000,000 was collected by 26 July 1920",
+      "basis": "SSA historian account; Smithsonian (2021)"
+    },
+    {
+      "claim": "Obligations exceeded assets by about $3 million in the audit",
+      "basis": "EBSCO Research Starters, Ponzi schemes"
+    },
+    {
+      "claim": "Investors recovered about 37 cents on the dollar after about seven years",
+      "basis": "SSA historian account"
+    }
+  ],
+  "pillar": "psychology",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "50% IN 45 DAYS",
+    "accent_word": "50%",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

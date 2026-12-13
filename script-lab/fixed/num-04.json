@@ -1,0 +1,110 @@
+{
+  "source": "human",
+  "title": "Why Horoscope Advice Feels Exact: The 1949 Test on 39 Students",
+  "hook_text": "THE SAME READING FOR EVERYONE",
+  "beats": [
+    {
+      "say": "In 1949, a psychologist gave 39 students the same personality description. Each one thought it was about them.",
+      "callout": "39 STUDENTS, 1 READING",
+      "visual": "a classroom row of empty wooden desks in morning light, no people"
+    },
+    {
+      "say": "The description came largely from a newsstand astrology book, identical for every student.",
+      "callout": "FROM AN ASTROLOGY BOOK",
+      "visual": "a folded newspaper astrology column, the symbols blurred, warm sepia tones, close"
+    },
+    {
+      "say": "They rated it, on average, 4.26 out of 5 for accuracy.",
+      "callout": "4.26 OF 5",
+      "visual": "a paper rating scale with a pencil mark near the top, close up, soft light"
+    },
+    {
+      "say": "On average they agreed with about ten of the thirteen statements.",
+      "callout": "ABOUT 10 OF 13",
+      "visual": "a checklist with most boxes ticked in pencil, one row left empty, macro"
+    },
+    {
+      "say": "One line says you have a great need to be liked. Most of us would nod.",
+      "callout": "EVERYONE NEEDS APPROVAL",
+      "visual": "a folded handwritten note on a park bench, soft evening light"
+    },
+    {
+      "say": "This is the Barnum effect, named as a joke after the showman P.T. Barnum. Vague praise plus a little truth feels like insight.",
+      "callout": "THE BARNUM EFFECT",
+      "visual": "a circus tent silhouette against a grey dusk sky, wide shot"
+    },
+    {
+      "say": "Now look at money. A wealth profile says you are underpaid for your talent and hold back from asking.",
+      "callout": "SOUNDS PERSONAL",
+      "visual": "a glossy printed brochure with the cover cropped out, lying on a metal desk"
+    },
+    {
+      "say": "You feel seen. And the feeling of being seen is what gets the sale.",
+      "callout": "FEELING SEEN",
+      "visual": "reading glasses folded on an open page, morning window light"
+    },
+    {
+      "say": "In the Chinese zodiac tradition, the Dragon and the Monkey sit in the same friendly group, with the Rat. That is tradition, not data.",
+      "callout": "TRADITION, NOT DATA",
+      "visual": "a painted wooden zodiac wheel with twelve animals on a stand, warm lacquer colour"
+    },
+    {
+      "say": "So ask the test question before you trust any reading: would this fit a stranger just as well?",
+      "callout": "WOULD IT FIT A STRANGER?",
+      "visual": "two empty chairs side by side at a wooden table, one turned slightly away"
+    },
+    {
+      "say": "If the answer is yes, it's a mirror, not a plan. Use it to notice habits, then check them with your own numbers.",
+      "callout": "A MIRROR, NOT A PLAN",
+      "visual": "a small hand mirror lying face down on a wooden desk beside an open ledger"
+    }
+  ],
+  "caption": "Same reading, 39 students, 4.26 out of 5. Would it fit a stranger too?\n\n#money #psychology #personalfinance #moneymindset #moneytips",
+  "description": "Education only, not financial or investment advice. The 1949 study by Bertram Forer used one identical personality description for 39 students. The Chinese zodiac is presented as cultural tradition, not as evidence about money or people.",
+  "hashtags": [
+    "#money",
+    "#psychology",
+    "#personalfinance",
+    "#moneymindset",
+    "#moneytips"
+  ],
+  "first_comment": "Would this reading fit a stranger too? Try it on your horoscope this week.",
+  "facts": [
+    {
+      "claim": "Forer (1949) gave 39 students one identical personality description",
+      "basis": "Forer, B. R. (1949), J. Abnorm. Soc. Psychol."
+    },
+    {
+      "claim": "Mean accuracy rating was 4.26 out of 5",
+      "basis": "Forer (1949); Oxford Dictionary of Psychology, Barnum effect"
+    },
+    {
+      "claim": "The description drew largely on a newsstand astrology book",
+      "basis": "Forer (1949), footnote 3"
+    },
+    {
+      "claim": "Students accepted about 10.2 of 13 statements on average",
+      "basis": "Forer (1949), Table 2"
+    },
+    {
+      "claim": "The term Barnum effect was introduced by Meehl in 1956",
+      "basis": "Oxford Dictionary of Psychology"
+    }
+  ],
+  "pillar": "psychology",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "SAME READING, 39 PEOPLE",
+    "accent_word": "SAME",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

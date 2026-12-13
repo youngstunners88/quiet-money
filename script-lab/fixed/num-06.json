@@ -1,0 +1,120 @@
+{
+  "source": "human",
+  "title": "April 5, 1933: The Order to Hand In Your Gold by May 1",
+  "hook_text": "HAND IN YOUR GOLD BY MAY 1",
+  "beats": [
+    {
+      "say": "On April 5th, 1933, President Roosevelt signed an executive order. Gold had to be handed in by May 1st.",
+      "callout": "APRIL 5, 1933",
+      "visual": "an empty brass bank teller grille, dim archival light, dust in the air"
+    },
+    {
+      "say": "The order covered gold coins, gold bullion and gold certificates.",
+      "callout": "COINS · BULLION · CERTIFICATES",
+      "visual": "a gold coin on black velvet beside a folded paper certificate, warm light, macro"
+    },
+    {
+      "say": "Each person could keep up to $100 in gold coin and gold certificates. Anything above that went to a bank.",
+      "callout": "$100 KEPT",
+      "visual": "a canvas bag of gold coins tied with string, low key lighting"
+    },
+    {
+      "say": "The target was hoarding: holding gold outside the normal flow of trade.",
+      "callout": "HOARDING",
+      "visual": "a locked metal strongbox half open in a dim cellar, one beam of light"
+    },
+    {
+      "say": "Why? Banks had just reopened after a wave of closures. Gold backed the money.",
+      "callout": "A BANKING EMERGENCY",
+      "visual": "a bank's heavy vault door slightly ajar, cold blue light"
+    },
+    {
+      "say": "Breaking the order risked a $10,000 fine, ten years in prison, or both.",
+      "callout": "$10,000 OR 10 YEARS",
+      "visual": "a gavel resting on a closed law book, dramatic low light"
+    },
+    {
+      "say": "Owners were paid in other currency at $20.67 an ounce.",
+      "callout": "$20.67 AN OUNCE",
+      "visual": "a balance scale with one gold bar in one pan and the other pan empty"
+    },
+    {
+      "say": "In January 1934 the government set the price at $35 an ounce. Those who had already turned in gold got the old price.",
+      "callout": "$35 AN OUNCE, LATER",
+      "visual": "a gold bar on a bank scale, one pan tilting up, dim archival light"
+    },
+    {
+      "say": "The metal didn't change. The rules did.",
+      "callout": "SAME GOLD, NEW RULES",
+      "visual": "a row of identical gold coins across a table, one flipped, sharp contrast"
+    },
+    {
+      "say": "The lesson isn't about gold. Money rules can change in a weekend.",
+      "callout": "RULES CHANGE FAST",
+      "visual": "a calendar page lifting in a draft, one corner curling, warm light"
+    },
+    {
+      "say": "Check the terms on your accounts once a year.",
+      "callout": "CHECK THE TERMS",
+      "visual": "a folder with a tab marked with a pencilled date, clean desk"
+    },
+    {
+      "say": "Write down where your money sits, who can freeze it, and how it is insured.",
+      "callout": "WRITE IT DOWN",
+      "visual": "a blank index card on a wooden table, a pen beside it, soft morning light"
+    },
+    {
+      "say": "A 1933 order was a surprise to most people. Your rules shouldn't be.",
+      "callout": "NO SURPRISES",
+      "visual": "an unlocked padlock hanging open on a rusted gate, dim evening light"
+    }
+  ],
+  "caption": "In 1933, holding too much gold became illegal overnight. What rules do your savings live under?\n\n#money #history #personalfinance #moneyhistory #moneytips",
+  "description": "Education only, not legal, financial or investment advice. Executive Order 6102, signed 5 April 1933: deliver gold coin, bullion and certificates by 1 May 1933, $100 exemption, penalty up to $10,000 or ten years. Price $20.67 an ounce; set at $35 in January 1934.",
+  "hashtags": [
+    "#money",
+    "#history",
+    "#personalfinance",
+    "#moneyhistory",
+    "#moneytips"
+  ],
+  "first_comment": "What rule governs your savings today? Find it in the account terms this week.",
+  "facts": [
+    {
+      "claim": "Executive Order 6102 was signed 5 April 1933",
+      "basis": "American Presidency Project, EO 6102"
+    },
+    {
+      "claim": "Gold had to be delivered by 1 May 1933, with a $100 exemption per person",
+      "basis": "EO 6102, Section 2(b)"
+    },
+    {
+      "claim": "The penalty was a fine up to $10,000, up to ten years in prison, or both",
+      "basis": "EO 6102, Section 9"
+    },
+    {
+      "claim": "Price of $20.67 an ounce at the time of the order",
+      "basis": "EO 6102 context; Wikipedia, Executive Order 6102"
+    },
+    {
+      "claim": "The price was set at $35 an ounce in January 1934",
+      "basis": "Gold Reserve Act of 1934 (30 January 1934)"
+    }
+  ],
+  "pillar": "story",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "HAND IN YOUR GOLD",
+    "accent_word": "HAND",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}
