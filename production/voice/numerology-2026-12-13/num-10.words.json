@@ -1,0 +1,967 @@
+{
+ "provider": "edge",
+ "seconds": 59.59,
+ "words": [
+  {
+   "w": "You've",
+   "start": 0.088,
+   "end": 0.208
+  },
+  {
+   "w": "heard",
+   "start": 0.208,
+   "end": 0.482
+  },
+  {
+   "w": "time",
+   "start": 0.493,
+   "end": 0.746
+  },
+  {
+   "w": "is",
+   "start": 0.746,
+   "end": 0.833
+  },
+  {
+   "w": "money",
+   "start": 0.833,
+   "end": 1.173
+  },
+  {
+   "w": "It",
+   "start": 1.535,
+   "end": 1.601
+  },
+  {
+   "w": "comes",
+   "start": 1.601,
+   "end": 1.82
+  },
+  {
+   "w": "from",
+   "start": 1.831,
+   "end": 1.919
+  },
+  {
+   "w": "a",
+   "start": 1.919,
+   "end": 1.952
+  },
+  {
+   "w": "1748",
+   "start": 1.963,
+   "end": 2.982
+  },
+  {
+   "w": "letter",
+   "start": 2.982,
+   "end": 3.246
+  },
+  {
+   "w": "and",
+   "start": 3.673,
+   "end": 3.717
+  },
+  {
+   "w": "the",
+   "start": 3.717,
+   "end": 3.816
+  },
+  {
+   "w": "letter",
+   "start": 3.816,
+   "end": 4.046
+  },
+  {
+   "w": "has",
+   "start": 4.046,
+   "end": 4.178
+  },
+  {
+   "w": "a",
+   "start": 4.178,
+   "end": 4.221
+  },
+  {
+   "w": "second",
+   "start": 4.221,
+   "end": 4.649
+  },
+  {
+   "w": "rule",
+   "start": 4.649,
+   "end": 4.912
+  },
+  {
+   "w": "most",
+   "start": 5.132,
+   "end": 5.406
+  },
+  {
+   "w": "people",
+   "start": 5.417,
+   "end": 5.68
+  },
+  {
+   "w": "skip",
+   "start": 5.691,
+   "end": 6.075
+  },
+  {
+   "w": "Benjamin",
+   "start": 6.436,
+   "end": 6.809
+  },
+  {
+   "w": "Franklin",
+   "start": 6.809,
+   "end": 7.204
+  },
+  {
+   "w": "wrote",
+   "start": 7.215,
+   "end": 7.467
+  },
+  {
+   "w": "Advice",
+   "start": 7.621,
+   "end": 8.059
+  },
+  {
+   "w": "to",
+   "start": 8.07,
+   "end": 8.191
+  },
+  {
+   "w": "a",
+   "start": 8.191,
+   "end": 8.235
+  },
+  {
+   "w": "Young",
+   "start": 8.235,
+   "end": 8.498
+  },
+  {
+   "w": "Tradesman",
+   "start": 8.498,
+   "end": 9.024
+  },
+  {
+   "w": "for",
+   "start": 9.178,
+   "end": 9.32
+  },
+  {
+   "w": "a",
+   "start": 9.32,
+   "end": 9.353
+  },
+  {
+   "w": "young",
+   "start": 9.353,
+   "end": 9.682
+  },
+  {
+   "w": "man",
+   "start": 9.682,
+   "end": 10.022
+  },
+  {
+   "w": "entering",
+   "start": 10.132,
+   "end": 10.384
+  },
+  {
+   "w": "business",
+   "start": 10.384,
+   "end": 10.932
+  },
+  {
+   "w": "Remember",
+   "start": 11.272,
+   "end": 11.535
+  },
+  {
+   "w": "that",
+   "start": 11.535,
+   "end": 11.7
+  },
+  {
+   "w": "time",
+   "start": 11.711,
+   "end": 11.941
+  },
+  {
+   "w": "is",
+   "start": 11.941,
+   "end": 12.039
+  },
+  {
+   "w": "money",
+   "start": 12.05,
+   "end": 12.423
+  },
+  {
+   "w": "Idle",
+   "start": 12.785,
+   "end": 12.982
+  },
+  {
+   "w": "half",
+   "start": 12.982,
+   "end": 13.3
+  },
+  {
+   "w": "of",
+   "start": 13.3,
+   "end": 13.333
+  },
+  {
+   "w": "a",
+   "start": 13.344,
+   "end": 13.41
+  },
+  {
+   "w": "ten-shilling",
+   "start": 13.421,
+   "end": 13.958
+  },
+  {
+   "w": "day",
+   "start": 13.958,
+   "end": 14.331
+  },
+  {
+   "w": "and",
+   "start": 14.441,
+   "end": 14.561
+  },
+  {
+   "w": "you've",
+   "start": 14.561,
+   "end": 14.671
+  },
+  {
+   "w": "thrown",
+   "start": 14.671,
+   "end": 15.011
+  },
+  {
+   "w": "away",
+   "start": 15.011,
+   "end": 15.428
+  },
+  {
+   "w": "five",
+   "start": 15.537,
+   "end": 15.921
+  },
+  {
+   "w": "shillings",
+   "start": 15.932,
+   "end": 16.568
+  },
+  {
+   "w": "Then",
+   "start": 16.919,
+   "end": 17.138
+  },
+  {
+   "w": "comes",
+   "start": 17.215,
+   "end": 17.401
+  },
+  {
+   "w": "the",
+   "start": 17.401,
+   "end": 17.478
+  },
+  {
+   "w": "second",
+   "start": 17.478,
+   "end": 17.862
+  },
+  {
+   "w": "rule",
+   "start": 17.862,
+   "end": 18.103
+  },
+  {
+   "w": "credit",
+   "start": 18.509,
+   "end": 18.783
+  },
+  {
+   "w": "is",
+   "start": 18.794,
+   "end": 18.904
+  },
+  {
+   "w": "money",
+   "start": 18.904,
+   "end": 19.419
+  },
+  {
+   "w": "If",
+   "start": 19.77,
+   "end": 19.846
+  },
+  {
+   "w": "someone",
+   "start": 19.857,
+   "end": 20.153
+  },
+  {
+   "w": "keeps",
+   "start": 20.154,
+   "end": 20.362
+  },
+  {
+   "w": "your",
+   "start": 20.362,
+   "end": 20.46
+  },
+  {
+   "w": "money",
+   "start": 20.461,
+   "end": 20.778
+  },
+  {
+   "w": "after",
+   "start": 20.779,
+   "end": 21.042
+  },
+  {
+   "w": "it's",
+   "start": 21.042,
+   "end": 21.129
+  },
+  {
+   "w": "due",
+   "start": 21.14,
+   "end": 21.458
+  },
+  {
+   "w": "Franklin",
+   "start": 21.831,
+   "end": 22.237
+  },
+  {
+   "w": "says",
+   "start": 22.237,
+   "end": 22.621
+  },
+  {
+   "w": "they",
+   "start": 22.818,
+   "end": 22.95
+  },
+  {
+   "w": "gain",
+   "start": 22.95,
+   "end": 23.158
+  },
+  {
+   "w": "the",
+   "start": 23.158,
+   "end": 23.235
+  },
+  {
+   "w": "interest",
+   "start": 23.246,
+   "end": 23.629
+  },
+  {
+   "w": "on",
+   "start": 23.629,
+   "end": 23.772
+  },
+  {
+   "w": "it",
+   "start": 23.783,
+   "end": 23.925
+  },
+  {
+   "w": "He",
+   "start": 24.309,
+   "end": 24.43
+  },
+  {
+   "w": "adds",
+   "start": 24.441,
+   "end": 24.868
+  },
+  {
+   "w": "the",
+   "start": 25.252,
+   "end": 25.329
+  },
+  {
+   "w": "good",
+   "start": 25.329,
+   "end": 25.504
+  },
+  {
+   "w": "paymaster",
+   "start": 25.515,
+   "end": 26.096
+  },
+  {
+   "w": "is",
+   "start": 26.107,
+   "end": 26.272
+  },
+  {
+   "w": "lord",
+   "start": 26.283,
+   "end": 26.743
+  },
+  {
+   "w": "of",
+   "start": 26.743,
+   "end": 26.798
+  },
+  {
+   "w": "another",
+   "start": 26.798,
+   "end": 27.138
+  },
+  {
+   "w": "man's",
+   "start": 27.138,
+   "end": 27.423
+  },
+  {
+   "w": "purse",
+   "start": 27.423,
+   "end": 27.993
+  },
+  {
+   "w": "Pay",
+   "start": 28.366,
+   "end": 28.509
+  },
+  {
+   "w": "on",
+   "start": 28.52,
+   "end": 28.629
+  },
+  {
+   "w": "time",
+   "start": 28.629,
+   "end": 29.024
+  },
+  {
+   "w": "and",
+   "start": 29.419,
+   "end": 29.496
+  },
+  {
+   "w": "people",
+   "start": 29.507,
+   "end": 29.737
+  },
+  {
+   "w": "will",
+   "start": 29.737,
+   "end": 29.857
+  },
+  {
+   "w": "lend",
+   "start": 29.857,
+   "end": 30.044
+  },
+  {
+   "w": "you",
+   "start": 30.044,
+   "end": 30.132
+  },
+  {
+   "w": "more",
+   "start": 30.132,
+   "end": 30.45
+  },
+  {
+   "w": "when",
+   "start": 30.45,
+   "end": 30.526
+  },
+  {
+   "w": "you",
+   "start": 30.526,
+   "end": 30.603
+  },
+  {
+   "w": "need",
+   "start": 30.614,
+   "end": 30.789
+  },
+  {
+   "w": "it",
+   "start": 30.789,
+   "end": 30.943
+  },
+  {
+   "w": "A",
+   "start": 31.283,
+   "end": 31.327
+  },
+  {
+   "w": "late",
+   "start": 31.327,
+   "end": 31.579
+  },
+  {
+   "w": "payment",
+   "start": 31.579,
+   "end": 31.908
+  },
+  {
+   "w": "shuts",
+   "start": 31.919,
+   "end": 32.215
+  },
+  {
+   "w": "the",
+   "start": 32.226,
+   "end": 32.292
+  },
+  {
+   "w": "purse",
+   "start": 32.292,
+   "end": 32.807
+  },
+  {
+   "w": "Franklin",
+   "start": 33.202,
+   "end": 33.465
+  },
+  {
+   "w": "notices",
+   "start": 33.465,
+   "end": 33.925
+  },
+  {
+   "w": "small",
+   "start": 34.057,
+   "end": 34.452
+  },
+  {
+   "w": "signals",
+   "start": 34.452,
+   "end": 34.825
+  },
+  {
+   "w": "too",
+   "start": 34.825,
+   "end": 35.121
+  },
+  {
+   "w": "Hear",
+   "start": 35.482,
+   "end": 35.636
+  },
+  {
+   "w": "your",
+   "start": 35.636,
+   "end": 35.724
+  },
+  {
+   "w": "hammer",
+   "start": 35.735,
+   "end": 36.064
+  },
+  {
+   "w": "at",
+   "start": 36.064,
+   "end": 36.162
+  },
+  {
+   "w": "dawn",
+   "start": 36.162,
+   "end": 36.48
+  },
+  {
+   "w": "and",
+   "start": 36.908,
+   "end": 37.018
+  },
+  {
+   "w": "a",
+   "start": 37.094,
+   "end": 37.127
+  },
+  {
+   "w": "creditor",
+   "start": 37.138,
+   "end": 37.511
+  },
+  {
+   "w": "waits",
+   "start": 37.511,
+   "end": 37.884
+  },
+  {
+   "w": "six",
+   "start": 37.971,
+   "end": 38.235
+  },
+  {
+   "w": "months",
+   "start": 38.235,
+   "end": 38.498
+  },
+  {
+   "w": "longer",
+   "start": 38.509,
+   "end": 38.969
+  },
+  {
+   "w": "Find",
+   "start": 39.364,
+   "end": 39.605
+  },
+  {
+   "w": "you",
+   "start": 39.605,
+   "end": 39.693
+  },
+  {
+   "w": "at",
+   "start": 39.704,
+   "end": 39.759
+  },
+  {
+   "w": "a",
+   "start": 39.759,
+   "end": 39.825
+  },
+  {
+   "w": "billiard",
+   "start": 39.868,
+   "end": 40.241
+  },
+  {
+   "w": "table",
+   "start": 40.241,
+   "end": 40.614
+  },
+  {
+   "w": "when",
+   "start": 40.757,
+   "end": 40.855
+  },
+  {
+   "w": "you",
+   "start": 40.855,
+   "end": 40.91
+  },
+  {
+   "w": "should",
+   "start": 40.921,
+   "end": 41.064
+  },
+  {
+   "w": "be",
+   "start": 41.064,
+   "end": 41.173
+  },
+  {
+   "w": "at",
+   "start": 41.173,
+   "end": 41.228
+  },
+  {
+   "w": "work",
+   "start": 41.228,
+   "end": 41.568
+  },
+  {
+   "w": "and",
+   "start": 41.919,
+   "end": 41.974
+  },
+  {
+   "w": "he",
+   "start": 41.985,
+   "end": 42.116
+  },
+  {
+   "w": "asks",
+   "start": 42.116,
+   "end": 42.423
+  },
+  {
+   "w": "for",
+   "start": 42.423,
+   "end": 42.533
+  },
+  {
+   "w": "his",
+   "start": 42.533,
+   "end": 42.632
+  },
+  {
+   "w": "money",
+   "start": 42.632,
+   "end": 42.906
+  },
+  {
+   "w": "the",
+   "start": 42.906,
+   "end": 42.971
+  },
+  {
+   "w": "next",
+   "start": 42.982,
+   "end": 43.202
+  },
+  {
+   "w": "day",
+   "start": 43.202,
+   "end": 43.498
+  },
+  {
+   "w": "So",
+   "start": 43.849,
+   "end": 43.958
+  },
+  {
+   "w": "the",
+   "start": 43.958,
+   "end": 44.013
+  },
+  {
+   "w": "rules",
+   "start": 44.013,
+   "end": 44.507
+  },
+  {
+   "w": "value",
+   "start": 44.879,
+   "end": 45.186
+  },
+  {
+   "w": "your",
+   "start": 45.186,
+   "end": 45.285
+  },
+  {
+   "w": "time",
+   "start": 45.296,
+   "end": 45.68
+  },
+  {
+   "w": "pay",
+   "start": 46.064,
+   "end": 46.25
+  },
+  {
+   "w": "on",
+   "start": 46.25,
+   "end": 46.371
+  },
+  {
+   "w": "time",
+   "start": 46.371,
+   "end": 46.754
+  },
+  {
+   "w": "and",
+   "start": 47.182,
+   "end": 47.237
+  },
+  {
+   "w": "keep",
+   "start": 47.237,
+   "end": 47.39
+  },
+  {
+   "w": "an",
+   "start": 47.401,
+   "end": 47.456
+  },
+  {
+   "w": "exact",
+   "start": 47.456,
+   "end": 47.807
+  },
+  {
+   "w": "account",
+   "start": 47.807,
+   "end": 48.191
+  },
+  {
+   "w": "He",
+   "start": 48.564,
+   "end": 48.618
+  },
+  {
+   "w": "called",
+   "start": 48.618,
+   "end": 48.893
+  },
+  {
+   "w": "the",
+   "start": 49.002,
+   "end": 49.068
+  },
+  {
+   "w": "whole",
+   "start": 49.068,
+   "end": 49.43
+  },
+  {
+   "w": "plan",
+   "start": 49.441,
+   "end": 49.759
+  },
+  {
+   "w": "industry",
+   "start": 49.836,
+   "end": 50.406
+  },
+  {
+   "w": "and",
+   "start": 50.526,
+   "end": 50.647
+  },
+  {
+   "w": "frugality",
+   "start": 50.647,
+   "end": 51.294
+  },
+  {
+   "w": "Two",
+   "start": 51.656,
+   "end": 51.82
+  },
+  {
+   "w": "words",
+   "start": 51.82,
+   "end": 52.27
+  },
+  {
+   "w": "both",
+   "start": 52.445,
+   "end": 52.643
+  },
+  {
+   "w": "still",
+   "start": 52.654,
+   "end": 52.906
+  },
+  {
+   "w": "on",
+   "start": 52.906,
+   "end": 52.982
+  },
+  {
+   "w": "the",
+   "start": 52.982,
+   "end": 53.026
+  },
+  {
+   "w": "same",
+   "start": 53.026,
+   "end": 53.268
+  },
+  {
+   "w": "page",
+   "start": 53.268,
+   "end": 53.739
+  },
+  {
+   "w": "Tonight",
+   "start": 54.09,
+   "end": 54.408
+  },
+  {
+   "w": "write",
+   "start": 54.846,
+   "end": 55.0
+  },
+  {
+   "w": "down",
+   "start": 55.0,
+   "end": 55.263
+  },
+  {
+   "w": "one",
+   "start": 55.274,
+   "end": 55.526
+  },
+  {
+   "w": "money",
+   "start": 55.526,
+   "end": 55.768
+  },
+  {
+   "w": "deadline",
+   "start": 55.779,
+   "end": 56.173
+  },
+  {
+   "w": "you",
+   "start": 56.173,
+   "end": 56.25
+  },
+  {
+   "w": "keep",
+   "start": 56.25,
+   "end": 56.579
+  },
+  {
+   "w": "and",
+   "start": 56.941,
+   "end": 57.018
+  },
+  {
+   "w": "one",
+   "start": 57.018,
+   "end": 57.16
+  },
+  {
+   "w": "you",
+   "start": 57.171,
+   "end": 57.248
+  },
+  {
+   "w": "keep",
+   "start": 57.248,
+   "end": 57.434
+  },
+  {
+   "w": "missing",
+   "start": 57.434,
+   "end": 57.752
+  },
+  {
+   "w": "Make",
+   "start": 58.103,
+   "end": 58.235
+  },
+  {
+   "w": "the",
+   "start": 58.235,
+   "end": 58.289
+  },
+  {
+   "w": "missing",
+   "start": 58.289,
+   "end": 58.553
+  },
+  {
+   "w": "one",
+   "start": 58.553,
+   "end": 58.717
+  },
+  {
+   "w": "first",
+   "start": 58.717,
+   "end": 59.232
+  }
+ ],
+ "text": "You've heard 'time is money.' It comes from a 1748 letter, and the letter has a second rule most people skip. Benjamin Franklin wrote 'Advice to a Young Tradesman' for a young man entering business. Remember that time is money. Idle half of a ten-shilling day and you've thrown away five shillings. Then comes the second rule: credit is money. If someone keeps your money after it's due, Franklin says, they gain the interest on it. He adds: the good paymaster is lord of another man's purse. Pay on time, and people will lend you more when you need it. A late payment shuts the purse. Franklin notices small signals too. Hear your hammer at dawn, and a creditor waits six months longer. Find you at a billiard table when you should be at work, and he asks for his money the next day. So the rules: value your time, pay on time, and keep an exact account. He called the whole plan industry and frugality. Two words, both still on the same page. Tonight, write down one money deadline you keep, and one you keep missing. Make the missing one first."
+}

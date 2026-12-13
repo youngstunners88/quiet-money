@@ -1,0 +1,872 @@
+{
+ "provider": "edge",
+ "seconds": 61.42,
+ "words": [
+  {
+   "w": "On",
+   "start": 0.066,
+   "end": 0.177
+  },
+  {
+   "w": "April 5th, 1933",
+   "start": 0.188,
+   "end": 2.279
+  },
+  {
+   "w": "President",
+   "start": 2.699,
+   "end": 3.142
+  },
+  {
+   "w": "Roosevelt",
+   "start": 3.142,
+   "end": 3.706
+  },
+  {
+   "w": "signed",
+   "start": 3.861,
+   "end": 4.192
+  },
+  {
+   "w": "an",
+   "start": 4.204,
+   "end": 4.259
+  },
+  {
+   "w": "executive",
+   "start": 4.259,
+   "end": 4.734
+  },
+  {
+   "w": "order",
+   "start": 4.746,
+   "end": 5.133
+  },
+  {
+   "w": "Gold",
+   "start": 5.465,
+   "end": 5.642
+  },
+  {
+   "w": "had",
+   "start": 5.642,
+   "end": 5.741
+  },
+  {
+   "w": "to",
+   "start": 5.752,
+   "end": 5.785
+  },
+  {
+   "w": "be",
+   "start": 5.785,
+   "end": 5.885
+  },
+  {
+   "w": "handed",
+   "start": 5.896,
+   "end": 6.25
+  },
+  {
+   "w": "in",
+   "start": 6.261,
+   "end": 6.405
+  },
+  {
+   "w": "by",
+   "start": 6.416,
+   "end": 6.538
+  },
+  {
+   "w": "May 1st",
+   "start": 6.538,
+   "end": 7.323
+  },
+  {
+   "w": "The",
+   "start": 7.688,
+   "end": 7.721
+  },
+  {
+   "w": "order",
+   "start": 7.732,
+   "end": 7.987
+  },
+  {
+   "w": "covered",
+   "start": 7.987,
+   "end": 8.285
+  },
+  {
+   "w": "gold",
+   "start": 8.285,
+   "end": 8.54
+  },
+  {
+   "w": "coins",
+   "start": 8.54,
+   "end": 9.06
+  },
+  {
+   "w": "gold",
+   "start": 9.226,
+   "end": 9.524
+  },
+  {
+   "w": "bullion",
+   "start": 9.569,
+   "end": 10.111
+  },
+  {
+   "w": "and",
+   "start": 10.221,
+   "end": 10.332
+  },
+  {
+   "w": "gold",
+   "start": 10.343,
+   "end": 10.586
+  },
+  {
+   "w": "certificates",
+   "start": 10.597,
+   "end": 11.272
+  },
+  {
+   "w": "Each",
+   "start": 11.626,
+   "end": 11.792
+  },
+  {
+   "w": "person",
+   "start": 11.792,
+   "end": 12.157
+  },
+  {
+   "w": "could",
+   "start": 12.168,
+   "end": 12.29
+  },
+  {
+   "w": "keep",
+   "start": 12.301,
+   "end": 12.511
+  },
+  {
+   "w": "up",
+   "start": 12.511,
+   "end": 12.688
+  },
+  {
+   "w": "to",
+   "start": 12.765,
+   "end": 12.898
+  },
+  {
+   "w": "100 dollars",
+   "start": 12.898,
+   "end": 13.661
+  },
+  {
+   "w": "in",
+   "start": 13.662,
+   "end": 13.717
+  },
+  {
+   "w": "gold",
+   "start": 13.717,
+   "end": 13.993
+  },
+  {
+   "w": "coin",
+   "start": 13.993,
+   "end": 14.325
+  },
+  {
+   "w": "and",
+   "start": 14.447,
+   "end": 14.535
+  },
+  {
+   "w": "gold",
+   "start": 14.546,
+   "end": 14.779
+  },
+  {
+   "w": "certificates",
+   "start": 14.79,
+   "end": 15.476
+  },
+  {
+   "w": "Anything",
+   "start": 15.819,
+   "end": 16.095
+  },
+  {
+   "w": "above",
+   "start": 16.095,
+   "end": 16.482
+  },
+  {
+   "w": "that",
+   "start": 16.493,
+   "end": 16.615
+  },
+  {
+   "w": "went",
+   "start": 16.615,
+   "end": 16.726
+  },
+  {
+   "w": "to",
+   "start": 16.737,
+   "end": 16.847
+  },
+  {
+   "w": "a",
+   "start": 16.847,
+   "end": 16.903
+  },
+  {
+   "w": "bank",
+   "start": 16.903,
+   "end": 17.301
+  },
+  {
+   "w": "The",
+   "start": 17.677,
+   "end": 17.732
+  },
+  {
+   "w": "target",
+   "start": 17.732,
+   "end": 18.119
+  },
+  {
+   "w": "was",
+   "start": 18.175,
+   "end": 18.319
+  },
+  {
+   "w": "hoarding",
+   "start": 18.319,
+   "end": 18.728
+  },
+  {
+   "w": "holding",
+   "start": 19.159,
+   "end": 19.403
+  },
+  {
+   "w": "gold",
+   "start": 19.403,
+   "end": 19.701
+  },
+  {
+   "w": "outside",
+   "start": 19.712,
+   "end": 20.299
+  },
+  {
+   "w": "the",
+   "start": 20.476,
+   "end": 20.542
+  },
+  {
+   "w": "normal",
+   "start": 20.553,
+   "end": 20.896
+  },
+  {
+   "w": "flow",
+   "start": 20.896,
+   "end": 21.128
+  },
+  {
+   "w": "of",
+   "start": 21.139,
+   "end": 21.195
+  },
+  {
+   "w": "trade",
+   "start": 21.195,
+   "end": 21.582
+  },
+  {
+   "w": "Why",
+   "start": 21.947,
+   "end": 22.212
+  },
+  {
+   "w": "Banks",
+   "start": 22.577,
+   "end": 22.832
+  },
+  {
+   "w": "had",
+   "start": 22.832,
+   "end": 23.053
+  },
+  {
+   "w": "just",
+   "start": 23.186,
+   "end": 23.429
+  },
+  {
+   "w": "reopened",
+   "start": 23.44,
+   "end": 23.949
+  },
+  {
+   "w": "after",
+   "start": 24.082,
+   "end": 24.325
+  },
+  {
+   "w": "a",
+   "start": 24.336,
+   "end": 24.381
+  },
+  {
+   "w": "wave",
+   "start": 24.381,
+   "end": 24.591
+  },
+  {
+   "w": "of",
+   "start": 24.591,
+   "end": 24.646
+  },
+  {
+   "w": "closures",
+   "start": 24.657,
+   "end": 25.277
+  },
+  {
+   "w": "Gold",
+   "start": 25.642,
+   "end": 25.885
+  },
+  {
+   "w": "backed",
+   "start": 25.896,
+   "end": 26.15
+  },
+  {
+   "w": "the",
+   "start": 26.162,
+   "end": 26.217
+  },
+  {
+   "w": "money",
+   "start": 26.217,
+   "end": 26.515
+  },
+  {
+   "w": "Breaking",
+   "start": 26.892,
+   "end": 27.135
+  },
+  {
+   "w": "the",
+   "start": 27.135,
+   "end": 27.179
+  },
+  {
+   "w": "order",
+   "start": 27.179,
+   "end": 27.544
+  },
+  {
+   "w": "risked",
+   "start": 27.544,
+   "end": 27.843
+  },
+  {
+   "w": "a",
+   "start": 27.843,
+   "end": 27.909
+  },
+  {
+   "w": "10,000 dollars",
+   "start": 27.909,
+   "end": 28.827
+  },
+  {
+   "w": "fine",
+   "start": 28.827,
+   "end": 29.215
+  },
+  {
+   "w": "ten",
+   "start": 29.469,
+   "end": 29.69
+  },
+  {
+   "w": "years",
+   "start": 29.701,
+   "end": 29.978
+  },
+  {
+   "w": "in",
+   "start": 29.978,
+   "end": 30.055
+  },
+  {
+   "w": "prison",
+   "start": 30.055,
+   "end": 30.442
+  },
+  {
+   "w": "or",
+   "start": 30.686,
+   "end": 30.796
+  },
+  {
+   "w": "both",
+   "start": 30.796,
+   "end": 31.217
+  },
+  {
+   "w": "Owners",
+   "start": 31.571,
+   "end": 31.803
+  },
+  {
+   "w": "were",
+   "start": 31.803,
+   "end": 31.892
+  },
+  {
+   "w": "paid",
+   "start": 31.903,
+   "end": 32.168
+  },
+  {
+   "w": "in",
+   "start": 32.168,
+   "end": 32.268
+  },
+  {
+   "w": "other",
+   "start": 32.279,
+   "end": 32.478
+  },
+  {
+   "w": "currency",
+   "start": 32.489,
+   "end": 33.009
+  },
+  {
+   "w": "at",
+   "start": 33.219,
+   "end": 33.385
+  },
+  {
+   "w": "20.67 dollars",
+   "start": 33.396,
+   "end": 35.122
+  },
+  {
+   "w": "an",
+   "start": 35.122,
+   "end": 35.188
+  },
+  {
+   "w": "ounce",
+   "start": 35.188,
+   "end": 35.63
+  },
+  {
+   "w": "In",
+   "start": 35.962,
+   "end": 36.04
+  },
+  {
+   "w": "January 1934",
+   "start": 36.051,
+   "end": 38.042
+  },
+  {
+   "w": "the",
+   "start": 38.042,
+   "end": 38.119
+  },
+  {
+   "w": "government",
+   "start": 38.119,
+   "end": 38.518
+  },
+  {
+   "w": "set",
+   "start": 38.606,
+   "end": 38.872
+  },
+  {
+   "w": "the",
+   "start": 38.883,
+   "end": 38.96
+  },
+  {
+   "w": "price",
+   "start": 38.96,
+   "end": 39.436
+  },
+  {
+   "w": "at",
+   "start": 39.558,
+   "end": 39.635
+  },
+  {
+   "w": "35 dollars",
+   "start": 39.646,
+   "end": 40.608
+  },
+  {
+   "w": "an",
+   "start": 40.619,
+   "end": 40.686
+  },
+  {
+   "w": "ounce",
+   "start": 40.686,
+   "end": 41.139
+  },
+  {
+   "w": "Those",
+   "start": 41.493,
+   "end": 41.659
+  },
+  {
+   "w": "who",
+   "start": 41.659,
+   "end": 41.704
+  },
+  {
+   "w": "had",
+   "start": 41.704,
+   "end": 41.803
+  },
+  {
+   "w": "already",
+   "start": 41.903,
+   "end": 42.179
+  },
+  {
+   "w": "turned",
+   "start": 42.179,
+   "end": 42.411
+  },
+  {
+   "w": "in",
+   "start": 42.411,
+   "end": 42.489
+  },
+  {
+   "w": "gold",
+   "start": 42.489,
+   "end": 42.865
+  },
+  {
+   "w": "got",
+   "start": 43.042,
+   "end": 43.208
+  },
+  {
+   "w": "the",
+   "start": 43.208,
+   "end": 43.274
+  },
+  {
+   "w": "old",
+   "start": 43.274,
+   "end": 43.44
+  },
+  {
+   "w": "price",
+   "start": 43.44,
+   "end": 44.015
+  },
+  {
+   "w": "The",
+   "start": 44.392,
+   "end": 44.425
+  },
+  {
+   "w": "metal",
+   "start": 44.436,
+   "end": 44.701
+  },
+  {
+   "w": "didn't",
+   "start": 44.701,
+   "end": 44.9
+  },
+  {
+   "w": "change",
+   "start": 44.9,
+   "end": 45.42
+  },
+  {
+   "w": "The",
+   "start": 45.774,
+   "end": 45.83
+  },
+  {
+   "w": "rules",
+   "start": 45.83,
+   "end": 46.117
+  },
+  {
+   "w": "did",
+   "start": 46.117,
+   "end": 46.361
+  },
+  {
+   "w": "The",
+   "start": 46.726,
+   "end": 46.792
+  },
+  {
+   "w": "lesson",
+   "start": 46.803,
+   "end": 47.179
+  },
+  {
+   "w": "isn't",
+   "start": 47.29,
+   "end": 47.478
+  },
+  {
+   "w": "about",
+   "start": 47.478,
+   "end": 47.721
+  },
+  {
+   "w": "gold",
+   "start": 47.721,
+   "end": 48.042
+  },
+  {
+   "w": "Money",
+   "start": 48.385,
+   "end": 48.595
+  },
+  {
+   "w": "rules",
+   "start": 48.595,
+   "end": 48.827
+  },
+  {
+   "w": "can",
+   "start": 48.839,
+   "end": 48.96
+  },
+  {
+   "w": "change",
+   "start": 48.971,
+   "end": 49.314
+  },
+  {
+   "w": "in",
+   "start": 49.325,
+   "end": 49.358
+  },
+  {
+   "w": "a",
+   "start": 49.358,
+   "end": 49.403
+  },
+  {
+   "w": "weekend",
+   "start": 49.414,
+   "end": 49.856
+  },
+  {
+   "w": "Check",
+   "start": 50.221,
+   "end": 50.365
+  },
+  {
+   "w": "the",
+   "start": 50.365,
+   "end": 50.454
+  },
+  {
+   "w": "terms",
+   "start": 50.454,
+   "end": 50.73
+  },
+  {
+   "w": "on",
+   "start": 50.73,
+   "end": 50.807
+  },
+  {
+   "w": "your",
+   "start": 50.808,
+   "end": 50.918
+  },
+  {
+   "w": "accounts",
+   "start": 50.918,
+   "end": 51.427
+  },
+  {
+   "w": "once",
+   "start": 51.438,
+   "end": 51.659
+  },
+  {
+   "w": "a",
+   "start": 51.67,
+   "end": 51.704
+  },
+  {
+   "w": "year",
+   "start": 51.715,
+   "end": 52.146
+  },
+  {
+   "w": "Write",
+   "start": 52.5,
+   "end": 52.677
+  },
+  {
+   "w": "down",
+   "start": 52.677,
+   "end": 52.954
+  },
+  {
+   "w": "where",
+   "start": 52.965,
+   "end": 53.075
+  },
+  {
+   "w": "your",
+   "start": 53.075,
+   "end": 53.164
+  },
+  {
+   "w": "money",
+   "start": 53.164,
+   "end": 53.473
+  },
+  {
+   "w": "sits",
+   "start": 53.473,
+   "end": 54.004
+  },
+  {
+   "w": "who",
+   "start": 54.071,
+   "end": 54.17
+  },
+  {
+   "w": "can",
+   "start": 54.17,
+   "end": 54.27
+  },
+  {
+   "w": "freeze",
+   "start": 54.27,
+   "end": 54.635
+  },
+  {
+   "w": "it",
+   "start": 54.635,
+   "end": 54.768
+  },
+  {
+   "w": "and",
+   "start": 55.133,
+   "end": 55.199
+  },
+  {
+   "w": "how",
+   "start": 55.199,
+   "end": 55.409
+  },
+  {
+   "w": "it",
+   "start": 55.42,
+   "end": 55.476
+  },
+  {
+   "w": "is",
+   "start": 55.476,
+   "end": 55.575
+  },
+  {
+   "w": "insured",
+   "start": 55.575,
+   "end": 56.029
+  },
+  {
+   "w": "A",
+   "start": 56.372,
+   "end": 56.405
+  },
+  {
+   "w": "1933",
+   "start": 56.405,
+   "end": 57.257
+  },
+  {
+   "w": "order",
+   "start": 57.257,
+   "end": 57.622
+  },
+  {
+   "w": "was",
+   "start": 57.843,
+   "end": 57.987
+  },
+  {
+   "w": "a",
+   "start": 57.987,
+   "end": 58.031
+  },
+  {
+   "w": "surprise",
+   "start": 58.042,
+   "end": 58.717
+  },
+  {
+   "w": "to",
+   "start": 58.85,
+   "end": 58.938
+  },
+  {
+   "w": "most",
+   "start": 58.938,
+   "end": 59.237
+  },
+  {
+   "w": "people",
+   "start": 59.237,
+   "end": 59.613
+  },
+  {
+   "w": "Your",
+   "start": 59.978,
+   "end": 60.144
+  },
+  {
+   "w": "rules",
+   "start": 60.144,
+   "end": 60.498
+  },
+  {
+   "w": "shouldn't",
+   "start": 60.509,
+   "end": 60.785
+  },
+  {
+   "w": "be",
+   "start": 60.785,
+   "end": 61.073
+  }
+ ],
+ "text": "On April 5th, 1933, President Roosevelt signed an executive order. Gold had to be handed in by May 1st. The order covered gold coins, gold bullion and gold certificates. Each person could keep up to 100 dollars in gold coin and gold certificates. Anything above that went to a bank. The target was hoarding: holding gold outside the normal flow of trade. Why? Banks had just reopened after a wave of closures. Gold backed the money. Breaking the order risked a 10,000 dollars fine, ten years in prison, or both. Owners were paid in other currency at 20.67 dollars an ounce. In January 1934 the government set the price at 35 dollars an ounce. Those who had already turned in gold got the old price. The metal didn't change. The rules did. The lesson isn't about gold. Money rules can change in a weekend. Check the terms on your accounts once a year. Write down where your money sits, who can freeze it, and how it is insured. A 1933 order was a surprise to most people. Your rules shouldn't be."
+}

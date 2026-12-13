@@ -1,0 +1,101 @@
+{
+  "source": "human",
+  "title": "The Coin Machine Takes Up to 25.8% of a $10 Jar",
+  "hook_text": "A $10 JAR, $2.58 GONE",
+  "beats": [
+    {
+      "say": "A jar of loose change looks like free money. A coin machine can take a bigger share than you'd guess.",
+      "callout": "FREE MONEY?",
+      "visual": "a glass jar full of loose coins on a kitchen counter, warm light, shallow focus"
+    },
+    {
+      "say": "Coinstar, the US supermarket coin kiosk, lists its cash fee at up to 15.9 percent, plus up to 99 cents.",
+      "callout": "UP TO 15.9% + $0.99",
+      "visual": "an empty supermarket aisle with a coin kiosk glowing at the far end, soft light"
+    },
+    {
+      "say": "Take a $10 jar. At that top rate, the fee is $2.58.",
+      "callout": "$10 JAR → $2.58",
+      "visual": "a ten-dollar bill beside a small stack of coins on a wooden tray, macro"
+    },
+    {
+      "say": "Fifteen point nine percent of $10 is $1.59. Add the 99 cents, and the total is $2.58.",
+      "callout": "$1.59 + $0.99",
+      "visual": "a calculator with two numbers on its screen, dim light"
+    },
+    {
+      "say": "That's 25.8 percent, because the flat 99 cents weighs most on small jars.",
+      "callout": "25.8% ON A SMALL JAR",
+      "visual": "a small glass jar casting a long shadow across a table, low sun"
+    },
+    {
+      "say": "Scale up to $1,000 in coins and the share settles near 16 percent.",
+      "callout": "16% ON A BIG JAR",
+      "visual": "a large pile of coins on a wooden floor, overhead, warm light"
+    },
+    {
+      "say": "The fee is shown on the screen before you start. Read it there, every time.",
+      "callout": "READ THE SCREEN",
+      "visual": "a touch screen glowing in a dim store corner, a fingertip above it, macro"
+    },
+    {
+      "say": "Most US kiosks offer a 0 percent eGift card. Spend it only at listed stores, so pick one you'd use anyway.",
+      "callout": "0% ON AN EGIFT CARD",
+      "visual": "a plastic gift card resting on a shopping list, pencil beside it, soft light"
+    },
+    {
+      "say": "So you have three choices: keep the coins, take the eGift card, or ask your bank whether it counts coins.",
+      "callout": "THREE CHOICES",
+      "visual": "three small paper envelopes lined up on a desk, plain labels, soft light"
+    },
+    {
+      "say": "Before you pour, do the math on the screen. Then decide whether the fee is worth it.",
+      "callout": "DO THE MATH FIRST",
+      "visual": "a pen circling a number on a printed receipt, desk lamp, shallow focus"
+    }
+  ],
+  "caption": "A $10 jar can cost $2.58 at the machine. Did you read the screen first?\n\n#money #personalfinance #moneytips #math #budgeting",
+  "description": "Education only, not financial advice. Fee terms from Coinstar's US help pages: a service fee of up to 15.9 percent plus a transaction fee of up to $0.99, displayed before the count; eGift cards usually 0 percent; charity donations keep a processing share. Fees vary by location.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#moneytips",
+    "#math",
+    "#budgeting"
+  ],
+  "first_comment": "Read the fee on the screen next time. What did it say?",
+  "facts": [
+    {
+      "claim": "Coinstar cash fee: service fee up to 15.9 percent plus transaction fee up to 0.99 dollars",
+      "basis": "Coinstar help center (US), checked December 2026"
+    },
+    {
+      "claim": "At the top rate, a 10 dollar jar costs 2.58 dollars (25.8 percent)",
+      "basis": "arithmetic: 1.59 + 0.99"
+    },
+    {
+      "claim": "At the top rate, a 1,000 dollar jar costs about 16 percent",
+      "basis": "arithmetic: 159.99 / 1000"
+    },
+    {
+      "claim": "eGift cards are usually 0 percent at most US kiosks",
+      "basis": "Coinstar help center (US)"
+    }
+  ],
+  "pillar": "playbook",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "$10 JAR = $2.58 FEE",
+    "accent_word": "$10",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

@@ -16361,3 +16361,15 @@
 {"ts": "2026-12-06T07:45:32Z", "t": 1796543132.611, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "gated", "score": 100}
 {"ts": "2026-12-06T07:45:32Z", "t": 1796543132.618, "actor": "engine", "type": "JOB_TRANSITION", "job": "2026-12-06-s3-playbook-can-you-say-what-you-sell-in-8-w", "to": "packaged"}
 {"ts": "2026-12-08T03:10:10Z", "t": 1796699410.172, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
+{"ts": "2026-12-13T04:06:26Z", "t": 1797134786.484, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 4977}
+{"ts": "2026-12-13T04:08:11Z", "t": 1797134891.937, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 99482}
+{"ts": "2026-12-13T04:09:09Z", "t": 1797134949.201, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 56657}
+{"ts": "2026-12-13T04:10:37Z", "t": 1797135037.729, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 87966}
+{"ts": "2026-12-13T04:11:45Z", "t": 1797135105.563, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 67263}
+{"ts": "2026-12-13T04:12:49Z", "t": 1797135169.259, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 63088}
+{"ts": "2026-12-13T04:14:20Z", "t": 1797135260.767, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 90845}
+{"ts": "2026-12-13T04:15:37Z", "t": 1797135337.608, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 76581}
+{"ts": "2026-12-13T04:18:11Z", "t": 1797135491.221, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 254552}
+{"ts": "2026-12-13T04:19:49Z", "t": 1797135589.741, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 97907}
+{"ts": "2026-12-13T04:21:02Z", "t": 1797135662.567, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 72217}
+{"ts": "2026-12-13T04:22:16Z", "t": 1797135736.431, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 73303}

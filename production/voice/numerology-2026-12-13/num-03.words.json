@@ -1,0 +1,887 @@
+{
+ "provider": "edge",
+ "seconds": 66.5,
+ "words": [
+  {
+   "w": "Apple's",
+   "start": 0.088,
+   "end": 0.362
+  },
+  {
+   "w": "founding",
+   "start": 0.362,
+   "end": 0.735
+  },
+  {
+   "w": "date",
+   "start": 0.746,
+   "end": 1.064
+  },
+  {
+   "w": "and",
+   "start": 1.173,
+   "end": 1.25
+  },
+  {
+   "w": "its",
+   "start": 1.261,
+   "end": 1.349
+  },
+  {
+   "w": "incorporation",
+   "start": 1.349,
+   "end": 1.974
+  },
+  {
+   "w": "date",
+   "start": 1.985,
+   "end": 2.204
+  },
+  {
+   "w": "both",
+   "start": 2.248,
+   "end": 2.555
+  },
+  {
+   "w": "add",
+   "start": 2.643,
+   "end": 2.873
+  },
+  {
+   "w": "up",
+   "start": 2.884,
+   "end": 3.059
+  },
+  {
+   "w": "to",
+   "start": 3.235,
+   "end": 3.3
+  },
+  {
+   "w": "28",
+   "start": 3.311,
+   "end": 3.925
+  },
+  {
+   "w": "That",
+   "start": 4.287,
+   "end": 4.364
+  },
+  {
+   "w": "is",
+   "start": 4.364,
+   "end": 4.452
+  },
+  {
+   "w": "the",
+   "start": 4.452,
+   "end": 4.539
+  },
+  {
+   "w": "part",
+   "start": 4.55,
+   "end": 4.748
+  },
+  {
+   "w": "people",
+   "start": 4.748,
+   "end": 4.989
+  },
+  {
+   "w": "share",
+   "start": 4.989,
+   "end": 5.439
+  },
+  {
+   "w": "Apple",
+   "start": 5.8,
+   "end": 5.998
+  },
+  {
+   "w": "was",
+   "start": 6.009,
+   "end": 6.118
+  },
+  {
+   "w": "founded",
+   "start": 6.118,
+   "end": 6.393
+  },
+  {
+   "w": "on",
+   "start": 6.393,
+   "end": 6.535
+  },
+  {
+   "w": "April 1st, 1976",
+   "start": 6.645,
+   "end": 9.046
+  },
+  {
+   "w": "Four",
+   "start": 9.452,
+   "end": 9.594
+  },
+  {
+   "w": "plus",
+   "start": 9.594,
+   "end": 9.825
+  },
+  {
+   "w": "one",
+   "start": 9.825,
+   "end": 10.11
+  },
+  {
+   "w": "plus",
+   "start": 10.11,
+   "end": 10.428
+  },
+  {
+   "w": "one",
+   "start": 10.439,
+   "end": 10.768
+  },
+  {
+   "w": "plus",
+   "start": 10.768,
+   "end": 11.096
+  },
+  {
+   "w": "nine",
+   "start": 11.107,
+   "end": 11.436
+  },
+  {
+   "w": "plus",
+   "start": 11.447,
+   "end": 11.711
+  },
+  {
+   "w": "seven",
+   "start": 11.711,
+   "end": 11.974
+  },
+  {
+   "w": "plus",
+   "start": 11.974,
+   "end": 12.226
+  },
+  {
+   "w": "six",
+   "start": 12.226,
+   "end": 12.675
+  },
+  {
+   "w": "makes",
+   "start": 12.884,
+   "end": 13.07
+  },
+  {
+   "w": "28",
+   "start": 13.07,
+   "end": 13.564
+  },
+  {
+   "w": "It",
+   "start": 13.925,
+   "end": 13.991
+  },
+  {
+   "w": "was",
+   "start": 14.002,
+   "end": 14.112
+  },
+  {
+   "w": "incorporated",
+   "start": 14.123,
+   "end": 14.726
+  },
+  {
+   "w": "on",
+   "start": 14.726,
+   "end": 14.847
+  },
+  {
+   "w": "January 3rd, 1977",
+   "start": 14.857,
+   "end": 17.423
+  },
+  {
+   "w": "That",
+   "start": 17.785,
+   "end": 17.928
+  },
+  {
+   "w": "date",
+   "start": 17.928,
+   "end": 18.136
+  },
+  {
+   "w": "also",
+   "start": 18.147,
+   "end": 18.421
+  },
+  {
+   "w": "makes",
+   "start": 18.432,
+   "end": 18.662
+  },
+  {
+   "w": "28",
+   "start": 18.662,
+   "end": 19.167
+  },
+  {
+   "w": "Now",
+   "start": 19.507,
+   "end": 19.693
+  },
+  {
+   "w": "Microsoft",
+   "start": 19.693,
+   "end": 20.45
+  },
+  {
+   "w": "founded",
+   "start": 20.855,
+   "end": 21.184
+  },
+  {
+   "w": "April 4th, 1975",
+   "start": 21.327,
+   "end": 23.575
+  },
+  {
+   "w": "The",
+   "start": 23.936,
+   "end": 23.991
+  },
+  {
+   "w": "same",
+   "start": 23.991,
+   "end": 24.232
+  },
+  {
+   "w": "method",
+   "start": 24.232,
+   "end": 24.594
+  },
+  {
+   "w": "gives",
+   "start": 24.748,
+   "end": 25.022
+  },
+  {
+   "w": "30",
+   "start": 25.121,
+   "end": 25.636
+  },
+  {
+   "w": "Amazon",
+   "start": 25.987,
+   "end": 26.524
+  },
+  {
+   "w": "founded",
+   "start": 26.721,
+   "end": 27.05
+  },
+  {
+   "w": "July 5th, 1994",
+   "start": 27.05,
+   "end": 29.287
+  },
+  {
+   "w": "gives",
+   "start": 29.474,
+   "end": 29.671
+  },
+  {
+   "w": "35",
+   "start": 29.682,
+   "end": 30.417
+  },
+  {
+   "w": "Three",
+   "start": 30.811,
+   "end": 30.998
+  },
+  {
+   "w": "companies",
+   "start": 30.998,
+   "end": 31.535
+  },
+  {
+   "w": "three",
+   "start": 31.711,
+   "end": 32.039
+  },
+  {
+   "w": "answers",
+   "start": 32.039,
+   "end": 32.588
+  },
+  {
+   "w": "The",
+   "start": 32.939,
+   "end": 32.971
+  },
+  {
+   "w": "method",
+   "start": 32.982,
+   "end": 33.355
+  },
+  {
+   "w": "never",
+   "start": 33.421,
+   "end": 33.662
+  },
+  {
+   "w": "changed",
+   "start": 33.673,
+   "end": 34.178
+  },
+  {
+   "w": "Only",
+   "start": 34.529,
+   "end": 34.649
+  },
+  {
+   "w": "the",
+   "start": 34.649,
+   "end": 34.715
+  },
+  {
+   "w": "dates",
+   "start": 34.726,
+   "end": 34.967
+  },
+  {
+   "w": "did",
+   "start": 34.967,
+   "end": 35.23
+  },
+  {
+   "w": "The",
+   "start": 35.592,
+   "end": 35.647
+  },
+  {
+   "w": "catch",
+   "start": 35.647,
+   "end": 36.042
+  },
+  {
+   "w": "a",
+   "start": 36.382,
+   "end": 36.425
+  },
+  {
+   "w": "pattern",
+   "start": 36.425,
+   "end": 36.743
+  },
+  {
+   "w": "search",
+   "start": 36.754,
+   "end": 37.083
+  },
+  {
+   "w": "counts",
+   "start": 37.083,
+   "end": 37.423
+  },
+  {
+   "w": "only",
+   "start": 37.522,
+   "end": 37.719
+  },
+  {
+   "w": "matches",
+   "start": 37.719,
+   "end": 38.3
+  },
+  {
+   "w": "The",
+   "start": 38.651,
+   "end": 38.728
+  },
+  {
+   "w": "30s",
+   "start": 38.739,
+   "end": 39.189
+  },
+  {
+   "w": "and",
+   "start": 39.189,
+   "end": 39.342
+  },
+  {
+   "w": "35s",
+   "start": 39.353,
+   "end": 40.164
+  },
+  {
+   "w": "never",
+   "start": 40.175,
+   "end": 40.417
+  },
+  {
+   "w": "become",
+   "start": 40.417,
+   "end": 40.636
+  },
+  {
+   "w": "a",
+   "start": 40.636,
+   "end": 40.658
+  },
+  {
+   "w": "story",
+   "start": 40.658,
+   "end": 41.075
+  },
+  {
+   "w": "Researchers",
+   "start": 41.425,
+   "end": 41.886
+  },
+  {
+   "w": "call",
+   "start": 41.897,
+   "end": 42.182
+  },
+  {
+   "w": "this",
+   "start": 42.182,
+   "end": 42.314
+  },
+  {
+   "w": "selection",
+   "start": 42.314,
+   "end": 42.785
+  },
+  {
+   "w": "You",
+   "start": 43.147,
+   "end": 43.202
+  },
+  {
+   "w": "keep",
+   "start": 43.202,
+   "end": 43.366
+  },
+  {
+   "w": "the",
+   "start": 43.366,
+   "end": 43.454
+  },
+  {
+   "w": "cases",
+   "start": 43.454,
+   "end": 43.805
+  },
+  {
+   "w": "that",
+   "start": 43.805,
+   "end": 43.958
+  },
+  {
+   "w": "fit",
+   "start": 43.958,
+   "end": 44.331
+  },
+  {
+   "w": "and",
+   "start": 44.485,
+   "end": 44.55
+  },
+  {
+   "w": "forget",
+   "start": 44.561,
+   "end": 44.814
+  },
+  {
+   "w": "the",
+   "start": 44.825,
+   "end": 44.879
+  },
+  {
+   "w": "rest",
+   "start": 44.879,
+   "end": 45.307
+  },
+  {
+   "w": "A",
+   "start": 45.658,
+   "end": 45.702
+  },
+  {
+   "w": "cleaner",
+   "start": 45.702,
+   "end": 45.998
+  },
+  {
+   "w": "way",
+   "start": 45.998,
+   "end": 46.107
+  },
+  {
+   "w": "to",
+   "start": 46.107,
+   "end": 46.151
+  },
+  {
+   "w": "check",
+   "start": 46.151,
+   "end": 46.502
+  },
+  {
+   "w": "write",
+   "start": 46.974,
+   "end": 47.127
+  },
+  {
+   "w": "the",
+   "start": 47.127,
+   "end": 47.193
+  },
+  {
+   "w": "rule",
+   "start": 47.193,
+   "end": 47.412
+  },
+  {
+   "w": "down",
+   "start": 47.412,
+   "end": 47.697
+  },
+  {
+   "w": "before",
+   "start": 47.708,
+   "end": 47.993
+  },
+  {
+   "w": "you",
+   "start": 47.993,
+   "end": 48.092
+  },
+  {
+   "w": "look",
+   "start": 48.103,
+   "end": 48.257
+  },
+  {
+   "w": "at",
+   "start": 48.257,
+   "end": 48.3
+  },
+  {
+   "w": "the",
+   "start": 48.3,
+   "end": 48.366
+  },
+  {
+   "w": "data",
+   "start": 48.377,
+   "end": 48.728
+  },
+  {
+   "w": "Then",
+   "start": 49.079,
+   "end": 49.276
+  },
+  {
+   "w": "count",
+   "start": 49.276,
+   "end": 49.507
+  },
+  {
+   "w": "every",
+   "start": 49.605,
+   "end": 49.825
+  },
+  {
+   "w": "case",
+   "start": 49.825,
+   "end": 50.307
+  },
+  {
+   "w": "not",
+   "start": 50.669,
+   "end": 50.866
+  },
+  {
+   "w": "just",
+   "start": 50.866,
+   "end": 51.053
+  },
+  {
+   "w": "the",
+   "start": 51.064,
+   "end": 51.129
+  },
+  {
+   "w": "ones",
+   "start": 51.14,
+   "end": 51.316
+  },
+  {
+   "w": "you",
+   "start": 51.316,
+   "end": 51.403
+  },
+  {
+   "w": "like",
+   "start": 51.414,
+   "end": 51.71
+  },
+  {
+   "w": "Apple",
+   "start": 52.05,
+   "end": 52.423
+  },
+  {
+   "w": "Microsoft",
+   "start": 52.632,
+   "end": 53.311
+  },
+  {
+   "w": "and",
+   "start": 53.421,
+   "end": 53.509
+  },
+  {
+   "w": "Amazon",
+   "start": 53.52,
+   "end": 53.904
+  },
+  {
+   "w": "all",
+   "start": 53.914,
+   "end": 54.09
+  },
+  {
+   "w": "count",
+   "start": 54.09,
+   "end": 54.452
+  },
+  {
+   "w": "If",
+   "start": 54.792,
+   "end": 54.879
+  },
+  {
+   "w": "the",
+   "start": 54.879,
+   "end": 54.934
+  },
+  {
+   "w": "rule",
+   "start": 54.934,
+   "end": 55.186
+  },
+  {
+   "w": "can't",
+   "start": 55.186,
+   "end": 55.439
+  },
+  {
+   "w": "fail",
+   "start": 55.439,
+   "end": 55.855
+  },
+  {
+   "w": "it",
+   "start": 56.217,
+   "end": 56.283
+  },
+  {
+   "w": "isn't",
+   "start": 56.294,
+   "end": 56.48
+  },
+  {
+   "w": "telling",
+   "start": 56.491,
+   "end": 56.732
+  },
+  {
+   "w": "you",
+   "start": 56.732,
+   "end": 56.842
+  },
+  {
+   "w": "anything",
+   "start": 56.875,
+   "end": 57.237
+  },
+  {
+   "w": "about",
+   "start": 57.237,
+   "end": 57.467
+  },
+  {
+   "w": "money",
+   "start": 57.467,
+   "end": 57.763
+  },
+  {
+   "w": "For",
+   "start": 58.147,
+   "end": 58.224
+  },
+  {
+   "w": "your",
+   "start": 58.224,
+   "end": 58.311
+  },
+  {
+   "w": "money",
+   "start": 58.311,
+   "end": 58.728
+  },
+  {
+   "w": "a",
+   "start": 59.09,
+   "end": 59.134
+  },
+  {
+   "w": "plan",
+   "start": 59.145,
+   "end": 59.408
+  },
+  {
+   "w": "that",
+   "start": 59.408,
+   "end": 59.528
+  },
+  {
+   "w": "only",
+   "start": 59.539,
+   "end": 59.803
+  },
+  {
+   "w": "works",
+   "start": 59.814,
+   "end": 60.197
+  },
+  {
+   "w": "when",
+   "start": 60.197,
+   "end": 60.296
+  },
+  {
+   "w": "you",
+   "start": 60.296,
+   "end": 60.417
+  },
+  {
+   "w": "pick",
+   "start": 60.417,
+   "end": 60.614
+  },
+  {
+   "w": "the",
+   "start": 60.614,
+   "end": 60.691
+  },
+  {
+   "w": "facts",
+   "start": 60.691,
+   "end": 61.162
+  },
+  {
+   "w": "is",
+   "start": 61.173,
+   "end": 61.272
+  },
+  {
+   "w": "a",
+   "start": 61.283,
+   "end": 61.327
+  },
+  {
+   "w": "story",
+   "start": 61.338,
+   "end": 61.787
+  },
+  {
+   "w": "Next",
+   "start": 62.149,
+   "end": 62.281
+  },
+  {
+   "w": "time",
+   "start": 62.292,
+   "end": 62.467
+  },
+  {
+   "w": "someone",
+   "start": 62.478,
+   "end": 62.686
+  },
+  {
+   "w": "shows",
+   "start": 62.686,
+   "end": 62.95
+  },
+  {
+   "w": "you",
+   "start": 62.95,
+   "end": 63.048
+  },
+  {
+   "w": "a",
+   "start": 63.048,
+   "end": 63.07
+  },
+  {
+   "w": "number",
+   "start": 63.07,
+   "end": 63.41
+  },
+  {
+   "w": "that",
+   "start": 63.41,
+   "end": 63.575
+  },
+  {
+   "w": "matches",
+   "start": 63.575,
+   "end": 64.2
+  },
+  {
+   "w": "ask",
+   "start": 64.419,
+   "end": 64.594
+  },
+  {
+   "w": "one",
+   "start": 64.594,
+   "end": 64.704
+  },
+  {
+   "w": "question",
+   "start": 64.704,
+   "end": 65.153
+  },
+  {
+   "w": "how",
+   "start": 65.614,
+   "end": 65.669
+  },
+  {
+   "w": "many",
+   "start": 65.669,
+   "end": 65.844
+  },
+  {
+   "w": "didn't",
+   "start": 65.844,
+   "end": 66.162
+  }
+ ],
+ "text": "Apple's founding date and its incorporation date both add up to 28. That is the part people share. Apple was founded on April 1st, 1976. Four plus one plus one plus nine plus seven plus six makes 28. It was incorporated on January 3rd, 1977. That date also makes 28. Now Microsoft, founded April 4th, 1975. The same method gives 30. Amazon, founded July 5th, 1994, gives 35. Three companies, three answers. The method never changed. Only the dates did. The catch: a pattern search counts only matches. The 30s and 35s never become a story. Researchers call this selection. You keep the cases that fit and forget the rest. A cleaner way to check: write the rule down before you look at the data. Then count every case, not just the ones you like. Apple, Microsoft and Amazon all count. If the rule can't fail, it isn't telling you anything about money. For your money, a plan that only works when you pick the facts is a story. Next time someone shows you a number that matches, ask one question: how many didn't?"
+}

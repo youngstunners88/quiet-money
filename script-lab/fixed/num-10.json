@@ -1,0 +1,111 @@
+{
+  "source": "human",
+  "title": "'Time Is Money' Came With a Second Rule: Credit Is Money",
+  "hook_text": "TIME IS MONEY. CREDIT IS MONEY.",
+  "beats": [
+    {
+      "say": "You've heard 'time is money.' It comes from a 1748 letter, and the letter has a second rule most people skip.",
+      "callout": "1748",
+      "visual": "an antique printed page with a tall serif heading, yellowed edges, desk lamp"
+    },
+    {
+      "say": "Benjamin Franklin wrote 'Advice to a Young Tradesman' for a young man entering business.",
+      "callout": "ADVICE TO A YOUNG TRADESMAN",
+      "visual": "a worn leather-bound book closed on a wooden desk, a quill pen laid beside it"
+    },
+    {
+      "say": "Remember that time is money. Idle half of a ten-shilling day and you've thrown away five shillings.",
+      "callout": "5 SHILLINGS THROWN AWAY",
+      "visual": "a wall clock with its hands at half past noon, dust in the light"
+    },
+    {
+      "say": "Then comes the second rule: credit is money.",
+      "callout": "CREDIT IS MONEY",
+      "visual": "a single coin balanced on the edge of a wooden table, overhead, soft light"
+    },
+    {
+      "say": "If someone keeps your money after it's due, Franklin says, they gain the interest on it.",
+      "callout": "LATE MONEY EARNS INTEREST",
+      "visual": "two sealed letters on a desk, the top one stamped in red with the word due"
+    },
+    {
+      "say": "He adds: the good paymaster is lord of another man's purse.",
+      "callout": "THE GOOD PAYMASTER",
+      "visual": "a leather purse with its clasp open on a velvet cloth, warm light"
+    },
+    {
+      "say": "Pay on time, and people will lend you more when you need it. A late payment shuts the purse.",
+      "callout": "PAY ON TIME, GET CREDIT",
+      "visual": "a brass padlock beside an open one on a stone ledge, morning light"
+    },
+    {
+      "say": "Franklin notices small signals too. Hear your hammer at dawn, and a creditor waits six months longer.",
+      "callout": "THE HAMMER AT DAWN",
+      "visual": "a workshop window at first light, a hammer resting on a bench, grey light"
+    },
+    {
+      "say": "Find you at a billiard table when you should be at work, and he asks for his money the next day.",
+      "callout": "THE BILLIARD TABLE",
+      "visual": "an empty billiard table under a green-shaded lamp, quiet room"
+    },
+    {
+      "say": "So the rules: value your time, pay on time, and keep an exact account.",
+      "callout": "THREE RULES",
+      "visual": "three wooden blocks stacked in a neat row, overhead, soft light"
+    },
+    {
+      "say": "He called the whole plan industry and frugality. Two words, both still on the same page.",
+      "callout": "INDUSTRY AND FRUGALITY",
+      "visual": "a plain wooden workbench with tools in order, morning light"
+    },
+    {
+      "say": "Tonight, write down one money deadline you keep, and one you keep missing. Make the missing one first.",
+      "callout": "ONE MISSED DEADLINE",
+      "visual": "a wall calendar with one date marked in red and a pen resting on the page, warm light"
+    }
+  ],
+  "caption": "Time is money, and so is credit. Franklin wrote both rules in 1748. Which one do you keep?\n\n#money #history #personalfinance #moneyhistory #moneytips",
+  "description": "Education only, not legal or financial advice. Benjamin Franklin, 'Advice to a Young Tradesman', 21 July 1748, Founders Online (National Archives). Quotes are from the 1748 text; the modern point is general education.",
+  "hashtags": [
+    "#money",
+    "#history",
+    "#personalfinance",
+    "#moneyhistory",
+    "#moneytips"
+  ],
+  "first_comment": "Write down the deadline you keep missing. What would it take to move it first?",
+  "facts": [
+    {
+      "claim": "Franklin printed 'Remember that time is money' and 'Remember that credit is money' in 1748",
+      "basis": "Founders Online, Advice to a Young Tradesman, 21 July 1748"
+    },
+    {
+      "claim": "Idling half a day at ten shillings a day throws away five shillings, even if sixpence was spent",
+      "basis": "Franklin 1748, first rule"
+    },
+    {
+      "claim": "'The good paymaster is lord of another man's purse'",
+      "basis": "Franklin 1748"
+    },
+    {
+      "claim": "Keep an exact account of expenses and incomes",
+      "basis": "Franklin 1748"
+    }
+  ],
+  "pillar": "myth",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "CREDIT IS MONEY",
+    "accent_word": "CREDIT",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

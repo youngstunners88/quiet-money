@@ -1,0 +1,116 @@
+{
+  "source": "human",
+  "title": "Apple's Dates Make 28. Microsoft's Make 30. So What?",
+  "hook_text": "APPLE 28, MICROSOFT 30",
+  "beats": [
+    {
+      "say": "Apple's founding date and its incorporation date both add up to 28. That is the part people share.",
+      "callout": "APPLE: 28 AND 28",
+      "visual": "two dated letterheads stacked on a walnut desk, sharp edges, warm lamp"
+    },
+    {
+      "say": "Apple was founded on April 1st, 1976. Four plus one plus one plus nine plus seven plus six makes 28.",
+      "callout": "1 APRIL 1976 = 28",
+      "visual": "a rubber date stamp resting on a pad of ink, close up, warm side light"
+    },
+    {
+      "say": "It was incorporated on January 3rd, 1977. That date also makes 28.",
+      "callout": "3 JAN 1977 = 28",
+      "visual": "a stamped official paper with fresh ink, macro, shallow depth of field"
+    },
+    {
+      "say": "Now Microsoft, founded April 4th, 1975. The same method gives 30.",
+      "callout": "MICROSOFT = 30",
+      "visual": "an old beige computer keyboard on a dusty desk, a single shaft of light"
+    },
+    {
+      "say": "Amazon, founded July 5th, 1994, gives 35.",
+      "callout": "AMAZON = 35",
+      "visual": "a cardboard box with a roll of tape beside it on a concrete floor, soft overhead light"
+    },
+    {
+      "say": "Three companies, three answers. The method never changed. Only the dates did.",
+      "callout": "SAME METHOD, NEW ANSWERS",
+      "visual": "three stone pillars of different heights in an empty plaza, low sun"
+    },
+    {
+      "say": "The catch: a pattern search counts only matches. The 30s and 35s never become a story.",
+      "callout": "ONLY MATCHES GET TOLD",
+      "visual": "a dim archive room with one folder pulled out and open, the others in shadow"
+    },
+    {
+      "say": "Researchers call this selection. You keep the cases that fit and forget the rest.",
+      "callout": "SELECTION",
+      "visual": "a fine sieve on a white table with a few grains caught in its mesh, overhead, soft shadow"
+    },
+    {
+      "say": "A cleaner way to check: write the rule down before you look at the data.",
+      "callout": "WRITE THE RULE FIRST",
+      "visual": "a blank index card on a desk, a pen laid across it, clean morning light"
+    },
+    {
+      "say": "Then count every case, not just the ones you like. Apple, Microsoft and Amazon all count.",
+      "callout": "COUNT EVERY CASE",
+      "visual": "a row of identical grey file boxes, each tagged with a number, wide shot"
+    },
+    {
+      "say": "If the rule can't fail, it isn't telling you anything about money.",
+      "callout": "A RULE THAT CAN'T FAIL",
+      "visual": "an hourglass with its sand stopped mid-fall, dark background, moody"
+    },
+    {
+      "say": "For your money, a plan that only works when you pick the facts is a story.",
+      "callout": "A STORY, NOT A PLAN",
+      "visual": "a wrinkled newspaper clipping laid over a clean printed spreadsheet, desk light"
+    },
+    {
+      "say": "Next time someone shows you a number that matches, ask one question: how many didn't?",
+      "callout": "HOW MANY DIDN'T?",
+      "visual": "one bright match head among a box of unlit matches, macro, warm light"
+    }
+  ],
+  "caption": "Apple adds to 28. Microsoft adds to 30. Which one counts? Neither, until you write the rule first.\n\n#money #mathcheck #personalfinance #finance #moneytips",
+  "description": "Education only, not financial or investment advice. Founding and incorporation dates are public record. The digit sums are arithmetic. The point is the method, not any company.",
+  "hashtags": [
+    "#money",
+    "#mathcheck",
+    "#personalfinance",
+    "#finance",
+    "#moneytips"
+  ],
+  "first_comment": "Pick your own three dates and check the rule before you count. What happens?",
+  "facts": [
+    {
+      "claim": "Apple was founded 1 April 1976 (digit sum 28)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Apple was incorporated 3 January 1977 (digit sum 28)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Microsoft was founded 4 April 1975 (digit sum 30)",
+      "basis": "public record; arithmetic"
+    },
+    {
+      "claim": "Amazon was founded 5 July 1994 (digit sum 35)",
+      "basis": "public record; arithmetic"
+    }
+  ],
+  "pillar": "math",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "APPLE 28. MICROSOFT 30.",
+    "accent_word": "APPLE",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

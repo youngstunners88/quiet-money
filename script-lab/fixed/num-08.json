@@ -1,0 +1,108 @@
+{
+  "source": "human",
+  "title": "A $1,000 TV at $60 a Month Costs $2,160. Here's the Math",
+  "hook_text": "$1,000 BECOMES $2,160",
+  "beats": [
+    {
+      "say": "Rent-to-own stores sell TVs for small payments. The sticker looks gentle.",
+      "callout": "SMALL PAYMENT",
+      "visual": "a flat-screen television switched off on a bare wall, soft light, minimalist"
+    },
+    {
+      "say": "Here's a simple example, not any one store's terms.",
+      "callout": "EXAMPLE, NOT A QUOTE",
+      "visual": "a whiteboard with one hand-drawn example box, dim room"
+    },
+    {
+      "say": "A $1,000 TV at $60 a month, for 36 months.",
+      "callout": "$60 × 36",
+      "visual": "a calculator screen glowing in a dark room, close up"
+    },
+    {
+      "say": "Sixty times thirty-six is $2,160. That's more than twice the sticker price.",
+      "callout": "$2,160",
+      "visual": "a stack of monthly bills with the last one circled, desk lamp"
+    },
+    {
+      "say": "In this example, the extra $1,160 is the cost of getting the TV now instead of later.",
+      "callout": "$1,160 EXTRA",
+      "visual": "a clock face beside a small stack of coins, moody light"
+    },
+    {
+      "say": "Read the early-return terms. Many agreements let you stop, but the rules differ by contract.",
+      "callout": "READ THE TERMS",
+      "visual": "a contract folded in thirds with a pen clipped to its edge, close up"
+    },
+    {
+      "say": "Compare it with saving first and paying cash.",
+      "callout": "SAVE, THEN BUY",
+      "visual": "a glass jar of coins and folded bills, warm window light"
+    },
+    {
+      "say": "Saving $60 a month, you'd have the full $1,000 in about 17 months, with no extra $1,160.",
+      "callout": "ABOUT 17 MONTHS",
+      "visual": "a monthly savings jar with a paper label, morning light"
+    },
+    {
+      "say": "Saving takes longer. Renting gets you the TV sooner, at a higher cost.",
+      "callout": "SOONER OR CHEAPER",
+      "visual": "two clocks side by side on a dark wooden table, one fast, one slow"
+    },
+    {
+      "say": "Neither is always right. Is the TV worth $1,160 extra today?",
+      "callout": "WORTH $1,160?",
+      "visual": "a remote control beside a hanging price tag, moody light"
+    },
+    {
+      "say": "Ask the store for the total cost in writing before you sign anything.",
+      "callout": "TOTAL COST IN WRITING",
+      "visual": "a blank contract page with the total line highlighted in yellow, close up"
+    },
+    {
+      "say": "Multiply the payment by the number of payments. Then put that total in your monthly plan.",
+      "callout": "PAYMENT × PAYMENTS",
+      "visual": "a pencil and graph paper with a neatly ruled column, morning light"
+    },
+    {
+      "say": "A small payment can still be a long debt. Count the total before you count the monthly.",
+      "callout": "COUNT THE TOTAL",
+      "visual": "a long receipt tape unrolled across a wooden floor, dim light"
+    }
+  ],
+  "caption": "$60 a month. $2,160 in total. Multiply before you say yes.\n\n#money #personalfinance #moneytips #math #budgeting",
+  "description": "Education only, not legal or financial advice. The $1,000, $60 and 36-month figures are an illustrative example, not any company's terms. Check your own contract's total cost in writing.",
+  "hashtags": [
+    "#money",
+    "#personalfinance",
+    "#moneytips",
+    "#math",
+    "#budgeting"
+  ],
+  "first_comment": "What is the total on the last monthly price you were quoted? Multiply it and see.",
+  "facts": [
+    {
+      "claim": "60 times 36 payments equals 2,160 dollars (illustrative example)",
+      "basis": "arithmetic; example only"
+    },
+    {
+      "claim": "1,000 dollars at 60 a month takes about 17 months to save",
+      "basis": "arithmetic: 1000 / 60 = 16.7, rounded up"
+    }
+  ],
+  "pillar": "math",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "$1,000 = $2,160",
+    "accent_word": "$1,000",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}

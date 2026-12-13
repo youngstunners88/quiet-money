@@ -1,0 +1,111 @@
+{
+  "source": "human",
+  "title": "Fit Men Earned 14 to 17% More? What the Finnish Twin Study Shows",
+  "hook_text": "14 TO 17 PERCENT, CHECK THE CATCH",
+  "beats": [
+    {
+      "say": "A large study of Finnish men found that the physically active ones had 14 to 17 percent higher long-term income.",
+      "callout": "14–17% HIGHER",
+      "visual": "a worn wooden running track at dawn, painted lane lines, long shadows, empty"
+    },
+    {
+      "say": "The researchers studied 5,042 male twins. Comparing twins controls for shared genes and much of family background.",
+      "callout": "5,042 MALE TWINS",
+      "visual": "two matching pairs of worn running shoes side by side on a wooden floor, one pair slightly larger"
+    },
+    {
+      "say": "Income came from register data for 1990 to 2004, averaged over those fifteen years.",
+      "callout": "15 YEARS OF INCOME",
+      "visual": "a long strip of paper unrolled across a desk, soft window light"
+    },
+    {
+      "say": "Within each twin pair, the more active twin tended to earn more over that period.",
+      "callout": "WITHIN THE PAIR",
+      "visual": "two mugs on a kitchen table, one half full, warm morning light"
+    },
+    {
+      "say": "Here's the catch. Exercise wasn't assigned at random. Nobody can run that experiment.",
+      "callout": "NOT A RANDOM TRIAL",
+      "visual": "a dice on a tabletop frozen mid-roll, dim light, shallow focus"
+    },
+    {
+      "say": "Twins still differ in injuries, jobs and personality. The gap may not come from exercise at all.",
+      "callout": "STILL DIFFERENT",
+      "visual": "two gloves on a bench, one worn and one new, soft side light"
+    },
+    {
+      "say": "The authors suggest a different mechanism: persistence, and a taste for competition.",
+      "callout": "PERSISTENCE",
+      "visual": "a line of footprints in fresh snow leading to a distant tree, wide shot"
+    },
+    {
+      "say": "The study covered men in Finland, so it doesn't prove the same gap for everyone.",
+      "callout": "MEN, FINLAND",
+      "visual": "a faded paper map corner with a single pin, desk lamp"
+    },
+    {
+      "say": "What it does support: health is part of your earning capacity, like sleep and focus.",
+      "callout": "EARNING CAPACITY",
+      "visual": "a small wooden toolbox with its tools arranged neatly, overhead light"
+    },
+    {
+      "say": "The practical version is small. For four weeks, log your sleep and training in one column, your work output in another.",
+      "callout": "FOUR WEEKS, TWO COLUMNS",
+      "visual": "a notebook page with two columns drawn in pencil and a pen across it"
+    },
+    {
+      "say": "Then check whether your output moves with your training. Your own data beats a headline.",
+      "callout": "YOUR DATA BEATS A HEADLINE",
+      "visual": "a hand-drawn bar chart on graph paper, one bar slightly taller, soft light"
+    },
+    {
+      "say": "Treat fitness as capacity. It doesn't guarantee a raise, but it protects the work you already do.",
+      "callout": "CAPACITY, NOT A RAISE",
+      "visual": "a single stone on a balance scale, steady, dark room"
+    }
+  ],
+  "caption": "14 to 17 percent, from a real twin study. Read the caveats before you act on it.\n\n#money #fitness #personalfinance #moneytips #health",
+  "description": "Education only, not medical, financial or investment advice. Figures from Hyytinen and Lahtonen (2013), Social Science & Medicine, 5,042 male Finnish twins, income 1990-2004. The study is observational, not a randomised trial.",
+  "hashtags": [
+    "#money",
+    "#fitness",
+    "#personalfinance",
+    "#moneytips",
+    "#health"
+  ],
+  "first_comment": "Log four weeks of training and output. Does your work move with it?",
+  "facts": [
+    {
+      "claim": "Active males had 14 to 17 percent higher long-term income than less active males",
+      "basis": "Hyytinen & Lahtonen (2013), Social Science & Medicine"
+    },
+    {
+      "claim": "Sample of 5,042 male Finnish twins",
+      "basis": "Hyytinen & Lahtonen (2013), abstract"
+    },
+    {
+      "claim": "Income from register data, 1990 to 2004, averaged over fifteen years",
+      "basis": "Hyytinen & Lahtonen (2013), abstract"
+    },
+    {
+      "claim": "Authors propose non-cognitive mechanisms such as persistence",
+      "basis": "Hyytinen & Lahtonen (2013), abstract"
+    }
+  ],
+  "pillar": "playbook",
+  "look": "cinematic vintage film still, 35mm Kodak Portra grain, warm amber and teal grade, shallow depth of field, moody natural light",
+  "cover": {
+    "words": "14-17% MORE. THE CATCH.",
+    "accent_word": "14-17%",
+    "style": "outline",
+    "position": "upper",
+    "font": "montserrat",
+    "palette": [
+      "#FFD23F",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "beat": 0
+  },
+  "look_pack": "cinematic-teal-amber"
+}
