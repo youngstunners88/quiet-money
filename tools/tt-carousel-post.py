@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Post one carousel (production/carousel/<id>/slides/*.jpg + caption.txt) to TikTok photo mode from the owner's phone.
 
-usage: .venv/bin/python tools/tt-carousel-post.py ID [--stage-only]   (repo root, phone on adb)
+usage: .venv/bin/python tools/tt-carousel-post.py ID [--stage-only]   fills the post and HOLDS before Post
+       .venv/bin/python tools/tt-carousel-post.py ID --confirm        after looking at <ID>_pre.png: taps Post
+(repo root, phone on adb; removes .tmp/POSTING itself, delete it by hand after a STOP)
 
 Steps (each one checked on screen, STOP on anything unexpected):
   1. push the slides to /sdcard/Download/QuietMoney/ in reverse order so slide 01 is the newest (top-left) tile
@@ -14,7 +16,7 @@ Steps (each one checked on screen, STOP on anything unexpected):
 Coordinates were measured on the owner's phone (1080x2400) on 2026-12-06; if TikTok moves a button, the text lookups
 (uiautomator) fail first and the script stops instead of tapping blind.
 """
-import html, json, os, re, subprocess, sys, time
+import fcntl, html, json, os, re, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,6 +105,12 @@ def post(cid, od, n):
     if not (r < 90 and g > 180 and b > 200): raise SystemExit("STOP: AI-generated label is not on")
     tap(1000, 746, 2); shot(f"{cid}_pre")
     if find(lambda s: "Music Usage" in s, tries=1): raise SystemExit("STOP: Music Usage Confirmation on the page")
+    print("HELD before Post; look at", SCR / f"{cid}_pre.png", "then run with --confirm", flush=True)
+
+
+def confirm(cid, od, n):
+    if find(lambda s: "Music Usage" in s, tries=1): raise SystemExit("STOP: Music Usage Confirmation on the page")
+    if not find(lambda s: s == "Drafts", tries=2): raise SystemExit("STOP: not on the post page any more")
     tap(798, 2245, 40); shot(f"{cid}_after")
     if find(lambda s: s == "Drafts", tries=1): raise SystemExit("STOP: still on the post page")
     rec = {"id": cid, "posted": time.strftime("%Y-%m-%dT%H:%M"), "account": ACCOUNT, "ai_label": True,
@@ -118,8 +126,15 @@ def main():
     cap = (od / "caption.txt").read_text(encoding="utf-8").strip()
     if not 5 <= len(slides) <= 8: raise SystemExit(f"{cid}: {len(slides)} slides")
     if (od / "posted.json").exists(): raise SystemExit(f"{cid}: already posted, never repost")
+    tmp = ROOT / ".tmp"; tmp.mkdir(exist_ok=True)
+    flag = tmp / "POSTING"                          # tools/flow_phone_lane.py waits while this exists
+    if "--confirm" in sys.argv:
+        confirm(cid, od, len(slides)); flag.unlink(missing_ok=True); return
+    flag.write_text(cid)
+    with open(tmp / "phone.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)            # let the Flow lane finish its batch first
     stage(cid, slides)
-    if "--stage-only" in sys.argv: return
+    if "--stage-only" in sys.argv: flag.unlink(); return
     post(cid, od, len(slides))
 
 

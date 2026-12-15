@@ -1,0 +1,97 @@
+{
+ "id": "bank-holiday-1933",
+ "slot": 228,
+ "date": "2026-12-09",
+ "pillar": "money history",
+ "look_pack": "neon-night-street",
+ "look": "night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast",
+ "research": "channel/research/2026-12-09-carousel-batch3.md",
+ "hook_question": "What happens when every bank closes at once?",
+ "caption_lines": [
+  "A presidential proclamation closed US banks on March 6, 1933.",
+  "By March 15, banks holding 90 percent of banking resources had reopened."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneyhistory",
+  "#moneytok",
+  "#personalfinance",
+  "#moneyfacts"
+ ],
+ "slides": [
+  {
+   "subject": "a faceless figure outside a shuttered bank at night with neon reflections, figure in lower half, space above",
+   "mode": "word",
+   "text": "MARCH 6",
+   "sub": "1933: a proclamation closed US banks",
+   "pos": "top",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless figure outside a closed bank door at night, neon glow, figure in lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Can I take cash out?",
+     "at": [
+      0.25,
+      0.36
+     ],
+     "tail": [
+      0.64,
+      0.57
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a dark bank facade with metal shutters down and a single neon glow, rain on pavement",
+   "mode": "none"
+  },
+  {
+   "subject": "a dark bank facade with an open door, a faint warm light spilling out, rain on pavement",
+   "mode": "word",
+   "text": "MARCH 13",
+   "sub": "member banks in Fed cities got permission to reopen",
+   "pos": "top",
+   "variants": 1,
+   "pick": "a"
+  },
+  {
+   "subject": "a faceless figure at a teller window with the shutter half up, figure lower half, space above",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Open by Mar 15?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "text": "90% of banking resources.",
+     "at": [
+      0.3,
+      0.24
+     ],
+     "tail": [
+      0.62,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a tiny clay cottage at night with one warm lit window, starry sky above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
