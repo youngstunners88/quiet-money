@@ -1,0 +1,118 @@
+{
+ "id": "lotto-product",
+ "slot": 302,
+ "date": "2026-12-20",
+ "pillar": "hidden fees",
+ "look_pack": "neon-night-street",
+ "look": "night street photography, glossy wet asphalt, vivid cyan and magenta neon reflections, sharp flash, modern urban, high contrast",
+ "research": "channel/research/2026-12-20-carousel-batch5.md",
+ "hook_question": "What are you really paying for when you buy a lottery ticket?",
+ "caption_lines": [
+  "PowerBall now costs R10, and the published jackpot odds are 1 in 33,900,160.",
+  "Going by the reported 48 percent prize share, a R10 ticket returns about R4.80 in prizes on average.",
+  "The lottery sells hope. It is a product."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneytok",
+  "#lottery",
+  "#southafrica",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "a wet township street at night under sodium streetlight, a huge glowing ticket kiosk the size of a warehouse spilling neon light on glossy asphalt, a single small hand reaching up from the bottom edge",
+   "mode": "word",
+   "text": "R10",
+   "pos": "top",
+   "sub": "buys a 1 in 33,900,160 shot at the jackpot",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a giant transparent lottery drawing machine with numbered balls circulating inside, glowing cyan and magenta on a wet night street, no people",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Who wins every draw?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.45,
+      0.6
+     ]
+    },
+    {
+     "text": "The house.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.48,
+      0.66
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "aerial view of a packed stadium at night, endless identical seats of tiny anonymous figures in deep shadow, one single seat lit by a hard white spotlight",
+   "mode": "none"
+  },
+  {
+   "subject": "an industrial counting room at night, endless rows of tickets on a conveyor belt under cyan neon, a small bright pile of winners and a mountain of discarded ones, no people",
+   "mode": "word",
+   "text": "ABOUT HALF",
+   "pos": "top",
+   "sub": "of every ticket goes back out as prizes"
+  },
+  {
+   "subject": "a single lottery ticket torn into glowing streams of cyan and magenta light flowing into separate buildings on a wet night street",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "About half: prizes.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.3,
+      0.58
+     ]
+    },
+    {
+     "text": "A third: good causes.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.34,
+      0.64
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "extreme macro of a lottery ticket under harsh neon light, paper fibers revealing tiny gears and levers, a cold technical trap",
+   "mode": "none"
+  },
+  {
+   "subject": "a single lottery ticket standing upright on glossy wet asphalt at night, left half printed and colourful, right half transparent empty air, neon reflections",
+   "mode": "word",
+   "text": "HOPE",
+   "pos": "top",
+   "sub": "is a product. The house sells it. You can stop buying it."
+  },
+  {
+   "subject": "a calm wet street corner at night, one soft neon glow reflecting on the asphalt, empty",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

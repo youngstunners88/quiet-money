@@ -1,0 +1,121 @@
+{
+ "id": "pokemon-value",
+ "slot": 303,
+ "date": "2026-12-20",
+ "pillar": "collectibles",
+ "look_pack": "polaroid-flash",
+ "look": "1990s documentary snapshot, direct flash photography, faded nostalgic colors, film grain, slightly crooked framing",
+ "research": "channel/research/2026-12-20-carousel-batch5.md",
+ "hook_question": "How does a piece of cardboard become a 16 million dollar asset?",
+ "caption_lines": [
+  "A PSA 10 Pikachu Illustrator card sold for $16,492,000 on 16 February 2026, the most ever paid for a Pokemon card.",
+  "Roughly 120 to 125 PSA 10 first-edition Charizards exist, by population counts that vary by date.",
+  "Collectibles turn into assets when scarcity, nostalgia and new money meet."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneytok",
+  "#pokemon",
+  "#collectibles",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "a single holographic trading card lying on a faded 1990s bedroom carpet lit by harsh direct camera flash, crooked snapshot framing, torn booster wrappers around it, space above",
+   "mode": "word",
+   "text": "$16,492,000",
+   "pos": "top",
+   "sub": "for one Pokemon card in February 2026",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "a child's bedroom floor seen from behind, a child in silhouette hunched over scattered holographic trading cards, direct flash, faded colours",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "It's just cardboard.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.62
+     ]
+    },
+    {
+     "text": "Not anymore.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a 1990s snapshot of an unopened trading card booster pack on a wooden school desk under direct flash, slightly crooked framing, film grain",
+   "mode": "word",
+   "text": "1999",
+   "pos": "top",
+   "sub": "first-edition Base Set was printed in January"
+  },
+  {
+   "subject": "a graded card slab on a velvet table under a harsh auction-room flash, the clear plastic case catching bright light, faded colours",
+   "mode": "none"
+  },
+  {
+   "subject": "a rare holographic card held between two adult hands in a hard-lit modern auction room, direct flash, film grain, background out of focus",
+   "mode": "word",
+   "text": "120-125",
+   "pos": "top",
+   "sub": "PSA 10 first-edition Charizards, by population counts"
+  },
+  {
+   "subject": "an adult hand holding a childhood trading card in front of a faded snapshot of a bedroom, direct flash, grainy",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "We opened the packs.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "text": "Adults bid today.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.46,
+      0.68
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "a single holographic card standing upright on a dark table, left half colourful original art, right half dissolving into glittering light, direct flash",
+   "mode": "word",
+   "text": "SCARCITY",
+   "pos": "top",
+   "sub": "plus nostalgia plus new money sets the price"
+  },
+  {
+   "subject": "a dim 1990s bedroom at night, one holographic card catching a thin strip of light on the carpet",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

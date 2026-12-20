@@ -1,0 +1,121 @@
+{
+ "id": "de-beers-scarcity",
+ "slot": 309,
+ "date": "2026-12-20",
+ "pillar": "engineered scarcity",
+ "look_pack": "noir-ink",
+ "look": "black and white ink wash illustration, heavy contrast, high-contrast shadows, a single red accent",
+ "research": "channel/research/2026-12-20-carousel-batch5.md",
+ "hook_question": "Who decided a diamond had to be expensive?",
+ "caption_lines": [
+  "In 1947 an advertising agency wrote the line A Diamond Is Forever for De Beers.",
+  "In its heyday De Beers and its selling arm controlled around 80 percent of the world's rough diamond trade.",
+  "When a price feels inevitable, ask who organised the feeling."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneytok",
+  "#diamonds",
+  "#business",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "black and white ink wash of a mid-century diamond engagement ring in a velvet box with a single red accent, heavy contrast, space above",
+   "mode": "word",
+   "text": "1947",
+   "pos": "top",
+   "sub": "an ad agency wrote A Diamond Is Forever for De Beers",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "ink wash illustration of a diamond ring on a plinth with a thin crack of red light across it, heavy contrast, no people",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Forever?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.62
+     ]
+    },
+    {
+     "text": "That's a slogan.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "ink wash illustration of a vast underground vault packed with rough stones, a single narrow chute releasing a thin stream upward, heavy shadows",
+   "mode": "word",
+   "text": "AROUND 80%",
+   "pos": "top",
+   "sub": "of the world's rough diamond trade, at its heyday"
+  },
+  {
+   "subject": "ink wash illustration of an elegant gloved hand opening a small velvet box on a dark table, thousands of identical stones in darkness behind it, single red accent",
+   "mode": "none"
+  },
+  {
+   "subject": "ink wash illustration of a mountain of stones in a dark vault with a thin red line draining from the base, heavy contrast",
+   "mode": "word",
+   "text": "$4.8 BILLION",
+   "pos": "top",
+   "sub": "stockpile in 1998. $2.7 billion by mid-2000."
+  },
+  {
+   "subject": "ink wash illustration of two identical stones side by side on a dark table under a single light, one with a faint red mark, no people",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "52% chose lab-grown.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.4,
+      0.62
+     ]
+    },
+    {
+     "text": "Couples surveyed, 2024.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "ink wash illustration of a single diamond in a black void, left half brilliant, right half revealing faint supply curves in red lines, large empty space above",
+   "mode": "word",
+   "text": "ORGANISED",
+   "pos": "top",
+   "sub": "When a price feels inevitable, ask who organised the feeling."
+  },
+  {
+   "subject": "ink wash illustration of a quiet empty jeweller's counter at night with one red lamp, heavy contrast",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}

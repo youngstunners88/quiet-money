@@ -1,0 +1,118 @@
+{
+ "id": "gig-work-bridge",
+ "slot": 307,
+ "date": "2026-12-20",
+ "pillar": "informal economy",
+ "look_pack": "ukiyo-woodblock",
+ "look": "Japanese ukiyo-e woodblock print, flat color planes, bold ink outlines, textured paper, muted indigo and vermilion",
+ "research": "channel/research/2026-12-20-carousel-batch5.md",
+ "hook_question": "Is gig work a bridge or a trap?",
+ "caption_lines": [
+  "A 2026 study of 60 food-delivery riders in Cape Town and Johannesburg found about R20 a delivery.",
+  "South Africa's official unemployment rate was 33.7 percent in the third quarter of 2026.",
+  "Cash flow without ownership is oxygen. Use it to buy time or skills that last."
+ ],
+ "caption_tail": "",
+ "hashtags": [
+  "#moneytok",
+  "#southafrica",
+  "#gigwork",
+  "#personalfinance"
+ ],
+ "slides": [
+  {
+   "subject": "ukiyo-e woodblock print of a food-delivery rider on a motorbike weaving through dense evening traffic seen from behind, flat colour, bold outlines, indigo and vermilion, space above",
+   "mode": "word",
+   "text": "ABOUT R20",
+   "pos": "top",
+   "sub": "a delivery, in a 2026 study of 60 riders",
+   "variants": 2,
+   "pick": "a"
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a rider's hand holding a phone at a dark kitchen doorway, only the phone glowing, indigo and vermilion",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Five orders. About R100.",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.45,
+      0.62
+     ]
+    },
+    {
+     "text": "Before fuel and repairs.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a city map glowing with delivery routes like pathways, one tiny rider on the brightest road, indigo and vermilion",
+   "mode": "none"
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a crowd of tiny workers waiting under a night sky at a city crossroads, flat colour, bold outlines",
+   "mode": "word",
+   "text": "33.7%",
+   "pos": "top",
+   "sub": "South Africa's unemployment rate, Q3 2026"
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a rider's backpack open on a table showing food boxes and a small notebook, indigo and vermilion",
+   "mode": "bubble",
+   "bubbles": [
+    {
+     "text": "Bridge or trap?",
+     "at": [
+      0.06,
+      0.14
+     ],
+     "tail": [
+      0.35,
+      0.62
+     ]
+    },
+    {
+     "text": "Depends what it buys.",
+     "at": [
+      0.52,
+      0.4
+     ],
+     "tail": [
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "ukiyo-e woodblock print split in two: a rider with cash in hand on the left, a small solid structure being built from the same cash on the right",
+   "mode": "none"
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a motorcycle helmet beside a tiny growing tower built of coins, flat colour, dark quiet background",
+   "mode": "word",
+   "text": "OXYGEN",
+   "pos": "top",
+   "sub": "Cash flow without ownership. Useful. Not the destination."
+  },
+  {
+   "subject": "ukiyo-e woodblock print of a quiet city street at night with one lit window, indigo sky, empty space above",
+   "mode": "cta",
+   "text": "FOLLOW",
+   "sub": "for the money rules nobody taught you",
+   "pos": "top"
+  }
+ ]
+}
