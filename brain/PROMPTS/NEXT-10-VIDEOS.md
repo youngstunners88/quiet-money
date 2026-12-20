@@ -75,7 +75,7 @@ want to argue in the comments. It never means the themes that got the account st
 - Tax strategies, write-offs, loopholes. Investment returns or compound-growth projections (no "8% for 30 years").
 - "They hide", "they don't want you to know", "guaranteed", "risk-free", "get rich", "easy money".
 - Gambling and sports betting (TikTok treats it as regulated content; not worth the risk).
-- Unsourced true stories. No source, no video. Shaming a private person. Faces of real people (rule 3).
+- Unsourced true stories. No source, no video. Shaming a private person.
 - Re-uploading a removed file, or reposting a removed topic with new words.
 
 Make it controversial **with the take, the framing and the hook**: "Splitting the bill evenly is how the frugal friend pays
@@ -141,7 +141,7 @@ Otherwise the engine's own provider chain applies, within the $3/day ceiling (ru
 
 For each video, before it counts as done:
 1. Gauntlet score 80 or more and no hard-gate failure (rule 6). Held ones get fixed or replaced, not shipped.
-2. A contact sheet of every still: no faces, no garbled text, nothing that contradicts the narration.
+2. A contact sheet of every still: no garbled text, nothing that contradicts the narration.
 3. Frames at 0.5 s, 3 s, middle and end: the hook box shows every word, captions are not clipped.
 4. `python -m faceless.ttpolicy` exit 0 on script and caption. At most five hashtags. No paid-product line, no "link in bio"
    on these 10 (keep-posting skill). The AI-generated label is required on every post (rule 4).

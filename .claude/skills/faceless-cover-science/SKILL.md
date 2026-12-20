@@ -34,6 +34,6 @@ Source: the owner's cover-research Google Doc (read in full, rule 17), corrected
 
 ## Rules that stay ours
 
-Education, not advice (rule 2), AI disclosure where the cover uses generated art (rule 4: the front covers here are drawn in code, no generated pictures), no real person's face (rule 3), no income promise in cover or tagline (rule 13; `offer.violations` runs over the tagline).
+Education, not advice (rule 2), AI disclosure where the cover uses generated art (rule 4: the front covers here are drawn in code, no generated pictures), no income promise in cover or tagline (rule 13; `offer.violations` runs over the tagline).
 
 Use `faceless-front-cover` to build, check and upload them; use `faceless-cover` for the Daily Planner's Quinton cover.

@@ -1,6 +1,6 @@
 # Jay-Z (Shawn Carter)
 Researched 2026-10-30. Use only what is below; anything else about him needs a new source first.
-How to use: neuron W2 (own the master) and W1. W5 (quiet wealth) does not fit him: his brands are loud by design. The video is about one decision, not the man. Never show his face or likeness.
+How to use: neuron W2 (own the master) and W1. W5 (quiet wealth) does not fit him: his brands are loud by design. The video is about one decision, not the man.
 
 ## Verified facts (attribute them)
 - 1996: no major label would sign him, so he co-founded Roc-A-Fella Records and released his debut himself. In 1997 Def Jam bought half of Roc-A-Fella for $1.5 million; in 2004 Def Jam bought the rest for $10 million (Pitchfork, 2017).

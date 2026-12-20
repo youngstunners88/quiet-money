@@ -259,14 +259,12 @@ def check_visuals(imgs: list[dict], beats: int) -> list[Gate]:
 
 def check_image_qa(imgs: list[dict]) -> list[Gate]:
     """Stills the decision model still flags after the beat was swapped for a card or regenerated (hook beat, or no cards available).
-    A visible face breaks our rule that real people are never shown by face, so it holds the video."""
+    Faces are allowed (owner, 2026-12-20): only readable text and logos are noted."""
     left = [i for i in imgs if i.get("qa", {}).get("flags") and not i.get("card")]
     if not any(i.get("qa") for i in imgs):
         return []      # the semantic check had no opinion (no key, no free budget): nothing to gate
-    faces = [i["beat"] + 1 for i in left if "face" in i["qa"]["flags"]]
-    other = [i["beat"] + 1 for i in left if set(i["qa"]["flags"]) - {"face"}]
-    return [Gate("no_faces", not faces, 6, True, f"beats showing a clear human face: {faces}", "visuals"),
-            Gate("image_qa", not other, 3, False, f"beats with readable text or a logo: {other}", "visuals")]
+    other = [i["beat"] + 1 for i in left]
+    return [Gate("image_qa", not other, 3, False, f"beats with readable text or a logo: {other}", "visuals")]
 
 
 def probe(path: str) -> dict:

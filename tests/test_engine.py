@@ -1175,9 +1175,9 @@ def _fake_clef(monkeypatch, answers_by_call):
 
 def test_qa_image_flags_follow_thresholds(monkeypatch):
     from faceless import qa
-    _fake_clef(monkeypatch, lambda n, q: {"text": {"type": "noul", "noul": 0.77}, "face": {"type": "noul", "noul": 0.2}, "logo": {"type": "noul", "noul": 0.05}})
+    _fake_clef(monkeypatch, lambda n, q: {"text": {"type": "noul", "noul": 0.77}, "logo": {"type": "noul", "noul": 0.05}})
     got = qa.check_image("x.jpg", "narration")
-    assert got["flags"] == ["text"] and got["text"] == 0.77 and set(got) == {"text", "face", "logo", "flags"}
+    assert got["flags"] == ["text"] and got["text"] == 0.77 and set(got) == {"text", "logo", "flags"}
     monkeypatch.setitem(config.load()["qa"], "text_max", 0.9)
     assert qa.check_image("x.jpg")["flags"] == []
 
@@ -1200,12 +1200,12 @@ def test_qa_script_gates_make_promised_returns_hard(monkeypatch):
     assert gates["no_specific_advice"].passed and not gates["no_hype"].passed and not gates["no_hype"].hard
 
 
-def test_gauntlet_holds_a_visible_face_but_only_notes_text():
+def test_gauntlet_only_notes_text_and_logos_and_never_holds_for_a_face():
     from faceless import gauntlet
-    imgs = [{"beat": 0, "provider": "cloudflare", "qa": {"flags": ["face"]}}, {"beat": 1, "provider": "cloudflare", "qa": {"flags": ["text"]}},
+    imgs = [{"beat": 0, "provider": "cloudflare", "qa": {"flags": []}}, {"beat": 1, "provider": "cloudflare", "qa": {"flags": ["text"]}},
             {"beat": 2, "provider": "cloudflare", "qa": {"flags": ["text"]}, "card": {"kind": "phrase"}}, {"beat": 3, "provider": "cloudflare", "qa": {"flags": []}}]
     g = {x.name: x for x in gauntlet.check_image_qa(imgs)}
-    assert not g["no_faces"].passed and g["no_faces"].hard and "[1]" in g["no_faces"].detail
+    assert "no_faces" not in g
     assert not g["image_qa"].passed and not g["image_qa"].hard and "[2]" in g["image_qa"].detail   # the swapped beat 3 no longer counts
     assert gauntlet.check_image_qa([{"beat": 0, "provider": "cloudflare"}]) == []                    # no opinion, no gate
 
@@ -1216,8 +1216,8 @@ def test_visuals_swaps_a_flagged_still_for_a_card_and_retries_the_hook(tmp_path,
     from faceless.providers import images
     calls = []
     monkeypatch.setattr(images, "generate", lambda prompt, seed=0, hero=False, job=None: (calls.append(prompt) or "cloudflare", str(tmp_path / f"{len(calls)}.jpg")))
-    flags = {1: ["face"], 2: [], 3: ["text"], 4: [], 5: ["text"]}   # call number -> flags
-    monkeypatch.setattr(qa, "check_image", lambda path, narration="", job=None: {"text": 0.0, "face": 0.0, "logo": 0.0, "flags": flags.get(int(Path(path).stem), [])})
+    flags = {1: ["text"], 2: [], 3: ["text"], 4: [], 5: ["text"]}   # call number -> flags
+    monkeypatch.setattr(qa, "check_image", lambda path, narration="", job=None: {"text": 0.0, "logo": 0.0, "flags": flags.get(int(Path(path).stem), [])})
     monkeypatch.setattr(cards, "available", lambda: True)
     monkeypatch.setitem(config.load()["qa"], "max_swaps", 1)
     job = Job(id="qa1", pillar="story", topic="t", day="2026-10-08")
@@ -1226,7 +1226,7 @@ def test_visuals_swaps_a_flagged_still_for_a_card_and_retries_the_hook(tmp_path,
                         {"say": "third beat here", "callout": "", "visual": "v2"}]}
     monkeypatch.setitem(config.load()["images"], "concurrency", 1)
     res = visuals.run(job, script)
-    assert any("no faces" in c for c in calls)                       # the hook was regenerated once with the stricter prompt
+    assert any("no logos" in c for c in calls)                       # the hook was regenerated once with the stricter prompt
     swapped = [r["beat"] for r in res if r.get("qa_swapped")]
     assert len(swapped) <= 1 and 0 not in swapped                    # swap budget respected; the hook never becomes a card
 

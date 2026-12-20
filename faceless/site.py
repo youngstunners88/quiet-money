@@ -452,7 +452,7 @@ def about_page(rules: list[dict]) -> str:
 <h2>What it is</h2><p>Quiet Money publishes new short videos every day on YouTube Shorts, TikTok, and Instagram Reels, and keeps a written version of every video here in the Money Rules Library. Each video teaches one money rule that most people were never taught: how compound interest works, why minimum credit card payments take decades, how raises disappear into lifestyle creep, and what ordinary people did to build wealth quietly.</p>
 <h2>Who it is for</h2><p>{e(ch['audience'].capitalize())}.</p>
 <h2>The series</h2><ul>{series}</ul>
-<h2>How we make videos</h2><p>Every calculation is computed by code with the assumption stated on screen (for example "at 8% a year"). Every true story is checked against at least two reputable sources, listed on its page. Narration and visuals are AI-assisted and labeled as such on every platform. Real people are never shown by face.</p>
+<h2>How we make videos</h2><p>Every calculation is computed by code with the assumption stated on screen (for example "at 8% a year"). Every true story is checked against at least two reputable sources, listed on its page. Narration and visuals are AI-assisted and labeled as such on every platform.</p>
 <h2>What we do not do</h2><p>We do not give personalized financial advice, recommend specific stocks or coins, or promise returns. This is education.</p>
 <h2>Library</h2><p>{len(rules)} money rules published so far. Start with the <a href="../rules/">full library</a> or the <a href="../tools/">calculators</a>.</p>
 </article>"""

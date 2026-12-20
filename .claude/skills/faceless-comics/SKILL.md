@@ -16,7 +16,7 @@ Output: `distribution/comics/<day>/NN-slug/picture.png`, `POST.md` (caption, has
 - Text is drawn by the engine from fonts, so spelling is exact; the model only supplies line art and words. SVG is whitelisted (no script, links, images).
 - Caption: 40-300 characters, no link, no money promise, passes the offer claim check. It must not repeat the picture's words.
 - Never repeat a joke (the engine passes earlier ones to the model). Quotes are shown as "attributed to", never stated as fact (rule 8).
-- Real people never drawn by face. Post text ends "Illustrated with AI. Education and humour, not financial advice."
+- Post text ends "Illustrated with AI. Education and humour, not financial advice."
 - Look at the pictures before sending: text inside the frame, punchline readable, gag lands.
 
 ## Delivery

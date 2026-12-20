@@ -10,7 +10,7 @@ lead magnets, emails, product suite, content calendar. Provider spend inside the
 $3 a day) is unchanged; it makes the videos, it does not buy traffic.
 
 ## 2. Quinton is AI-generated (owner)
-The owner made Quinton in Google Flow. He is not a photo of a real person, so rule 3 does not apply to him,
+The owner made Quinton in Google Flow. He is not a photo of a real person (rule 3 was retired on 2026-12-20),
 and the listing line "a virtual AI-generated character, not a real person" is true. Updated:
 `channel/host/BIBLE.md`, `.claude/skills/faceless-host/SKILL.md`, `channel/empire/WEEK-2026-10-20.md`.
 His uploads keep the synthetic-media label (rule 4).

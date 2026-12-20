@@ -34,7 +34,7 @@ metadata:
 4. **Stills: always the dual lane, `qm-flow-dual-lane`** (browser pane Flow + phone Flow from one queue; owner, 2026-12-09).
    The old phone runner (`flow_phone_run.py`) cut prompts to 260 characters by design; `flow_phone_lane.py` types them whole.
    Before any of this, read every slide line against the research brief: lint checks numbers, not sense.
-5. `carousel.py sheet` -> look at `raw_sheet.jpg`: no readable text, logos or stock frames, no real faces, subject matches.
+5. `carousel.py sheet` -> look at `raw_sheet.jpg`: no readable text, logos or stock frames, subject matches.
    Set `pick` for the hook and bubble `at`/`tail`, then `carousel.py build` -> `slides/NN.jpg`, `caption.txt`, `sheet.jpg`.
    Look at `sheet.jpg` again: every word and balloon readable at phone size, tails on the speaker.
 6. Post (below), then write `production/carousel/<id>/posted.json`.

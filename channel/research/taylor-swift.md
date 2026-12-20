@@ -1,6 +1,6 @@
 # Taylor Swift
 Researched 2026-10-30. Use only what is below; anything else about her needs a new source first.
-How to use: neuron W2 (own the master). The video is about one decision: who owns the recording. Never show her face or likeness.
+How to use: neuron W2 (own the master). The video is about one decision: who owns the recording.
 
 ## Verified facts (attribute them)
 - She signed with Big Machine at 15 (2005). As was customary, the label kept the master recordings (The Guardian, 2025-05-30).

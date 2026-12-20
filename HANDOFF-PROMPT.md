@@ -20,7 +20,7 @@ You are continuing work on **Quiet Money** (`youngstunners88/quiet-money`). Read
 ## Realities to respect
 - The environment is read once at session start; keys added later are invisible to a running session. Several keys are dead or restricted (`python -m faceless keys` shows which work). Pick the live one.
 - Gumroad API cannot create products; the CLI with a token can. Composio's Gumroad toolkit only reads (a connect link was generated; the owner has not necessarily opened it).
-- Rules that bite: education not advice, AI disclosure on, no real faces, no income claims, one offer per video, `python -m faceless ci` before every code push, atomic writes, timeouts on every HTTP/subprocess call, `config.today_utc()`.
+- Rules that bite: education not advice, AI disclosure on, no income claims, one offer per video, `python -m faceless ci` before every code push, atomic writes, timeouts on every HTTP/subprocess call, `config.today_utc()`.
 - Prefer MCP/skill, then installed CLIs, then raw curl. Outbound goes through a proxy; see /root/.ccr/README.md if TLS fails.
 
 ## Owner's standing wishes (from the two Google Docs)

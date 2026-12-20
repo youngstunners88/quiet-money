@@ -38,7 +38,7 @@ This is an outside repository, so `faceless-intake` and `/repo-farm/registry.md`
 
 - **Vector explainers**: the explainer look (one drawn world, diagrams timed to words). CodeVideo's timed transforms could draw a diagram that builds with the voice. Compare with `faceless-explainer` and `faceless-hyperframes` before choosing.
 - **Not for**: the daily five. Nothing here changes the production path. It is a lane, and it never blocks a day's batch.
-- **Money and rules still apply**: rule 1 (every number true), rule 3 (no real person's face), rule 14 (timeouts and atomic writes on any network or file code we add).
+- **Money and rules still apply**: rule 1 (every number true), rule 14 (timeouts and atomic writes on any network or file code we add).
 
 ## The trial test (decides keep or park)
 

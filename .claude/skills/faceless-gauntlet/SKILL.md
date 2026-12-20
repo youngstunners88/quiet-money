@@ -55,7 +55,6 @@ Added 2026-10-08. A decision model (Cloudflare Clef, see `faceless/qa.py`) answe
 When Clef cannot answer (free neuron budget spent, an outage, no Cloudflare key), a second judge answers the same questions: Gemini through the Muapi desk, about $0.0002 a call (`faceless/providers/judge.py`, `QA_FALLBACK` in the journal, once per video). Only when neither can answer is there no opinion (no gate, no failure), recorded as `QA_UNAVAILABLE`: report a run of those days to the owner, because the stills went out unchecked.
 | gate | meaning | what to do |
 |---|---|---|
-| `no_faces` (hard) | a still the model says shows a clear human face (our rule: never by face) | regenerate that beat with "objects only, no people"; the hook is retried automatically once |
 | `image_qa` (soft) | readable text or a logo left in a still (non-hook beats are swapped for a card automatically, at most `max_swaps`) | usually nothing; if it repeats, tighten `SUFFIX` in `pipeline/visuals.py` |
 | `no_promised_returns`, `no_specific_advice` (hard) | the script promises returns or pushes a product | rewrite the beat; never loosen the threshold to ship |
 | `no_hype` (soft) | get-rich or fear language | rewrite if it repeats |

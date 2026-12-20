@@ -24,7 +24,7 @@ Each prompt is one self-contained scene that a generator can film without guessi
 - **Camera language.** Name the move per beat (locked-off, push-in, whip pan, crane up, drone, chase).
 - **Photoreal and cinematic.** Name the light and the lens feel (sunrise, backlight, fog, anamorphic flare).
 - **No dialogue, no music, no text, no numbers, no logos or brands.** The branding is added later.
-- **Faces are allowed** (the owner lifted the faceless rule on 2026-10-22). Write real characters: a face carries a reaction, and a reaction is what makes a ten-second beat land. Describe build, clothing, expression and bearing. Do not build a character out of an ethnic or disability stereotype, which is what the examples in the owner's reference doc do; write a specific person instead of a type.
+- **Faces are allowed** (the owner lifted the faceless rule on 2026-10-22 and revoked it everywhere on 2026-12-20). Write real characters: a face carries a reaction, and a reaction is what makes a ten-second beat land. Describe build, clothing, expression and bearing. Do not build a character out of an ethnic or disability stereotype, which is what the examples in the owner's reference doc do; write a specific person instead of a type.
 
 ## Where the prompts live
 `faceless/flow.py`: `SUBJECTS` holds the scenes per series; `RULES` is appended to every prompt. Add scenes there when the pool runs thin, and keep them to this standard. A test checks the shot list format, not the scene quality, so review new scenes by reading them.

@@ -1,6 +1,6 @@
 # LeBron James
 Researched 2026-10-30. Use only what is below; anything else about him needs a new source first.
-How to use: neuron W1 (equity over wages). The video is about one decision and what it did, not the man. Say "reportedly" or "Forbes estimates" where marked. Never show his face or likeness.
+How to use: neuron W1 (equity over wages). The video is about one decision and what it did, not the man. Say "reportedly" or "Forbes estimates" where marked.
 
 ## Verified facts (attribute them)
 - In 2015 he did not renew his McDonald's endorsement (started 2010, extended in 2012 for roughly $4 million a year). His business partner Maverick Carter said that meant walking away from about $14-15 million over four years. He put his weight behind Blaze Pizza instead (Forbes, Kurt Badenhausen, 2017-04-26).

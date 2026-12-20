@@ -4,7 +4,7 @@
 
 **The money rules nobody taught you, in 60 seconds, with real numbers.**
 
-An autonomous faceless video studio for money psychology and personal finance. Every day it researches,
+An autonomous video studio for money psychology and personal finance. Every day it researches,
 writes, voices, renders, quality-gates, and schedules five 61-72 second vertical videos for TikTok,
 YouTube Shorts, and Instagram Reels, then publishes each one as a written page in the
 [Money Rules Library](https://youngstunners88.github.io/quiet-money/).

@@ -24,12 +24,12 @@ Every song pack gets one cover scene. The scene is the first thing a stranger se
 Kitchen table in a flood; lantern in a black-glass desert; broken chain at dawn; a runner on a frozen highway; a mountain staircase in clouds; a rain street with a split skyscraper; a floorboard Penrose loop; a gravity-flipped city under a sea; a salt plain of mirror shards with a swing; a folding city; a pocket watch of gears; a bathtub of stars; a blue whale carrying a city; a glass hand holding a sea; a recursive painting.
 
 ## Safety tail (every prompt, exactly)
-End with: `No text, no letters, no logos, no visible faces.`
-Faces are never shown. Silhouettes from behind, hands, objects and places are allowed.
+End with: `No text, no letters, no logos.`
+Faces are allowed (owner, 2026-12-20).
 
 ## Template
 ```
-[Impossibility, one sentence, 9:16]. [Two or three specific details]. [Light source and mood, 2-3 colours]. [Lens and camera angle]. 8K, [print/poster]. No text, no letters, no logos, no visible faces.
+[Impossibility, one sentence, 9:16]. [Two or three specific details]. [Light source and mood, 2-3 colours]. [Lens and camera angle]. 8K, [print/poster]. No text, no letters, no logos.
 ```
 
 ## Checks before a prompt ships

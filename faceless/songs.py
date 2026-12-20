@@ -75,7 +75,7 @@ Rules for the Suno style prompt (the style field)
 Rules for the cover image prompt (the standard is the faceless-song-art skill)
 - One IMPOSSIBLE scene, Inception-level, that makes a viewer stop and drift: commit to ONE impossibility (scale, nesting, gravity turned over, a loop with no seam, time running backward in one corner, a reflection that disagrees with its object) that carries the song's idea, add two or three small specific details, name the light with 2-3 colours, name the lens and angle. 16:9 widescreen, 8K, poster quality.
 - Never reuse a motif already used (kitchen table in a flood, lantern in a glass desert, a broken chain at dawn, a runner on a frozen highway, a mountain staircase, a rain street with a split skyscraper, a floorboard loop, an upside-down city under a sea, a mirror field with a swing, a folding city, a pocket watch of gears, a bathtub of stars, a whale carrying a city, a glass hand holding a sea, a recursive painting).
-- No text, letters or logos in the image. No visible faces: silhouettes from behind, hands, objects, places. End the prompt with "No text, no letters, no logos, no visible faces."
+- No text, letters or logos in the image. End the prompt with "No text, no letters, no logos."
 
 Return ONLY a JSON object with keys:
 title (2-6 words), theme, hook_line (the single line people will remember), style, exclude, lyrics (string with newlines), image_prompt, video_notes (2-3 sentences: pacing and visuals for the owner's video), description (2 sentences for the post, no links, no money promise), seo_topic (4-8 plain words a person would type into search to find this song, e.g. \"growing up with money silence\"; no brand or artist names)."""
@@ -151,8 +151,6 @@ def violations(song: dict, *, prior: list[tuple[str, set[str]]] | None = None) -
         bad.append("link or handle in the text")
     if re.search(r"\b(text|words|letters|caption|logo)\b", song["image_prompt"], re.I) and not re.search(r"no (text|words|letters)", song["image_prompt"], re.I):
         bad.append("image prompt asks for text in the picture")
-    if re.search(r"\b(face|portrait|man|woman|girl|boy)\b", song["image_prompt"], re.I) and not re.search(r"no (visible )?(face|faces)|silhouette|from behind|hands", song["image_prompt"], re.I):
-        bad.append("image prompt may show a face")
     counts: dict[str, int] = {}
     for ln in body:
         counts[ln.lower()] = counts.get(ln.lower(), 0) + 1

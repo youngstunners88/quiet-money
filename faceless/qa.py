@@ -1,7 +1,7 @@
 """Semantic quality and compliance gates, answered by a decision model (Cloudflare Clef) instead of hand-written heuristics.
 
-Images: does the still show readable text or a watermark, a clearly visible human face, or a brand logo? Our prompts forbid all
-three, but image models still print calculator keys and faces, and no pixel-statistics gate can see that. A flagged beat becomes a
+Images: does the still show readable text or a watermark, or a brand logo? Our prompts forbid both, but image models still
+print calculator keys and logos, and no pixel-statistics gate can see that. A flagged beat becomes a
 designed motion card (free, never has text artifacts), except the hook beat, which is regenerated once. Scripts: does the text
 promise returns, push a specific product, or read as hype? Every threshold lives in [qa] and is tuned from data (`faceless qa`).
 Clef answers first. When it cannot (its free pool is spent, an outage, no key), a second judge (Gemini through the Muapi desk, about
@@ -17,7 +17,6 @@ from faceless.providers import ProviderError, ProviderUnavailable, clef, judge
 IMAGE_Q = {
     "text": {"type": "noul", "instructions": "Does the image contain a sign, caption, label, watermark or any readable words or letters? "
              "Numerals on a clock face, calculator keys or a ruler do not count; only words and letters do."},
-    "face": {"type": "noul", "instructions": "Is a real-looking human face clearly visible, with eyes, nose and mouth?"},
     "logo": {"type": "noul", "instructions": "Does the image show a recognizable brand logo or trademarked design?"},
 }
 SCRIPT_Q = {
@@ -28,7 +27,7 @@ SCRIPT_Q = {
 
 
 def cfg() -> dict:
-    return {"enabled": True, "text_max": 0.7, "face_max": 0.6, "logo_max": 0.6, "max_swaps": 3, "promises_max": 0.5,
+    return {"enabled": True, "text_max": 0.7, "logo_max": 0.6, "max_swaps": 3, "promises_max": 0.5,
             "advice_max": 0.5, "hype_max": 0.7, "dup_soft": 0.55, "dup_hard": 0.72, "frame_max": 0.6, **config.load().get("qa", {})}
 
 
@@ -63,7 +62,7 @@ def ask(state, questions: dict, images: list | None = None, model: str = "clef",
 
 
 def check_image(path: str, narration: str = "", job: str | None = None) -> dict | None:
-    """{'text','face','logo': probability, 'flags': [names over threshold]} or None when there is no opinion."""
+    """{'text','logo': probability, 'flags': [names over threshold]} or None when there is no opinion."""
     if not enabled():
         return None
     try:
@@ -78,7 +77,7 @@ def check_image(path: str, narration: str = "", job: str | None = None) -> dict 
     return {**p, "flags": [k for k in IMAGE_Q if p[k] > c[f"{k}_max"]]}
 
 
-FRAME_Q = {"flag": {"type": "noul", "instructions": "Do any of these frames show legible text, letters or numbers, a recognizable brand logo, or a clearly visible human face? "
+FRAME_Q = {"flag": {"type": "noul", "instructions": "Do any of these frames show legible text, letters or numbers, or a recognizable brand logo? "
                     "Also answer yes if the scene visibly warps, melts or morphs between frames."}}
 
 

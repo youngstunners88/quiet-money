@@ -16373,3 +16373,4 @@
 {"ts": "2026-12-13T04:19:49Z", "t": 1797135589.741, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 97907}
 {"ts": "2026-12-13T04:21:02Z", "t": 1797135662.567, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 72217}
 {"ts": "2026-12-13T04:22:16Z", "t": 1797135736.431, "actor": "engine", "type": "PROVIDER_OK", "capability": "tts", "provider": "edge", "job": null, "ms": 73303}
+{"ts": "2026-12-15T10:59:10Z", "t": 1797332350.24, "actor": "engine", "type": "AEO_TRACK", "probes": 16, "ok": 0, "mentioned": 0}
