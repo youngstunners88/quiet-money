@@ -100,10 +100,16 @@ def post(cid, od, n):
     shot(f"{cid}_sel"); tap(797, 2250, 8); shot(f"{cid}_editor"); tap(795, 2253, 7)
     tap(226, 598, 1.5); type_text(title); time.sleep(1); tap(500, 750, 1.5); type_text(desc); time.sleep(1.5)
     adb("input keyevent 4"); time.sleep(2)
-    tap(540, 1998, 3); tap(922, 2016, 2)
-    r, g, b = Image.open(shot(f"{cid}_more")).convert("RGB").getpixel((880, 2016))
-    if not (r < 90 and g > 180 and b > 200): raise SystemExit("STOP: AI-generated label is not on")
-    tap(1000, 746, 2); shot(f"{cid}_pre")
+    mx, my = need('More options', lambda s: s == 'More options'); tap(mx, my, 3)
+    def ai_on():
+        r, g, b = Image.open(shot(f"{cid}_more")).convert("RGB").getpixel((880, 2016)); return r < 90 and g > 180 and b > 200
+    if not ai_on():                                  # the switch can already be on from the last post: tap only when off
+        tap(922, 2016, 2)
+    if not ai_on(): raise SystemExit("STOP: AI-generated label is not on")
+    tap(1000, 746, 2)
+    fb = find(lambda s: s == "Facebook", tries=1)
+    if fb: tap(1012, fb[1], 1.5)   # TikTok remembers 'Share to Facebook' and would open a Facebook composer
+    shot(f"{cid}_pre")
     if find(lambda s: "Music Usage" in s, tries=1): raise SystemExit("STOP: Music Usage Confirmation on the page")
     print("HELD before Post; look at", SCR / f"{cid}_pre.png", "then run with --confirm", flush=True)
 
