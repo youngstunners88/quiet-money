@@ -3,7 +3,7 @@
 **Promise:** the money rules nobody taught you, in 60 seconds, with real numbers.
 **Personality:** a calm, sharp documentary narrator. Quietly confident. Never hype, never preachy.
 **Audience:** 18-40, earns a paycheck, feels behind, distrusts "gurus", wants simple rules that work.
-**Name logic:** faceless channel + "quiet" wealth (stealth wealth, the janitor millionaire). The brand *is* the voice.
+**Name logic:** "quiet" wealth (stealth wealth, the janitor millionaire). The brand *is* the voice.
 
 ## Voice rules
 - Short sentences. Write for the ear. Contractions. 8th-grade reading level.
@@ -31,7 +31,7 @@ policy targets templated, near-identical uploads. Our variety is real, not cosme
 - Captions: Montserrat Black, uppercase, 1-3 words, center at 61% height (clear of platform UI).
 - Callouts: Anton, big numbers, pop-in. Hook: black text in a gold box, top third, first 3 seconds.
 - Subtle "QUIET MONEY" wordmark top center. Thin gold progress bar along the top edge.
-- Images: cinematic stills, no text in images, no faces of real people.
+- Images: cinematic stills, no text in images. Faces and people are allowed (owner, 2026-12-20).
 
 ## Hooks that work (patterns)
 - **Shocking outcome:** "A janitor died with $8 million. And nobody knew."

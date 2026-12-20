@@ -35,6 +35,6 @@ It costs nothing: no image model is called. It renders with HyperFrames like the
 ## Rules
 - The first scene is lit on frame zero (the gauntlet's `first_frame_visible` gate is hard): open on `fork` or `stat`, never a fade from black.
 - Facts on screen are the brief's facts, with "reported" or "estimate" kept in the label. A number that is an estimate says so on screen.
-- No faces, no logos, no text in pictures: nothing is a photograph.
+- No logos, no text in pictures: nothing is a photograph.
 - Keep scenes above the captions (content sits between y 260 and 1100; captions use the band below).
 - Add a scene type only when two scripts need it; take new chart types from `repo-farm/intake/2026-10-31/decisions.md` (slope chart, 2x2 matrix, venn).

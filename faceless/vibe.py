@@ -40,7 +40,7 @@ MOTIONS = ("push", "pull", "left", "right", "rise", "fall")
 BANNED = ("kitchen table in a flood; lantern in a black-glass desert; broken chain at dawn; a runner on a frozen highway; a mountain staircase in clouds; "
           "a rain street with a split skyscraper; a floorboard Penrose loop; a gravity-flipped city under a sea; a salt plain of mirror shards with a swing; "
           "a folding city; a pocket watch of gears; a bathtub of stars; a blue whale carrying a city; a glass hand holding a sea; a recursive painting")
-TAIL = "No text, no letters, no logos, no visible faces."
+TAIL = "No text, no letters, no logos."
 
 
 def slug_of(title: str) -> str:

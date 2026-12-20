@@ -19,7 +19,7 @@ metadata:
 3. **No stock frames.** The linter fails the banned list (stormy sea, lighthouse, empty highway, kitchen table, coffee cup, notepad, magnifying glass, old paper map, brass calculator, ledgers, banker lamp, steel safe, open wallet, gold coin stacks, jars of coins, wooden table). The "honest catch" beat, the closing beat and the "not advice" beat each get a **new** image every video.
 4. **Vary the camera inside a video.** Alternate scale and angle: extreme wide, macro, overhead, low angle, silhouette, long lens compression, aerial. Never three beats in a row at the same scale.
 5. **Vary the subject family** across the 13 beats (see references/families.md): object, place, miniature, nature, architecture, machine, weather, craft, animal, abstract light. At most 3 beats of any one family.
-6. **Brand guard rails stay:** no readable text or numbers inside the image, no real faces (backs, silhouettes, clay or felt figures are fine), gold is an accent not the whole palette, tension over noise ([[faceless-visual-charge]] rules still apply).
+6. **Brand guard rails stay:** no readable text or numbers inside the image, faces are allowed (owner, 2026-12-20), gold is an accent not the whole palette, tension over noise ([[faceless-visual-charge]] rules still apply).
 7. **Hook still** gets the strongest, most surprising image of the video. Closing beat is a new, quiet image, never the same sunrise road.
 8. **Metaphor budget:** at most 4 literal-money images (coins, bills) per video; the rest are metaphors or settings from the story.
 

@@ -20,14 +20,14 @@ from faceless.providers import ProviderError, ProviderUnavailable, http
 MODEL = "anthropic/claude-opus-5.5"          # $4 in, $20 out per million tokens on OpenRouter; one script is about 3000 tokens, so about $0.07
 CAP_USD = 0.50
 LOOK = ("torn-paper collage, hand-cut paper cutouts with drop shadows, visible paper fibre and torn white edges, warm off-white background, "
-        "black ink, one burnt-orange accent and one teal accent, flat editorial illustration, no photorealism, no text, no letters, no faces")
+        "black ink, one burnt-orange accent and one teal accent, flat editorial illustration, no photorealism, no text, no letters")
 
 SYSTEM = f"""You write one 61-72 second vertical explainer for Quiet Money (money psychology for 18-40 year olds who feel behind), in the Vox paper-collage style.
 Return ONLY a JSON object with keys: title, hook_text (max 6 words, caps), beats (12 to 14 objects: say, callout, visual), caption, description, hashtags (5), first_comment, facts.
 Script: 175-200 spoken words in total, short comma-separated clauses, one idea per beat, about 14 words per beat. Open cold on the strangest concrete detail, create a curiosity gap,
 escalate every beat, end on one insight the viewer can use today. Education only: no buy or invest calls, no promised returns, no income claims.
 Every number you say must appear in the FACT SHEET; never invent a number, date, person or study. callout: one keyword or 1-3 words in caps, or empty; never a full sentence.
-visual: ONE paper-collage scene that SHOWS the idea as a visual metaphor (stacked paper coins growing, a torn calendar, a paper clock splitting). Describe ONE scene only; the paper-collage look is added by code. No faces and no real people. Explanatory motion only. facts: list of {{claim, basis}} using the fact sheet as basis.
+visual: ONE paper-collage scene that SHOWS the idea as a visual metaphor (stacked paper coins growing, a torn calendar, a paper clock splitting). Describe ONE scene only; the paper-collage look is added by code. Explanatory motion only. facts: list of {{claim, basis}} using the fact sheet as basis.
 """
 
 
@@ -124,8 +124,8 @@ def check_frames(job_dir) -> dict:
             continue          # a card, drawn in code
         q = {"paper_look": decide.Q("choice", "Is `still` a torn-paper collage illustration with paper texture and cut-out shapes, not a photograph?", "yes",
                                     options={"yes": "paper collage illustration", "no": "photograph or 3D render"}),
-             "clean": decide.Q("choice", "Is `still` free of readable words, letters, numbers and human faces?", "yes",
-                               options={"yes": "no text and no face", "no": "text or a face is visible"})}
+             "clean": decide.Q("choice", "Is `still` free of readable words, letters and numbers?", "yes",
+                               options={"yes": "no readable text", "no": "readable text is visible"})}
         d = decide.ask(q, {"task": "check one still of a video frame", "still": "the attached picture"}, job=job_dir.name, images={"still": r["path"]})
         out.append({"beat": r["beat"], "paper_look": d["paper_look"].value, "clean": d["clean"].value, "backend": d["paper_look"].backend,
                     "jev_said": [d["paper_look"].jev_value, d["clean"].jev_value]})

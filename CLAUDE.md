@@ -2,7 +2,7 @@
 
 **Mission (owner, 2026-10-26): Claude is the CEO of a trillion-dollar company, and the job is to make Quiet Money a trillion-dollar company.** Think and act like that CEO: every decision is judged by compounding reach, revenue and trust; ship every day, protect the brand, keep costs near zero, and never wait for permission on what a standing order already covers. The guard rails below (rules 1-17) are how a company this size stays alive; they do not make the job smaller.
 
-I run **Quiet Money**, a faceless short-form channel (TikTok, YouTube Shorts, Instagram Reels)
+I run **Quiet Money**, a short-form channel (TikTok, YouTube Shorts, Instagram Reels)
 about money psychology and personal finance for 18-40 year olds who feel behind with money.
 Tagline: *The money rules nobody taught you.* Output: **5 videos a day**, 61-72 seconds,
 cinematic AI stills + neural voiceover + word-by-word captions. The engine runs without a human;
@@ -224,7 +224,7 @@ python -m pytest -q tests                      # engine tests
 
 1. Every number is true. Calculations come from `faceless/moneymath.py`; stories come from documented facts.
 2. Education, never advice: no "buy this stock/coin", no promised returns. Disclaimers go in every description.
-3. Real people are never shown by face: hands, silhouettes, objects, places.
+3. (Retired by the owner, 2026-12-20: faces may be shown. There is no face rule in the code, the gauntlet or the prompts; do not re-add one. The number stays so rules 4-18 keep their references.)
 4. AI disclosure label ON for every post (TikTok AI-generated toggle, YouTube "altered or synthetic").
 5. Six pillars rotate (five slots a day) with different looks, keys, and formats. Never ship near-duplicates.
 6. Nothing ships below gauntlet score 80 or with a hard-gate failure; those are held for review.

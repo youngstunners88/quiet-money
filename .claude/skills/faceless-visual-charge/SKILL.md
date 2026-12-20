@@ -25,7 +25,7 @@ Make every still feel like a frame from a prestige trailer or high-end editorial
 Prefer:
 - extreme wide, extreme close, low angle, high angle, dutch lean (light), silhouette against weather
 - rain-slick street, sodium light, blue hour, overcast pressure, fog cutting a skyline
-- lone figure (anonymous, no face), empty highway at night, tower edge, underpass, open water, ridge line
+- lone figure, empty highway at night, tower edge, underpass, open water, ridge line
 - concrete, glass, steel, wet asphalt, cold fluorescent, single practical light
 - scale contrast: tiny human vs huge structure, or huge object filling the frame
 
@@ -45,7 +45,7 @@ Avoid:
 | escape | Night city, distance, exit routes, elevated views, motion away from the trap |
 
 ## Rules that protect the brand
-1. No real faces. Anonymous silhouettes or back-of-head only.
+1. Faces are allowed (owner, 2026-12-20). Keep the charge: scale, weather, night, edge.
 2. No text inside the image.
 3. Gold stays accent, never the whole mood.
 4. Extreme is allowed. Loud is not. Prefer tension over noise.
