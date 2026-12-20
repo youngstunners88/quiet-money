@@ -1,5 +1,5 @@
 """The fallback judge keeps the quality gates alive when Cloudflare Clef cannot answer: same questions, same answer shape, same thresholds.
-Live calibration (2026-10-08): clean stills scored 0.20 to 0.28, a still with printed words 0.72, a generated face 0.72 to 0.75."""
+Live calibration (2026-10-08): clean stills scored 0.20 to 0.28, a still with printed words 0.72."""
 
 
 import pytest
@@ -16,7 +16,7 @@ def desk(tmp_path, monkeypatch):
     monkeypatch.setattr(muapi, "available", lambda: True)
     calls = {"upload": [], "run": []}
     monkeypatch.setattr(muapi, "upload", lambda p: calls["upload"].append(str(p)) or "https://hosted/x.jpg")
-    reply = {"text": '```json\n{"text": 0.25, "face": 0.72, "logo": 0.5}\n```', "fail_first": False}
+    reply = {"text": '```json\n{"text": 0.25, "logo": 0.5}\n```', "fail_first": False}
 
     def run(model, payload, out_dir=None, **kw):
         calls["run"].append((model, payload, kw))
@@ -36,7 +36,7 @@ def still(tmp_path, name="a.jpg"):
 
 def test_answers_come_back_in_clefs_shape_with_hedged_scores_stretched(desk, tmp_path):
     ans = judge.run("A still.", qa.IMAGE_Q, images=[still(tmp_path)], job="j1")
-    assert ans == {"text": {"noul": 0.0}, "face": {"noul": 1.0}, "logo": {"noul": 0.5}}
+    assert ans == {"text": {"noul": 0.0}, "logo": {"noul": 0.5}}
     model, payload, kw = desk["run"][0]
     assert model == "gemini-3-8-flash" and payload["image_url"] == "https://hosted/x.jpg" and kw["max_usd"] == 0.01
     assert "sign, caption, label" in payload["prompt"] and "JSON" in payload["system_prompt"]
@@ -58,7 +58,7 @@ def test_a_text_only_question_sends_no_image(desk):
 
 def test_an_upstream_500_is_asked_again_once_then_given_up_on(desk, tmp_path):
     desk["reply"]["fail_first"] = True
-    assert judge.run("A still.", qa.IMAGE_Q, images=[still(tmp_path)])["face"]["noul"] == 1.0
+    assert judge.run("A still.", qa.IMAGE_Q, images=[still(tmp_path)])["logo"]["noul"] == 0.5
     assert len(desk["run"]) == 2
     desk["run"].clear()
     desk["reply"]["text"] = "I cannot answer that"
@@ -93,7 +93,7 @@ def qa_on(monkeypatch):
 
 def test_clef_answers_first_and_the_judge_is_not_called(desk, qa_on, monkeypatch, tmp_path):
     monkeypatch.setattr(clef, "available", lambda: True)
-    monkeypatch.setattr(clef, "run", lambda *a, **k: {"text": {"noul": 0.9}, "face": {"noul": 0.0}, "logo": {"noul": 0.0}})
+    monkeypatch.setattr(clef, "run", lambda *a, **k: {"text": {"noul": 0.9}, "logo": {"noul": 0.0}})
     res = qa.check_image(still(tmp_path), "narration", job="j")
     assert res["flags"] == ["text"] and desk["run"] == []
 
@@ -103,9 +103,9 @@ def test_when_clef_is_out_of_free_budget_the_judge_takes_over_and_the_flag_still
         raise ProviderUnavailable("Cloudflare free neuron budget used for today")
     monkeypatch.setattr(clef, "available", lambda: True)
     monkeypatch.setattr(clef, "run", spent)
-    desk["reply"]["text"] = '{"text": 0.72, "face": 0.25, "logo": 0.25}'                # the live reading for a still with printed words
+    desk["reply"]["text"] = '{"text": 0.72, "logo": 0.25}'                # the live reading for a still with printed words
     res = qa.check_image(still(tmp_path), "narration", job="j")
-    assert res["flags"] == ["text"] and res["face"] == 0.0
+    assert res["flags"] == ["text"] and res["logo"] == 0.0
     qa.check_image(still(tmp_path), "narration", job="j")
     falls = [e for e in events.read() if e["type"] == "QA_FALLBACK"]
     assert len(falls) == 1 and "neuron budget" in falls[0]["why"]                         # announced once per job, not once per still

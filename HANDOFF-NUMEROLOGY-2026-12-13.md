@@ -31,7 +31,7 @@ You are taking over production of ten Quiet Money videos written in a cloud sess
 5. If a video fails, `python -m faceless retry <job_id>` packages it again; it never uploads.
 
 ## Checks before you post anything (non-negotiable)
-- No real person is shown by face (rule 3). The Forer students, the founders and the Ponzi investors are objects, hands and rooms only. If a Flow still shows a face, re-make that beat.
+- Faces are allowed (rule 3 retired 2026-12-20).
 - The AI disclosure label is on (rule 4).
 - The description keeps "Education only, not financial or investment advice" (rule 2).
 - Re-check the items listed at the end of `channel/research/numerology-10-2026-12-13.md` before the video goes out.

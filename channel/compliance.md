@@ -24,7 +24,7 @@ What keeps us eligible:
 - Use TikTok's "promotional content" toggle when a video itself promotes an offer.
 
 ## Real people
-- Never depict a real person's face (no likeness fakes). Hands, silhouettes, objects, places only.
+- Faces and people may be shown (owner revoked the no-faces rule, 2026-12-20). The AI label stays on every post (rule 4).
 - Only documented, public facts about them; no speculation about private lives.
 
 ## Music

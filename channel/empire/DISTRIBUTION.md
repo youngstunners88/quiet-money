@@ -55,7 +55,7 @@ technique with a deterministic timeline, so the build is the safe version: **the
 | Real videos | two sandbox jobs re-rendered with the lane on: one kept 1 of 2 candidates after a revision (3.5 min render, $0.010), one kept its only candidate (1.5 min); the kept scenes read cleanly with the captions over them |
 | Risk | a poisoned script cannot run code (there is none); the worst case is an ugly scene, which the review replaces with the still; labels are limited to words the narrator said, which stops invented meaning ("LOST" over a gain) |
 
-The "household figure" idea in the owner's notes: a **recurring code-drawn mascot** is the version that fits this lane (a fixed drawing, so it is consistent for free, with no face and no likeness),
+The "household figure" idea in the owner's notes: a **recurring code-drawn mascot** is the version that fits this lane (a fixed drawing, so it is consistent for free, as a fixed drawing),
 but a cartoon character risks YouTube's "made for kids" classification, which switches off comments and personalised ads, and nothing shows yet that this audience follows a character. It stays an
 idea until real posts give a retention baseline to test against. Face-swapping into other people's videos and a character token were rejected above.
 

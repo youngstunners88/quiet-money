@@ -150,7 +150,7 @@ def research(cand: dict, fetch=None) -> dict:
 def brief_for(card: dict) -> str:
     lo, hi = cfg()["words"]
     show = {k: card[k] for k in ("name", "host", "about", "recent", "last_episode")}
-    return ("You draft one collaboration note from Quiet Money, a faceless YouTube Shorts channel about money psychology and personal finance "
+    return ("You draft one collaboration note from Quiet Money, a YouTube Shorts channel about money psychology and personal finance "
             "for 18-40 year olds who feel behind with money, to the host of a small podcast. Return ONLY JSON: "
             '{"episode": "the exact title of the recent episode you build on", "angle": str, "subject": str, "body": str}\n\n'
             "HARD RULES (a draft that breaks one is thrown away):\n"

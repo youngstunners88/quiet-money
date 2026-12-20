@@ -18,7 +18,7 @@ COMPLIANCE_BANNED = ["guaranteed return", "guaranteed returns", "risk-free", "ri
 
 def identity() -> str:
     ch = config.load()["channel"]
-    return (f"You are the head writer of \"{ch['name']}\", a faceless short-form channel about "
+    return (f"You are the head writer of \"{ch['name']}\", a short-form channel about "
             f"{ch['niche']}. Tagline: \"{ch['tagline']}\". You write like a calm, sharp documentary "
             f"narrator: short punchy sentences, concrete numbers, zero fluff, quietly confident. "
             f"Audience: {ch['audience']}.")
@@ -96,8 +96,7 @@ def script_prompt(pillar, topic: str, angle: str = "", feedback: list[str] | Non
         "when a beat moves money from one place to another, write 'FROM → TO' with the amount on exactly one side "
         "(e.g. 'PAYCHECK → $400', '$1,200 → INDEX FUND').",
         "- 'visual' is an image-generation prompt for that beat: a concrete cinematic scene (subject, setting, "
-        "lighting, camera angle). Real people must NOT be depicted by face: use hands, silhouettes, backs, objects, "
-        "places. No text, numbers, logos, or screens with writing in the image: prefer objects without writing; if a "
+        "lighting, camera angle). People and faces are allowed when they serve the beat. No text, numbers, logos, or screens with writing in the image: prefer objects without writing; if a "
         "card, phone, receipt, or document is essential, show it from behind, at a steep angle, or blurred.",
         "- VISUAL CHARGE (skill faceless-visual-charge): every 'visual' carries at least one of: extreme wide, extreme close, low angle, "
         "high angle, silhouette against weather, rain-slick street, sodium light, blue hour, fog cutting a skyline, empty highway at night, "

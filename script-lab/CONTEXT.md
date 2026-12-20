@@ -43,4 +43,4 @@ Ideas go in, gated scripts come out. Read `../channel/brand.md` first; it is the
 ## Rules
 - Spoken length 175-200 words (61-72 s at the house voice pace).
 - Numbers: only from the fact sheet (`faceless/moneymath.py`) or a documented source in `facts`.
-- Visual prompts: concrete scene + lighting + angle; no faces of real people, no text in images.
+- Visual prompts: concrete scene + lighting + angle; people and faces allowed, no text in images.

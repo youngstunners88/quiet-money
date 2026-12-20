@@ -25,7 +25,7 @@ Black-and-gold, quiet-luxury coin aesthetic that matches the logo (`channel/bran
 - Ground near-black `#0E0E10` with one warm light from the upper left; vignette; no gradients to white.
 - Gold `#FFD23F`, deep gold `#C9A227`, cream `#F5F1E6` for tiny highlights only. Soft gold bloom, never clipped flat.
 - Coins are the hero object: gold face, deep-gold rim ring, a sheen top-left, a visible edge when stacked. The Q coin is the logo, used sparingly.
-- 2.2:1 frame (1320 x 600 px), no text in the picture (the page adds the words), no real people, no faces.
+- 2.2:1 frame (1320 x 600 px), no text in the picture (the page adds the words).
 - Motifs follow the lesson: stack, coin, curve, bars, ring, scale, rain, steps, gauge, tree, road, shield, grid (progress dots), pair. See `faceless/planner_art.py`.
 - Quinton, the channel's virtual host, is not in the pictures. His character lock stays in `channel/host/BIBLE.md`.
 

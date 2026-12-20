@@ -105,7 +105,7 @@ def run(job, script: dict) -> list[dict]:
         if provider != "procedural" and (res := qa.check_image(path, beat["say"], job=job.id)):
             row["qa"] = res
             if res["flags"] and i == 0:        # the hook keeps a still: one cleaner retry, keep whichever looks better
-                clean = build_prompt((beat["visual"] or beat["say"]) + ", only objects and places, no people, no faces, no text, no numbers", pillar.style, script.get("look", ""), frame)
+                clean = build_prompt((beat["visual"] or beat["say"]) + ", no text, no numbers, no logos", pillar.style, script.get("look", ""), frame)
                 provider2, path2 = images.generate(clean, seed=seed + 101, hero=True, job=job.id)
                 res2 = qa.check_image(path2, beat["say"], job=job.id) if provider2 != "procedural" else None
                 if res2 is not None and len(res2["flags"]) < len(res["flags"]):

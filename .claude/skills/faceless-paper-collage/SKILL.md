@@ -14,7 +14,7 @@ The study repo (`holy-templar/vox-animated-ad-mcp`, AGPL-3.0) drives a paid gene
 3. One locked look in every shot: torn paper, hand-cut cutouts, drop shadows, warm off-white ground, black ink, one burnt-orange and one teal accent (`collage.LOOK`, repeated in every scene because each image is made alone).
 4. Motion explains, never decorates: each scene is a visual metaphor for the beat (stacked coins, a torn calendar, a splitting clock).
 5. Gates before spend: script and scene list are read by the owner first. Numbers come only from `faceless/moneymath.py` (rule 1).
-6. Faceless: no people, no faces (rule 3).
+6. People and faces are allowed when the metaphor needs them (owner, 2026-12-20).
 
 ## Steps (cheap on rate limit)
 1. `python3 -c "from faceless import collage; s = collage.write('TOPIC', 'ANGLE'); print(s['_path'], s['_check'])"` runs Opus 5.5 once (about $0.09, cap `collage.CAP_USD`) and writes `script-lab/final/_collage-<topic>.json`. Check `_check`: word count 175-200 and `numbers_not_in_fact_sheet` empty or only results of the Rule of 72 (72 divided by a rate).

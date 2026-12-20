@@ -183,7 +183,6 @@ video_75s_usd = 120
 enabled = true
 fallback_judge = true                        # when Clef cannot answer (free pool spent, outage), Gemini through the Muapi desk answers the same questions (about $0.0002 a call)
 text_max = 0.7
-face_max = 0.6
 logo_max = 0.6
 max_swaps = 3
 promises_max = 0.5

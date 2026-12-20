@@ -34,7 +34,7 @@ metadata:
    `python3 .tmp/browser_lane.py .tmp/carousel-plan.json SLOT [SLOT]` (owner's Chrome, CDP 9222, wraps `tools/flow_cdp.js`;
    three workers at once is fine, ~30-50 s a still). The phone Flow lane (`flow_phone_run.py`) **cut our long prompts**
    (only the look text arrived, 2026-12-06) - keep phone prompts short or use Chrome for carousels.
-5. `carousel.py sheet` -> look at `raw_sheet.jpg`: no readable text, logos or stock frames, no real faces, subject matches.
+5. `carousel.py sheet` -> look at `raw_sheet.jpg`: no readable text, logos or stock frames, subject matches.
    Set `pick` for the hook and bubble `at`/`tail`, then `carousel.py build` -> `slides/NN.jpg`, `caption.txt`, `sheet.jpg`.
    Look at `sheet.jpg` again: every word and balloon readable at phone size, tails on the speaker.
 6. Post (below), then write `production/carousel/<id>/posted.json`.

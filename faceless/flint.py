@@ -129,7 +129,7 @@ def status() -> dict:
 
 # ------------------------------------------------------------------ extra hands: backlog seeds
 
-SEED_PROMPT = """You help a faceless money-education channel (YouTube Shorts, calm, honest, 18-40 year olds who feel behind with money) avoid repeating itself.
+SEED_PROMPT = """You help a money-education channel (YouTube Shorts, calm, honest, 18-40 year olds who feel behind with money) avoid repeating itself.
 Write {n} NEW topic seeds for the pillar "{pillar}" ({what}). They must be about different ideas from each other and from these recent titles:
 {recent}
 Source material you may build on (our own research briefs, paraphrase only, never quote, never name a person in the hook):
