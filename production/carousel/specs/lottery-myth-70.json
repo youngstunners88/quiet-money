@@ -1,121 +1,121 @@
 {
- "id": "lottery-myth-70",
- "slot": 310,
- "date": "2026-12-20",
- "pillar": "money statistics",
- "look_pack": "stop-motion-felt",
- "look": "stop motion felt and wool craft, visible fibers, handmade set, warm tungsten light, shallow depth of field",
- "research": "channel/research/2026-12-20-carousel-batch5.md",
- "hook_question": "Do 70 percent of lottery winners really go broke?",
- "caption_lines": [
-  "The claim that 70 percent of lottery winners go broke has no study behind it. The group often blamed for it says it cannot confirm it.",
-  "In one Florida study, about 2,000 of roughly 35,000 winners were linked to a bankruptcy within 5 years.",
-  "Big prizes postponed bankruptcy rather than preventing it. Check who measured a number before you repeat it."
- ],
- "caption_tail": "",
- "hashtags": [
-  "#moneytok",
-  "#lottery",
-  "#moneymyths",
-  "#personalfinance"
- ],
- "slides": [
-  {
-   "subject": "stop motion felt and wool craft scene of a handmade felt house with lottery-ticket shaped paper roof tiles under warm tungsten light, shallow depth of field, space above",
-   "mode": "word",
-   "text": "70%",
-   "pos": "top",
-   "sub": "of winners go broke? No study backs it",
-   "variants": 2,
-   "pick": "a"
-  },
-  {
-   "subject": "stop motion felt scene of a small faceless felt figure holding a ticket in front of a felt crowd of faceless figures, warm tungsten light",
-   "mode": "bubble",
-   "bubbles": [
+  "id": "lottery-myth-70",
+  "slot": 310,
+  "date": "2026-12-20",
+  "pillar": "money statistics",
+  "look_pack": "stop-motion-felt",
+  "look": "stop motion felt and wool craft, visible fibers, handmade set, warm tungsten light, shallow depth of field",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Do 70 percent of lottery winners really go broke?",
+  "caption_lines": [
+    "The claim that 70 percent of lottery winners go broke has no study behind it. The group often blamed for it says it cannot confirm it.",
+    "In one Florida study, about 2,000 of roughly 35,000 winners were linked to a bankruptcy within 5 years.",
+    "Big prizes postponed bankruptcy rather than preventing it. Check who measured a number before you repeat it."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#lottery",
+    "#moneymyths",
+    "#personalfinance"
+  ],
+  "slides": [
     {
-     "text": "70% go broke!",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.4,
-      0.6
-     ]
+      "subject": "stop motion felt and wool craft scene of a handmade felt house with lottery-ticket shaped paper roof tiles under warm tungsten light, shallow depth of field, space above",
+      "mode": "word",
+      "text": "70%",
+      "pos": "top",
+      "sub": "of winners go broke? No study backs it",
+      "variants": 2,
+      "pick": "b"
     },
     {
-     "text": "Says who?",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.5,
-      0.7
-     ]
-    }
-   ]
-  },
-  {
-   "subject": "stop motion felt scene of a small wool conference table with a tiny felt microphone and a blank card, warm light",
-   "mode": "word",
-   "text": "2001",
-   "pos": "top",
-   "sub": "a think-tank remark, never verified, became the statistic"
-  },
-  {
-   "subject": "stop motion felt maze of ticket-paper walls with a tiny felt figure at the centre, warm tungsten light, handmade",
-   "mode": "none"
-  },
-  {
-   "subject": "stop motion felt scene of a crowd of tiny felt figures, a handful of them marked with a small red thread, warm light",
-   "mode": "word",
-   "text": "5-6%",
-   "pos": "top",
-   "sub": "of about 35,000 Florida winners filed for bankruptcy within 5 years"
-  },
-  {
-   "subject": "stop motion felt scene of a small felt house with a heavy felt clock on its roof, wool, warm light, faceless felt figure beside it",
-   "mode": "bubble",
-   "bubbles": [
-    {
-     "text": "Big prizes didn't stop it.",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.4,
-      0.6
-     ]
+      "subject": "stop motion felt scene of a small faceless felt figure holding a ticket in front of a felt crowd of faceless figures, warm tungsten light",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "70% go broke!",
+          "at": [
+            0.04,
+            0.05
+          ],
+          "tail": [
+            0.5,
+            0.55
+          ]
+        },
+        {
+          "text": "Says who?",
+          "at": [
+            0.56,
+            0.2
+          ],
+          "tail": [
+            0.6,
+            0.58
+          ]
+        }
+      ]
     },
     {
-     "text": "They delayed it.",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.5,
-      0.7
-     ]
+      "subject": "stop motion felt scene of a small wool conference table with a tiny felt microphone and a blank card, warm light",
+      "mode": "word",
+      "text": "2001",
+      "pos": "top",
+      "sub": "a think-tank remark, never verified, became the statistic"
+    },
+    {
+      "subject": "stop motion felt maze of ticket-paper walls with a tiny felt figure at the centre, warm tungsten light, handmade",
+      "mode": "none"
+    },
+    {
+      "subject": "stop motion felt scene of a crowd of tiny felt figures, a handful of them marked with a small red thread, warm light",
+      "mode": "word",
+      "text": "5-6%",
+      "pos": "top",
+      "sub": "of about 35,000 Florida winners filed for bankruptcy within 5 years"
+    },
+    {
+      "subject": "stop motion felt scene of a small felt house with a heavy felt clock on its roof, wool, warm light, faceless felt figure beside it",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Big prizes didn't stop it.",
+          "at": [
+            0.04,
+            0.05
+          ],
+          "tail": [
+            0.26,
+            0.74
+          ]
+        },
+        {
+          "text": "They delayed it.",
+          "at": [
+            0.5,
+            0.3
+          ],
+          "tail": [
+            0.65,
+            0.55
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "stop motion felt scene of a handmade felt magnifying lens over a ticket-paper chart, wool fibers, warm light",
+      "mode": "word",
+      "text": "SOURCE",
+      "pos": "top",
+      "sub": "Before you repeat a money statistic, check who measured it."
+    },
+    {
+      "subject": "stop motion felt night scene of a small felt cottage with one lit window, wool starry sky, warm tungsten light",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
     }
-   ]
-  },
-  {
-   "subject": "stop motion felt scene of a handmade felt magnifying lens over a ticket-paper chart, wool fibers, warm light",
-   "mode": "word",
-   "text": "SOURCE",
-   "pos": "top",
-   "sub": "Before you repeat a money statistic, check who measured it."
-  },
-  {
-   "subject": "stop motion felt night scene of a small felt cottage with one lit window, wool starry sky, warm tungsten light",
-   "mode": "cta",
-   "text": "FOLLOW",
-   "sub": "for the money rules nobody taught you",
-   "pos": "top"
-  }
- ]
+  ]
 }

@@ -1,121 +1,121 @@
 {
- "id": "bmw-consistency",
- "slot": 305,
- "date": "2026-12-20",
- "pillar": "brand and pricing power",
- "look_pack": "blueprint-cyanotype",
- "look": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers",
- "research": "channel/research/2026-12-20-carousel-batch5.md",
- "hook_question": "Why do some brands stay wanted for decades?",
- "caption_lines": [
-  "In 1959 BMW shareholders voted down a takeover offer. In 1975 US ads began using the slogan that still defines it.",
-  "BMW Group delivered 2,463,681 vehicles in 2025, about 2.46 million.",
-  "Brand is the market's memory of your decisions."
- ],
- "caption_tail": "",
- "hashtags": [
-  "#moneytok",
-  "#branding",
-  "#business",
-  "#personalfinance"
- ],
- "slides": [
-  {
-   "subject": "architectural cyanotype blueprint of a vintage German sedan front end with twin kidney grille, white linework on deep prussian blue, precise drafting, space above",
-   "mode": "word",
-   "text": "1959",
-   "pos": "top",
-   "sub": "shareholders voted down a takeover offer",
-   "variants": 2,
-   "pick": "a"
-  },
-  {
-   "subject": "blueprint cyanotype of a vintage sedan parked under a lone streetlamp, white linework on prussian blue, faint ghost outline of an older model beside it",
-   "mode": "bubble",
-   "bubbles": [
+  "id": "bmw-consistency",
+  "slot": 305,
+  "date": "2026-12-20",
+  "pillar": "brand and pricing power",
+  "look_pack": "blueprint-cyanotype",
+  "look": "architectural cyanotype blueprint, white linework on deep prussian blue, precise technical drafting, no lettering, no numbers",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Why do some brands stay wanted for decades?",
+  "caption_lines": [
+    "In 1959 BMW shareholders voted down a takeover offer. In 1975 US ads began using the slogan that still defines it.",
+    "BMW Group delivered 2,463,681 vehicles in 2025, about 2.46 million.",
+    "Brand is the market's memory of your decisions."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#branding",
+    "#business",
+    "#personalfinance"
+  ],
+  "slides": [
     {
-     "text": "Sell the company?",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.4,
-      0.62
-     ]
+      "subject": "architectural cyanotype blueprint of a vintage German sedan front end with twin kidney grille, white linework on deep prussian blue, precise drafting, space above",
+      "mode": "word",
+      "text": "1959",
+      "pos": "top",
+      "sub": "shareholders voted down a takeover offer",
+      "variants": 2,
+      "pick": "a"
     },
     {
-     "text": "No.",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.5,
-      0.7
-     ]
-    }
-   ]
-  },
-  {
-   "subject": "blueprint cyanotype drawing of a classic coupe in profile with technical dimension lines but no lettering, white lines on deep blue",
-   "mode": "word",
-   "text": "1975",
-   "pos": "top",
-   "sub": "the Ultimate Driving Machine slogan enters US ads"
-  },
-  {
-   "subject": "blueprint cyanotype of a car engine bay seen from directly above, perfectly aligned components, white lines on deep prussian blue",
-   "mode": "none"
-  },
-  {
-   "subject": "blueprint cyanotype of a long row of sedan front ends from different decades in one continuous line like a DNA strand, white linework on deep blue",
-   "mode": "word",
-   "text": "26,040",
-   "pos": "top",
-   "sub": "BMW cars sold in the US in 1976, up from 15,007 in 1974"
-  },
-  {
-   "subject": "blueprint cyanotype of many sedans from different eras standing in a perfect circle on a flat plain, white linework on prussian blue",
-   "mode": "bubble",
-   "bubbles": [
-    {
-     "text": "2.46 million cars, 2025.",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.42,
-      0.6
-     ]
+      "subject": "blueprint cyanotype of a vintage sedan parked under a lone streetlamp, white linework on prussian blue, faint ghost outline of an older model beside it",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Sell the company?",
+          "at": [
+            0.06,
+            0.08
+          ],
+          "tail": [
+            0.45,
+            0.7
+          ]
+        },
+        {
+          "text": "No.",
+          "at": [
+            0.1,
+            0.38
+          ],
+          "tail": [
+            0.62,
+            0.76
+          ]
+        }
+      ]
     },
     {
-     "text": "Same promise since 1975.",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.5,
-      0.68
-     ]
+      "subject": "blueprint cyanotype drawing of a classic coupe in profile with technical dimension lines but no lettering, white lines on deep blue",
+      "mode": "word",
+      "text": "1975",
+      "pos": "top",
+      "sub": "the Ultimate Driving Machine slogan enters US ads"
+    },
+    {
+      "subject": "blueprint cyanotype of a car engine bay seen from directly above, perfectly aligned components, white lines on deep prussian blue",
+      "mode": "none"
+    },
+    {
+      "subject": "blueprint cyanotype of a long row of sedan front ends from different decades in one continuous line like a DNA strand, white linework on deep blue",
+      "mode": "word",
+      "text": "26,040",
+      "pos": "top",
+      "sub": "BMW cars sold in the US in 1976, up from 15,007 in 1974"
+    },
+    {
+      "subject": "blueprint cyanotype of many sedans from different eras standing in a perfect circle on a flat plain, white linework on prussian blue",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "2.46M cars, 2025.",
+          "at": [
+            0.06,
+            0.06
+          ],
+          "tail": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "text": "Same promise since 1975.",
+          "at": [
+            0.3,
+            0.3
+          ],
+          "tail": [
+            0.55,
+            0.62
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "blueprint cyanotype of a single twin kidney grille floating in deep blue, half in shadow, half in crisp white linework, large empty space above",
+      "mode": "word",
+      "text": "CONSISTENCY",
+      "pos": "top",
+      "sub": "Brand is the market's memory of your decisions."
+    },
+    {
+      "subject": "blueprint cyanotype of a quiet empty drafting table with one compass, white lines on deep blue, large empty sky",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
     }
-   ]
-  },
-  {
-   "subject": "blueprint cyanotype of a single twin kidney grille floating in deep blue, half in shadow, half in crisp white linework, large empty space above",
-   "mode": "word",
-   "text": "CONSISTENCY",
-   "pos": "top",
-   "sub": "Brand is the market's memory of your decisions."
-  },
-  {
-   "subject": "blueprint cyanotype of a quiet empty drafting table with one compass, white lines on deep blue, large empty sky",
-   "mode": "cta",
-   "text": "FOLLOW",
-   "sub": "for the money rules nobody taught you",
-   "pos": "top"
-  }
- ]
+  ]
 }

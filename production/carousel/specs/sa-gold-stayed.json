@@ -1,110 +1,110 @@
 {
- "id": "sa-gold-stayed",
- "slot": 301,
- "date": "2026-12-20",
- "pillar": "money history",
- "look_pack": "desert-golden-hour",
- "look": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects",
- "research": "channel/research/2026-12-20-carousel-batch5.md",
- "hook_question": "What if South Africa's gold had stayed and compounded here?",
- "caption_lines": [
-  "Roughly a third of all the gold ever mined came from one South African basin, the Witwatersrand.",
-  "Output peaked near 1,000 tonnes in 1970 and is about 90 tonnes a year now.",
-  "R1,000 compounding at 5 percent for 100 years becomes about R131,500. Where capital stays, it compounds."
- ],
- "caption_tail": "",
- "hashtags": [
-  "#moneyhistory",
-  "#southafrica",
-  "#moneytok",
-  "#gold"
- ],
- "slides": [
-  {
-   "subject": "aerial view of vast pale mine dumps and cut-open earth on the Witwatersrand highveld at golden hour, long shadows, a tiny lone truck, open sky above",
-   "mode": "word",
-   "text": "A THIRD",
-   "pos": "top",
-   "sub": "of all gold ever mined came from one South African basin",
-   "variants": 2,
-   "pick": "a"
-  },
-  {
-   "subject": "a lone tiny silhouetted figure far away on dry highveld at dusk, a thin river of molten gold running past toward a distant sea horizon, space above",
-   "mode": "bubble",
-   "bubbles": [
+  "id": "sa-gold-stayed",
+  "slot": 301,
+  "date": "2026-12-20",
+  "pillar": "money history",
+  "look_pack": "desert-golden-hour",
+  "look": "wide desert landscape at golden hour, long shadows, warm sand and deep sky, heat haze, tiny lone objects",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "What if South Africa's gold had stayed and compounded here?",
+  "caption_lines": [
+    "Roughly a third of all the gold ever mined came from one South African basin, the Witwatersrand.",
+    "Output peaked near 1,000 tonnes in 1970 and is about 90 tonnes a year now.",
+    "R1,000 compounding at 5 percent for 100 years becomes about R131,500. Where capital stays, it compounds."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneyhistory",
+    "#southafrica",
+    "#moneytok",
+    "#gold"
+  ],
+  "slides": [
     {
-     "text": "Where did it all go?",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.45,
-      0.7
-     ]
-    }
-   ]
-  },
-  {
-   "subject": "a vast open gold mine terrace carved into red earth at golden hour, tiny machines, heat haze, empty sky above",
-   "mode": "word",
-   "text": "1,000 TONNES",
-   "pos": "top",
-   "sub": "a year at the 1970 peak. About 90 now."
-  },
-  {
-   "subject": "modern Johannesburg skyline at dusk with a translucent golden ghost city hovering slightly out of phase behind it, denser and heavier, warm haze",
-   "mode": "none"
-  },
-  {
-   "subject": "an early twentieth century mining company office doorway at dusk, long shadows, dusty light, two faint silhouettes",
-   "mode": "bubble",
-   "bubbles": [
-    {
-     "text": "Anglo American: 1917.",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.3,
-      0.6
-     ]
+      "subject": "aerial view of vast pale mine dumps and cut-open earth on the Witwatersrand highveld at golden hour, long shadows, a tiny lone truck, open sky above",
+      "mode": "word",
+      "text": "A THIRD",
+      "pos": "top",
+      "sub": "of all gold ever mined came from one South African basin",
+      "variants": 2,
+      "pick": "b"
     },
     {
-     "text": "With UK and US money.",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.34,
-      0.66
-     ]
+      "subject": "a lone tiny silhouetted figure far away on dry highveld at dusk, a thin river of molten gold running past toward a distant sea horizon, space above",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Where did it all go?",
+          "at": [
+            0.06,
+            0.14
+          ],
+          "tail": [
+            0.56,
+            0.58
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a vast open gold mine terrace carved into red earth at golden hour, tiny machines, heat haze, empty sky above",
+      "mode": "word",
+      "text": "1,000 TONNES",
+      "pos": "top",
+      "sub": "a year at the 1970 peak. About 90 now."
+    },
+    {
+      "subject": "modern Johannesburg skyline at dusk with a translucent golden ghost city hovering slightly out of phase behind it, denser and heavier, warm haze",
+      "mode": "none"
+    },
+    {
+      "subject": "an early twentieth century mining company office doorway at dusk, long shadows, dusty light, two faint silhouettes",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Anglo American: 1917.",
+          "at": [
+            0.06,
+            0.06
+          ],
+          "tail": [
+            0.78,
+            0.64
+          ]
+        },
+        {
+          "text": "With UK and US money.",
+          "at": [
+            0.12,
+            0.3
+          ],
+          "tail": [
+            0.76,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a cold northern coastline at dawn, a vast geometric sovereign vault-like structure rising from black water, no flags, vast scale, space above",
+      "mode": "word",
+      "text": "22.7 TRILLION",
+      "pos": "top",
+      "sub": "kroner: what Norway's oil fund is worth today"
+    },
+    {
+      "subject": "one gold bar floating in a dark desert sky, left half solid and heavy, right half dissolving into drifting gold particles, large empty space above",
+      "mode": "word",
+      "text": "OWNERSHIP",
+      "pos": "top",
+      "sub": "Resources are not wealth. Owning the residual is."
+    },
+    {
+      "subject": "a quiet desert horizon at golden hour, one tiny gold glint on the ground, calm empty sky",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
     }
-   ]
-  },
-  {
-   "subject": "a cold northern coastline at dawn, a vast geometric sovereign vault-like structure rising from black water, no flags, vast scale, space above",
-   "mode": "word",
-   "text": "22.7 TRILLION",
-   "pos": "top",
-   "sub": "kroner: what Norway's oil fund is worth today"
-  },
-  {
-   "subject": "one gold bar floating in a dark desert sky, left half solid and heavy, right half dissolving into drifting gold particles, large empty space above",
-   "mode": "word",
-   "text": "OWNERSHIP",
-   "pos": "top",
-   "sub": "Resources are not wealth. Owning the residual is."
-  },
-  {
-   "subject": "a quiet desert horizon at golden hour, one tiny gold glint on the ground, calm empty sky",
-   "mode": "cta",
-   "text": "FOLLOW",
-   "sub": "for the money rules nobody taught you",
-   "pos": "top"
-  }
- ]
+  ]
 }

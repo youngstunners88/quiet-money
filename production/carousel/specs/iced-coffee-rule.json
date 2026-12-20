@@ -1,121 +1,121 @@
 {
- "id": "iced-coffee-rule",
- "slot": 304,
- "date": "2026-12-20",
- "pillar": "category creation",
- "look_pack": "cut-paper",
- "look": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted",
- "research": "channel/research/2026-12-20-carousel-batch5.md",
- "hook_question": "Who decided coffee had to be hot?",
- "caption_lines": [
-  "Starbucks said in February 2026 that roughly two-thirds of the drinks sold in its US company-run cafes are cold.",
-  "The Frappuccino launched in 1995, and cold brew went nationwide in 2015.",
-  "Disruption is often removing the rule nobody questions."
- ],
- "caption_tail": "",
- "hashtags": [
-  "#moneytok",
-  "#business",
-  "#coffee",
-  "#personalfinance"
- ],
- "slides": [
-  {
-   "subject": "layered cut-paper white ceramic mug on a dark counter with rising steam turning into sharp ice crystals, left side warm crimson paper, right side pale icy paper, open space above",
-   "mode": "word",
-   "text": "TWO-THIRDS",
-   "pos": "top",
-   "sub": "of Starbucks' US drinks are now cold",
-   "variants": 2,
-   "pick": "a"
-  },
-  {
-   "subject": "a cut-paper cafe split by a thin wall of ice, left warm amber paper with winter coats, right bright cold paper with tall iced drinks, no faces",
-   "mode": "bubble",
-   "bubbles": [
+  "id": "iced-coffee-rule",
+  "slot": 304,
+  "date": "2026-12-20",
+  "pillar": "category creation",
+  "look_pack": "cut-paper",
+  "look": "layered cut-paper art, bold flat crimson cream and ink black, crisp drop shadows between paper layers, handcrafted",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Who decided coffee had to be hot?",
+  "caption_lines": [
+    "Starbucks said in February 2026 that roughly two-thirds of the drinks sold in its US company-run cafes are cold.",
+    "The Frappuccino launched in 1995, and cold brew went nationwide in 2015.",
+    "Disruption is often removing the rule nobody questions."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#business",
+    "#coffee",
+    "#personalfinance"
+  ],
+  "slides": [
     {
-     "text": "Coffee must be hot.",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.28,
-      0.6
-     ]
+      "subject": "layered cut-paper white ceramic mug on a dark counter with rising steam turning into sharp ice crystals, left side warm crimson paper, right side pale icy paper, open space above",
+      "mode": "word",
+      "text": "TWO-THIRDS",
+      "pos": "top",
+      "sub": "of Starbucks' US drinks are now cold",
+      "variants": 2,
+      "pick": "a"
     },
     {
-     "text": "Says who?",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.7,
-      0.66
-     ]
-    }
-   ]
-  },
-  {
-   "subject": "layered cut-paper frosted shop window with a bright cold drink on the sill, crimson and cream layers",
-   "mode": "word",
-   "text": "1995",
-   "pos": "top",
-   "sub": "the Frappuccino goes on sale across the US and Canada"
-  },
-  {
-   "subject": "a cut-paper laboratory coffee station with glass tubes and ice chambers turning dark liquid into clear cold coffee, ink black and cream layers",
-   "mode": "none"
-  },
-  {
-   "subject": "a layered cut-paper tall iced drink on a bright cream background with a single glowing ice cube, drop shadows",
-   "mode": "word",
-   "text": "2015",
-   "pos": "top",
-   "sub": "Starbucks takes cold brew nationwide"
-  },
-  {
-   "subject": "a layered cut-paper rulebook open on a table, left page burning in crimson paper, right page covered in pale frost, no faces",
-   "mode": "bubble",
-   "bubbles": [
-    {
-     "text": "Hot only?",
-     "at": [
-      0.06,
-      0.14
-     ],
-     "tail": [
-      0.3,
-      0.6
-     ]
+      "subject": "a cut-paper cafe split by a thin wall of ice, left warm amber paper with winter coats, right bright cold paper with tall iced drinks, no faces",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Coffee is hot.",
+          "at": [
+            0.04,
+            0.05
+          ],
+          "tail": [
+            0.22,
+            0.52
+          ]
+        },
+        {
+          "text": "Says who?",
+          "at": [
+            0.58,
+            0.2
+          ],
+          "tail": [
+            0.78,
+            0.6
+          ]
+        }
+      ]
     },
     {
-     "text": "Not anymore.",
-     "at": [
-      0.52,
-      0.4
-     ],
-     "tail": [
-      0.7,
-      0.66
-     ]
+      "subject": "layered cut-paper frosted shop window with a bright cold drink on the sill, crimson and cream layers",
+      "mode": "word",
+      "text": "1995",
+      "pos": "top",
+      "sub": "the Frappuccino goes on sale across the US and Canada"
+    },
+    {
+      "subject": "a cut-paper laboratory coffee station with glass tubes and ice chambers turning dark liquid into clear cold coffee, ink black and cream layers",
+      "mode": "none"
+    },
+    {
+      "subject": "a layered cut-paper tall iced drink on a bright cream background with a single glowing ice cube, drop shadows",
+      "mode": "word",
+      "text": "2015",
+      "pos": "top",
+      "sub": "Starbucks takes cold brew nationwide"
+    },
+    {
+      "subject": "a layered cut-paper rulebook open on a table, left page burning in crimson paper, right page covered in pale frost, no faces",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Hot only?",
+          "at": [
+            0.06,
+            0.08
+          ],
+          "tail": [
+            0.3,
+            0.6
+          ]
+        },
+        {
+          "text": "Not anymore.",
+          "at": [
+            0.5,
+            0.3
+          ],
+          "tail": [
+            0.62,
+            0.62
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a single tall glass of iced coffee in cut-paper layers on an ink black background with heavy condensation and one bright ice cube",
+      "mode": "word",
+      "text": "CONSTRAINT",
+      "pos": "top",
+      "sub": "Look for the rule nobody questions."
+    },
+    {
+      "subject": "a calm cut-paper winter window with a single warm light, layers of cream and ink black, empty sky",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
     }
-   ]
-  },
-  {
-   "subject": "a single tall glass of iced coffee in cut-paper layers on an ink black background with heavy condensation and one bright ice cube",
-   "mode": "word",
-   "text": "CONSTRAINT",
-   "pos": "top",
-   "sub": "Look for the rule nobody questions."
-  },
-  {
-   "subject": "a calm cut-paper winter window with a single warm light, layers of cream and ink black, empty sky",
-   "mode": "cta",
-   "text": "FOLLOW",
-   "sub": "for the money rules nobody taught you",
-   "pos": "top"
-  }
- ]
+  ]
 }
