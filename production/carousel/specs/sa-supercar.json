@@ -1,0 +1,121 @@
+{
+  "id": "sa-supercar",
+  "slot": 306,
+  "date": "2026-12-20",
+  "pillar": "talent without a system",
+  "look_pack": "retro-70s-print",
+  "look": "1970s offset print illustration, halftone dots, mustard rust and teal palette, grainy paper texture",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Why did a South African supercar never become an industry?",
+  "caption_lines": [
+    "The Perana Z-One was built in Gqeberha, designed by an Italian studio and shown at the 2009 Geneva show.",
+    "About ten pre-production cars were reportedly built, and in March 2012 it was announced under the AC brand.",
+    "South Africa built 618,077 vehicles in 2025, almost all by foreign brands. A hero product needs a system."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#southafrica",
+    "#cars",
+    "#business"
+  ],
+  "slides": [
+    {
+      "subject": "1970s offset print of a low wide supercar on a dry South African mountain road, halftone dots, mustard rust and teal, heat haze, open sky above",
+      "mode": "word",
+      "text": "ABOUT TEN",
+      "pos": "top",
+      "sub": "supercars built in Gqeberha, South Africa, then silence",
+      "variants": 2,
+      "pick": "b"
+    },
+    {
+      "subject": "1970s offset print of a low supercar parked in an empty highveld at dusk, dry grass, no people, mustard and teal halftone",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Italian design, V8.",
+          "at": [
+            0.06,
+            0.1
+          ],
+          "tail": [
+            0.45,
+            0.72
+          ]
+        },
+        {
+          "text": "Built in Gqeberha.",
+          "at": [
+            0.45,
+            0.36
+          ],
+          "tail": [
+            0.6,
+            0.72
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "1970s offset print close-up of a long supercar bonnet and front wheel, halftone dots, mustard rust and teal, grainy paper",
+      "mode": "word",
+      "text": "323 KW",
+      "pos": "top",
+      "sub": "from a 6.2 litre V8, shown at Geneva in 2009"
+    },
+    {
+      "subject": "1970s offset print of a vast empty factory floor with one supercar stranded in the centre, shafts of light, halftone grain",
+      "mode": "none"
+    },
+    {
+      "subject": "1970s offset print of a supercar on a white museum plinth under spotlights while a busy city of factories continues through the window behind",
+      "mode": "word",
+      "text": "2012",
+      "pos": "top",
+      "sub": "the project resurfaced as an AC model, then faded"
+    },
+    {
+      "subject": "1970s offset print of a modern assembly line producing identical cars, a faint ghost of a different supercar floating above it",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "618,077 cars, 2025.",
+          "at": [
+            0.06,
+            0.05
+          ],
+          "tail": [
+            0.35,
+            0.7
+          ]
+        },
+        {
+          "text": "By foreign brands.",
+          "at": [
+            0.42,
+            0.23
+          ],
+          "tail": [
+            0.62,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "1970s offset print of a supercar silhouette dissolving at the edges into light while a geometric industrial structure forms behind it",
+      "mode": "word",
+      "text": "SYSTEMS",
+      "pos": "top",
+      "sub": "turn talent into industries."
+    },
+    {
+      "subject": "1970s offset print of a quiet empty garage at dusk with one beam of warm light on the concrete floor, halftone dots",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

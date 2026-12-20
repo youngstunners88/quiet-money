@@ -1,0 +1,118 @@
+{
+  "id": "gig-work-bridge",
+  "slot": 307,
+  "date": "2026-12-20",
+  "pillar": "informal economy",
+  "look_pack": "ukiyo-woodblock",
+  "look": "Japanese ukiyo-e woodblock print, flat color planes, bold ink outlines, textured paper, muted indigo and vermilion",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Is gig work a bridge or a trap?",
+  "caption_lines": [
+    "A 2026 study of 60 food-delivery riders in Cape Town and Johannesburg found about R20 a delivery.",
+    "South Africa's official unemployment rate was 33.7 percent in the third quarter of 2026.",
+    "Cash flow without ownership is oxygen. Use it to buy time or skills that last."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#southafrica",
+    "#gigwork",
+    "#personalfinance"
+  ],
+  "slides": [
+    {
+      "subject": "ukiyo-e woodblock print of a food-delivery rider on a scooter weaving through minibus taxi traffic on a Johannesburg street at dusk, seen from behind, flat colour, bold outlines, indigo and vermilion, space above",
+      "mode": "word",
+      "text": "ABOUT R20",
+      "pos": "top",
+      "sub": "a delivery, in a 2026 study of 60 riders",
+      "variants": 2,
+      "pick": "a"
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a rider's hand holding a glowing phone at a security gate of a South African suburban house at night, indigo and vermilion",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Five orders. About R100.",
+          "at": [
+            0.06,
+            0.07
+          ],
+          "tail": [
+            0.62,
+            0.5
+          ]
+        },
+        {
+          "text": "Before fuel, repairs.",
+          "at": [
+            0.3,
+            0.3
+          ],
+          "tail": [
+            0.62,
+            0.55
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a glowing map of Cape Town with Table Mountain and delivery routes like pathways, one tiny rider on the brightest road, indigo and vermilion",
+      "mode": "none"
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a crowd of tiny workers waiting at a Johannesburg street corner with minibus taxis and corrugated iron roofs under a night sky, flat colour, bold outlines",
+      "mode": "word",
+      "text": "33.7%",
+      "pos": "top",
+      "sub": "South Africa's unemployment rate, Q3 2026"
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a delivery rider's insulated backpack open on a plastic table in a South African backyard, food boxes and a small notebook, corrugated iron wall behind, indigo and vermilion",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Bridge or trap?",
+          "at": [
+            0.08,
+            0.06
+          ],
+          "tail": [
+            0.6,
+            0.62
+          ]
+        },
+        {
+          "text": "Depends what it buys.",
+          "at": [
+            0.3,
+            0.22
+          ],
+          "tail": [
+            0.7,
+            0.62
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "ukiyo-e woodblock print split in two: a South African delivery rider in a helmet holding cash on the left, a small brick house being built from the same cash on the right, corrugated iron roofs, indigo and vermilion",
+      "mode": "none"
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a motorcycle helmet beside a tiny growing tower built of coins on a township stoep, flat colour, dark quiet background",
+      "mode": "word",
+      "text": "OXYGEN",
+      "pos": "top",
+      "sub": "Cash flow without ownership. Useful. Not the destination."
+    },
+    {
+      "subject": "ukiyo-e woodblock print of a quiet Cape Town township street at night with one lit window and Table Mountain silhouette, indigo sky, empty space above",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

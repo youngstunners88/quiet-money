@@ -1,0 +1,121 @@
+{
+  "id": "church-structure",
+  "slot": 308,
+  "date": "2026-12-20",
+  "pillar": "legal structure",
+  "look_pack": "clay-diorama",
+  "look": "tilt-shift miniature diorama, handmade clay figures without faces, pastel studio set, soft overhead light, macro depth of field",
+  "research": "channel/research/2026-12-20-carousel-batch5.md",
+  "hook_question": "Why do some organisations outlive their founders?",
+  "caption_lines": [
+    "The Church Commissioners for England's investment fund was 11.6 billion pounds at the end of 2025.",
+    "In South Africa, religious bodies can apply to SARS to be approved as public benefit organisations. Approval is not automatic.",
+    "Structure is what lets a project outlive its founder's attention."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#moneytok",
+    "#southafrica",
+    "#business",
+    "#personalfinance"
+  ],
+  "slides": [
+    {
+      "subject": "tilt-shift clay diorama of a stone church at dusk with stained glass glowing, handmade, pastel studio set, space above the roof",
+      "mode": "word",
+      "text": "11.6 BILLION",
+      "pos": "top",
+      "sub": "pounds in the Church of England's investment fund, end of 2025",
+      "variants": 2,
+      "pick": "a"
+    },
+    {
+      "subject": "clay diorama of a small church interior with pews and a translucent organisation chart of light above the altar, faceless clay figures",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "A congregation.",
+          "at": [
+            0.04,
+            0.05
+          ],
+          "tail": [
+            0.25,
+            0.62
+          ]
+        },
+        {
+          "text": "And an organisation.",
+          "at": [
+            0.42,
+            0.26
+          ],
+          "tail": [
+            0.55,
+            0.66
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "clay diorama of an official registration desk with a stamp and a folder at a church hall, faceless clay clerk in the lower half",
+      "mode": "word",
+      "text": "SECTION 30",
+      "pos": "top",
+      "sub": "South Africa: religious bodies can apply to SARS as public benefit organisations"
+    },
+    {
+      "subject": "four clay church buildings from different decades in a quiet line under the same pastel sky, each slightly different, same continuing organisation",
+      "mode": "none"
+    },
+    {
+      "subject": "clay diorama of a church hall boardroom with a plain table and a constitution document open, faceless clay figures",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Registered?",
+          "at": [
+            0.06,
+            0.06
+          ],
+          "tail": [
+            0.28,
+            0.45
+          ]
+        },
+        {
+          "text": "Approval is not automatic.",
+          "at": [
+            0.3,
+            0.25
+          ],
+          "tail": [
+            0.6,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "clay diorama of a tall archive shelf of folders in a small office, a clay stamp on the desk, soft overhead light",
+      "mode": "word",
+      "text": "6,221",
+      "pos": "top",
+      "sub": "non-profits struck off in South Africa in February 2025 for not filing reports"
+    },
+    {
+      "subject": "clay diorama of a small registration seal beside a growing clay architectural model, both lit equally, large empty space above",
+      "mode": "word",
+      "text": "LEGAL BODY",
+      "pos": "top",
+      "sub": "If it must outlive your attention, give it one."
+    },
+    {
+      "subject": "clay diorama of a quiet church at night with one lit window, pastel starry sky, empty space above",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}
