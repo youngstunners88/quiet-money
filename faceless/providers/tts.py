@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import asyncio
 import base64
+import os
 import re
 import ssl
 import subprocess
@@ -93,7 +94,9 @@ def edge(text: str, out: Path, *, rate: str | None = None) -> list[dict]:
     base_rate = rate or cfg["edge_rate"]
 
     async def go(use_rate: str):
-        c = edge_tts.Communicate(text, cfg["edge_voice"], rate=use_rate, boundary="WordBoundary")
+        # aiohttp ignores HTTPS_PROXY unless told: behind an agent or office proxy the direct DNS lookup fails
+        c = edge_tts.Communicate(text, cfg["edge_voice"], rate=use_rate, boundary="WordBoundary",
+                                 proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or None)
         with open(mp3, "wb") as f:
             async for ch in c.stream():
                 if ch["type"] == "audio":

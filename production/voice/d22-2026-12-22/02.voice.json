@@ -1,0 +1,1162 @@
+{
+ "provider": "edge",
+ "duration": 62.003,
+ "words": [
+  {
+   "w": "Bitcoin",
+   "start": 0.088,
+   "end": 0.428,
+   "display": "Bitcoin"
+  },
+  {
+   "w": "has",
+   "start": 0.428,
+   "end": 0.515,
+   "display": "has"
+  },
+  {
+   "w": "been",
+   "start": 0.526,
+   "end": 0.625,
+   "display": "been"
+  },
+  {
+   "w": "declared",
+   "start": 0.625,
+   "end": 1.064,
+   "display": "declared"
+  },
+  {
+   "w": "finished",
+   "start": 1.075,
+   "end": 1.458,
+   "display": "finished"
+  },
+  {
+   "w": "again",
+   "start": 1.458,
+   "end": 1.809,
+   "display": "again"
+  },
+  {
+   "w": "and",
+   "start": 1.963,
+   "end": 2.061,
+   "display": "and"
+  },
+  {
+   "w": "again",
+   "start": 2.061,
+   "end": 2.401,
+   "display": "again."
+  },
+  {
+   "w": "Here",
+   "start": 2.774,
+   "end": 2.961,
+   "display": "Here"
+  },
+  {
+   "w": "is",
+   "start": 3.3,
+   "end": 3.377,
+   "display": "is"
+  },
+  {
+   "w": "what",
+   "start": 3.377,
+   "end": 3.465,
+   "display": "what"
+  },
+  {
+   "w": "the",
+   "start": 3.465,
+   "end": 3.542,
+   "display": "the"
+  },
+  {
+   "w": "chart",
+   "start": 3.542,
+   "end": 3.925,
+   "display": "chart"
+  },
+  {
+   "w": "actually",
+   "start": 4.024,
+   "end": 4.353,
+   "display": "actually"
+  },
+  {
+   "w": "shows",
+   "start": 4.353,
+   "end": 4.89,
+   "display": "shows."
+  },
+  {
+   "w": "This",
+   "start": 5.241,
+   "end": 5.362,
+   "display": "This"
+  },
+  {
+   "w": "is",
+   "start": 5.362,
+   "end": 5.45,
+   "display": "is"
+  },
+  {
+   "w": "not",
+   "start": 5.461,
+   "end": 5.658,
+   "display": "not"
+  },
+  {
+   "w": "financial",
+   "start": 5.669,
+   "end": 6.096,
+   "display": "financial"
+  },
+  {
+   "w": "advice",
+   "start": 6.096,
+   "end": 6.634,
+   "display": "advice."
+  },
+  {
+   "w": "Early",
+   "start": 6.985,
+   "end": 7.226,
+   "display": "Early"
+  },
+  {
+   "w": "in",
+   "start": 7.237,
+   "end": 7.335,
+   "display": "in"
+  },
+  {
+   "w": "twenty",
+   "start": 7.346,
+   "end": 7.588,
+   "display": "twenty"
+  },
+  {
+   "w": "fifteen",
+   "start": 7.588,
+   "end": 8.169,
+   "display": "fifteen,"
+  },
+  {
+   "w": "one",
+   "start": 8.509,
+   "end": 8.717,
+   "display": "one"
+  },
+  {
+   "w": "coin",
+   "start": 8.717,
+   "end": 8.969,
+   "display": "coin"
+  },
+  {
+   "w": "cost",
+   "start": 8.969,
+   "end": 9.298,
+   "display": "cost"
+  },
+  {
+   "w": "about",
+   "start": 9.298,
+   "end": 9.561,
+   "display": "about"
+  },
+  {
+   "w": "two",
+   "start": 9.66,
+   "end": 9.836,
+   "display": "two"
+  },
+  {
+   "w": "hundred",
+   "start": 9.847,
+   "end": 10.033,
+   "display": "hundred"
+  },
+  {
+   "w": "and",
+   "start": 10.044,
+   "end": 10.077,
+   "display": "and"
+  },
+  {
+   "w": "ten",
+   "start": 10.088,
+   "end": 10.263,
+   "display": "ten"
+  },
+  {
+   "w": "dollars",
+   "start": 10.263,
+   "end": 10.778,
+   "display": "dollars."
+  },
+  {
+   "w": "By",
+   "start": 11.14,
+   "end": 11.25,
+   "display": "By"
+  },
+  {
+   "w": "late",
+   "start": 11.25,
+   "end": 11.469,
+   "display": "late"
+  },
+  {
+   "w": "twenty",
+   "start": 11.469,
+   "end": 11.71,
+   "display": "twenty"
+  },
+  {
+   "w": "seventeen",
+   "start": 11.722,
+   "end": 12.347,
+   "display": "seventeen"
+  },
+  {
+   "w": "it",
+   "start": 12.511,
+   "end": 12.588,
+   "display": "it"
+  },
+  {
+   "w": "was",
+   "start": 12.599,
+   "end": 12.697,
+   "display": "was"
+  },
+  {
+   "w": "about",
+   "start": 12.697,
+   "end": 12.961,
+   "display": "about"
+  },
+  {
+   "w": "nineteen",
+   "start": 12.961,
+   "end": 13.454,
+   "display": "nineteen"
+  },
+  {
+   "w": "thousand",
+   "start": 13.454,
+   "end": 13.947,
+   "display": "thousand."
+  },
+  {
+   "w": "A",
+   "start": 14.287,
+   "end": 14.32,
+   "display": "A"
+  },
+  {
+   "w": "year",
+   "start": 14.32,
+   "end": 14.616,
+   "display": "year"
+  },
+  {
+   "w": "later",
+   "start": 14.616,
+   "end": 14.978,
+   "display": "later,"
+  },
+  {
+   "w": "about",
+   "start": 15.11,
+   "end": 15.318,
+   "display": "about"
+  },
+  {
+   "w": "three",
+   "start": 15.318,
+   "end": 15.669,
+   "display": "three"
+  },
+  {
+   "w": "thousand",
+   "start": 15.669,
+   "end": 16.151,
+   "display": "thousand."
+  },
+  {
+   "w": "That",
+   "start": 16.513,
+   "end": 16.59,
+   "display": "That"
+  },
+  {
+   "w": "is",
+   "start": 16.59,
+   "end": 16.667,
+   "display": "is"
+  },
+  {
+   "w": "a",
+   "start": 16.667,
+   "end": 16.711,
+   "display": "a"
+  },
+  {
+   "w": "fall",
+   "start": 16.711,
+   "end": 17.05,
+   "display": "fall"
+  },
+  {
+   "w": "of",
+   "start": 17.05,
+   "end": 17.138,
+   "display": "of"
+  },
+  {
+   "w": "more",
+   "start": 17.149,
+   "end": 17.456,
+   "display": "more"
+  },
+  {
+   "w": "than",
+   "start": 17.456,
+   "end": 17.599,
+   "display": "than"
+  },
+  {
+   "w": "eighty",
+   "start": 17.686,
+   "end": 17.884,
+   "display": "eighty"
+  },
+  {
+   "w": "percent",
+   "start": 17.895,
+   "end": 18.41,
+   "display": "percent."
+  },
+  {
+   "w": "Twenty",
+   "start": 18.761,
+   "end": 18.958,
+   "display": "Twenty"
+  },
+  {
+   "w": "twenty",
+   "start": 18.958,
+   "end": 19.156,
+   "display": "twenty"
+  },
+  {
+   "w": "one",
+   "start": 19.156,
+   "end": 19.474,
+   "display": "one,"
+  },
+  {
+   "w": "about",
+   "start": 19.726,
+   "end": 19.989,
+   "display": "about"
+  },
+  {
+   "w": "sixty",
+   "start": 20.0,
+   "end": 20.57,
+   "display": "sixty"
+  },
+  {
+   "w": "seven",
+   "start": 20.702,
+   "end": 21.042,
+   "display": "seven"
+  },
+  {
+   "w": "thousand",
+   "start": 21.042,
+   "end": 21.59,
+   "display": "thousand."
+  },
+  {
+   "w": "Twenty",
+   "start": 21.952,
+   "end": 22.149,
+   "display": "Twenty"
+  },
+  {
+   "w": "twenty",
+   "start": 22.16,
+   "end": 22.379,
+   "display": "twenty"
+  },
+  {
+   "w": "two",
+   "start": 22.379,
+   "end": 22.763,
+   "display": "two,"
+  },
+  {
+   "w": "about",
+   "start": 23.037,
+   "end": 23.289,
+   "display": "about"
+  },
+  {
+   "w": "sixteen",
+   "start": 23.289,
+   "end": 23.827,
+   "display": "sixteen"
+  },
+  {
+   "w": "thousand",
+   "start": 23.838,
+   "end": 24.353,
+   "display": "thousand."
+  },
+  {
+   "w": "October",
+   "start": 24.693,
+   "end": 25.175,
+   "display": "October"
+  },
+  {
+   "w": "twenty",
+   "start": 25.175,
+   "end": 25.417,
+   "display": "twenty"
+  },
+  {
+   "w": "twenty",
+   "start": 25.428,
+   "end": 25.625,
+   "display": "twenty"
+  },
+  {
+   "w": "five",
+   "start": 25.636,
+   "end": 26.075,
+   "display": "five,"
+  },
+  {
+   "w": "about",
+   "start": 26.327,
+   "end": 26.612,
+   "display": "about"
+  },
+  {
+   "w": "one",
+   "start": 26.623,
+   "end": 26.732,
+   "display": "one"
+  },
+  {
+   "w": "hundred",
+   "start": 26.732,
+   "end": 26.941,
+   "display": "hundred"
+  },
+  {
+   "w": "twenty",
+   "start": 26.941,
+   "end": 27.149,
+   "display": "twenty"
+  },
+  {
+   "w": "five",
+   "start": 27.149,
+   "end": 27.434,
+   "display": "five"
+  },
+  {
+   "w": "thousand",
+   "start": 27.434,
+   "end": 27.928,
+   "display": "thousand."
+  },
+  {
+   "w": "Today",
+   "start": 28.279,
+   "end": 28.509,
+   "display": "Today,"
+  },
+  {
+   "w": "about",
+   "start": 28.531,
+   "end": 28.761,
+   "display": "about"
+  },
+  {
+   "w": "forty",
+   "start": 28.761,
+   "end": 29.09,
+   "display": "forty"
+  },
+  {
+   "w": "six",
+   "start": 29.101,
+   "end": 29.309,
+   "display": "six"
+  },
+  {
+   "w": "thousand",
+   "start": 29.309,
+   "end": 29.715,
+   "display": "thousand."
+  },
+  {
+   "w": "Now",
+   "start": 30.066,
+   "end": 30.208,
+   "display": "Now"
+  },
+  {
+   "w": "the",
+   "start": 30.219,
+   "end": 30.296,
+   "display": "the"
+  },
+  {
+   "w": "technical",
+   "start": 30.296,
+   "end": 30.658,
+   "display": "technical"
+  },
+  {
+   "w": "analysis",
+   "start": 30.658,
+   "end": 31.283,
+   "display": "analysis."
+  },
+  {
+   "w": "Look",
+   "start": 31.634,
+   "end": 31.743,
+   "display": "Look"
+  },
+  {
+   "w": "at",
+   "start": 31.743,
+   "end": 31.787,
+   "display": "at"
+  },
+  {
+   "w": "the",
+   "start": 31.787,
+   "end": 31.853,
+   "display": "the"
+  },
+  {
+   "w": "lows",
+   "start": 31.853,
+   "end": 32.412,
+   "display": "lows,"
+  },
+  {
+   "w": "not",
+   "start": 32.577,
+   "end": 32.796,
+   "display": "not"
+  },
+  {
+   "w": "the",
+   "start": 32.796,
+   "end": 32.851,
+   "display": "the"
+  },
+  {
+   "w": "headlines",
+   "start": 32.862,
+   "end": 33.542,
+   "display": "headlines."
+  },
+  {
+   "w": "Two",
+   "start": 33.904,
+   "end": 34.068,
+   "display": "Two"
+  },
+  {
+   "w": "hundred",
+   "start": 34.068,
+   "end": 34.441,
+   "display": "hundred."
+  },
+  {
+   "w": "Three",
+   "start": 34.89,
+   "end": 35.11,
+   "display": "Three"
+  },
+  {
+   "w": "thousand",
+   "start": 35.121,
+   "end": 35.592,
+   "display": "thousand."
+  },
+  {
+   "w": "Sixteen",
+   "start": 35.943,
+   "end": 36.436,
+   "display": "Sixteen"
+  },
+  {
+   "w": "thousand",
+   "start": 36.447,
+   "end": 36.908,
+   "display": "thousand."
+  },
+  {
+   "w": "So",
+   "start": 37.27,
+   "end": 37.489,
+   "display": "So"
+  },
+  {
+   "w": "far",
+   "start": 37.5,
+   "end": 37.84,
+   "display": "far,"
+  },
+  {
+   "w": "each",
+   "start": 38.235,
+   "end": 38.355,
+   "display": "each"
+  },
+  {
+   "w": "cycle's",
+   "start": 38.355,
+   "end": 38.739,
+   "display": "cycle's"
+  },
+  {
+   "w": "low",
+   "start": 38.75,
+   "end": 39.035,
+   "display": "low"
+  },
+  {
+   "w": "sat",
+   "start": 39.046,
+   "end": 39.342,
+   "display": "sat"
+  },
+  {
+   "w": "far",
+   "start": 39.353,
+   "end": 39.671,
+   "display": "far"
+  },
+  {
+   "w": "above",
+   "start": 39.682,
+   "end": 39.945,
+   "display": "above"
+  },
+  {
+   "w": "the",
+   "start": 39.945,
+   "end": 40.0,
+   "display": "the"
+  },
+  {
+   "w": "one",
+   "start": 40.0,
+   "end": 40.143,
+   "display": "one"
+  },
+  {
+   "w": "before",
+   "start": 40.143,
+   "end": 40.592,
+   "display": "before."
+  },
+  {
+   "w": "Chart",
+   "start": 40.943,
+   "end": 41.151,
+   "display": "Chart"
+  },
+  {
+   "w": "readers",
+   "start": 41.151,
+   "end": 41.403,
+   "display": "readers"
+  },
+  {
+   "w": "call",
+   "start": 41.404,
+   "end": 41.645,
+   "display": "call"
+  },
+  {
+   "w": "that",
+   "start": 41.645,
+   "end": 41.754,
+   "display": "that"
+  },
+  {
+   "w": "higher",
+   "start": 41.765,
+   "end": 42.116,
+   "display": "higher"
+  },
+  {
+   "w": "lows",
+   "start": 42.127,
+   "end": 42.61,
+   "display": "lows."
+  },
+  {
+   "w": "It",
+   "start": 42.961,
+   "end": 43.015,
+   "display": "It"
+  },
+  {
+   "w": "is",
+   "start": 43.015,
+   "end": 43.092,
+   "display": "is"
+  },
+  {
+   "w": "a",
+   "start": 43.092,
+   "end": 43.136,
+   "display": "a"
+  },
+  {
+   "w": "pattern",
+   "start": 43.136,
+   "end": 43.542,
+   "display": "pattern"
+  },
+  {
+   "w": "in",
+   "start": 43.553,
+   "end": 43.596,
+   "display": "in"
+  },
+  {
+   "w": "the",
+   "start": 43.596,
+   "end": 43.662,
+   "display": "the"
+  },
+  {
+   "w": "past",
+   "start": 43.662,
+   "end": 44.221,
+   "display": "past,"
+  },
+  {
+   "w": "not",
+   "start": 44.43,
+   "end": 44.583,
+   "display": "not"
+  },
+  {
+   "w": "a",
+   "start": 44.583,
+   "end": 44.605,
+   "display": "a"
+  },
+  {
+   "w": "law",
+   "start": 44.616,
+   "end": 44.934,
+   "display": "law"
+  },
+  {
+   "w": "about",
+   "start": 44.934,
+   "end": 45.143,
+   "display": "about"
+  },
+  {
+   "w": "the",
+   "start": 45.143,
+   "end": 45.197,
+   "display": "the"
+  },
+  {
+   "w": "future",
+   "start": 45.208,
+   "end": 45.768,
+   "display": "future."
+  },
+  {
+   "w": "Nobody",
+   "start": 46.129,
+   "end": 46.393,
+   "display": "Nobody"
+  },
+  {
+   "w": "knows",
+   "start": 46.404,
+   "end": 46.776,
+   "display": "knows"
+  },
+  {
+   "w": "where",
+   "start": 46.776,
+   "end": 46.908,
+   "display": "where"
+  },
+  {
+   "w": "this",
+   "start": 46.908,
+   "end": 47.072,
+   "display": "this"
+  },
+  {
+   "w": "cycle",
+   "start": 47.083,
+   "end": 47.434,
+   "display": "cycle"
+  },
+  {
+   "w": "bottoms",
+   "start": 47.434,
+   "end": 47.95,
+   "display": "bottoms."
+  },
+  {
+   "w": "It",
+   "start": 48.3,
+   "end": 48.366,
+   "display": "It"
+  },
+  {
+   "w": "may",
+   "start": 48.366,
+   "end": 48.553,
+   "display": "may"
+  },
+  {
+   "w": "already",
+   "start": 48.564,
+   "end": 48.871,
+   "display": "already"
+  },
+  {
+   "w": "be",
+   "start": 48.871,
+   "end": 49.057,
+   "display": "be"
+  },
+  {
+   "w": "in",
+   "start": 49.057,
+   "end": 49.32,
+   "display": "in,"
+  },
+  {
+   "w": "or",
+   "start": 49.759,
+   "end": 49.825,
+   "display": "or"
+  },
+  {
+   "w": "it",
+   "start": 49.825,
+   "end": 49.868,
+   "display": "it"
+  },
+  {
+   "w": "may",
+   "start": 49.868,
+   "end": 49.978,
+   "display": "may"
+  },
+  {
+   "w": "be",
+   "start": 49.989,
+   "end": 50.088,
+   "display": "be"
+  },
+  {
+   "w": "far",
+   "start": 50.088,
+   "end": 50.373,
+   "display": "far"
+  },
+  {
+   "w": "lower",
+   "start": 50.384,
+   "end": 50.768,
+   "display": "lower."
+  },
+  {
+   "w": "So",
+   "start": 51.129,
+   "end": 51.206,
+   "display": "So"
+  },
+  {
+   "w": "the",
+   "start": 51.206,
+   "end": 51.305,
+   "display": "the"
+  },
+  {
+   "w": "honest",
+   "start": 51.305,
+   "end": 51.59,
+   "display": "honest"
+  },
+  {
+   "w": "headline",
+   "start": 51.59,
+   "end": 51.996,
+   "display": "headline"
+  },
+  {
+   "w": "is",
+   "start": 52.007,
+   "end": 52.105,
+   "display": "is"
+  },
+  {
+   "w": "this",
+   "start": 52.116,
+   "end": 52.566,
+   "display": "this."
+  },
+  {
+   "w": "Up",
+   "start": 52.906,
+   "end": 53.015,
+   "display": "Up"
+  },
+  {
+   "w": "over",
+   "start": 53.015,
+   "end": 53.213,
+   "display": "over"
+  },
+  {
+   "w": "many",
+   "start": 53.213,
+   "end": 53.487,
+   "display": "many"
+  },
+  {
+   "w": "years",
+   "start": 53.487,
+   "end": 53.98,
+   "display": "years,"
+  },
+  {
+   "w": "with",
+   "start": 54.178,
+   "end": 54.287,
+   "display": "with"
+  },
+  {
+   "w": "falls",
+   "start": 54.287,
+   "end": 54.616,
+   "display": "falls"
+  },
+  {
+   "w": "that",
+   "start": 54.627,
+   "end": 54.704,
+   "display": "that"
+  },
+  {
+   "w": "would",
+   "start": 54.704,
+   "end": 54.803,
+   "display": "would"
+  },
+  {
+   "w": "test",
+   "start": 54.803,
+   "end": 55.121,
+   "display": "test"
+  },
+  {
+   "w": "anyone",
+   "start": 55.132,
+   "end": 55.504,
+   "display": "anyone."
+  },
+  {
+   "w": "Again",
+   "start": 55.866,
+   "end": 56.206,
+   "display": "Again,"
+  },
+  {
+   "w": "not",
+   "start": 56.447,
+   "end": 56.601,
+   "display": "not"
+  },
+  {
+   "w": "financial",
+   "start": 56.601,
+   "end": 57.029,
+   "display": "financial"
+  },
+  {
+   "w": "advice",
+   "start": 57.029,
+   "end": 57.522,
+   "display": "advice."
+  },
+  {
+   "w": "Which",
+   "start": 57.873,
+   "end": 57.993,
+   "display": "Which"
+  },
+  {
+   "w": "fall",
+   "start": 58.004,
+   "end": 58.246,
+   "display": "fall"
+  },
+  {
+   "w": "would",
+   "start": 58.257,
+   "end": 58.333,
+   "display": "would"
+  },
+  {
+   "w": "have",
+   "start": 58.333,
+   "end": 58.399,
+   "display": "have"
+  },
+  {
+   "w": "shaken",
+   "start": 58.399,
+   "end": 58.75,
+   "display": "shaken"
+  },
+  {
+   "w": "you",
+   "start": 58.75,
+   "end": 58.882,
+   "display": "you"
+  },
+  {
+   "w": "out",
+   "start": 58.882,
+   "end": 59.156,
+   "display": "out?"
+  },
+  {
+   "w": "Follow",
+   "start": 59.583,
+   "end": 59.803,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 59.803,
+   "end": 59.89,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 59.89,
+   "end": 59.945,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 59.945,
+   "end": 60.23,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 60.241,
+   "end": 60.592,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 60.603,
+   "end": 60.954,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 60.954,
+   "end": 61.195,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 61.195,
+   "end": 61.403,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   6.985
+  ],
+  [
+   6.985,
+   11.14
+  ],
+  [
+   11.14,
+   16.513
+  ],
+  [
+   16.513,
+   18.761
+  ],
+  [
+   18.761,
+   24.693
+  ],
+  [
+   24.693,
+   30.066
+  ],
+  [
+   30.066,
+   33.904
+  ],
+  [
+   33.904,
+   40.943
+  ],
+  [
+   40.943,
+   46.129
+  ],
+  [
+   46.129,
+   51.129
+  ],
+  [
+   51.129,
+   55.866
+  ],
+  [
+   55.866,
+   62.003
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}
