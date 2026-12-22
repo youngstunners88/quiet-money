@@ -1,0 +1,395 @@
+{
+ "day": "2026-12-22",
+ "videos": [
+  {
+   "file_stem": "01",
+   "script": "script-lab/fixed/d22-01.json",
+   "pillar": "psychology",
+   "slot": 1,
+   "lane": "flow",
+   "title": "New Year's Eve Has A Business Model. You Don't Have To Join It",
+   "words": 194,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "a city street at midnight seen from very high up, confetti and fireworks, thousands of tiny people all moving the same direction. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "extreme close up of a long row of champagne glasses being filled under hard bar light, only hands and bottle. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "a velvet rope and a glowing club doorway, a long queue of silhouettes in rain, low angle. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "a messy apartment at grey dawn, deflated balloons, an empty bottle on its side, one sneaker, extreme wide. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "a single sparkler burning out in a dark hand, extreme macro, black background. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "a fork in a snowy path at blue hour, one set of footprints leaving the crowd's trampled route. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "a lone runner on an empty bridge at dawn, city asleep behind, extreme wide. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "a paper notebook open on a windowsill with frost on the glass, soft morning light. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "hands lacing up worn boots beside a front door, hard side light. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "a kettle steaming in a quiet dark kitchen, a jar with a few coins beside it, single practical lamp. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "a person in a coat walking away from a glowing party window into a quiet snowy street, seen from behind. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "sunrise over rooftops, one lit window, one small silhouette at it, wide shot. cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  },
+  {
+   "file_stem": "02",
+   "script": "script-lab/fixed/d22-02.json",
+   "pillar": "myth",
+   "slot": 2,
+   "lane": "code-explainer",
+   "title": "Bitcoin Since 2009: Up Over Time, Brutal In Between",
+   "words": 184
+  },
+  {
+   "file_stem": "03",
+   "script": "script-lab/fixed/d22-03.json",
+   "pillar": "playbook",
+   "slot": 3,
+   "lane": "flow",
+   "title": "Urban Farming: The Food System That Fits On A Balcony",
+   "words": 189,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "a tall green sack garden bursting with leafy kale in a narrow alley of corrugated iron homes, golden light, low angle. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "a high aerial view of a city where rooftops alternate between concrete and green garden beds. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "a tiny balcony crowded with herbs in pots against a wall of grey apartment blocks, extreme wide. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "extreme close up of seedlings pushing out through slits in a woven sack, dew, side light. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "a pair of hands picking leaves into an enamel bowl, warm evening light, face not shown. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "a shallow tray of red cabbage microgreens seen at eye level like a tiny forest, backlit. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "macro of a single microgreen stem with two bright leaves against black, one hard light. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "four small trays of different coloured microgreens lined on a wooden shelf by a window. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "a huge empty indoor farm hall with dark racks and one purple grow light left on, cavernous. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "a night view of an apartment tower, many windows each holding a small glowing tray of green. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "kitchen scissors cutting microgreens over a plate of simple food, morning light. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "a child-height view of a windowsill garden at sunrise, soft glow, no people. rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  },
+  {
+   "file_stem": "04",
+   "script": "script-lab/fixed/d22-04.json",
+   "pillar": "myth",
+   "slot": 4,
+   "lane": "owner-photos",
+   "title": "Looksmaxxing: What The Pay Research Really Says About Looks",
+   "words": 196
+  },
+  {
+   "file_stem": "05",
+   "script": "script-lab/fixed/d22-05.json",
+   "pillar": "playbook",
+   "slot": 5,
+   "lane": "flow",
+   "title": "Your Phone Is A Shop Or A Slot Machine",
+   "words": 176,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "two hands holding phones side by side, one lit by cold blue light in a dark bed, one in warm sun at a market stall. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "a dark bedroom, a face lit only by a phone under a blanket, extreme close up of an eye's reflection. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "sunrise over a busy open air market, stalls opening, high angle. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "a small green kiosk with a counter, hands passing banknotes, a phone on the counter, golden light. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "a young phone repairer at a tiny roadside bench under a single bulb, soldering tools, face turned down. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "extreme macro of a cracked phone screen being lifted with a tool, sparks of reflection. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "a bright juice stand with colorful bottles, hands filming them with a phone, strong sun. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "a tailor's room with patterned fabric, a phone on a tripod facing a dress form, window light. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "a worn phone with a cracked corner resting on a handwritten order book, close up. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "a morning desk, phone face down beside tools and a finished handmade item, soft light. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "an hourglass next to a phone on a concrete ledge, long shadows. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "a street at dusk, one lit stall, a small silhouette holding up a phone, wide. vivid street photography, market color, natural light, honest documentary feel, one subject in the center third, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  },
+  {
+   "file_stem": "06",
+   "script": "script-lab/fixed/d22-06.json",
+   "pillar": "story",
+   "slot": 6,
+   "lane": "flow+code",
+   "title": "Sun, Wind And Hydrogen: Where Power Is Really Going",
+   "words": 175,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "an endless desert solar farm seen from very high, one tiny maintenance truck, long golden shadows. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "giant wind turbines rising out of morning fog, a person as a tiny dot at the base. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "a night view of a city grid from orbit style altitude, glowing lines. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "a single old windmill on an empty hill under a heavy storm sky. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "a suburban street at dusk, windows lighting up one by one as the sun drops behind rooftop panels. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "a long row of white grid battery containers beside a solar field under lightning. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "extreme macro of clear water droplets falling from a polished metal pipe, industrial light. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "a bucket with holes pouring water in a dark workshop, hard side light. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "a vast refinery at night with one small green-lit tank among countless dark stacks. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "a coastline with turbines, rooftop panels and a harbor with one large ship at sunrise, wide. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "hands holding a folded utility bill seen from behind at a kitchen table, single lamp. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "a small house with a glowing window under a huge starry sky, a turbine on the far hill. epic aerial landscape photography, golden hour and storm skies, huge scale contrast, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  },
+  {
+   "file_stem": "07",
+   "script": "script-lab/fixed/d22-07.json",
+   "pillar": "psychology",
+   "slot": 7,
+   "lane": "stickman",
+   "title": "Lifestyle Creep: Watch A Raise Disappear",
+   "words": 182
+  },
+  {
+   "file_stem": "08",
+   "script": "script-lab/fixed/d22-08.json",
+   "pillar": "story",
+   "slot": 8,
+   "lane": "flow",
+   "title": "Japan Repairs Broken Bowls With Gold. Your Stuff Can Come Back Too",
+   "words": 177,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "extreme macro of a black ceramic bowl mended with shining gold seams, single window light. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "hands brushing gold powder along a lacquer seam, dust floating in a beam of light. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "a mountain of discarded kettles, toasters and phones under a grey sky, huge scale. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "a sealed gadget with a tiny unusual screw, extreme close, hard light. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "a workshop bench at night with an open washing machine drum and neatly laid tools. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "a drawer of small spare parts sorted in tins, warm light. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "three objects in a row: a folded paper, a small metal part, a screwdriver, on black. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "an old brass balance scale with a gear on one side and a boxed item on the other. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "a mended jacket elbow with visible gold thread, macro, shallow focus. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "a fire-safe metal box on a concrete floor, cool light. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "a hand hovering over a trash bin holding a cracked mug, then the mug on a shelf. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "the gold-seamed bowl full of steaming tea on a wooden table at dawn. extreme macro still life, warm gold on deep black, lacquer textures, single window light, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  },
+  {
+   "file_stem": "09",
+   "script": "script-lab/fixed/d22-09.json",
+   "pillar": "math",
+   "slot": 9,
+   "lane": "code-explainer",
+   "title": "What Your Hour Is Actually Worth",
+   "words": 182
+  },
+  {
+   "file_stem": "10",
+   "script": "script-lab/fixed/d22-10.json",
+   "pillar": "psychology",
+   "slot": 10,
+   "lane": "flow",
+   "title": "The 2 A.M. Cart: A Short Horror Story About Your Money",
+   "words": 173,
+   "beats": [
+    {
+     "beat": 1,
+     "prompt": "a dark bedroom lit only by a phone glow on a ceiling, clock hands near two, extreme wide. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 2,
+     "prompt": "a jacket standing upright by itself in a shaft of streetlight in an empty room, uncanny. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 3,
+     "prompt": "three identical empty hangers swinging in a dark wardrobe. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 4,
+     "prompt": "a huge hourglass pouring sand onto a sleeping city skyline. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 5,
+     "prompt": "extreme close up of a thumb hovering over a glowing round button, shallow focus. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 6,
+     "prompt": "a split scene in a mirror, a tired face half lit and the same face in grey morning light, invented adult. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 7,
+     "prompt": "a closed wooden box with a brass latch on a table, one beam of light. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 8,
+     "prompt": "a phone charging alone on a hallway floor, bedroom door closing behind, low angle. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 9,
+     "prompt": "a leather wallet at the far end of a long dark hallway. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 10,
+     "prompt": "morning sun flooding the same bedroom, curtains moving, calm. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 11,
+     "prompt": "a plain jacket on a chair in daylight, ordinary and small. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    },
+    {
+     "beat": 12,
+     "prompt": "a phone face down on a sunlit table, a cup of coffee, quiet. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
+    }
+   ]
+  }
+ ]
+}

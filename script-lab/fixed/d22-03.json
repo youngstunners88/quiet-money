@@ -1,0 +1,93 @@
+{
+  "title": "Urban Farming: The Food System That Fits On A Balcony",
+  "hook_text": "GROW FOOD IN A BUCKET",
+  "beats": [
+    {
+      "say": "In one of Nairobi's most crowded neighbourhoods, people grow dozens of plants inside a single sack.",
+      "callout": "",
+      "visual": "a tall green sack garden bursting with leafy kale in a narrow alley of corrugated iron homes, golden light, low angle"
+    },
+    {
+      "say": "Farming is not one thing. There are fields, rooftops, community plots, water-grown racks, and buckets.",
+      "callout": "FIVE KINDS",
+      "visual": "a high aerial view of a city where rooftops alternate between concrete and green garden beds"
+    },
+    {
+      "say": "Big farms win on grain. But a city balcony can win on something else: fresh greens.",
+      "callout": "FRESH GREENS",
+      "visual": "a tiny balcony crowded with herbs in pots against a wall of grey apartment blocks, extreme wide"
+    },
+    {
+      "say": "In Kibera, farmers plant through the sides of soil sacks, fitting twenty to forty plants where a few once grew.",
+      "callout": "20 TO 40 PLANTS",
+      "visual": "extreme close up of seedlings pushing out through slits in a woven sack, dew, side light"
+    },
+    {
+      "say": "A study there found families spent less on food on the days they harvested.",
+      "callout": "LESS SPENT",
+      "visual": "a pair of hands picking leaves into an enamel bowl, warm evening light, face not shown"
+    },
+    {
+      "say": "Now the small one. Microgreens. Seedlings you cut after a week or two.",
+      "callout": "1 TO 2 WEEKS",
+      "visual": "a shallow tray of red cabbage microgreens seen at eye level like a tiny forest, backlit"
+    },
+    {
+      "say": "US government and university researchers found some carried four to forty times more of certain vitamins than grown leaves.",
+      "callout": "UP TO 40X",
+      "visual": "macro of a single microgreen stem with two bright leaves against black, one hard light"
+    },
+    {
+      "say": "It depends heavily on the plant. So don't treat it like medicine. Treat it like cheap, dense greens.",
+      "callout": "VARIES A LOT",
+      "visual": "four small trays of different coloured microgreens lined on a wooden shelf by a window"
+    },
+    {
+      "say": "And it does not need a warehouse. High tech vertical farms have struggled with power bills and debt.",
+      "callout": "BIG IS HARD",
+      "visual": "a huge empty indoor farm hall with dark racks and one purple grow light left on, cavernous"
+    },
+    {
+      "say": "A tray, soil, a window and water. That's decentralised food: thousands of tiny farms, no single owner.",
+      "callout": "NO SINGLE OWNER",
+      "visual": "a night view of an apartment tower, many windows each holding a small glowing tray of green"
+    },
+    {
+      "say": "Start with one tray this week. Count what you stop buying.",
+      "callout": "ONE TRAY",
+      "visual": "kitchen scissors cutting microgreens over a plate of simple food, morning light"
+    },
+    {
+      "say": "What would you grow? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a child-height view of a windowsill garden at sunrise, soft glow, no people"
+    }
+  ],
+  "caption": "Which would you try first: windowsill, bucket or sack?\n\n#urbanfarming #microgreens #gardening #food #money",
+  "description": "Kibera sack gardens: Gallaher (J. of Agriculture, Food Systems). Microgreens: USDA and University of Maryland, 2012. Education, not nutrition advice.",
+  "hashtags": [
+    "#urbanfarming",
+    "#microgreens",
+    "#gardening",
+    "#food",
+    "#money"
+  ],
+  "first_comment": "What would you grow on a windowsill?",
+  "facts": [
+    {
+      "claim": "Sack gardens in Kibera let farmers grow 20 to 40 plants where a few fitted; several thousand households practised it",
+      "basis": "Gallaher, Creating Space"
+    },
+    {
+      "claim": "Those households spent significantly less on food on days they harvested",
+      "basis": "Gallaher survey"
+    },
+    {
+      "claim": "Microgreens had four to forty times more of certain nutrients than mature leaves; varies widely by variety",
+      "basis": "Xiao et al., J Agric Food Chem 2012; UMD release"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "rich macro documentary photography, deep green, morning dew, shallow focus, warm practical light"
+}

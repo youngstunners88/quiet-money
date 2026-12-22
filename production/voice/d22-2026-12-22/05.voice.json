@@ -1,0 +1,1114 @@
+{
+ "provider": "edge",
+ "duration": 63.48,
+ "words": [
+  {
+   "w": "The",
+   "start": 0.098,
+   "end": 0.172,
+   "display": "The"
+  },
+  {
+   "w": "same",
+   "start": 0.172,
+   "end": 0.404,
+   "display": "same"
+  },
+  {
+   "w": "device",
+   "start": 0.404,
+   "end": 0.784,
+   "display": "device"
+  },
+  {
+   "w": "in",
+   "start": 0.784,
+   "end": 0.846,
+   "display": "in"
+  },
+  {
+   "w": "your",
+   "start": 0.858,
+   "end": 0.944,
+   "display": "your"
+  },
+  {
+   "w": "pocket",
+   "start": 0.944,
+   "end": 1.348,
+   "display": "pocket"
+  },
+  {
+   "w": "is",
+   "start": 1.36,
+   "end": 1.483,
+   "display": "is"
+  },
+  {
+   "w": "a",
+   "start": 1.483,
+   "end": 1.532,
+   "display": "a"
+  },
+  {
+   "w": "slot",
+   "start": 1.532,
+   "end": 1.973,
+   "display": "slot"
+  },
+  {
+   "w": "machine",
+   "start": 1.973,
+   "end": 2.5,
+   "display": "machine"
+  },
+  {
+   "w": "for",
+   "start": 2.696,
+   "end": 2.904,
+   "display": "for"
+  },
+  {
+   "w": "one",
+   "start": 2.904,
+   "end": 3.186,
+   "display": "one"
+  },
+  {
+   "w": "person",
+   "start": 3.186,
+   "end": 3.75,
+   "display": "person"
+  },
+  {
+   "w": "and",
+   "start": 3.762,
+   "end": 3.848,
+   "display": "and"
+  },
+  {
+   "w": "a",
+   "start": 3.848,
+   "end": 3.873,
+   "display": "a"
+  },
+  {
+   "w": "shopfront",
+   "start": 3.873,
+   "end": 4.51,
+   "display": "shopfront"
+  },
+  {
+   "w": "for",
+   "start": 4.522,
+   "end": 4.694,
+   "display": "for"
+  },
+  {
+   "w": "another",
+   "start": 4.694,
+   "end": 5.123,
+   "display": "another."
+  },
+  {
+   "w": "On",
+   "start": 5.515,
+   "end": 5.649,
+   "display": "On"
+  },
+  {
+   "w": "average",
+   "start": 5.649,
+   "end": 6.201,
+   "display": "average,"
+  },
+  {
+   "w": "a",
+   "start": 6.409,
+   "end": 6.458,
+   "display": "a"
+  },
+  {
+   "w": "TikTok",
+   "start": 6.458,
+   "end": 6.961,
+   "display": "TikTok"
+  },
+  {
+   "w": "user",
+   "start": 6.961,
+   "end": 7.328,
+   "display": "user"
+  },
+  {
+   "w": "spends",
+   "start": 7.353,
+   "end": 7.659,
+   "display": "spends"
+  },
+  {
+   "w": "an",
+   "start": 7.659,
+   "end": 7.819,
+   "display": "an"
+  },
+  {
+   "w": "hour",
+   "start": 7.917,
+   "end": 8.297,
+   "display": "hour"
+  },
+  {
+   "w": "and",
+   "start": 8.297,
+   "end": 8.444,
+   "display": "and"
+  },
+  {
+   "w": "thirty",
+   "start": 8.456,
+   "end": 8.787,
+   "display": "thirty"
+  },
+  {
+   "w": "seven",
+   "start": 8.799,
+   "end": 9.105,
+   "display": "seven"
+  },
+  {
+   "w": "minutes",
+   "start": 9.105,
+   "end": 9.326,
+   "display": "minutes"
+  },
+  {
+   "w": "a",
+   "start": 9.326,
+   "end": 9.363,
+   "display": "a"
+  },
+  {
+   "w": "day",
+   "start": 9.363,
+   "end": 9.755,
+   "display": "day"
+  },
+  {
+   "w": "in",
+   "start": 9.902,
+   "end": 10.024,
+   "display": "in"
+  },
+  {
+   "w": "that",
+   "start": 10.024,
+   "end": 10.208,
+   "display": "that"
+  },
+  {
+   "w": "one",
+   "start": 10.221,
+   "end": 10.453,
+   "display": "one"
+  },
+  {
+   "w": "app.",
+   "start": 10.453,
+   "end": 10.797,
+   "display": "app."
+  },
+  {
+   "w": "That's",
+   "start": 11.213,
+   "end": 11.36,
+   "display": "That's"
+  },
+  {
+   "w": "consumption",
+   "start": 11.373,
+   "end": 12.083,
+   "display": "consumption."
+  },
+  {
+   "w": "Now",
+   "start": 12.463,
+   "end": 12.561,
+   "display": "Now"
+  },
+  {
+   "w": "the",
+   "start": 12.561,
+   "end": 12.659,
+   "display": "the"
+  },
+  {
+   "w": "other",
+   "start": 12.659,
+   "end": 12.855,
+   "display": "other"
+  },
+  {
+   "w": "side",
+   "start": 12.855,
+   "end": 13.272,
+   "display": "side."
+  },
+  {
+   "w": "In",
+   "start": 13.652,
+   "end": 13.762,
+   "display": "In"
+  },
+  {
+   "w": "Kenya",
+   "start": 13.762,
+   "end": 14.191,
+   "display": "Kenya"
+  },
+  {
+   "w": "there",
+   "start": 14.301,
+   "end": 14.436,
+   "display": "there"
+  },
+  {
+   "w": "are",
+   "start": 14.449,
+   "end": 14.522,
+   "display": "are"
+  },
+  {
+   "w": "nearly",
+   "start": 14.522,
+   "end": 14.89,
+   "display": "nearly"
+  },
+  {
+   "w": "six",
+   "start": 14.89,
+   "end": 15.172,
+   "display": "six"
+  },
+  {
+   "w": "hundred",
+   "start": 15.172,
+   "end": 15.527,
+   "display": "hundred"
+  },
+  {
+   "w": "thousand",
+   "start": 15.527,
+   "end": 15.993,
+   "display": "thousand"
+  },
+  {
+   "w": "registered",
+   "start": 15.993,
+   "end": 16.483,
+   "display": "registered"
+  },
+  {
+   "w": "mobile",
+   "start": 16.581,
+   "end": 17.022,
+   "display": "mobile"
+  },
+  {
+   "w": "money",
+   "start": 17.022,
+   "end": 17.341,
+   "display": "money"
+  },
+  {
+   "w": "agents",
+   "start": 17.353,
+   "end": 17.843,
+   "display": "agents,"
+  },
+  {
+   "w": "turning",
+   "start": 18.113,
+   "end": 18.407,
+   "display": "turning"
+  },
+  {
+   "w": "cash",
+   "start": 18.407,
+   "end": 18.946,
+   "display": "cash"
+  },
+  {
+   "w": "into",
+   "start": 19.056,
+   "end": 19.203,
+   "display": "into"
+  },
+  {
+   "w": "phone",
+   "start": 19.216,
+   "end": 19.608,
+   "display": "phone"
+  },
+  {
+   "w": "money",
+   "start": 19.608,
+   "end": 19.926,
+   "display": "money."
+  },
+  {
+   "w": "Researchers",
+   "start": 20.319,
+   "end": 20.87,
+   "display": "Researchers"
+  },
+  {
+   "w": "counted",
+   "start": 20.882,
+   "end": 21.287,
+   "display": "counted"
+  },
+  {
+   "w": "over",
+   "start": 21.299,
+   "end": 21.605,
+   "display": "over"
+  },
+  {
+   "w": "eight",
+   "start": 21.838,
+   "end": 21.973,
+   "display": "eight"
+  },
+  {
+   "w": "hundred",
+   "start": 21.973,
+   "end": 22.39,
+   "display": "hundred"
+  },
+  {
+   "w": "thousand",
+   "start": 22.426,
+   "end": 22.892,
+   "display": "thousand"
+  },
+  {
+   "w": "young",
+   "start": 22.892,
+   "end": 23.113,
+   "display": "young"
+  },
+  {
+   "w": "people",
+   "start": 23.125,
+   "end": 23.505,
+   "display": "people"
+  },
+  {
+   "w": "in",
+   "start": 23.517,
+   "end": 23.615,
+   "display": "in"
+  },
+  {
+   "w": "sub-Saharan",
+   "start": 23.627,
+   "end": 24.24,
+   "display": "sub-Saharan"
+  },
+  {
+   "w": "Africa",
+   "start": 24.24,
+   "end": 24.853,
+   "display": "Africa"
+  },
+  {
+   "w": "earning",
+   "start": 25.208,
+   "end": 25.515,
+   "display": "earning"
+  },
+  {
+   "w": "informally",
+   "start": 25.515,
+   "end": 26.336,
+   "display": "informally"
+  },
+  {
+   "w": "from",
+   "start": 26.556,
+   "end": 26.691,
+   "display": "from"
+  },
+  {
+   "w": "the",
+   "start": 26.691,
+   "end": 26.74,
+   "display": "the"
+  },
+  {
+   "w": "mobile",
+   "start": 26.752,
+   "end": 27.071,
+   "display": "mobile"
+  },
+  {
+   "w": "economy",
+   "start": 27.083,
+   "end": 27.598,
+   "display": "economy."
+  },
+  {
+   "w": "Selling",
+   "start": 28.002,
+   "end": 28.346,
+   "display": "Selling"
+  },
+  {
+   "w": "airtime",
+   "start": 28.358,
+   "end": 28.848,
+   "display": "airtime."
+  },
+  {
+   "w": "Repairing",
+   "start": 29.228,
+   "end": 29.645,
+   "display": "Repairing"
+  },
+  {
+   "w": "screens",
+   "start": 29.657,
+   "end": 30.257,
+   "display": "screens."
+  },
+  {
+   "w": "Running",
+   "start": 30.649,
+   "end": 30.821,
+   "display": "Running"
+  },
+  {
+   "w": "a",
+   "start": 30.821,
+   "end": 30.858,
+   "display": "a"
+  },
+  {
+   "w": "money",
+   "start": 30.87,
+   "end": 31.127,
+   "display": "money"
+  },
+  {
+   "w": "desk",
+   "start": 31.127,
+   "end": 31.507,
+   "display": "desk"
+  },
+  {
+   "w": "on",
+   "start": 31.52,
+   "end": 31.618,
+   "display": "on"
+  },
+  {
+   "w": "school",
+   "start": 31.618,
+   "end": 31.912,
+   "display": "school"
+  },
+  {
+   "w": "holidays",
+   "start": 31.924,
+   "end": 32.61,
+   "display": "holidays."
+  },
+  {
+   "w": "A",
+   "start": 33.015,
+   "end": 33.064,
+   "display": "A"
+  },
+  {
+   "w": "juice",
+   "start": 33.064,
+   "end": 33.346,
+   "display": "juice"
+  },
+  {
+   "w": "seller",
+   "start": 33.346,
+   "end": 33.615,
+   "display": "seller"
+  },
+  {
+   "w": "in",
+   "start": 33.627,
+   "end": 33.713,
+   "display": "in"
+  },
+  {
+   "w": "Accra",
+   "start": 33.713,
+   "end": 34.24,
+   "display": "Accra"
+  },
+  {
+   "w": "takes",
+   "start": 34.35,
+   "end": 34.645,
+   "display": "takes"
+  },
+  {
+   "w": "orders",
+   "start": 34.657,
+   "end": 34.963,
+   "display": "orders"
+  },
+  {
+   "w": "by",
+   "start": 34.963,
+   "end": 35.11,
+   "display": "by"
+  },
+  {
+   "w": "WhatsApp",
+   "start": 35.11,
+   "end": 35.686,
+   "display": "WhatsApp"
+  },
+  {
+   "w": "and",
+   "start": 36.115,
+   "end": 36.201,
+   "display": "and"
+  },
+  {
+   "w": "films",
+   "start": 36.201,
+   "end": 36.483,
+   "display": "films"
+  },
+  {
+   "w": "her",
+   "start": 36.495,
+   "end": 36.581,
+   "display": "her"
+  },
+  {
+   "w": "drinks",
+   "start": 36.581,
+   "end": 37.034,
+   "display": "drinks"
+  },
+  {
+   "w": "on",
+   "start": 37.034,
+   "end": 37.096,
+   "display": "on"
+  },
+  {
+   "w": "the",
+   "start": 37.096,
+   "end": 37.157,
+   "display": "the"
+  },
+  {
+   "w": "same",
+   "start": 37.157,
+   "end": 37.439,
+   "display": "same"
+  },
+  {
+   "w": "phone",
+   "start": 37.439,
+   "end": 37.782,
+   "display": "phone."
+  },
+  {
+   "w": "A",
+   "start": 38.162,
+   "end": 38.211,
+   "display": "A"
+  },
+  {
+   "w": "clothes",
+   "start": 38.211,
+   "end": 38.64,
+   "display": "clothes"
+  },
+  {
+   "w": "designer",
+   "start": 38.652,
+   "end": 39.105,
+   "display": "designer"
+  },
+  {
+   "w": "posts",
+   "start": 39.105,
+   "end": 39.461,
+   "display": "posts"
+  },
+  {
+   "w": "her",
+   "start": 39.461,
+   "end": 39.608,
+   "display": "her"
+  },
+  {
+   "w": "work",
+   "start": 39.608,
+   "end": 40.0,
+   "display": "work,"
+  },
+  {
+   "w": "then",
+   "start": 40.404,
+   "end": 40.6,
+   "display": "then"
+  },
+  {
+   "w": "answers",
+   "start": 40.711,
+   "end": 41.103,
+   "display": "answers"
+  },
+  {
+   "w": "buyers",
+   "start": 41.103,
+   "end": 41.471,
+   "display": "buyers"
+  },
+  {
+   "w": "in",
+   "start": 41.471,
+   "end": 41.556,
+   "display": "in"
+  },
+  {
+   "w": "chat",
+   "start": 41.556,
+   "end": 42.022,
+   "display": "chat."
+  },
+  {
+   "w": "Most",
+   "start": 42.414,
+   "end": 42.635,
+   "display": "Most"
+  },
+  {
+   "w": "of",
+   "start": 42.635,
+   "end": 42.696,
+   "display": "of"
+  },
+  {
+   "w": "it",
+   "start": 42.696,
+   "end": 42.757,
+   "display": "it"
+  },
+  {
+   "w": "is",
+   "start": 42.77,
+   "end": 42.929,
+   "display": "is"
+  },
+  {
+   "w": "extra",
+   "start": 43.015,
+   "end": 43.333,
+   "display": "extra"
+  },
+  {
+   "w": "income",
+   "start": 43.346,
+   "end": 43.824,
+   "display": "income,"
+  },
+  {
+   "w": "not",
+   "start": 44.289,
+   "end": 44.399,
+   "display": "not"
+  },
+  {
+   "w": "a",
+   "start": 44.4,
+   "end": 44.424,
+   "display": "a"
+  },
+  {
+   "w": "fortune",
+   "start": 44.424,
+   "end": 44.926,
+   "display": "fortune."
+  },
+  {
+   "w": "But",
+   "start": 45.331,
+   "end": 45.392,
+   "display": "But"
+  },
+  {
+   "w": "it",
+   "start": 45.404,
+   "end": 45.466,
+   "display": "it"
+  },
+  {
+   "w": "starts",
+   "start": 45.478,
+   "end": 45.735,
+   "display": "starts"
+  },
+  {
+   "w": "with",
+   "start": 45.735,
+   "end": 45.821,
+   "display": "with"
+  },
+  {
+   "w": "a",
+   "start": 45.821,
+   "end": 45.858,
+   "display": "a"
+  },
+  {
+   "w": "habit",
+   "start": 45.858,
+   "end": 46.323,
+   "display": "habit,"
+  },
+  {
+   "w": "not",
+   "start": 46.716,
+   "end": 46.863,
+   "display": "not"
+  },
+  {
+   "w": "a",
+   "start": 46.863,
+   "end": 46.899,
+   "display": "a"
+  },
+  {
+   "w": "gadget",
+   "start": 46.912,
+   "end": 47.39,
+   "display": "gadget."
+  },
+  {
+   "w": "Try",
+   "start": 47.782,
+   "end": 48.002,
+   "display": "Try"
+  },
+  {
+   "w": "this",
+   "start": 48.002,
+   "end": 48.395,
+   "display": "this."
+  },
+  {
+   "w": "For",
+   "start": 48.848,
+   "end": 48.983,
+   "display": "For"
+  },
+  {
+   "w": "one",
+   "start": 48.995,
+   "end": 49.203,
+   "display": "one"
+  },
+  {
+   "w": "week",
+   "start": 49.216,
+   "end": 49.571,
+   "display": "week,"
+  },
+  {
+   "w": "post",
+   "start": 49.816,
+   "end": 50.086,
+   "display": "post"
+  },
+  {
+   "w": "one",
+   "start": 50.086,
+   "end": 50.257,
+   "display": "one"
+  },
+  {
+   "w": "thing",
+   "start": 50.257,
+   "end": 50.441,
+   "display": "thing"
+  },
+  {
+   "w": "you",
+   "start": 50.441,
+   "end": 50.527,
+   "display": "you"
+  },
+  {
+   "w": "made",
+   "start": 50.527,
+   "end": 50.907,
+   "display": "made"
+  },
+  {
+   "w": "or",
+   "start": 51.078,
+   "end": 51.189,
+   "display": "or"
+  },
+  {
+   "w": "fixed",
+   "start": 51.189,
+   "end": 51.581,
+   "display": "fixed"
+  },
+  {
+   "w": "before",
+   "start": 51.581,
+   "end": 51.863,
+   "display": "before"
+  },
+  {
+   "w": "you",
+   "start": 51.863,
+   "end": 51.936,
+   "display": "you"
+  },
+  {
+   "w": "scroll",
+   "start": 51.936,
+   "end": 52.255,
+   "display": "scroll"
+  },
+  {
+   "w": "anything",
+   "start": 52.255,
+   "end": 52.647,
+   "display": "anything."
+  },
+  {
+   "w": "Then",
+   "start": 53.051,
+   "end": 53.395,
+   "display": "Then"
+  },
+  {
+   "w": "count",
+   "start": 53.395,
+   "end": 53.811,
+   "display": "count:"
+  },
+  {
+   "w": "how",
+   "start": 54.363,
+   "end": 54.473,
+   "display": "how"
+  },
+  {
+   "w": "many",
+   "start": 54.473,
+   "end": 54.681,
+   "display": "many"
+  },
+  {
+   "w": "minutes",
+   "start": 54.681,
+   "end": 54.963,
+   "display": "minutes"
+  },
+  {
+   "w": "made",
+   "start": 54.975,
+   "end": 55.196,
+   "display": "made"
+  },
+  {
+   "w": "something",
+   "start": 55.208,
+   "end": 55.76,
+   "display": "something,"
+  },
+  {
+   "w": "and",
+   "start": 56.213,
+   "end": 56.287,
+   "display": "and"
+  },
+  {
+   "w": "how",
+   "start": 56.299,
+   "end": 56.434,
+   "display": "how"
+  },
+  {
+   "w": "many",
+   "start": 56.446,
+   "end": 56.716,
+   "display": "many"
+  },
+  {
+   "w": "only",
+   "start": 56.728,
+   "end": 56.924,
+   "display": "only"
+  },
+  {
+   "w": "watched",
+   "start": 56.924,
+   "end": 57.475,
+   "display": "watched."
+  },
+  {
+   "w": "Shop",
+   "start": 57.88,
+   "end": 58.174,
+   "display": "Shop"
+  },
+  {
+   "w": "or",
+   "start": 58.297,
+   "end": 58.407,
+   "display": "or"
+  },
+  {
+   "w": "slot",
+   "start": 58.419,
+   "end": 58.689,
+   "display": "slot"
+  },
+  {
+   "w": "machine",
+   "start": 58.689,
+   "end": 59.093,
+   "display": "machine?"
+  },
+  {
+   "w": "You",
+   "start": 59.485,
+   "end": 59.62,
+   "display": "You"
+  },
+  {
+   "w": "choose",
+   "start": 59.62,
+   "end": 59.963,
+   "display": "choose"
+  },
+  {
+   "w": "daily",
+   "start": 59.975,
+   "end": 60.392,
+   "display": "daily."
+  },
+  {
+   "w": "Follow",
+   "start": 60.858,
+   "end": 61.091,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 61.091,
+   "end": 61.189,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 61.189,
+   "end": 61.25,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 61.25,
+   "end": 61.556,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 61.556,
+   "end": 61.998,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 61.998,
+   "end": 62.365,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 62.377,
+   "end": 62.659,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 62.659,
+   "end": 62.88,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   5.515
+  ],
+  [
+   5.515,
+   11.213
+  ],
+  [
+   11.213,
+   13.652
+  ],
+  [
+   13.652,
+   20.319
+  ],
+  [
+   20.319,
+   28.002
+  ],
+  [
+   28.002,
+   33.015
+  ],
+  [
+   33.015,
+   38.162
+  ],
+  [
+   38.162,
+   42.414
+  ],
+  [
+   42.414,
+   47.782
+  ],
+  [
+   47.782,
+   53.051
+  ],
+  [
+   53.051,
+   57.88
+  ],
+  [
+   57.88,
+   63.48
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}

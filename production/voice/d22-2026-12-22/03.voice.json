@@ -1,0 +1,1192 @@
+{
+ "provider": "edge",
+ "duration": 63.528,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.077,
+   "end": 0.153,
+   "display": "In"
+  },
+  {
+   "w": "one",
+   "start": 0.153,
+   "end": 0.263,
+   "display": "one"
+  },
+  {
+   "w": "of",
+   "start": 0.263,
+   "end": 0.318,
+   "display": "of"
+  },
+  {
+   "w": "Nairobi's",
+   "start": 0.318,
+   "end": 0.877,
+   "display": "Nairobi's"
+  },
+  {
+   "w": "most",
+   "start": 0.877,
+   "end": 1.162,
+   "display": "most"
+  },
+  {
+   "w": "crowded",
+   "start": 1.173,
+   "end": 1.634,
+   "display": "crowded"
+  },
+  {
+   "w": "neighbourhoods",
+   "start": 1.634,
+   "end": 2.259,
+   "display": "neighbourhoods,"
+  },
+  {
+   "w": "people",
+   "start": 2.588,
+   "end": 2.906,
+   "display": "people"
+  },
+  {
+   "w": "grow",
+   "start": 2.917,
+   "end": 3.311,
+   "display": "grow"
+  },
+  {
+   "w": "dozens",
+   "start": 3.388,
+   "end": 3.794,
+   "display": "dozens"
+  },
+  {
+   "w": "of",
+   "start": 3.805,
+   "end": 3.871,
+   "display": "of"
+  },
+  {
+   "w": "plants",
+   "start": 3.871,
+   "end": 4.353,
+   "display": "plants"
+  },
+  {
+   "w": "inside",
+   "start": 4.441,
+   "end": 5.077,
+   "display": "inside"
+  },
+  {
+   "w": "a",
+   "start": 5.154,
+   "end": 5.186,
+   "display": "a"
+  },
+  {
+   "w": "single",
+   "start": 5.186,
+   "end": 5.515,
+   "display": "single"
+  },
+  {
+   "w": "sack",
+   "start": 5.526,
+   "end": 6.02,
+   "display": "sack."
+  },
+  {
+   "w": "Farming",
+   "start": 6.404,
+   "end": 6.732,
+   "display": "Farming"
+  },
+  {
+   "w": "is",
+   "start": 6.743,
+   "end": 6.831,
+   "display": "is"
+  },
+  {
+   "w": "not",
+   "start": 6.842,
+   "end": 7.105,
+   "display": "not"
+  },
+  {
+   "w": "one",
+   "start": 7.105,
+   "end": 7.303,
+   "display": "one"
+  },
+  {
+   "w": "thing",
+   "start": 7.314,
+   "end": 7.686,
+   "display": "thing."
+  },
+  {
+   "w": "There",
+   "start": 8.037,
+   "end": 8.114,
+   "display": "There"
+  },
+  {
+   "w": "are",
+   "start": 8.114,
+   "end": 8.191,
+   "display": "are"
+  },
+  {
+   "w": "fields",
+   "start": 8.191,
+   "end": 8.728,
+   "display": "fields,"
+  },
+  {
+   "w": "rooftops",
+   "start": 8.947,
+   "end": 9.682,
+   "display": "rooftops,"
+  },
+  {
+   "w": "community",
+   "start": 9.737,
+   "end": 10.055,
+   "display": "community"
+  },
+  {
+   "w": "plots",
+   "start": 10.066,
+   "end": 10.526,
+   "display": "plots,"
+  },
+  {
+   "w": "water-grown",
+   "start": 10.57,
+   "end": 11.075,
+   "display": "water-grown"
+  },
+  {
+   "w": "racks",
+   "start": 11.086,
+   "end": 11.513,
+   "display": "racks,"
+  },
+  {
+   "w": "and",
+   "start": 11.601,
+   "end": 11.678,
+   "display": "and"
+  },
+  {
+   "w": "buckets",
+   "start": 11.689,
+   "end": 12.237,
+   "display": "buckets."
+  },
+  {
+   "w": "Big",
+   "start": 12.599,
+   "end": 12.73,
+   "display": "Big"
+  },
+  {
+   "w": "farms",
+   "start": 12.741,
+   "end": 13.048,
+   "display": "farms"
+  },
+  {
+   "w": "win",
+   "start": 13.059,
+   "end": 13.191,
+   "display": "win"
+  },
+  {
+   "w": "on",
+   "start": 13.191,
+   "end": 13.311,
+   "display": "on"
+  },
+  {
+   "w": "grain",
+   "start": 13.311,
+   "end": 13.651,
+   "display": "grain."
+  },
+  {
+   "w": "But",
+   "start": 13.991,
+   "end": 14.057,
+   "display": "But"
+  },
+  {
+   "w": "a",
+   "start": 14.057,
+   "end": 14.09,
+   "display": "a"
+  },
+  {
+   "w": "city",
+   "start": 14.101,
+   "end": 14.375,
+   "display": "city"
+  },
+  {
+   "w": "balcony",
+   "start": 14.386,
+   "end": 14.846,
+   "display": "balcony"
+  },
+  {
+   "w": "can",
+   "start": 14.847,
+   "end": 14.978,
+   "display": "can"
+  },
+  {
+   "w": "win",
+   "start": 14.989,
+   "end": 15.153,
+   "display": "win"
+  },
+  {
+   "w": "on",
+   "start": 15.153,
+   "end": 15.241,
+   "display": "on"
+  },
+  {
+   "w": "something",
+   "start": 15.252,
+   "end": 15.537,
+   "display": "something"
+  },
+  {
+   "w": "else",
+   "start": 15.537,
+   "end": 15.954,
+   "display": "else:"
+  },
+  {
+   "w": "fresh",
+   "start": 16.14,
+   "end": 16.502,
+   "display": "fresh"
+  },
+  {
+   "w": "greens",
+   "start": 16.502,
+   "end": 17.105,
+   "display": "greens."
+  },
+  {
+   "w": "In",
+   "start": 17.445,
+   "end": 17.577,
+   "display": "In"
+  },
+  {
+   "w": "Kibera",
+   "start": 17.588,
+   "end": 18.18,
+   "display": "Kibera,"
+  },
+  {
+   "w": "farmers",
+   "start": 18.487,
+   "end": 18.838,
+   "display": "farmers"
+  },
+  {
+   "w": "plant",
+   "start": 18.849,
+   "end": 19.167,
+   "display": "plant"
+  },
+  {
+   "w": "through",
+   "start": 19.178,
+   "end": 19.375,
+   "display": "through"
+  },
+  {
+   "w": "the",
+   "start": 19.375,
+   "end": 19.452,
+   "display": "the"
+  },
+  {
+   "w": "sides",
+   "start": 19.463,
+   "end": 19.846,
+   "display": "sides"
+  },
+  {
+   "w": "of",
+   "start": 19.846,
+   "end": 19.901,
+   "display": "of"
+  },
+  {
+   "w": "soil",
+   "start": 19.901,
+   "end": 20.318,
+   "display": "soil"
+  },
+  {
+   "w": "sacks",
+   "start": 20.329,
+   "end": 20.877,
+   "display": "sacks,"
+  },
+  {
+   "w": "fitting",
+   "start": 21.064,
+   "end": 21.327,
+   "display": "fitting"
+  },
+  {
+   "w": "twenty",
+   "start": 21.327,
+   "end": 21.59,
+   "display": "twenty"
+  },
+  {
+   "w": "to",
+   "start": 21.601,
+   "end": 21.656,
+   "display": "to"
+  },
+  {
+   "w": "forty",
+   "start": 21.656,
+   "end": 21.974,
+   "display": "forty"
+  },
+  {
+   "w": "plants",
+   "start": 21.974,
+   "end": 22.379,
+   "display": "plants"
+  },
+  {
+   "w": "where",
+   "start": 22.39,
+   "end": 22.5,
+   "display": "where"
+  },
+  {
+   "w": "a",
+   "start": 22.5,
+   "end": 22.533,
+   "display": "a"
+  },
+  {
+   "w": "few",
+   "start": 22.533,
+   "end": 22.84,
+   "display": "few"
+  },
+  {
+   "w": "once",
+   "start": 22.84,
+   "end": 23.059,
+   "display": "once"
+  },
+  {
+   "w": "grew",
+   "start": 23.07,
+   "end": 23.377,
+   "display": "grew."
+  },
+  {
+   "w": "A",
+   "start": 23.717,
+   "end": 23.772,
+   "display": "A"
+  },
+  {
+   "w": "study",
+   "start": 23.772,
+   "end": 24.024,
+   "display": "study"
+  },
+  {
+   "w": "there",
+   "start": 24.024,
+   "end": 24.156,
+   "display": "there"
+  },
+  {
+   "w": "found",
+   "start": 24.167,
+   "end": 24.474,
+   "display": "found"
+  },
+  {
+   "w": "families",
+   "start": 24.485,
+   "end": 24.967,
+   "display": "families"
+  },
+  {
+   "w": "spent",
+   "start": 25.088,
+   "end": 25.34,
+   "display": "spent"
+  },
+  {
+   "w": "less",
+   "start": 25.351,
+   "end": 25.603,
+   "display": "less"
+  },
+  {
+   "w": "on",
+   "start": 25.603,
+   "end": 25.746,
+   "display": "on"
+  },
+  {
+   "w": "food",
+   "start": 25.746,
+   "end": 26.173,
+   "display": "food"
+  },
+  {
+   "w": "on",
+   "start": 26.173,
+   "end": 26.25,
+   "display": "on"
+  },
+  {
+   "w": "the",
+   "start": 26.261,
+   "end": 26.338,
+   "display": "the"
+  },
+  {
+   "w": "days",
+   "start": 26.349,
+   "end": 26.656,
+   "display": "days"
+  },
+  {
+   "w": "they",
+   "start": 26.656,
+   "end": 26.754,
+   "display": "they"
+  },
+  {
+   "w": "harvested",
+   "start": 26.754,
+   "end": 27.281,
+   "display": "harvested."
+  },
+  {
+   "w": "Now",
+   "start": 27.632,
+   "end": 27.763,
+   "display": "Now"
+  },
+  {
+   "w": "the",
+   "start": 27.763,
+   "end": 27.829,
+   "display": "the"
+  },
+  {
+   "w": "small",
+   "start": 27.829,
+   "end": 28.125,
+   "display": "small"
+  },
+  {
+   "w": "one",
+   "start": 28.125,
+   "end": 28.355,
+   "display": "one."
+  },
+  {
+   "w": "Microgreens",
+   "start": 28.717,
+   "end": 29.561,
+   "display": "Microgreens."
+  },
+  {
+   "w": "Seedlings",
+   "start": 29.923,
+   "end": 30.34,
+   "display": "Seedlings"
+  },
+  {
+   "w": "you",
+   "start": 30.34,
+   "end": 30.45,
+   "display": "you"
+  },
+  {
+   "w": "cut",
+   "start": 30.45,
+   "end": 30.757,
+   "display": "cut"
+  },
+  {
+   "w": "after",
+   "start": 30.888,
+   "end": 31.14,
+   "display": "after"
+  },
+  {
+   "w": "a",
+   "start": 31.14,
+   "end": 31.195,
+   "display": "a"
+  },
+  {
+   "w": "week",
+   "start": 31.206,
+   "end": 31.535,
+   "display": "week"
+  },
+  {
+   "w": "or",
+   "start": 31.601,
+   "end": 31.667,
+   "display": "or"
+  },
+  {
+   "w": "two",
+   "start": 31.678,
+   "end": 32.029,
+   "display": "two."
+  },
+  {
+   "w": "US",
+   "start": 32.379,
+   "end": 32.708,
+   "display": "US"
+  },
+  {
+   "w": "government",
+   "start": 32.708,
+   "end": 33.147,
+   "display": "government"
+  },
+  {
+   "w": "and",
+   "start": 33.224,
+   "end": 33.333,
+   "display": "and"
+  },
+  {
+   "w": "university",
+   "start": 33.41,
+   "end": 33.871,
+   "display": "university"
+  },
+  {
+   "w": "researchers",
+   "start": 33.871,
+   "end": 34.474,
+   "display": "researchers"
+  },
+  {
+   "w": "found",
+   "start": 34.485,
+   "end": 34.759,
+   "display": "found"
+  },
+  {
+   "w": "some",
+   "start": 34.759,
+   "end": 34.967,
+   "display": "some"
+  },
+  {
+   "w": "carried",
+   "start": 34.967,
+   "end": 35.252,
+   "display": "carried"
+  },
+  {
+   "w": "four",
+   "start": 35.252,
+   "end": 35.603,
+   "display": "four"
+  },
+  {
+   "w": "to",
+   "start": 35.8,
+   "end": 35.877,
+   "display": "to"
+  },
+  {
+   "w": "forty",
+   "start": 35.877,
+   "end": 36.239,
+   "display": "forty"
+  },
+  {
+   "w": "times",
+   "start": 36.25,
+   "end": 36.59,
+   "display": "times"
+  },
+  {
+   "w": "more",
+   "start": 36.59,
+   "end": 36.886,
+   "display": "more"
+  },
+  {
+   "w": "of",
+   "start": 36.886,
+   "end": 36.963,
+   "display": "of"
+  },
+  {
+   "w": "certain",
+   "start": 36.974,
+   "end": 37.325,
+   "display": "certain"
+  },
+  {
+   "w": "vitamins",
+   "start": 37.325,
+   "end": 37.829,
+   "display": "vitamins"
+  },
+  {
+   "w": "than",
+   "start": 37.84,
+   "end": 37.939,
+   "display": "than"
+  },
+  {
+   "w": "grown",
+   "start": 37.939,
+   "end": 38.278,
+   "display": "grown"
+  },
+  {
+   "w": "leaves",
+   "start": 38.279,
+   "end": 38.739,
+   "display": "leaves."
+  },
+  {
+   "w": "It",
+   "start": 39.079,
+   "end": 39.134,
+   "display": "It"
+  },
+  {
+   "w": "depends",
+   "start": 39.134,
+   "end": 39.507,
+   "display": "depends"
+  },
+  {
+   "w": "heavily",
+   "start": 39.518,
+   "end": 39.945,
+   "display": "heavily"
+  },
+  {
+   "w": "on",
+   "start": 39.956,
+   "end": 40.044,
+   "display": "on"
+  },
+  {
+   "w": "the",
+   "start": 40.044,
+   "end": 40.088,
+   "display": "the"
+  },
+  {
+   "w": "plant",
+   "start": 40.088,
+   "end": 40.482,
+   "display": "plant."
+  },
+  {
+   "w": "So",
+   "start": 40.833,
+   "end": 40.954,
+   "display": "So"
+  },
+  {
+   "w": "don't",
+   "start": 40.965,
+   "end": 41.14,
+   "display": "don't"
+  },
+  {
+   "w": "treat",
+   "start": 41.14,
+   "end": 41.338,
+   "display": "treat"
+  },
+  {
+   "w": "it",
+   "start": 41.349,
+   "end": 41.414,
+   "display": "it"
+  },
+  {
+   "w": "like",
+   "start": 41.414,
+   "end": 41.546,
+   "display": "like"
+  },
+  {
+   "w": "medicine",
+   "start": 41.546,
+   "end": 41.985,
+   "display": "medicine."
+  },
+  {
+   "w": "Treat",
+   "start": 42.325,
+   "end": 42.456,
+   "display": "Treat"
+  },
+  {
+   "w": "it",
+   "start": 42.456,
+   "end": 42.511,
+   "display": "it"
+  },
+  {
+   "w": "like",
+   "start": 42.511,
+   "end": 42.664,
+   "display": "like"
+  },
+  {
+   "w": "cheap",
+   "start": 42.675,
+   "end": 43.037,
+   "display": "cheap,"
+  },
+  {
+   "w": "dense",
+   "start": 43.279,
+   "end": 43.509,
+   "display": "dense"
+  },
+  {
+   "w": "greens",
+   "start": 43.509,
+   "end": 44.09,
+   "display": "greens."
+  },
+  {
+   "w": "And",
+   "start": 44.452,
+   "end": 44.507,
+   "display": "And"
+  },
+  {
+   "w": "it",
+   "start": 44.507,
+   "end": 44.55,
+   "display": "it"
+  },
+  {
+   "w": "does",
+   "start": 44.55,
+   "end": 44.649,
+   "display": "does"
+  },
+  {
+   "w": "not",
+   "start": 44.649,
+   "end": 44.89,
+   "display": "not"
+  },
+  {
+   "w": "need",
+   "start": 44.901,
+   "end": 45.033,
+   "display": "need"
+  },
+  {
+   "w": "a",
+   "start": 45.044,
+   "end": 45.077,
+   "display": "a"
+  },
+  {
+   "w": "warehouse",
+   "start": 45.088,
+   "end": 45.811,
+   "display": "warehouse."
+  },
+  {
+   "w": "High",
+   "start": 46.173,
+   "end": 46.272,
+   "display": "High"
+  },
+  {
+   "w": "tech",
+   "start": 46.272,
+   "end": 46.458,
+   "display": "tech"
+  },
+  {
+   "w": "vertical",
+   "start": 46.458,
+   "end": 46.711,
+   "display": "vertical"
+  },
+  {
+   "w": "farms",
+   "start": 46.711,
+   "end": 47.149,
+   "display": "farms"
+  },
+  {
+   "w": "have",
+   "start": 47.248,
+   "end": 47.357,
+   "display": "have"
+  },
+  {
+   "w": "struggled",
+   "start": 47.357,
+   "end": 47.895,
+   "display": "struggled"
+  },
+  {
+   "w": "with",
+   "start": 47.906,
+   "end": 48.026,
+   "display": "with"
+  },
+  {
+   "w": "power",
+   "start": 48.026,
+   "end": 48.388,
+   "display": "power"
+  },
+  {
+   "w": "bills",
+   "start": 48.388,
+   "end": 48.761,
+   "display": "bills"
+  },
+  {
+   "w": "and",
+   "start": 48.871,
+   "end": 48.98,
+   "display": "and"
+  },
+  {
+   "w": "debt",
+   "start": 48.991,
+   "end": 49.419,
+   "display": "debt."
+  },
+  {
+   "w": "A",
+   "start": 49.77,
+   "end": 49.803,
+   "display": "A"
+  },
+  {
+   "w": "tray",
+   "start": 49.814,
+   "end": 50.263,
+   "display": "tray,"
+  },
+  {
+   "w": "soil",
+   "start": 50.461,
+   "end": 50.932,
+   "display": "soil,"
+  },
+  {
+   "w": "a",
+   "start": 51.118,
+   "end": 51.206,
+   "display": "a"
+  },
+  {
+   "w": "window",
+   "start": 51.217,
+   "end": 51.864,
+   "display": "window"
+  },
+  {
+   "w": "and",
+   "start": 51.875,
+   "end": 51.963,
+   "display": "and"
+  },
+  {
+   "w": "water",
+   "start": 51.974,
+   "end": 52.368,
+   "display": "water."
+  },
+  {
+   "w": "That's",
+   "start": 52.719,
+   "end": 52.829,
+   "display": "That's"
+  },
+  {
+   "w": "decentralised",
+   "start": 52.84,
+   "end": 53.498,
+   "display": "decentralised"
+  },
+  {
+   "w": "food",
+   "start": 53.509,
+   "end": 53.86,
+   "display": "food:"
+  },
+  {
+   "w": "thousands",
+   "start": 54.276,
+   "end": 54.671,
+   "display": "thousands"
+  },
+  {
+   "w": "of",
+   "start": 54.671,
+   "end": 54.748,
+   "display": "of"
+  },
+  {
+   "w": "tiny",
+   "start": 54.748,
+   "end": 55.077,
+   "display": "tiny"
+  },
+  {
+   "w": "farms",
+   "start": 55.077,
+   "end": 55.702,
+   "display": "farms,"
+  },
+  {
+   "w": "no",
+   "start": 56.064,
+   "end": 56.338,
+   "display": "no"
+  },
+  {
+   "w": "single",
+   "start": 56.338,
+   "end": 56.634,
+   "display": "single"
+  },
+  {
+   "w": "owner",
+   "start": 56.634,
+   "end": 56.952,
+   "display": "owner."
+  },
+  {
+   "w": "Start",
+   "start": 57.314,
+   "end": 57.522,
+   "display": "Start"
+  },
+  {
+   "w": "with",
+   "start": 57.522,
+   "end": 57.653,
+   "display": "with"
+  },
+  {
+   "w": "one",
+   "start": 57.654,
+   "end": 57.939,
+   "display": "one"
+  },
+  {
+   "w": "tray",
+   "start": 57.939,
+   "end": 58.169,
+   "display": "tray"
+  },
+  {
+   "w": "this",
+   "start": 58.169,
+   "end": 58.322,
+   "display": "this"
+  },
+  {
+   "w": "week",
+   "start": 58.322,
+   "end": 58.64,
+   "display": "week."
+  },
+  {
+   "w": "Count",
+   "start": 58.991,
+   "end": 59.123,
+   "display": "Count"
+  },
+  {
+   "w": "what",
+   "start": 59.123,
+   "end": 59.21,
+   "display": "what"
+  },
+  {
+   "w": "you",
+   "start": 59.221,
+   "end": 59.287,
+   "display": "you"
+  },
+  {
+   "w": "stop",
+   "start": 59.298,
+   "end": 59.583,
+   "display": "stop"
+  },
+  {
+   "w": "buying",
+   "start": 59.583,
+   "end": 59.89,
+   "display": "buying."
+  },
+  {
+   "w": "What",
+   "start": 60.241,
+   "end": 60.296,
+   "display": "What"
+  },
+  {
+   "w": "would",
+   "start": 60.307,
+   "end": 60.395,
+   "display": "would"
+  },
+  {
+   "w": "you",
+   "start": 60.395,
+   "end": 60.461,
+   "display": "you"
+  },
+  {
+   "w": "grow",
+   "start": 60.461,
+   "end": 60.811,
+   "display": "grow?"
+  },
+  {
+   "w": "Follow",
+   "start": 61.217,
+   "end": 61.425,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 61.436,
+   "end": 61.513,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 61.513,
+   "end": 61.579,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 61.579,
+   "end": 61.853,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 61.864,
+   "end": 62.204,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 62.204,
+   "end": 62.489,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 62.5,
+   "end": 62.741,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 62.741,
+   "end": 62.928,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   6.404
+  ],
+  [
+   6.404,
+   12.599
+  ],
+  [
+   12.599,
+   17.445
+  ],
+  [
+   17.445,
+   23.717
+  ],
+  [
+   23.717,
+   27.632
+  ],
+  [
+   27.632,
+   32.379
+  ],
+  [
+   32.379,
+   39.079
+  ],
+  [
+   39.079,
+   44.452
+  ],
+  [
+   44.452,
+   49.77
+  ],
+  [
+   49.77,
+   57.314
+  ],
+  [
+   57.314,
+   60.241
+  ],
+  [
+   60.241,
+   63.528
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}

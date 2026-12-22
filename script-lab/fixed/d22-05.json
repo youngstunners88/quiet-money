@@ -1,0 +1,97 @@
+{
+  "title": "Your Phone Is A Shop Or A Slot Machine",
+  "hook_text": "SHOP OR SLOT MACHINE?",
+  "beats": [
+    {
+      "say": "The same device in your pocket is a slot machine for one person and a shopfront for another.",
+      "callout": "",
+      "visual": "two hands holding phones side by side, one lit by cold blue light in a dark bed, one in warm sun at a market stall"
+    },
+    {
+      "say": "On average, a TikTok user spends an hour and thirty seven minutes a day in that one app.",
+      "callout": "1H 37M A DAY",
+      "visual": "a dark bedroom, a face lit only by a phone under a blanket, extreme close up of an eye's reflection"
+    },
+    {
+      "say": "That's consumption. Now the other side.",
+      "callout": "THE OTHER SIDE",
+      "visual": "sunrise over a busy open air market, stalls opening, high angle"
+    },
+    {
+      "say": "In Kenya there are nearly six hundred thousand registered mobile money agents, turning cash into phone money.",
+      "callout": "590,000+ AGENTS",
+      "visual": "a small green kiosk with a counter, hands passing banknotes, a phone on the counter, golden light"
+    },
+    {
+      "say": "Researchers counted over eight hundred thousand young people in sub-Saharan Africa earning informally from the mobile economy.",
+      "callout": "800,000+",
+      "visual": "a young phone repairer at a tiny roadside bench under a single bulb, soldering tools, face turned down"
+    },
+    {
+      "say": "Selling airtime. Repairing screens. Running a money desk on school holidays.",
+      "callout": "OFFLINE TOO",
+      "visual": "extreme macro of a cracked phone screen being lifted with a tool, sparks of reflection"
+    },
+    {
+      "say": "A juice seller in Accra takes orders by WhatsApp and films her drinks on the same phone.",
+      "callout": "ORDERS + ADS",
+      "visual": "a bright juice stand with colorful bottles, hands filming them with a phone, strong sun"
+    },
+    {
+      "say": "A clothes designer posts her work, then answers buyers in chat.",
+      "callout": "SHOW, THEN SELL",
+      "visual": "a tailor's room with patterned fabric, a phone on a tripod facing a dress form, window light"
+    },
+    {
+      "say": "Most of it is extra income, not a fortune. But it starts with a habit, not a gadget.",
+      "callout": "EXTRA, NOT MAGIC",
+      "visual": "a worn phone with a cracked corner resting on a handwritten order book, close up"
+    },
+    {
+      "say": "Try this. For one week, post one thing you made or fixed before you scroll anything.",
+      "callout": "MAKE FIRST",
+      "visual": "a morning desk, phone face down beside tools and a finished handmade item, soft light"
+    },
+    {
+      "say": "Then count: how many minutes made something, and how many only watched.",
+      "callout": "COUNT MINUTES",
+      "visual": "an hourglass next to a phone on a concrete ledge, long shadows"
+    },
+    {
+      "say": "Shop or slot machine? You choose daily. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a street at dusk, one lit stall, a small silhouette holding up a phone, wide"
+    }
+  ],
+  "caption": "What did your phone make today, and what did it take?\n\n#phone #money #youth #business #focus",
+  "description": "Sources: Communications Authority of Kenya (Jul-Sep 2026), GSMA youth mobile research (2021), DataReportal Digital 2026. Education, not advice.",
+  "hashtags": [
+    "#phone",
+    "#money",
+    "#youth",
+    "#business",
+    "#focus"
+  ],
+  "first_comment": "What is one thing you could sell or solve from your phone this week?",
+  "facts": [
+    {
+      "claim": "A typical TikTok user spends 1 hour 37 minutes a day in the Android app",
+      "basis": "DataReportal Digital 2026, Similarweb"
+    },
+    {
+      "claim": "591,710 registered mobile money agents in Kenya, July to September 2026",
+      "basis": "Communications Authority of Kenya"
+    },
+    {
+      "claim": "Mobile industry gave informal earning work to 800,000+ young people in sub-Saharan Africa (2018), mostly as extra income",
+      "basis": "GSMA Mobile for Development"
+    },
+    {
+      "claim": "Case studies: a juice seller in Accra takes orders on WhatsApp, Instagram and Snapchat; a designer in Ghana shows work on Instagram and TikTok",
+      "basis": "GSMA female micro-entrepreneur stories"
+    }
+  ],
+  "source": "human",
+  "pillar": "playbook",
+  "look": "vivid street photography, market color, natural light, honest documentary feel, one subject in the center third"
+}

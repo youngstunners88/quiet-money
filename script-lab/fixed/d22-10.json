@@ -1,0 +1,85 @@
+{
+  "title": "The 2 A.M. Cart: A Short Horror Story About Your Money",
+  "hook_text": "IT'S 2 A.M.",
+  "beats": [
+    {
+      "say": "It's two in the morning. You are not shopping. You told yourself you are only looking.",
+      "callout": "",
+      "visual": "a dark bedroom lit only by a phone glow on a ceiling, clock hands near two, extreme wide"
+    },
+    {
+      "say": "Then a jacket appears. You never searched for it. Somehow it found you.",
+      "callout": "IT FOUND YOU",
+      "visual": "a jacket standing upright by itself in a shaft of streetlight in an empty room, uncanny"
+    },
+    {
+      "say": "Only three left, the page says. Other people are looking right now.",
+      "callout": "ONLY 3 LEFT",
+      "visual": "three identical empty hangers swinging in a dark wardrobe"
+    },
+    {
+      "say": "A little timer starts counting down. Your heart speeds up, and that is exactly the point.",
+      "callout": "THE TIMER",
+      "visual": "a huge hourglass pouring sand onto a sleeping city skyline"
+    },
+    {
+      "say": "Your card is already saved. No wallet to find. No pause to think. One thumb and it is done.",
+      "callout": "ONE THUMB",
+      "visual": "extreme close up of a thumb hovering over a glowing round button, shallow focus"
+    },
+    {
+      "say": "Tired you is making a promise that morning you has to pay.",
+      "callout": "MORNING PAYS",
+      "visual": "a split scene in a mirror, a tired face half lit and the same face in grey morning light, invented adult"
+    },
+    {
+      "say": "Here is how you break the spell. Don't fight the urge. Delay it.",
+      "callout": "DELAY IT",
+      "visual": "a closed wooden box with a brass latch on a table, one beam of light"
+    },
+    {
+      "say": "Take a screenshot of the thing. Close the app. Then charge your phone outside the bedroom.",
+      "callout": "OUTSIDE THE ROOM",
+      "visual": "a phone charging alone on a hallway floor, bedroom door closing behind, low angle"
+    },
+    {
+      "say": "Delete the saved card, so buying takes a walk to your wallet.",
+      "callout": "ADD FRICTION",
+      "visual": "a leather wallet at the far end of a long dark hallway"
+    },
+    {
+      "say": "If you still want it after two sleeps, you can buy it awake.",
+      "callout": "2 SLEEPS",
+      "visual": "morning sun flooding the same bedroom, curtains moving, calm"
+    },
+    {
+      "say": "And most mornings, the jacket is just a jacket again. The spell did not survive breakfast.",
+      "callout": "",
+      "visual": "a plain jacket on a chair in daylight, ordinary and small"
+    },
+    {
+      "say": "What is in your cart right now? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a phone face down on a sunlit table, a cup of coffee, quiet"
+    }
+  ],
+  "caption": "What is sitting in your cart right now?\n\n#money #spending #psychology #impulsebuying #sleep",
+  "description": "A dramatised story, no real person. Education, not advice.",
+  "hashtags": [
+    "#money",
+    "#spending",
+    "#psychology",
+    "#impulsebuying",
+    "#sleep"
+  ],
+  "first_comment": "What is the strangest thing you bought at night?",
+  "facts": [
+    {
+      "claim": "Dramatised scenario; no factual claims beyond common store design features (countdown timers, low-stock notes, saved cards)",
+      "basis": "observation"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel"
+}

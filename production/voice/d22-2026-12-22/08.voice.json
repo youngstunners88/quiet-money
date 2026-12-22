@@ -1,0 +1,1120 @@
+{
+ "provider": "edge",
+ "duration": 63.298,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.087,
+   "end": 0.173,
+   "display": "In"
+  },
+  {
+   "w": "Japan",
+   "start": 0.173,
+   "end": 0.743,
+   "display": "Japan,"
+  },
+  {
+   "w": "a",
+   "start": 1.176,
+   "end": 1.238,
+   "display": "a"
+  },
+  {
+   "w": "broken",
+   "start": 1.25,
+   "end": 1.671,
+   "display": "broken"
+  },
+  {
+   "w": "bowl",
+   "start": 1.683,
+   "end": 2.005,
+   "display": "bowl"
+  },
+  {
+   "w": "can",
+   "start": 2.017,
+   "end": 2.141,
+   "display": "can"
+  },
+  {
+   "w": "come",
+   "start": 2.153,
+   "end": 2.314,
+   "display": "come"
+  },
+  {
+   "w": "back",
+   "start": 2.327,
+   "end": 2.71,
+   "display": "back"
+  },
+  {
+   "w": "more",
+   "start": 2.71,
+   "end": 2.983,
+   "display": "more"
+  },
+  {
+   "w": "beautiful",
+   "start": 3.057,
+   "end": 3.614,
+   "display": "beautiful"
+  },
+  {
+   "w": "than",
+   "start": 3.614,
+   "end": 3.725,
+   "display": "than"
+  },
+  {
+   "w": "before",
+   "start": 3.725,
+   "end": 4.27,
+   "display": "before,"
+  },
+  {
+   "w": "with",
+   "start": 4.678,
+   "end": 4.851,
+   "display": "with"
+  },
+  {
+   "w": "seams",
+   "start": 4.851,
+   "end": 5.272,
+   "display": "seams"
+  },
+  {
+   "w": "of",
+   "start": 5.272,
+   "end": 5.359,
+   "display": "of"
+  },
+  {
+   "w": "gold",
+   "start": 5.359,
+   "end": 5.73,
+   "display": "gold."
+  },
+  {
+   "w": "It's",
+   "start": 6.139,
+   "end": 6.213,
+   "display": "It's"
+  },
+  {
+   "w": "called",
+   "start": 6.213,
+   "end": 6.448,
+   "display": "called"
+  },
+  {
+   "w": "kintsugi",
+   "start": 6.46,
+   "end": 7.191,
+   "display": "kintsugi."
+  },
+  {
+   "w": "The",
+   "start": 7.599,
+   "end": 7.649,
+   "display": "The"
+  },
+  {
+   "w": "crack",
+   "start": 7.661,
+   "end": 8.032,
+   "display": "crack"
+  },
+  {
+   "w": "is",
+   "start": 8.045,
+   "end": 8.144,
+   "display": "is"
+  },
+  {
+   "w": "not",
+   "start": 8.144,
+   "end": 8.379,
+   "display": "not"
+  },
+  {
+   "w": "hidden",
+   "start": 8.379,
+   "end": 8.7,
+   "display": "hidden."
+  },
+  {
+   "w": "It",
+   "start": 9.097,
+   "end": 9.158,
+   "display": "It"
+  },
+  {
+   "w": "becomes",
+   "start": 9.158,
+   "end": 9.493,
+   "display": "becomes"
+  },
+  {
+   "w": "the",
+   "start": 9.493,
+   "end": 9.592,
+   "display": "the"
+  },
+  {
+   "w": "best",
+   "start": 9.592,
+   "end": 9.926,
+   "display": "best"
+  },
+  {
+   "w": "part",
+   "start": 9.926,
+   "end": 10.248,
+   "display": "part."
+  },
+  {
+   "w": "Most",
+   "start": 10.656,
+   "end": 10.879,
+   "display": "Most"
+  },
+  {
+   "w": "of",
+   "start": 10.879,
+   "end": 10.941,
+   "display": "of"
+  },
+  {
+   "w": "us",
+   "start": 10.941,
+   "end": 11.089,
+   "display": "us"
+  },
+  {
+   "w": "do",
+   "start": 11.089,
+   "end": 11.238,
+   "display": "do"
+  },
+  {
+   "w": "the",
+   "start": 11.25,
+   "end": 11.361,
+   "display": "the"
+  },
+  {
+   "w": "opposite",
+   "start": 11.374,
+   "end": 11.943,
+   "display": "opposite."
+  },
+  {
+   "w": "Something",
+   "start": 12.339,
+   "end": 12.686,
+   "display": "Something"
+  },
+  {
+   "w": "breaks",
+   "start": 12.698,
+   "end": 13.416,
+   "display": "breaks,"
+  },
+  {
+   "w": "we",
+   "start": 13.589,
+   "end": 13.75,
+   "display": "we"
+  },
+  {
+   "w": "bin",
+   "start": 13.762,
+   "end": 13.973,
+   "display": "bin"
+  },
+  {
+   "w": "it",
+   "start": 13.973,
+   "end": 14.134,
+   "display": "it,"
+  },
+  {
+   "w": "and",
+   "start": 14.604,
+   "end": 14.666,
+   "display": "and"
+  },
+  {
+   "w": "we",
+   "start": 14.666,
+   "end": 14.752,
+   "display": "we"
+  },
+  {
+   "w": "buy",
+   "start": 14.765,
+   "end": 14.913,
+   "display": "buy"
+  },
+  {
+   "w": "the",
+   "start": 14.913,
+   "end": 14.988,
+   "display": "the"
+  },
+  {
+   "w": "same",
+   "start": 15.0,
+   "end": 15.309,
+   "display": "same"
+  },
+  {
+   "w": "thing",
+   "start": 15.322,
+   "end": 15.545,
+   "display": "thing"
+  },
+  {
+   "w": "again",
+   "start": 15.545,
+   "end": 15.891,
+   "display": "again."
+  },
+  {
+   "w": "And",
+   "start": 16.287,
+   "end": 16.374,
+   "display": "And"
+  },
+  {
+   "w": "many",
+   "start": 16.374,
+   "end": 16.584,
+   "display": "many"
+  },
+  {
+   "w": "things",
+   "start": 16.597,
+   "end": 16.931,
+   "display": "things"
+  },
+  {
+   "w": "are",
+   "start": 16.931,
+   "end": 17.042,
+   "display": "are"
+  },
+  {
+   "w": "built",
+   "start": 17.054,
+   "end": 17.376,
+   "display": "built"
+  },
+  {
+   "w": "so",
+   "start": 17.673,
+   "end": 18.094,
+   "display": "so"
+  },
+  {
+   "w": "opening",
+   "start": 18.267,
+   "end": 18.626,
+   "display": "opening"
+  },
+  {
+   "w": "them",
+   "start": 18.639,
+   "end": 18.849,
+   "display": "them"
+  },
+  {
+   "w": "feels",
+   "start": 18.861,
+   "end": 19.295,
+   "display": "feels"
+  },
+  {
+   "w": "impossible",
+   "start": 19.307,
+   "end": 20.136,
+   "display": "impossible."
+  },
+  {
+   "w": "In",
+   "start": 20.507,
+   "end": 20.582,
+   "display": "In"
+  },
+  {
+   "w": "the",
+   "start": 20.582,
+   "end": 20.619,
+   "display": "the"
+  },
+  {
+   "w": "European",
+   "start": 20.619,
+   "end": 21.151,
+   "display": "European"
+  },
+  {
+   "w": "Union",
+   "start": 21.151,
+   "end": 21.609,
+   "display": "Union,"
+  },
+  {
+   "w": "a",
+   "start": 22.017,
+   "end": 22.042,
+   "display": "a"
+  },
+  {
+   "w": "repair",
+   "start": 22.042,
+   "end": 22.488,
+   "display": "repair"
+  },
+  {
+   "w": "law",
+   "start": 22.5,
+   "end": 22.809,
+   "display": "law"
+  },
+  {
+   "w": "now",
+   "start": 22.822,
+   "end": 23.119,
+   "display": "now"
+  },
+  {
+   "w": "applies",
+   "start": 23.119,
+   "end": 23.787,
+   "display": "applies,"
+  },
+  {
+   "w": "giving",
+   "start": 24.022,
+   "end": 24.257,
+   "display": "giving"
+  },
+  {
+   "w": "buyers",
+   "start": 24.27,
+   "end": 24.641,
+   "display": "buyers"
+  },
+  {
+   "w": "more",
+   "start": 24.641,
+   "end": 24.963,
+   "display": "more"
+  },
+  {
+   "w": "right",
+   "start": 24.963,
+   "end": 25.272,
+   "display": "right"
+  },
+  {
+   "w": "to",
+   "start": 25.285,
+   "end": 25.408,
+   "display": "to"
+  },
+  {
+   "w": "repair",
+   "start": 25.408,
+   "end": 25.792,
+   "display": "repair"
+  },
+  {
+   "w": "certain",
+   "start": 25.792,
+   "end": 26.052,
+   "display": "certain"
+  },
+  {
+   "w": "goods",
+   "start": 26.052,
+   "end": 26.572,
+   "display": "goods."
+  },
+  {
+   "w": "It",
+   "start": 26.98,
+   "end": 27.03,
+   "display": "It"
+  },
+  {
+   "w": "does",
+   "start": 27.03,
+   "end": 27.141,
+   "display": "does"
+  },
+  {
+   "w": "not",
+   "start": 27.141,
+   "end": 27.351,
+   "display": "not"
+  },
+  {
+   "w": "cover",
+   "start": 27.352,
+   "end": 27.673,
+   "display": "cover"
+  },
+  {
+   "w": "everything",
+   "start": 27.686,
+   "end": 28.193,
+   "display": "everything."
+  },
+  {
+   "w": "Check",
+   "start": 28.589,
+   "end": 28.787,
+   "display": "Check"
+  },
+  {
+   "w": "what",
+   "start": 28.787,
+   "end": 28.874,
+   "display": "what"
+  },
+  {
+   "w": "applies",
+   "start": 28.886,
+   "end": 29.344,
+   "display": "applies"
+  },
+  {
+   "w": "where",
+   "start": 29.344,
+   "end": 29.468,
+   "display": "where"
+  },
+  {
+   "w": "you",
+   "start": 29.468,
+   "end": 29.592,
+   "display": "you"
+  },
+  {
+   "w": "live",
+   "start": 29.604,
+   "end": 29.975,
+   "display": "live."
+  },
+  {
+   "w": "Before",
+   "start": 30.371,
+   "end": 30.644,
+   "display": "Before"
+  },
+  {
+   "w": "replacing",
+   "start": 30.644,
+   "end": 31.077,
+   "display": "replacing"
+  },
+  {
+   "w": "anything",
+   "start": 31.077,
+   "end": 31.559,
+   "display": "anything,"
+  },
+  {
+   "w": "run",
+   "start": 32.03,
+   "end": 32.463,
+   "display": "run"
+  },
+  {
+   "w": "three",
+   "start": 32.624,
+   "end": 32.933,
+   "display": "three"
+  },
+  {
+   "w": "checks",
+   "start": 32.946,
+   "end": 33.626,
+   "display": "checks."
+  },
+  {
+   "w": "Is",
+   "start": 34.022,
+   "end": 34.097,
+   "display": "Is"
+  },
+  {
+   "w": "there",
+   "start": 34.097,
+   "end": 34.208,
+   "display": "there"
+  },
+  {
+   "w": "a",
+   "start": 34.22,
+   "end": 34.295,
+   "display": "a"
+  },
+  {
+   "w": "warranty",
+   "start": 34.307,
+   "end": 34.752,
+   "display": "warranty?"
+  },
+  {
+   "w": "Is",
+   "start": 35.124,
+   "end": 35.198,
+   "display": "Is"
+  },
+  {
+   "w": "there",
+   "start": 35.198,
+   "end": 35.322,
+   "display": "there"
+  },
+  {
+   "w": "a",
+   "start": 35.322,
+   "end": 35.371,
+   "display": "a"
+  },
+  {
+   "w": "part",
+   "start": 35.371,
+   "end": 35.693,
+   "display": "part?"
+  },
+  {
+   "w": "Is",
+   "start": 36.102,
+   "end": 36.188,
+   "display": "Is"
+  },
+  {
+   "w": "there",
+   "start": 36.188,
+   "end": 36.287,
+   "display": "there"
+  },
+  {
+   "w": "a",
+   "start": 36.287,
+   "end": 36.324,
+   "display": "a"
+  },
+  {
+   "w": "repairer",
+   "start": 36.337,
+   "end": 36.782,
+   "display": "repairer?"
+  },
+  {
+   "w": "Then",
+   "start": 37.191,
+   "end": 37.376,
+   "display": "Then"
+  },
+  {
+   "w": "compare",
+   "start": 37.376,
+   "end": 37.71,
+   "display": "compare"
+  },
+  {
+   "w": "the",
+   "start": 37.71,
+   "end": 37.772,
+   "display": "the"
+  },
+  {
+   "w": "repair",
+   "start": 37.785,
+   "end": 38.106,
+   "display": "repair"
+  },
+  {
+   "w": "price",
+   "start": 38.106,
+   "end": 38.453,
+   "display": "price"
+  },
+  {
+   "w": "with",
+   "start": 38.453,
+   "end": 38.564,
+   "display": "with"
+  },
+  {
+   "w": "the",
+   "start": 38.564,
+   "end": 38.614,
+   "display": "the"
+  },
+  {
+   "w": "new",
+   "start": 38.626,
+   "end": 38.874,
+   "display": "new"
+  },
+  {
+   "w": "price",
+   "start": 38.886,
+   "end": 39.455,
+   "display": "price,"
+  },
+  {
+   "w": "and",
+   "start": 39.839,
+   "end": 39.938,
+   "display": "and"
+  },
+  {
+   "w": "how",
+   "start": 39.938,
+   "end": 40.099,
+   "display": "how"
+  },
+  {
+   "w": "long",
+   "start": 40.099,
+   "end": 40.569,
+   "display": "long"
+  },
+  {
+   "w": "each",
+   "start": 40.743,
+   "end": 40.903,
+   "display": "each"
+  },
+  {
+   "w": "one",
+   "start": 40.903,
+   "end": 41.163,
+   "display": "one"
+  },
+  {
+   "w": "buys",
+   "start": 41.163,
+   "end": 41.51,
+   "display": "buys"
+  },
+  {
+   "w": "you",
+   "start": 41.51,
+   "end": 41.708,
+   "display": "you."
+  },
+  {
+   "w": "A",
+   "start": 42.104,
+   "end": 42.166,
+   "display": "A"
+  },
+  {
+   "w": "thirty",
+   "start": 42.166,
+   "end": 42.475,
+   "display": "thirty"
+  },
+  {
+   "w": "dollar",
+   "start": 42.488,
+   "end": 42.76,
+   "display": "dollar"
+  },
+  {
+   "w": "fix",
+   "start": 42.772,
+   "end": 43.243,
+   "display": "fix"
+  },
+  {
+   "w": "that",
+   "start": 43.391,
+   "end": 43.552,
+   "display": "that"
+  },
+  {
+   "w": "adds",
+   "start": 43.639,
+   "end": 43.973,
+   "display": "adds"
+  },
+  {
+   "w": "two",
+   "start": 43.985,
+   "end": 44.245,
+   "display": "two"
+  },
+  {
+   "w": "years",
+   "start": 44.257,
+   "end": 44.79,
+   "display": "years"
+  },
+  {
+   "w": "can",
+   "start": 44.963,
+   "end": 45.136,
+   "display": "can"
+  },
+  {
+   "w": "beat",
+   "start": 45.148,
+   "end": 45.483,
+   "display": "beat"
+  },
+  {
+   "w": "a",
+   "start": 45.718,
+   "end": 45.792,
+   "display": "a"
+  },
+  {
+   "w": "three",
+   "start": 45.804,
+   "end": 46.2,
+   "display": "three"
+  },
+  {
+   "w": "hundred",
+   "start": 46.2,
+   "end": 46.423,
+   "display": "hundred"
+  },
+  {
+   "w": "dollar",
+   "start": 46.423,
+   "end": 46.658,
+   "display": "dollar"
+  },
+  {
+   "w": "replacement",
+   "start": 46.658,
+   "end": 47.277,
+   "display": "replacement."
+  },
+  {
+   "w": "Sometimes",
+   "start": 47.673,
+   "end": 48.144,
+   "display": "Sometimes"
+  },
+  {
+   "w": "replacing",
+   "start": 48.144,
+   "end": 48.626,
+   "display": "replacing"
+  },
+  {
+   "w": "wins",
+   "start": 48.639,
+   "end": 49.171,
+   "display": "wins."
+  },
+  {
+   "w": "Unsafe",
+   "start": 49.579,
+   "end": 50.037,
+   "display": "Unsafe"
+  },
+  {
+   "w": "wiring",
+   "start": 50.037,
+   "end": 50.718,
+   "display": "wiring"
+  },
+  {
+   "w": "and",
+   "start": 50.73,
+   "end": 50.829,
+   "display": "and"
+  },
+  {
+   "w": "swollen",
+   "start": 50.829,
+   "end": 51.299,
+   "display": "swollen"
+  },
+  {
+   "w": "batteries",
+   "start": 51.3,
+   "end": 51.832,
+   "display": "batteries"
+  },
+  {
+   "w": "go",
+   "start": 51.968,
+   "end": 52.116,
+   "display": "go"
+  },
+  {
+   "w": "to",
+   "start": 52.129,
+   "end": 52.277,
+   "display": "to"
+  },
+  {
+   "w": "a",
+   "start": 52.277,
+   "end": 52.351,
+   "display": "a"
+  },
+  {
+   "w": "professional",
+   "start": 52.364,
+   "end": 53.069,
+   "display": "professional"
+  },
+  {
+   "w": "or",
+   "start": 53.403,
+   "end": 53.502,
+   "display": "or"
+  },
+  {
+   "w": "a",
+   "start": 53.502,
+   "end": 53.527,
+   "display": "a"
+  },
+  {
+   "w": "recycler",
+   "start": 53.54,
+   "end": 54.307,
+   "display": "recycler."
+  },
+  {
+   "w": "The",
+   "start": 54.715,
+   "end": 54.777,
+   "display": "The"
+  },
+  {
+   "w": "point",
+   "start": 54.777,
+   "end": 55.074,
+   "display": "point"
+  },
+  {
+   "w": "is",
+   "start": 55.087,
+   "end": 55.186,
+   "display": "is"
+  },
+  {
+   "w": "to",
+   "start": 55.186,
+   "end": 55.26,
+   "display": "to"
+  },
+  {
+   "w": "decide",
+   "start": 55.26,
+   "end": 55.718,
+   "display": "decide"
+  },
+  {
+   "w": "on",
+   "start": 55.718,
+   "end": 55.879,
+   "display": "on"
+  },
+  {
+   "w": "purpose",
+   "start": 55.879,
+   "end": 56.584,
+   "display": "purpose,"
+  },
+  {
+   "w": "not",
+   "start": 56.968,
+   "end": 57.141,
+   "display": "not"
+  },
+  {
+   "w": "to",
+   "start": 57.141,
+   "end": 57.24,
+   "display": "to"
+  },
+  {
+   "w": "replace",
+   "start": 57.252,
+   "end": 57.661,
+   "display": "replace"
+  },
+  {
+   "w": "things",
+   "start": 57.661,
+   "end": 57.908,
+   "display": "things"
+  },
+  {
+   "w": "out",
+   "start": 57.908,
+   "end": 57.995,
+   "display": "out"
+  },
+  {
+   "w": "of",
+   "start": 57.995,
+   "end": 58.069,
+   "display": "of"
+  },
+  {
+   "w": "reflex",
+   "start": 58.082,
+   "end": 58.75,
+   "display": "reflex."
+  },
+  {
+   "w": "What",
+   "start": 59.146,
+   "end": 59.208,
+   "display": "What"
+  },
+  {
+   "w": "could",
+   "start": 59.208,
+   "end": 59.282,
+   "display": "could"
+  },
+  {
+   "w": "you",
+   "start": 59.282,
+   "end": 59.369,
+   "display": "you"
+  },
+  {
+   "w": "fix",
+   "start": 59.381,
+   "end": 59.641,
+   "display": "fix"
+  },
+  {
+   "w": "this",
+   "start": 59.653,
+   "end": 59.802,
+   "display": "this"
+  },
+  {
+   "w": "month",
+   "start": 59.802,
+   "end": 60.21,
+   "display": "month?"
+  },
+  {
+   "w": "Follow",
+   "start": 60.668,
+   "end": 60.903,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 60.903,
+   "end": 60.99,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 61.002,
+   "end": 61.064,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 61.077,
+   "end": 61.399,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 61.411,
+   "end": 61.856,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 61.856,
+   "end": 62.178,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 62.191,
+   "end": 62.463,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 62.463,
+   "end": 62.698,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   6.139
+  ],
+  [
+   6.139,
+   10.656
+  ],
+  [
+   10.656,
+   16.287
+  ],
+  [
+   16.287,
+   20.507
+  ],
+  [
+   20.507,
+   26.98
+  ],
+  [
+   26.98,
+   30.371
+  ],
+  [
+   30.371,
+   37.191
+  ],
+  [
+   37.191,
+   42.104
+  ],
+  [
+   42.104,
+   47.673
+  ],
+  [
+   47.673,
+   54.715
+  ],
+  [
+   54.715,
+   59.146
+  ],
+  [
+   59.146,
+   63.298
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}
