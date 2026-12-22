@@ -1,0 +1,1108 @@
+{
+ "provider": "edge",
+ "duration": 65.272,
+ "words": [
+  {
+   "w": "Power",
+   "start": 0.088,
+   "end": 0.366,
+   "display": "Power"
+  },
+  {
+   "w": "from",
+   "start": 0.379,
+   "end": 0.53,
+   "display": "from"
+  },
+  {
+   "w": "sunlight",
+   "start": 0.53,
+   "end": 1.124,
+   "display": "sunlight"
+  },
+  {
+   "w": "now",
+   "start": 1.136,
+   "end": 1.477,
+   "display": "now"
+  },
+  {
+   "w": "costs",
+   "start": 1.49,
+   "end": 1.982,
+   "display": "costs"
+  },
+  {
+   "w": "about",
+   "start": 1.995,
+   "end": 2.336,
+   "display": "about"
+  },
+  {
+   "w": "ninety",
+   "start": 2.349,
+   "end": 2.753,
+   "display": "ninety"
+  },
+  {
+   "w": "percent",
+   "start": 2.753,
+   "end": 3.295,
+   "display": "percent"
+  },
+  {
+   "w": "less",
+   "start": 3.295,
+   "end": 3.598,
+   "display": "less"
+  },
+  {
+   "w": "than",
+   "start": 3.599,
+   "end": 3.7,
+   "display": "than"
+  },
+  {
+   "w": "it",
+   "start": 3.7,
+   "end": 3.813,
+   "display": "it"
+  },
+  {
+   "w": "did",
+   "start": 3.813,
+   "end": 4.053,
+   "display": "did"
+  },
+  {
+   "w": "in",
+   "start": 4.053,
+   "end": 4.141,
+   "display": "in"
+  },
+  {
+   "w": "twenty",
+   "start": 4.141,
+   "end": 4.407,
+   "display": "twenty"
+  },
+  {
+   "w": "ten",
+   "start": 4.407,
+   "end": 4.735,
+   "display": "ten."
+  },
+  {
+   "w": "That's",
+   "start": 5.164,
+   "end": 5.316,
+   "display": "That's"
+  },
+  {
+   "w": "for",
+   "start": 5.316,
+   "end": 5.53,
+   "display": "for"
+  },
+  {
+   "w": "big",
+   "start": 5.669,
+   "end": 5.922,
+   "display": "big"
+  },
+  {
+   "w": "solar",
+   "start": 5.922,
+   "end": 6.275,
+   "display": "solar"
+  },
+  {
+   "w": "farms",
+   "start": 6.275,
+   "end": 6.907,
+   "display": "farms."
+  },
+  {
+   "w": "Wind",
+   "start": 7.311,
+   "end": 7.55,
+   "display": "Wind"
+  },
+  {
+   "w": "on",
+   "start": 7.551,
+   "end": 7.727,
+   "display": "on"
+  },
+  {
+   "w": "land",
+   "start": 7.727,
+   "end": 8.068,
+   "display": "land"
+  },
+  {
+   "w": "fell",
+   "start": 8.081,
+   "end": 8.409,
+   "display": "fell"
+  },
+  {
+   "w": "about",
+   "start": 8.409,
+   "end": 8.674,
+   "display": "about"
+  },
+  {
+   "w": "seventy",
+   "start": 8.674,
+   "end": 9.104,
+   "display": "seventy"
+  },
+  {
+   "w": "percent",
+   "start": 9.104,
+   "end": 9.697,
+   "display": "percent."
+  },
+  {
+   "w": "Together",
+   "start": 10.101,
+   "end": 10.543,
+   "display": "Together,"
+  },
+  {
+   "w": "wind",
+   "start": 10.795,
+   "end": 11.187,
+   "display": "wind"
+  },
+  {
+   "w": "and",
+   "start": 11.2,
+   "end": 11.301,
+   "display": "and"
+  },
+  {
+   "w": "solar",
+   "start": 11.3,
+   "end": 11.793,
+   "display": "solar"
+  },
+  {
+   "w": "made",
+   "start": 12.071,
+   "end": 12.247,
+   "display": "made"
+  },
+  {
+   "w": "about",
+   "start": 12.26,
+   "end": 12.601,
+   "display": "about"
+  },
+  {
+   "w": "one",
+   "start": 12.614,
+   "end": 12.942,
+   "display": "one"
+  },
+  {
+   "w": "sixth",
+   "start": 12.955,
+   "end": 13.497,
+   "display": "sixth"
+  },
+  {
+   "w": "of",
+   "start": 13.497,
+   "end": 13.561,
+   "display": "of"
+  },
+  {
+   "w": "the",
+   "start": 13.561,
+   "end": 13.662,
+   "display": "the"
+  },
+  {
+   "w": "world's",
+   "start": 13.662,
+   "end": 14.04,
+   "display": "world's"
+  },
+  {
+   "w": "electricity",
+   "start": 14.04,
+   "end": 14.912,
+   "display": "electricity"
+  },
+  {
+   "w": "in",
+   "start": 15.202,
+   "end": 15.328,
+   "display": "in"
+  },
+  {
+   "w": "twenty",
+   "start": 15.328,
+   "end": 15.593,
+   "display": "twenty"
+  },
+  {
+   "w": "twenty",
+   "start": 15.593,
+   "end": 15.808,
+   "display": "twenty"
+  },
+  {
+   "w": "five",
+   "start": 15.808,
+   "end": 16.25,
+   "display": "five."
+  },
+  {
+   "w": "Ten",
+   "start": 16.654,
+   "end": 16.856,
+   "display": "Ten"
+  },
+  {
+   "w": "years",
+   "start": 16.856,
+   "end": 17.083,
+   "display": "years"
+  },
+  {
+   "w": "earlier",
+   "start": 17.083,
+   "end": 17.563,
+   "display": "earlier"
+  },
+  {
+   "w": "it",
+   "start": 17.727,
+   "end": 17.803,
+   "display": "it"
+  },
+  {
+   "w": "was",
+   "start": 17.816,
+   "end": 17.929,
+   "display": "was"
+  },
+  {
+   "w": "about",
+   "start": 17.929,
+   "end": 18.258,
+   "display": "about"
+  },
+  {
+   "w": "one",
+   "start": 18.258,
+   "end": 18.573,
+   "display": "one"
+  },
+  {
+   "w": "twentieth",
+   "start": 18.586,
+   "end": 19.205,
+   "display": "twentieth."
+  },
+  {
+   "w": "The",
+   "start": 19.621,
+   "end": 19.672,
+   "display": "The"
+  },
+  {
+   "w": "catch",
+   "start": 19.684,
+   "end": 20.0,
+   "display": "catch"
+  },
+  {
+   "w": "is",
+   "start": 20.013,
+   "end": 20.126,
+   "display": "is"
+  },
+  {
+   "w": "timing",
+   "start": 20.126,
+   "end": 20.593,
+   "display": "timing."
+  },
+  {
+   "w": "The",
+   "start": 21.01,
+   "end": 21.061,
+   "display": "The"
+  },
+  {
+   "w": "sun",
+   "start": 21.073,
+   "end": 21.338,
+   "display": "sun"
+  },
+  {
+   "w": "sets",
+   "start": 21.338,
+   "end": 21.566,
+   "display": "sets"
+  },
+  {
+   "w": "exactly",
+   "start": 21.578,
+   "end": 22.386,
+   "display": "exactly"
+  },
+  {
+   "w": "when",
+   "start": 22.588,
+   "end": 22.752,
+   "display": "when"
+  },
+  {
+   "w": "people",
+   "start": 22.753,
+   "end": 23.093,
+   "display": "people"
+  },
+  {
+   "w": "come",
+   "start": 23.106,
+   "end": 23.283,
+   "display": "come"
+  },
+  {
+   "w": "home",
+   "start": 23.283,
+   "end": 23.674,
+   "display": "home"
+  },
+  {
+   "w": "and",
+   "start": 23.927,
+   "end": 24.015,
+   "display": "and"
+  },
+  {
+   "w": "switch",
+   "start": 24.015,
+   "end": 24.369,
+   "display": "switch"
+  },
+  {
+   "w": "everything",
+   "start": 24.381,
+   "end": 24.735,
+   "display": "everything"
+  },
+  {
+   "w": "on",
+   "start": 24.735,
+   "end": 25.013,
+   "display": "on."
+  },
+  {
+   "w": "Batteries",
+   "start": 25.442,
+   "end": 25.808,
+   "display": "Batteries"
+  },
+  {
+   "w": "help",
+   "start": 25.821,
+   "end": 26.149,
+   "display": "help."
+  },
+  {
+   "w": "Their",
+   "start": 26.553,
+   "end": 26.641,
+   "display": "Their"
+  },
+  {
+   "w": "costs",
+   "start": 26.641,
+   "end": 26.995,
+   "display": "costs"
+  },
+  {
+   "w": "have",
+   "start": 26.995,
+   "end": 27.134,
+   "display": "have"
+  },
+  {
+   "w": "dropped",
+   "start": 27.146,
+   "end": 27.475,
+   "display": "dropped"
+  },
+  {
+   "w": "fast",
+   "start": 27.475,
+   "end": 28.182,
+   "display": "fast,"
+  },
+  {
+   "w": "and",
+   "start": 28.447,
+   "end": 28.51,
+   "display": "and"
+  },
+  {
+   "w": "they",
+   "start": 28.51,
+   "end": 28.586,
+   "display": "they"
+  },
+  {
+   "w": "give",
+   "start": 28.586,
+   "end": 28.75,
+   "display": "give"
+  },
+  {
+   "w": "back",
+   "start": 28.75,
+   "end": 29.003,
+   "display": "back"
+  },
+  {
+   "w": "most",
+   "start": 29.003,
+   "end": 29.394,
+   "display": "most"
+  },
+  {
+   "w": "of",
+   "start": 29.407,
+   "end": 29.457,
+   "display": "of"
+  },
+  {
+   "w": "what",
+   "start": 29.457,
+   "end": 29.609,
+   "display": "what"
+  },
+  {
+   "w": "goes",
+   "start": 29.609,
+   "end": 29.886,
+   "display": "goes"
+  },
+  {
+   "w": "in",
+   "start": 29.886,
+   "end": 30.152,
+   "display": "in."
+  },
+  {
+   "w": "Then",
+   "start": 30.568,
+   "end": 30.669,
+   "display": "Then"
+  },
+  {
+   "w": "there's",
+   "start": 30.682,
+   "end": 30.821,
+   "display": "there's"
+  },
+  {
+   "w": "hydrogen",
+   "start": 30.821,
+   "end": 31.439,
+   "display": "hydrogen."
+  },
+  {
+   "w": "A",
+   "start": 31.843,
+   "end": 31.907,
+   "display": "A"
+  },
+  {
+   "w": "fuel",
+   "start": 31.919,
+   "end": 32.247,
+   "display": "fuel"
+  },
+  {
+   "w": "cell",
+   "start": 32.247,
+   "end": 32.74,
+   "display": "cell"
+  },
+  {
+   "w": "turns",
+   "start": 32.803,
+   "end": 33.056,
+   "display": "turns"
+  },
+  {
+   "w": "hydrogen",
+   "start": 33.056,
+   "end": 33.788,
+   "display": "hydrogen"
+  },
+  {
+   "w": "and",
+   "start": 33.864,
+   "end": 34.028,
+   "display": "and"
+  },
+  {
+   "w": "oxygen",
+   "start": 34.04,
+   "end": 34.646,
+   "display": "oxygen"
+  },
+  {
+   "w": "into",
+   "start": 34.722,
+   "end": 35.013,
+   "display": "into"
+  },
+  {
+   "w": "electricity",
+   "start": 35.013,
+   "end": 35.745,
+   "display": "electricity,"
+  },
+  {
+   "w": "leaving",
+   "start": 36.187,
+   "end": 36.452,
+   "display": "leaving"
+  },
+  {
+   "w": "water",
+   "start": 36.452,
+   "end": 36.919,
+   "display": "water."
+  },
+  {
+   "w": "But",
+   "start": 37.323,
+   "end": 37.538,
+   "display": "But"
+  },
+  {
+   "w": "making",
+   "start": 37.538,
+   "end": 37.992,
+   "display": "making"
+  },
+  {
+   "w": "clean",
+   "start": 37.992,
+   "end": 38.321,
+   "display": "clean"
+  },
+  {
+   "w": "hydrogen",
+   "start": 38.321,
+   "end": 38.939,
+   "display": "hydrogen"
+  },
+  {
+   "w": "with",
+   "start": 38.952,
+   "end": 39.103,
+   "display": "with"
+  },
+  {
+   "w": "power",
+   "start": 39.104,
+   "end": 39.659,
+   "display": "power,"
+  },
+  {
+   "w": "then",
+   "start": 40.114,
+   "end": 40.341,
+   "display": "then"
+  },
+  {
+   "w": "turning",
+   "start": 40.354,
+   "end": 40.669,
+   "display": "turning"
+  },
+  {
+   "w": "it",
+   "start": 40.669,
+   "end": 40.758,
+   "display": "it"
+  },
+  {
+   "w": "back",
+   "start": 40.758,
+   "end": 41.275,
+   "display": "back,"
+  },
+  {
+   "w": "can",
+   "start": 41.528,
+   "end": 41.717,
+   "display": "can"
+  },
+  {
+   "w": "lose",
+   "start": 41.717,
+   "end": 41.957,
+   "display": "lose"
+  },
+  {
+   "w": "more",
+   "start": 41.957,
+   "end": 42.298,
+   "display": "more"
+  },
+  {
+   "w": "than",
+   "start": 42.298,
+   "end": 42.399,
+   "display": "than"
+  },
+  {
+   "w": "half",
+   "start": 42.399,
+   "end": 42.702,
+   "display": "half"
+  },
+  {
+   "w": "the",
+   "start": 42.702,
+   "end": 42.765,
+   "display": "the"
+  },
+  {
+   "w": "energy",
+   "start": 42.765,
+   "end": 43.258,
+   "display": "energy."
+  },
+  {
+   "w": "And",
+   "start": 43.674,
+   "end": 43.826,
+   "display": "And"
+  },
+  {
+   "w": "clean",
+   "start": 43.838,
+   "end": 44.167,
+   "display": "clean"
+  },
+  {
+   "w": "hydrogen",
+   "start": 44.167,
+   "end": 44.836,
+   "display": "hydrogen"
+  },
+  {
+   "w": "is",
+   "start": 45.063,
+   "end": 45.164,
+   "display": "is"
+  },
+  {
+   "w": "still",
+   "start": 45.164,
+   "end": 45.518,
+   "display": "still"
+  },
+  {
+   "w": "only",
+   "start": 45.593,
+   "end": 45.833,
+   "display": "only"
+  },
+  {
+   "w": "around",
+   "start": 45.833,
+   "end": 46.162,
+   "display": "around"
+  },
+  {
+   "w": "one",
+   "start": 46.174,
+   "end": 46.427,
+   "display": "one"
+  },
+  {
+   "w": "percent",
+   "start": 46.427,
+   "end": 47.096,
+   "display": "percent"
+  },
+  {
+   "w": "of",
+   "start": 47.374,
+   "end": 47.475,
+   "display": "of"
+  },
+  {
+   "w": "all",
+   "start": 47.475,
+   "end": 47.664,
+   "display": "all"
+  },
+  {
+   "w": "hydrogen",
+   "start": 47.664,
+   "end": 48.106,
+   "display": "hydrogen"
+  },
+  {
+   "w": "made",
+   "start": 48.106,
+   "end": 48.422,
+   "display": "made."
+  },
+  {
+   "w": "So",
+   "start": 48.838,
+   "end": 48.965,
+   "display": "So"
+  },
+  {
+   "w": "it's",
+   "start": 48.965,
+   "end": 49.066,
+   "display": "it's"
+  },
+  {
+   "w": "not",
+   "start": 49.078,
+   "end": 49.268,
+   "display": "not"
+  },
+  {
+   "w": "one",
+   "start": 49.28,
+   "end": 49.47,
+   "display": "one"
+  },
+  {
+   "w": "winner",
+   "start": 49.482,
+   "end": 49.836,
+   "display": "winner."
+  },
+  {
+   "w": "Panels",
+   "start": 50.24,
+   "end": 50.619,
+   "display": "Panels"
+  },
+  {
+   "w": "and",
+   "start": 50.619,
+   "end": 50.682,
+   "display": "and"
+  },
+  {
+   "w": "turbines",
+   "start": 50.682,
+   "end": 51.275,
+   "display": "turbines"
+  },
+  {
+   "w": "for",
+   "start": 51.275,
+   "end": 51.414,
+   "display": "for"
+  },
+  {
+   "w": "cheap",
+   "start": 51.414,
+   "end": 51.742,
+   "display": "cheap"
+  },
+  {
+   "w": "power",
+   "start": 51.742,
+   "end": 52.235,
+   "display": "power,"
+  },
+  {
+   "w": "batteries",
+   "start": 52.513,
+   "end": 52.955,
+   "display": "batteries"
+  },
+  {
+   "w": "for",
+   "start": 52.955,
+   "end": 53.157,
+   "display": "for"
+  },
+  {
+   "w": "hours",
+   "start": 53.245,
+   "end": 53.8,
+   "display": "hours,"
+  },
+  {
+   "w": "hydrogen",
+   "start": 54.028,
+   "end": 54.495,
+   "display": "hydrogen"
+  },
+  {
+   "w": "for",
+   "start": 54.508,
+   "end": 54.583,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 54.583,
+   "end": 54.621,
+   "display": "the"
+  },
+  {
+   "w": "hard",
+   "start": 54.634,
+   "end": 54.912,
+   "display": "hard"
+  },
+  {
+   "w": "jobs",
+   "start": 54.912,
+   "end": 55.455,
+   "display": "jobs."
+  },
+  {
+   "w": "At",
+   "start": 55.859,
+   "end": 55.934,
+   "display": "At"
+  },
+  {
+   "w": "home",
+   "start": 55.934,
+   "end": 56.326,
+   "display": "home,"
+  },
+  {
+   "w": "check",
+   "start": 56.591,
+   "end": 56.78,
+   "display": "check"
+  },
+  {
+   "w": "your",
+   "start": 56.78,
+   "end": 56.881,
+   "display": "your"
+  },
+  {
+   "w": "bill",
+   "start": 56.881,
+   "end": 57.21,
+   "display": "bill."
+  },
+  {
+   "w": "Know",
+   "start": 57.614,
+   "end": 57.74,
+   "display": "Know"
+  },
+  {
+   "w": "what",
+   "start": 57.74,
+   "end": 57.854,
+   "display": "what"
+  },
+  {
+   "w": "you",
+   "start": 57.854,
+   "end": 57.955,
+   "display": "you"
+  },
+  {
+   "w": "pay",
+   "start": 57.955,
+   "end": 58.194,
+   "display": "pay"
+  },
+  {
+   "w": "per",
+   "start": 58.207,
+   "end": 58.396,
+   "display": "per"
+  },
+  {
+   "w": "unit",
+   "start": 58.396,
+   "end": 58.8,
+   "display": "unit"
+  },
+  {
+   "w": "before",
+   "start": 58.813,
+   "end": 59.293,
+   "display": "before"
+  },
+  {
+   "w": "anyone",
+   "start": 59.356,
+   "end": 59.785,
+   "display": "anyone"
+  },
+  {
+   "w": "sells",
+   "start": 59.785,
+   "end": 60.139,
+   "display": "sells"
+  },
+  {
+   "w": "you",
+   "start": 60.139,
+   "end": 60.215,
+   "display": "you"
+  },
+  {
+   "w": "panels",
+   "start": 60.227,
+   "end": 60.884,
+   "display": "panels."
+  },
+  {
+   "w": "Which",
+   "start": 61.288,
+   "end": 61.389,
+   "display": "Which"
+  },
+  {
+   "w": "would",
+   "start": 61.401,
+   "end": 61.528,
+   "display": "would"
+  },
+  {
+   "w": "power",
+   "start": 61.54,
+   "end": 61.818,
+   "display": "power"
+  },
+  {
+   "w": "your",
+   "start": 61.818,
+   "end": 61.919,
+   "display": "your"
+  },
+  {
+   "w": "home",
+   "start": 61.932,
+   "end": 62.21,
+   "display": "home?"
+  },
+  {
+   "w": "Follow",
+   "start": 62.664,
+   "end": 62.891,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 62.891,
+   "end": 63.005,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 63.005,
+   "end": 63.068,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 63.068,
+   "end": 63.396,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 63.396,
+   "end": 63.8,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 63.8,
+   "end": 64.141,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 64.154,
+   "end": 64.432,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 64.432,
+   "end": 64.672,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   5.164
+  ],
+  [
+   5.164,
+   10.101
+  ],
+  [
+   10.101,
+   16.654
+  ],
+  [
+   16.654,
+   19.621
+  ],
+  [
+   19.621,
+   25.442
+  ],
+  [
+   25.442,
+   30.568
+  ],
+  [
+   30.568,
+   37.323
+  ],
+  [
+   37.323,
+   43.674
+  ],
+  [
+   43.674,
+   48.838
+  ],
+  [
+   48.838,
+   55.859
+  ],
+  [
+   55.859,
+   61.288
+  ],
+  [
+   61.288,
+   65.272
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}
