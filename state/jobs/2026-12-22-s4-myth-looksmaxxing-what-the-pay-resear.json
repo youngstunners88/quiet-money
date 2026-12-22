@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s4-myth-looksmaxxing-what-the-pay-resear",
+  "pillar": "myth",
+  "topic": "Looksmaxxing: What The Pay Research Really Says About Looks",
+  "day": "2026-12-22",
+  "slot": 4,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:19Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:19Z",
+      "seconds": 67.212,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T11:49:49Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T11:56:22Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T11:56:22Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T11:56:22Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s4-myth-looksmaxxing-what-the-pay-resear/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s4-myth-looksmaxxing-what-the-pay-resear/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Sun, Wind And Hydrogen: Where Power Is Really Going",
+  "hook_text": "SUN. WIND. HYDROGEN.",
+  "beats": [
+    {
+      "say": "Power from sunlight now costs about ninety percent less than it did in twenty ten.",
+      "callout": "DOWN ABOUT 90%",
+      "visual": "an endless desert solar farm seen from very high, one tiny maintenance truck, long golden shadows"
+    },
+    {
+      "say": "That's for big solar farms. Wind on land fell about seventy percent.",
+      "callout": "WIND DOWN 71%",
+      "visual": "giant wind turbines rising out of morning fog, a person as a tiny dot at the base"
+    },
+    {
+      "say": "Together, wind and solar made about one sixth of the world's electricity in twenty twenty five.",
+      "callout": "17% OF POWER",
+      "visual": "a night view of a city grid from orbit style altitude, glowing lines"
+    },
+    {
+      "say": "Ten years earlier it was about one twentieth.",
+      "callout": "FROM 5%",
+      "visual": "a single old windmill on an empty hill under a heavy storm sky"
+    },
+    {
+      "say": "The catch is timing. The sun sets exactly when people come home and switch everything on.",
+      "callout": "THE TIMING PROBLEM",
+      "visual": "a suburban street at dusk, windows lighting up one by one as the sun drops behind rooftop panels"
+    },
+    {
+      "say": "Batteries help. Their costs have dropped fast, and they give back most of what goes in.",
+      "callout": "BATTERIES",
+      "visual": "a long row of white grid battery containers beside a solar field under lightning"
+    },
+    {
+      "say": "Then there's hydrogen. A fuel cell turns hydrogen and oxygen into electricity, leaving water.",
+      "callout": "LEAVES WATER",
+      "visual": "extreme macro of clear water droplets falling from a polished metal pipe, industrial light"
+    },
+    {
+      "say": "But making clean hydrogen with power, then turning it back, can lose more than half the energy.",
+      "callout": "LOSES OVER HALF",
+      "visual": "a bucket with holes pouring water in a dark workshop, hard side light"
+    },
+    {
+      "say": "And clean hydrogen is still only around one percent of all hydrogen made.",
+      "callout": "ABOUT 1%",
+      "visual": "a vast refinery at night with one small green-lit tank among countless dark stacks"
+    },
+    {
+      "say": "So it's not one winner. Panels and turbines for cheap power, batteries for hours, hydrogen for the hard jobs.",
+      "callout": "THREE TOOLS",
+      "visual": "a coastline with turbines, rooftop panels and a harbor with one large ship at sunrise, wide"
+    },
+    {
+      "say": "At home, check your bill. Know what you pay per unit before anyone sells you panels.",
+      "callout": "CHECK YOUR BILL",
+      "visual": "hands holding a folded utility bill seen from behind at a kitchen table, single lamp"
+    },
+    {
+      "say": "Which would power your home? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a small house with a glowing window under a huge starry sky, a turbine on the far hill"
+    }
+  ],
+  "caption": "Which one would power your home?\n\n#solar #wind #hydrogen #energy #money",
+  "description": "Sources: IEA Global Energy Review 2026; IRENA Renewable Power Generation Costs 2025; IEA Global Hydrogen Review 2026; Oxford Institute for Energy Studies; Paul Scherrer Institute.",
+  "hashtags": [
+    "#solar",
+    "#wind",
+    "#hydrogen",
+    "#energy",
+    "#money"
+  ],
+  "first_comment": "Would you put panels on your roof?",
+  "facts": [
+    {
+      "claim": "Wind and solar made 17% of world electricity in 2025, up from about 5% a decade before",
+      "basis": "IEA Global Energy Review 2026"
+    },
+    {
+      "claim": "Utility solar power cost per unit fell 89% from 2010 to 2025; onshore wind 71%",
+      "basis": "IRENA"
+    },
+    {
+      "claim": "Low-emissions hydrogen is only around 1% of hydrogen production",
+      "basis": "IEA Global Hydrogen Review 2026"
+    },
+    {
+      "claim": "Power to hydrogen and back returns about 27 to 48% with fuel cells; lithium batteries about 85 to 95%",
+      "basis": "OIES ET48; PSI"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": "epic aerial landscape photography, golden hour and storm skies, huge scale contrast"
+}

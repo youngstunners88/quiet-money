@@ -5,7 +5,7 @@
     {
       "say": "Bitcoin has been declared finished again and again. Here is what the chart actually shows. This is not financial advice.",
       "callout": "",
-      "visual": "title on navy grid",
+      "visual": "the whole price line as a night mountain ridge while red crosses stamp down on it",
       "scene": {
         "type": "phrase",
         "lines": [
@@ -20,7 +20,7 @@
     {
       "say": "Early in twenty fifteen, one coin cost about two hundred and ten dollars.",
       "callout": "$210",
-      "visual": "",
+      "visual": "a walker with a lantern starts at the 210 dollar post in the dark",
       "scene": {
         "type": "stat",
         "value": "$210",
@@ -31,7 +31,7 @@
     {
       "say": "By late twenty seventeen it was about nineteen thousand. A year later, about three thousand.",
       "callout": "",
-      "visual": "",
+      "visual": "the walker climbs the ridge to 19 thousand then drops to 3 thousand",
       "scene": {
         "type": "bars",
         "items": [
@@ -53,7 +53,7 @@
     {
       "say": "That is a fall of more than eighty percent.",
       "callout": "DOWN 83%",
-      "visual": "",
+      "visual": "the sky turns red over the fall with minus 83 percent above the walker",
       "scene": {
         "type": "ring",
         "percent": 83,
@@ -65,7 +65,7 @@
     {
       "say": "Twenty twenty one, about sixty seven thousand. Twenty twenty two, about sixteen thousand.",
       "callout": "",
-      "visual": "",
+      "visual": "the walker climbs to 67 thousand and falls again to 16 thousand",
       "scene": {
         "type": "bars",
         "items": [
@@ -87,7 +87,7 @@
     {
       "say": "October twenty twenty five, about one hundred twenty five thousand. Today, about forty six thousand.",
       "callout": "",
-      "visual": "",
+      "visual": "the climb to 125 thousand, then down to today at 46 thousand",
       "scene": {
         "type": "bars",
         "items": [
@@ -109,7 +109,7 @@
     {
       "say": "Now the technical analysis. Look at the lows, not the headlines.",
       "callout": "LOOK AT THE LOWS",
-      "visual": "",
+      "visual": "the camera pulls back to the whole ridge and the three lows light up",
       "scene": {
         "type": "phrase",
         "lines": [
@@ -124,7 +124,7 @@
     {
       "say": "Two hundred. Three thousand. Sixteen thousand. So far, each cycle's low sat far above the one before.",
       "callout": "HIGHER LOWS",
-      "visual": "",
+      "visual": "the three lows glow green one by one and a dashed line joins them",
       "scene": {
         "type": "timeline",
         "events": [
@@ -149,8 +149,8 @@
     },
     {
       "say": "Chart readers call that higher lows. It is a pattern in the past, not a law about the future.",
-      "callout": "PAST, NOT PROMISE",
-      "visual": "",
+      "callout": "",
+      "visual": "the dashed line stays inside the past, labelled a pattern not a promise",
       "scene": {
         "type": "catch",
         "lines": [
@@ -162,7 +162,7 @@
     {
       "say": "Nobody knows where this cycle bottoms. It may already be in, or it may be far lower.",
       "callout": "NOBODY KNOWS",
-      "visual": "",
+      "visual": "fog hides the way ahead with nine dotted paths and one question mark",
       "scene": {
         "type": "versus",
         "left": {
@@ -178,7 +178,7 @@
     {
       "say": "So the honest headline is this. Up over many years, with falls that would test anyone.",
       "callout": "UP, WITH FALLS",
-      "visual": "",
+      "visual": "the whole ridge again with every fall drawn in red",
       "scene": {
         "type": "phrase",
         "lines": [
@@ -193,7 +193,7 @@
     {
       "say": "Again, not financial advice. Which fall would have shaken you out? Follow for the money rules nobody taught you.",
       "callout": "",
-      "visual": "",
+      "visual": "the three falls marked minus 83, 77 and 63 percent with a question",
       "scene": {
         "type": "end",
         "text": "WOULD YOU HAVE HELD?"

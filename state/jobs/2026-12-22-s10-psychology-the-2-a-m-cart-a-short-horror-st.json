@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s10-psychology-the-2-a-m-cart-a-short-horror-st",
+  "pillar": "psychology",
+  "topic": "The 2 A.M. Cart: A Short Horror Story About Your Money",
+  "day": "2026-12-22",
+  "slot": 10,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:22Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:22Z",
+      "seconds": 62.299,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T12:27:15Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T12:31:53Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T12:31:53Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T12:31:53Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s10-psychology-the-2-a-m-cart-a-short-horror-st/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s10-psychology-the-2-a-m-cart-a-short-horror-st/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s5-playbook-your-phone-is-a-shop-or-a-slot-m",
+  "pillar": "playbook",
+  "topic": "Your Phone Is A Shop Or A Slot Machine",
+  "day": "2026-12-22",
+  "slot": 5,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:20Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:20Z",
+      "seconds": 63.48,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T11:36:49Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T11:41:31Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T11:41:31Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T11:41:31Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s5-playbook-your-phone-is-a-shop-or-a-slot-m/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s5-playbook-your-phone-is-a-shop-or-a-slot-m/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 93,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

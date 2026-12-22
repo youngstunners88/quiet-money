@@ -1,0 +1,92 @@
+{
+  "title": "Lifestyle Creep: Watch A Raise Disappear",
+  "hook_text": "WHERE DID THE RAISE GO?",
+  "beats": [
+    {
+      "say": "Meet Sam. Sam just got a raise of four hundred dollars a month.",
+      "callout": "",
+      "visual": "STICK: Sam jumps with a paper in hand, gold burst behind"
+    },
+    {
+      "say": "That's four thousand eight hundred a year. Sam feels rich for about a week, and tells everyone at work.",
+      "callout": "$4,800",
+      "visual": "STICK: Sam wears a tiny crown, sunglasses"
+    },
+    {
+      "say": "Then a nicer phone plan sneaks in, because why not. A hundred and twenty a month.",
+      "callout": "-$120",
+      "visual": "STICK: a phone with legs climbs onto Sam's back"
+    },
+    {
+      "say": "Two more streaming apps and a delivery habit on busy nights. That is another ninety.",
+      "callout": "-$90",
+      "visual": "STICK: a pile of screens and a pizza box join the load"
+    },
+    {
+      "say": "A newer car with a payment just a little bigger than the old one. A hundred and ten.",
+      "callout": "-$110",
+      "visual": "STICK: a small car sits on top of the stack, Sam's knees bend"
+    },
+    {
+      "say": "And nicer lunches, because Sam earned it. Eighty.",
+      "callout": "-$80",
+      "visual": "STICK: a sandwich with a bow tie hops on, Sam wobbles"
+    },
+    {
+      "say": "Add it up. Four hundred. The raise is gone, and it never felt like spending.",
+      "callout": "$0 LEFT",
+      "visual": "STICK: Sam flattened under the tower, one hand waving"
+    },
+    {
+      "say": "This is called lifestyle creep. Your costs quietly climb to meet your pay, one small yes at a time.",
+      "callout": "LIFESTYLE CREEP",
+      "visual": "STICK: two staircases, pay and costs, climbing side by side"
+    },
+    {
+      "say": "The fix is boring. On raise day, send half of it to savings automatically, before you ever see it.",
+      "callout": "HALF FIRST",
+      "visual": "STICK: Sam splits a coin in two, one half into a jar with a lock"
+    },
+    {
+      "say": "Two hundred a month, five years, is twelve thousand dollars, even with no growth at all.",
+      "callout": "$12,000",
+      "visual": "STICK: the jar grows taller than Sam, Sam looks up"
+    },
+    {
+      "say": "Enjoy the other half without guilt. You planned it.",
+      "callout": "THE OTHER HALF",
+      "visual": "STICK: Sam eating the bow tie sandwich happily, relaxed in a chair"
+    },
+    {
+      "say": "What did your last raise turn into? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "STICK: Sam points at the viewer, question mark drawn in gold"
+    }
+  ],
+  "caption": "What did your last raise turn into?\n\n#money #raise #budgeting #lifestylecreep #habits",
+  "description": "Illustrative arithmetic on a made-up raise. Education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#raise",
+    "#budgeting",
+    "#lifestylecreep",
+    "#habits"
+  ],
+  "first_comment": "What did your last raise buy?",
+  "facts": [
+    {
+      "claim": "$400 a month is $4,800 a year",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Half of $400 is $200; $200 x 60 months = $12,000 with no growth assumed",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Illustrative upgrades 120 + 90 + 110 + 80 = 400",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology"
+}

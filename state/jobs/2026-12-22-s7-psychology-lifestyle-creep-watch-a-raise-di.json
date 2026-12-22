@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s7-psychology-lifestyle-creep-watch-a-raise-di",
+  "pillar": "psychology",
+  "topic": "Lifestyle Creep: Watch A Raise Disappear",
+  "day": "2026-12-22",
+  "slot": 7,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:21Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:21Z",
+      "seconds": 63.745,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T11:42:20Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T11:46:06Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T11:46:06Z",
+      "score": 97
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T11:46:06Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s7-psychology-lifestyle-creep-watch-a-raise-di/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s7-psychology-lifestyle-creep-watch-a-raise-di/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 97,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

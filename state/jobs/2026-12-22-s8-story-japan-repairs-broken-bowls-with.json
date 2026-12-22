@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s8-story-japan-repairs-broken-bowls-with",
+  "pillar": "story",
+  "topic": "Japan Repairs Broken Bowls With Gold. Your Stuff Can Come Back Too",
+  "day": "2026-12-22",
+  "slot": 8,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:21Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:21Z",
+      "seconds": 63.298,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T12:35:13Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T12:39:01Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T12:39:01Z",
+      "score": 92
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T12:39:01Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s8-story-japan-repairs-broken-bowls-with/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s8-story-japan-repairs-broken-bowls-with/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 92,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}
