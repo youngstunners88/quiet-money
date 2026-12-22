@@ -1,0 +1,201 @@
+{
+  "title": "What Your Hour Is Actually Worth",
+  "hook_text": "YOUR $20 ISN'T $20",
+  "beats": [
+    {
+      "say": "You earn twenty dollars an hour. Except you really don't, and the math takes one minute.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "stat",
+        "value": "$20",
+        "label": "AN HOUR?",
+        "word": "twenty"
+      }
+    },
+    {
+      "say": "Say you work forty hours. That's eight hundred a week on paper.",
+      "callout": "$800",
+      "visual": "",
+      "scene": {
+        "type": "stat",
+        "value": "40H",
+        "label": "PAID",
+        "word": "forty",
+        "value2": "$800",
+        "label2": "A WEEK",
+        "word2": "eight"
+      }
+    },
+    {
+      "say": "Now add the hours your job takes but never pays. Commuting, getting ready, answering messages.",
+      "callout": "UNPAID HOURS",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "COMMUTE",
+          "GET READY",
+          "MESSAGES"
+        ],
+        "hl": []
+      }
+    },
+    {
+      "say": "Call it ten more hours a week.",
+      "callout": "+10 HOURS",
+      "visual": "",
+      "scene": {
+        "type": "bars",
+        "items": [
+          {
+            "label": "PAID HOURS",
+            "value": 40,
+            "text": "40",
+            "word": "ten"
+          },
+          {
+            "label": "REAL HOURS",
+            "value": 50,
+            "text": "50",
+            "word": "week"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Then subtract what work costs you. Fuel, lunches, work clothes. Say eighty dollars.",
+      "callout": "-$80",
+      "visual": "",
+      "scene": {
+        "type": "stat",
+        "value": "-$80",
+        "label": "COSTS OF WORKING",
+        "word": "eighty"
+      }
+    },
+    {
+      "say": "Seven hundred and twenty dollars, divided by fifty hours.",
+      "callout": "$720 / 50H",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "$720",
+          "\u00f7 50 HOURS"
+        ],
+        "hl": [
+          "50"
+        ]
+      }
+    },
+    {
+      "say": "Your real number is fourteen dollars and forty cents.",
+      "callout": "$14.40",
+      "visual": "",
+      "scene": {
+        "type": "stat",
+        "value": "$14.40",
+        "label": "REAL HOUR",
+        "word": "fourteen"
+      }
+    },
+    {
+      "say": "Now price things in hours. A hundred and forty four dollar pair of shoes is ten hours of your life.",
+      "callout": "10 HOURS",
+      "visual": "",
+      "scene": {
+        "type": "versus",
+        "left": {
+          "label": "SHOES",
+          "sub": "$144"
+        },
+        "right": {
+          "label": "YOUR LIFE",
+          "sub": "10 HOURS"
+        }
+      }
+    },
+    {
+      "say": "Some things are worth every one of those ten hours. Others are not even close, and now you can tell.",
+      "callout": "WORTH IT?",
+      "visual": "",
+      "scene": {
+        "type": "catch",
+        "lines": [
+          "WORTH TEN HOURS?"
+        ]
+      }
+    },
+    {
+      "say": "This idea comes from the book Your Money or Your Life. The numbers here are made up to show the math.",
+      "callout": "THE IDEA",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "YOUR MONEY",
+          "OR YOUR LIFE"
+        ],
+        "hl": [
+          "LIFE"
+        ]
+      }
+    },
+    {
+      "say": "Do yours tonight. Take your weekly pay, subtract what work costs you, then divide by every hour the job takes.",
+      "callout": "DO YOURS",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "PAY - COSTS",
+          "\u00f7 ALL HOURS"
+        ],
+        "hl": [
+          "ALL"
+        ]
+      }
+    },
+    {
+      "say": "Write the number somewhere you will see it. What did you get? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "end",
+        "text": "WHAT'S YOUR HOUR?"
+      }
+    }
+  ],
+  "caption": "Work out yours. What did you get?\n\n#money #wages #time #math #worklife",
+  "description": "Made-up example worker. Arithmetic only. Education, not financial advice.",
+  "hashtags": [
+    "#money",
+    "#wages",
+    "#time",
+    "#math",
+    "#worklife"
+  ],
+  "first_comment": "What is your real hourly number?",
+  "facts": [
+    {
+      "claim": "40 hours at $20 = $800",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "$800 minus $80 work costs = $720; 40+10 = 50 hours; 720/50 = $14.40",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "$144 / $14.40 = 10 hours",
+      "basis": "arithmetic"
+    },
+    {
+      "claim": "Concept from Vicki Robin and Joe Dominguez, Your Money or Your Life",
+      "basis": "book"
+    }
+  ],
+  "source": "human",
+  "pillar": "math",
+  "look": "explainer"
+}

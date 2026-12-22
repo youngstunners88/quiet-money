@@ -1,0 +1,230 @@
+{
+  "title": "Bitcoin Since 2009: Up Over Time, Brutal In Between",
+  "hook_text": "UP OVER TIME. NOT IN A LINE.",
+  "beats": [
+    {
+      "say": "Bitcoin has been declared finished again and again. Here is what the chart actually shows. This is not financial advice.",
+      "callout": "",
+      "visual": "title on navy grid",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "BITCOIN",
+          "THE CHART"
+        ],
+        "hl": [
+          "CHART"
+        ]
+      }
+    },
+    {
+      "say": "Early in twenty fifteen, one coin cost about two hundred and ten dollars.",
+      "callout": "$210",
+      "visual": "",
+      "scene": {
+        "type": "stat",
+        "value": "$210",
+        "label": "JAN 2015",
+        "word": "two"
+      }
+    },
+    {
+      "say": "By late twenty seventeen it was about nineteen thousand. A year later, about three thousand.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "bars",
+        "items": [
+          {
+            "label": "DEC 2017",
+            "value": 19424,
+            "text": "$19.4K",
+            "word": "nineteen"
+          },
+          {
+            "label": "DEC 2018",
+            "value": 3216,
+            "text": "$3.2K",
+            "word": "three"
+          }
+        ]
+      }
+    },
+    {
+      "say": "That is a fall of more than eighty percent.",
+      "callout": "DOWN 83%",
+      "visual": "",
+      "scene": {
+        "type": "ring",
+        "percent": 83,
+        "text": "-83%",
+        "label": "2017 TO 2018",
+        "word": "eighty"
+      }
+    },
+    {
+      "say": "Twenty twenty one, about sixty seven thousand. Twenty twenty two, about sixteen thousand.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "bars",
+        "items": [
+          {
+            "label": "NOV 2021",
+            "value": 67539,
+            "text": "$67.5K",
+            "word": "sixty"
+          },
+          {
+            "label": "NOV 2022",
+            "value": 15794,
+            "text": "$15.8K",
+            "word": "sixteen"
+          }
+        ]
+      }
+    },
+    {
+      "say": "October twenty twenty five, about one hundred twenty five thousand. Today, about forty six thousand.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "bars",
+        "items": [
+          {
+            "label": "OCT 2025",
+            "value": 124740,
+            "text": "$125K",
+            "word": "twenty"
+          },
+          {
+            "label": "DEC 2026",
+            "value": 45725,
+            "text": "$46K",
+            "word": "forty"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Now the technical analysis. Look at the lows, not the headlines.",
+      "callout": "LOOK AT THE LOWS",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "LOOK AT",
+          "THE LOWS"
+        ],
+        "hl": [
+          "LOWS"
+        ]
+      }
+    },
+    {
+      "say": "Two hundred. Three thousand. Sixteen thousand. So far, each cycle's low sat far above the one before.",
+      "callout": "HIGHER LOWS",
+      "visual": "",
+      "scene": {
+        "type": "timeline",
+        "events": [
+          {
+            "year": "2015",
+            "label": "$210",
+            "word": "two"
+          },
+          {
+            "year": "2018",
+            "label": "$3.2K",
+            "word": "three"
+          },
+          {
+            "year": "2022",
+            "label": "$15.8K",
+            "word": "sixteen"
+          }
+        ],
+        "active": 2
+      }
+    },
+    {
+      "say": "Chart readers call that higher lows. It is a pattern in the past, not a law about the future.",
+      "callout": "PAST, NOT PROMISE",
+      "visual": "",
+      "scene": {
+        "type": "catch",
+        "lines": [
+          "A PATTERN",
+          "IS NOT A PROMISE"
+        ]
+      }
+    },
+    {
+      "say": "Nobody knows where this cycle bottoms. It may already be in, or it may be far lower.",
+      "callout": "NOBODY KNOWS",
+      "visual": "",
+      "scene": {
+        "type": "versus",
+        "left": {
+          "label": "BOTTOM IN?",
+          "sub": "MAYBE"
+        },
+        "right": {
+          "label": "LOWER?",
+          "sub": "ALSO MAYBE"
+        }
+      }
+    },
+    {
+      "say": "So the honest headline is this. Up over many years, with falls that would test anyone.",
+      "callout": "UP, WITH FALLS",
+      "visual": "",
+      "scene": {
+        "type": "phrase",
+        "lines": [
+          "UP OVER YEARS",
+          "BRUTAL IN BETWEEN"
+        ],
+        "hl": [
+          "BRUTAL"
+        ]
+      }
+    },
+    {
+      "say": "Again, not financial advice. Which fall would have shaken you out? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "",
+      "scene": {
+        "type": "end",
+        "text": "WOULD YOU HAVE HELD?"
+      }
+    }
+  ],
+  "caption": "Which drawdown would have shaken you out?\n\n#bitcoin #charts #technicalanalysis #money #investing",
+  "description": "Price history from CoinGecko (00:00 UTC snapshots), checked 22 December 2026. Past prices do not predict future prices. This is not financial advice.",
+  "hashtags": [
+    "#bitcoin",
+    "#charts",
+    "#technicalanalysis",
+    "#money",
+    "#investing"
+  ],
+  "first_comment": "Did you know it had fallen this far before?",
+  "facts": [
+    {
+      "claim": "About $210 on 15 Jan 2015; $19,424 on 17 Dec 2017; $3,216 on 16 Dec 2018",
+      "basis": "CoinGecko history"
+    },
+    {
+      "claim": "$67,539 on 9 Nov 2021; $15,794 on 22 Nov 2022; $124,740 on 7 Oct 2025; about $45,700 on 22 Dec 2026",
+      "basis": "CoinGecko history and markets"
+    },
+    {
+      "claim": "2017->2018 fall about 83%, 2021->2022 about 77%, 2025->Dec 2026 about 63% (from those snapshots)",
+      "basis": "arithmetic"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth",
+  "look": "explainer"
+}
