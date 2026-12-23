@@ -6,6 +6,8 @@
 //   CDP=http://127.0.0.1:9222 + FLOW_OWN_BROWSER=1   the owner's own Chrome started with --remote-debugging-port (free); the driver opens
 //                           its own tab, closes only that tab, and never closes the owner's browser
 //   FLOW_PROFILE_DIR=/path  a local Chromium profile signed in once with --login (free); FLOW_HEADLESS=0 shows the window
+// FLOW_PROJECT=https://...  today's Flow project: it is reopened, never replaced (owner: one project a day). Without it one new project is
+//                           opened and its address printed as {"project": url} ("" when Flow shows none), so the caller can pass it next time.
 // ROWS.json: [{"key": "s1b01", "prompt": "..."}]. One prompt at a time, so each new image belongs to exactly one key (no order guessing).
 // Prints one JSON line per key ({"key", "file"} or {"key", "error"}) and a final {"done": true}. Stops at once, writing {"fatal": ...},
 // when Google shows a sign-in page or the generate cost is anything but 0 credits. Never types a password, never opens a credits page.
@@ -57,6 +59,37 @@ async function login() {
   await done();
 }
 
+const projectUrl = (u) => {                                         // a Flow page that carries a project id, not Flow's home page
+  try {
+    const { protocol, hostname, pathname } = new URL(u);
+    return protocol === 'https:' && ['labs.google', 'flow.google.com', 'flow.google'].includes(hostname) && /\/[\w-]*\d[\w-]{7,}(\/|$)/.test(pathname);
+  } catch (e) { return false; }
+};
+
+async function openProject(pg) {
+  const today = process.env.FLOW_PROJECT || '';
+  const ready = () => pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 90000 });
+  if (today) {
+    if (!projectUrl(today)) return `project address not valid: ${today.slice(0, 60)}`;
+    await pg.goto(today, { timeout: 60000 });
+    await pg.waitForTimeout(4000);
+    if (/accounts\.google\.com/.test(pg.url())) return 'signed-out';
+    const id = (u) => new URL(u).pathname.replace(/\/$/, '').split('/').pop();
+    try { await ready(); } catch (e) { return "project did not open (today's Flow project)"; }
+    return id(pg.url()) === id(today) ? null : "project did not open (Flow went to another page)";
+  }
+  await pg.goto(FLOW, { timeout: 60000 });
+  await pg.waitForTimeout(4000);
+  if (/accounts\.google\.com/.test(pg.url())) return 'signed-out';
+  const start = pg.getByText('New project', { exact: true }).first();
+  try { await start.waitFor({ timeout: 30000 }); } catch (e) { return 'signed-out (no New project button)'; }
+  await start.click();
+  await ready();
+  for (let i = 0; i < 20 && !projectUrl(pg.url()); i++) await pg.waitForTimeout(500);
+  out({ project: projectUrl(pg.url()) ? pg.url().split(/[?#]/)[0] : '' });
+  return null;
+}
+
 async function stills() {
   const rows = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
   const dir = process.argv[3];
@@ -68,13 +101,8 @@ async function stills() {
 async function drive(rows, dir, ctx, pg) {
   const stop = async (fatal) => { out({ fatal }); };
   await pg.setViewportSize({ width: 1400, height: 900 });
-  await pg.goto(FLOW, { timeout: 60000 });
-  await pg.waitForTimeout(4000);
-  if (/accounts\.google\.com/.test(pg.url())) return stop('signed-out');
-  const start = pg.getByText('New project', { exact: true }).first();
-  try { await start.waitFor({ timeout: 30000 }); } catch (e) { return stop('signed-out (no New project button)'); }
-  await start.click();
-  await pg.getByRole('button', { name: 'Start generation' }).waitFor({ timeout: 90000 });
+  const blocked = await openProject(pg);
+  if (blocked) return stop(blocked);
   // The cookie banner covers the settings chip: decline it (no non-essential cookies).
   const noThanks = pg.locator('#glue-cookie-notification-bar-1').getByRole('button', { name: 'No thanks' });
   if (await noThanks.isVisible().catch(() => false)) { await noThanks.click().catch(() => {}); await pg.waitForTimeout(800); }
@@ -128,4 +156,5 @@ async function drive(rows, dir, ctx, pg) {
 }
 
 (process.argv[2] === '--login' ? login() : stills())
+  .then(() => process.exit(0))                                          // a connection to the owner's own Chrome would keep node alive until the timeout
   .catch((e) => { out({ fatal: String(e.message || e).slice(0, 200) }); process.exit(1); });
