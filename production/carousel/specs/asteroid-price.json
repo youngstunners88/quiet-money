@@ -1,0 +1,121 @@
+{
+  "id": "asteroid-price",
+  "slot": 314,
+  "date": "2026-12-23",
+  "pillar": "price is not money until someone pays it",
+  "look_pack": "desert-golden-hour",
+  "look": "epic photoreal golden hour, warm raking sunlight on polished metal, long shadows, fine dust in the air, black starry sky, monumental scale",
+  "research": "channel/research/2026-12-23-carousel-batch6-space.md",
+  "hook_question": "What is something worth if nobody can buy it?",
+  "caption_lines": [
+    "One asteroid's metal has been given a headline value of $10,000 quadrillion.",
+    "The scientist behind the estimate says bringing that much home would collapse the price.",
+    "A price only becomes money when someone can pay it."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#space",
+    "#asteroid",
+    "#economics",
+    "#money"
+  ],
+  "slides": [
+    {
+      "subject": "a colossal asteroid of cratered shining metal and gold hanging above a tiny city skyline at sunset",
+      "mode": "word",
+      "text": "$10,000 QUADRILLION",
+      "pos": "top",
+      "sub": "the headline value put on the metal in one asteroid",
+      "variants": 2,
+      "pick": "a"
+    },
+    {
+      "subject": "two astronauts with mirrored visors standing on hills of gleaming metal on an asteroid, one with arms thrown wide in joy",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "We're all rich!",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.38,
+            0.4
+          ]
+        },
+        {
+          "text": "Who's buying?",
+          "at": [
+            0.45,
+            0.25
+          ],
+          "tail": [
+            0.74,
+            0.42
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "an avalanche of shining metal ingots pouring from the sky and burying a whole marketplace up to the rooftops, no people",
+      "mode": "word",
+      "text": "CRASH",
+      "pos": "top",
+      "sub": "Bring that much metal home and its price would collapse"
+    },
+    {
+      "subject": "the surface of a metal asteroid like frozen golden waves, a tiny astronaut walking alone across it, a small distant sun",
+      "mode": "none"
+    },
+    {
+      "subject": "an asteroid split open in cross section, half dull grey rock, half glittering metal, floating in space",
+      "mode": "word",
+      "text": "HALF ROCK?",
+      "pos": "top",
+      "sub": "It may be only 30 to 60% metal by volume. Nobody has been there yet."
+    },
+    {
+      "subject": "an astronaut with a mirrored visor sitting on a huge heap of metal nuggets beside an empty market stall on an asteroid",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "What's it worth today?",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "text": "Nothing you can spend.",
+          "at": [
+            0.1,
+            0.29
+          ],
+          "tail": [
+            0.75,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a single empty auction chair facing a giant gleaming asteroid on a stage, an empty theatre in golden light",
+      "mode": "word",
+      "text": "NO BUYER",
+      "pos": "top",
+      "sub": "A price only counts when someone can pay it. That goes for anything you own."
+    },
+    {
+      "subject": "a small space probe with wide solar panels gliding toward a glowing metal asteroid in golden light",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

@@ -247,7 +247,9 @@ def film09(c, t, V):
 
 try: from drawn2 import FILMS2
 except ImportError: FILMS2 = {}
-FILMS = {2: film02, 9: film09, **FILMS2}
+try: from drawn3 import FILMS3
+except ImportError: FILMS3 = {}
+FILMS = {2: film02, 9: film09, **FILMS2, **FILMS3}
 INTRO_CLEAR = 3.2
 
 

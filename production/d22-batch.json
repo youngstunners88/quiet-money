@@ -390,6 +390,15 @@
      "prompt": "a phone face down on a sunlit table, a cup of coffee, quiet. moody psychological thriller film still, deep shadows, teal and amber, anamorphic feel, vertical 9:16 composition, no text, no letters, no numbers, no watermark"
     }
    ]
+  },
+  {
+   "file_stem": "14",
+   "script": "script-lab/fixed/d22-14.json",
+   "pillar": "myth",
+   "slot": 14,
+   "lane": "code-drawn (replaces 04)",
+   "title": "Same Work, Bigger Offer: What A Pay Experiment Found",
+   "words": 176
   }
  ]
 }

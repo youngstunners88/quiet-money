@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-23-s14-myth-same-work-bigger-offer-what-a-pa",
+  "pillar": "myth",
+  "topic": "Same Work, Bigger Offer: What A Pay Experiment Found",
+  "day": "2026-12-23",
+  "slot": 14,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-23T05:28:38Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-23T05:28:38Z",
+      "seconds": 62.418,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-23T05:30:42Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-23T05:34:18Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-23T05:34:18Z",
+      "score": 95
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-23T05:34:18Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-23/2026-12-23-s14-myth-same-work-bigger-offer-what-a-pa/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-23/2026-12-23-s14-myth-same-work-bigger-offer-what-a-pa/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 95,
+    "passed": true
+  },
+  "cost": {},
+  "notes": [
+    "held for review: visual_prompts",
+    "restarted from held"
+  ]
+}

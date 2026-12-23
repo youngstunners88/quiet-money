@@ -1,0 +1,121 @@
+{
+  "id": "voyager-patience",
+  "slot": 313,
+  "date": "2026-12-23",
+  "pillar": "small pushes over a long time",
+  "look_pack": "long-exposure-light",
+  "look": "long exposure light painting in deep space, ribbons of electric violet and cyan light, black void, crisp stars, breathtaking scale",
+  "research": "channel/research/2026-12-23-carousel-batch6-space.md",
+  "hook_question": "What could you leave alone for 49 years?",
+  "caption_lines": [
+    "On 18 November 2026, Voyager 1 reached one light-day from Earth: about 16.1 billion miles.",
+    "It was built to last 5 years. The planets it passed gave it extra speed along the way.",
+    "Slow and steady looks boring from up close. Look at it from far away."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#space",
+    "#voyager",
+    "#patience",
+    "#money"
+  ],
+  "slides": [
+    {
+      "subject": "a small lonely space probe with a white dish antenna trailing one endless ribbon of light back to a tiny blue dot far away",
+      "mode": "word",
+      "text": "ONE LIGHT-DAY",
+      "pos": "top",
+      "sub": "Voyager 1's distance from Earth on 18 November 2026",
+      "variants": 2,
+      "pick": "b"
+    },
+    {
+      "subject": "a small space probe with a dish antenna skimming past the gigantic banded planet jupiter, a bright curve of light bending around it",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "How big was its engine?",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.4,
+            0.45
+          ]
+        },
+        {
+          "text": "It borrowed the planets.",
+          "at": [
+            0.2,
+            0.29
+          ],
+          "tail": [
+            0.72,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "one ribbon of light swinging from planet to planet across space like a slingshot, growing brighter and thicker at every planet",
+      "mode": "word",
+      "text": "12 YEARS",
+      "pos": "top",
+      "sub": "to reach Neptune, not 30. For its twin, each planet passed added speed for the next."
+    },
+    {
+      "subject": "a small space probe with a dish antenna silhouetted in front of the immense glowing rings of saturn",
+      "mode": "none"
+    },
+    {
+      "subject": "an old space probe with a dish antenna covered in frost and tiny scars, one small warm light still glowing, drifting in total darkness",
+      "mode": "word",
+      "text": "5 YEARS",
+      "pos": "top",
+      "sub": "is how long it was built to last. It is still flying after 49."
+    },
+    {
+      "subject": "a tiny person seen from behind sitting on a hill at night beside a huge radio dish, star trails wheeling in circles overhead",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Nothing is happening.",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.4,
+            0.55
+          ]
+        },
+        {
+          "text": "Keep going.",
+          "at": [
+            0.42,
+            0.29
+          ],
+          "tail": [
+            0.35,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a staircase of glowing light steps climbing from the ground through clouds into a galaxy, each step larger than the last",
+      "mode": "word",
+      "text": "SMALL PUSHES",
+      "pos": "top",
+      "sub": "Savings can work that way too: interest earns interest if you leave it in."
+    },
+    {
+      "subject": "a golden disc floating among violet stars, light ribbons circling it",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

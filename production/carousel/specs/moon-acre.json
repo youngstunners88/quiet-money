@@ -1,0 +1,121 @@
+{
+  "id": "moon-acre",
+  "slot": 315,
+  "date": "2026-12-23",
+  "pillar": "a certificate is not ownership",
+  "look_pack": "clay-diorama",
+  "look": "handmade clay stop motion diorama, soft fingerprints in the clay, tiny props, studio light, deep black starry backdrop, playful and surreal",
+  "research": "channel/research/2026-12-23-carousel-batch6-space.md",
+  "hook_question": "Would you pay $24.99 for an acre of the Moon?",
+  "caption_lines": [
+    "A company has sold plots on the Moon since 1980, and by 2009 it said it had sold more than 2.5 million.",
+    "Legal experts say a 1967 space treaty means nobody can own it.",
+    "A claim is only as good as the law behind it."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#space",
+    "#moon",
+    "#property",
+    "#money"
+  ],
+  "slides": [
+    {
+      "subject": "a grey clay moon covered in tiny white picket fences and little garden plots, a small clay astronaut proudly standing on one plot",
+      "mode": "word",
+      "text": "$24.99",
+      "pos": "top",
+      "sub": "for an acre of the Moon",
+      "variants": 2,
+      "pick": "b"
+    },
+    {
+      "subject": "two clay astronauts with mirrored visors on the moon, one planting a blank flag, the other with hands on hips",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "I own the Moon!",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "text": "Says who?",
+          "at": [
+            0.5,
+            0.25
+          ],
+          "tail": [
+            0.72,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a grey clay moon seen from space completely divided into millions of tiny fenced squares like a patchwork quilt",
+      "mode": "word",
+      "text": "2.5 MILLION",
+      "pos": "top",
+      "sub": "plots sold by 2009, according to the seller"
+    },
+    {
+      "subject": "a clay astronaut mowing a tiny strip of green lawn on the grey moon, planet earth hanging huge in the black sky",
+      "mode": "none"
+    },
+    {
+      "subject": "a giant clay wooden gavel standing on the surface of the moon like a monument, tiny clay astronauts looking up at it",
+      "mode": "word",
+      "text": "1967",
+      "pos": "top",
+      "sub": "is the year of a space treaty that, legal experts say, means nobody can own the Moon"
+    },
+    {
+      "subject": "a clay astronaut holding up a big ornate empty gold picture frame on the moon, another clay astronaut leaning in to look",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "But I have a certificate.",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.35,
+            0.5
+          ]
+        },
+        {
+          "text": "Nice frame.",
+          "at": [
+            0.5,
+            0.25
+          ],
+          "tail": [
+            0.8,
+            0.42
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a lone clay front door standing in the middle of the empty moon with no house around it, footprints leading to it",
+      "mode": "word",
+      "text": "WHO ENFORCES?",
+      "pos": "top",
+      "sub": "A claim is only as good as the law behind it."
+    },
+    {
+      "subject": "a clay rocket flying home from the moon toward planet earth, a trail of cotton wool smoke",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}
