@@ -1,0 +1,121 @@
+{
+  "id": "moon-envelopes",
+  "slot": 311,
+  "date": "2026-12-23",
+  "pillar": "insuring the uninsurable",
+  "look_pack": "retro-70s-print",
+  "look": "vintage 1969 space age screen print poster, thick grain, burnt orange, cream and deep teal, bold flat shapes, dramatic scale",
+  "research": "channel/research/2026-12-23-carousel-batch6-space.md",
+  "hook_question": "What would your family have if you didn't come back?",
+  "caption_lines": [
+    "In 1969, life insurance for the first Moon landing cost a fortune.",
+    "So each astronaut signed hundreds of envelopes in quarantine, and a friend had them postmarked on launch day and landing day.",
+    "If the crew never returned, their families could sell them. Everyone came home."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#space",
+    "#moonlanding",
+    "#history",
+    "#money"
+  ],
+  "slides": [
+    {
+      "subject": "three tiny astronauts seen from behind on a launch gantry, facing a colossal rocket under a gigantic orange moon that fills the sky",
+      "mode": "word",
+      "text": "1969",
+      "pos": "top",
+      "sub": "Three astronauts. One Moon trip. Life insurance cost a fortune.",
+      "variants": 2,
+      "pick": "b"
+    },
+    {
+      "subject": "an astronaut in a full spacesuit with a mirrored visor sitting across a tiny office desk from a clerk seen from behind, a rocket steaming outside the window",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "What does cover cost?",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.36,
+            0.5
+          ]
+        },
+        {
+          "text": "A fortune.",
+          "at": [
+            0.52,
+            0.29
+          ],
+          "tail": [
+            0.8,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a gloved astronaut hand holding a fountain pen above a mountain of blank white envelopes that rises like a lunar hill",
+      "mode": "word",
+      "text": "HUNDREDS",
+      "pos": "top",
+      "sub": "of envelopes, signed by each astronaut in quarantine before launch"
+    },
+    {
+      "subject": "a river of blank white envelopes streaming up from a small red mailbox into the night sky and curving around the moon",
+      "mode": "none"
+    },
+    {
+      "subject": "an astronaut with a mirrored visor handing a tied bundle of blank envelopes to a friend in a hat seen from behind, a glowing launch pad far behind them",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "If we don't come back?",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.28,
+            0.42
+          ]
+        },
+        {
+          "text": "Sell these.",
+          "at": [
+            0.5,
+            0.29
+          ],
+          "tail": [
+            0.8,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "one single blank envelope standing on a tall museum pedestal on the surface of the moon, spotlit, with planet earth rising behind it",
+      "mode": "word",
+      "text": "$30,000",
+      "pos": "top",
+      "sub": "is what one of those envelopes has cost since"
+    },
+    {
+      "subject": "a small house on the moon under a clear glass dome, warm light in its windows, a family silhouette at the door, endless grey craters around",
+      "mode": "word",
+      "text": "PLAN FIRST",
+      "pos": "top",
+      "sub": "Look after the people who depend on you before the launch, not after."
+    },
+    {
+      "subject": "a space capsule under three huge orange parachutes drifting down to a dark teal ocean at sunrise",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

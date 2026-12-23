@@ -1,0 +1,1114 @@
+{
+ "provider": "edge",
+ "duration": 62.418,
+ "words": [
+  {
+   "w": "Two",
+   "start": 0.101,
+   "end": 0.215,
+   "display": "Two"
+  },
+  {
+   "w": "people",
+   "start": 0.227,
+   "end": 0.492,
+   "display": "people"
+  },
+  {
+   "w": "do",
+   "start": 0.505,
+   "end": 0.644,
+   "display": "do"
+  },
+  {
+   "w": "the",
+   "start": 0.644,
+   "end": 0.72,
+   "display": "the"
+  },
+  {
+   "w": "same",
+   "start": 0.72,
+   "end": 1.023,
+   "display": "same"
+  },
+  {
+   "w": "job",
+   "start": 1.023,
+   "end": 1.427,
+   "display": "job,"
+  },
+  {
+   "w": "equally",
+   "start": 1.705,
+   "end": 2.008,
+   "display": "equally"
+  },
+  {
+   "w": "well",
+   "start": 2.008,
+   "end": 2.424,
+   "display": "well."
+  },
+  {
+   "w": "One",
+   "start": 2.828,
+   "end": 2.955,
+   "display": "One"
+  },
+  {
+   "w": "gets",
+   "start": 2.955,
+   "end": 3.106,
+   "display": "gets"
+  },
+  {
+   "w": "the",
+   "start": 3.106,
+   "end": 3.194,
+   "display": "the"
+  },
+  {
+   "w": "bigger",
+   "start": 3.194,
+   "end": 3.523,
+   "display": "bigger"
+  },
+  {
+   "w": "offer",
+   "start": 3.535,
+   "end": 3.977,
+   "display": "offer."
+  },
+  {
+   "w": "Why",
+   "start": 4.381,
+   "end": 4.659,
+   "display": "Why?"
+  },
+  {
+   "w": "Most",
+   "start": 5.063,
+   "end": 5.253,
+   "display": "Most"
+  },
+  {
+   "w": "people",
+   "start": 5.253,
+   "end": 5.505,
+   "display": "people"
+  },
+  {
+   "w": "believe",
+   "start": 5.505,
+   "end": 5.884,
+   "display": "believe"
+  },
+  {
+   "w": "better",
+   "start": 5.884,
+   "end": 6.149,
+   "display": "better"
+  },
+  {
+   "w": "work",
+   "start": 6.162,
+   "end": 6.553,
+   "display": "work"
+  },
+  {
+   "w": "means",
+   "start": 6.831,
+   "end": 7.058,
+   "display": "means"
+  },
+  {
+   "w": "better",
+   "start": 7.071,
+   "end": 7.323,
+   "display": "better"
+  },
+  {
+   "w": "pay",
+   "start": 7.323,
+   "end": 7.677,
+   "display": "pay."
+  },
+  {
+   "w": "The",
+   "start": 8.093,
+   "end": 8.144,
+   "display": "The"
+  },
+  {
+   "w": "truth",
+   "start": 8.144,
+   "end": 8.586,
+   "display": "truth"
+  },
+  {
+   "w": "is",
+   "start": 8.813,
+   "end": 8.927,
+   "display": "is"
+  },
+  {
+   "w": "messier",
+   "start": 8.939,
+   "end": 9.697,
+   "display": "messier."
+  },
+  {
+   "w": "Economists",
+   "start": 10.101,
+   "end": 10.657,
+   "display": "Economists"
+  },
+  {
+   "w": "tested",
+   "start": 10.657,
+   "end": 11.124,
+   "display": "tested"
+  },
+  {
+   "w": "it",
+   "start": 11.136,
+   "end": 11.275,
+   "display": "it"
+  },
+  {
+   "w": "with",
+   "start": 11.376,
+   "end": 11.528,
+   "display": "with"
+  },
+  {
+   "w": "a",
+   "start": 11.528,
+   "end": 11.553,
+   "display": "a"
+  },
+  {
+   "w": "maze",
+   "start": 11.553,
+   "end": 12.159,
+   "display": "maze."
+  },
+  {
+   "w": "Employers",
+   "start": 12.563,
+   "end": 13.081,
+   "display": "Employers"
+  },
+  {
+   "w": "set",
+   "start": 13.093,
+   "end": 13.321,
+   "display": "set"
+  },
+  {
+   "w": "the",
+   "start": 13.333,
+   "end": 13.422,
+   "display": "the"
+  },
+  {
+   "w": "pay",
+   "start": 13.434,
+   "end": 13.788,
+   "display": "pay."
+  },
+  {
+   "w": "Some",
+   "start": 14.217,
+   "end": 14.419,
+   "display": "Some"
+  },
+  {
+   "w": "workers",
+   "start": 14.419,
+   "end": 14.886,
+   "display": "workers"
+  },
+  {
+   "w": "were",
+   "start": 14.899,
+   "end": 15.063,
+   "display": "were"
+  },
+  {
+   "w": "offered",
+   "start": 15.139,
+   "end": 15.505,
+   "display": "offered"
+  },
+  {
+   "w": "more",
+   "start": 15.505,
+   "end": 15.922,
+   "display": "more,"
+  },
+  {
+   "w": "even",
+   "start": 16.401,
+   "end": 16.578,
+   "display": "even"
+  },
+  {
+   "w": "though",
+   "start": 16.578,
+   "end": 16.667,
+   "display": "though"
+  },
+  {
+   "w": "they",
+   "start": 16.667,
+   "end": 16.768,
+   "display": "they"
+  },
+  {
+   "w": "were",
+   "start": 16.78,
+   "end": 16.881,
+   "display": "were"
+  },
+  {
+   "w": "no",
+   "start": 16.881,
+   "end": 17.146,
+   "display": "no"
+  },
+  {
+   "w": "better",
+   "start": 17.146,
+   "end": 17.437,
+   "display": "better"
+  },
+  {
+   "w": "at",
+   "start": 17.437,
+   "end": 17.5,
+   "display": "at"
+  },
+  {
+   "w": "mazes",
+   "start": 17.5,
+   "end": 18.157,
+   "display": "mazes."
+  },
+  {
+   "w": "So",
+   "start": 18.573,
+   "end": 18.7,
+   "display": "So"
+  },
+  {
+   "w": "what",
+   "start": 18.7,
+   "end": 18.813,
+   "display": "what"
+  },
+  {
+   "w": "were",
+   "start": 18.813,
+   "end": 18.927,
+   "display": "were"
+  },
+  {
+   "w": "employers",
+   "start": 18.927,
+   "end": 19.482,
+   "display": "employers"
+  },
+  {
+   "w": "paying",
+   "start": 19.495,
+   "end": 19.785,
+   "display": "paying"
+  },
+  {
+   "w": "for",
+   "start": 19.798,
+   "end": 20.177,
+   "display": "for?"
+  },
+  {
+   "w": "Partly",
+   "start": 20.593,
+   "end": 21.023,
+   "display": "Partly,"
+  },
+  {
+   "w": "a",
+   "start": 21.174,
+   "end": 21.237,
+   "display": "a"
+  },
+  {
+   "w": "first",
+   "start": 21.25,
+   "end": 21.566,
+   "display": "first"
+  },
+  {
+   "w": "impression",
+   "start": 21.566,
+   "end": 22.109,
+   "display": "impression."
+  },
+  {
+   "w": "But",
+   "start": 22.525,
+   "end": 22.651,
+   "display": "But"
+  },
+  {
+   "w": "two",
+   "start": 22.651,
+   "end": 22.841,
+   "display": "two"
+  },
+  {
+   "w": "other",
+   "start": 22.841,
+   "end": 22.992,
+   "display": "other"
+  },
+  {
+   "w": "things",
+   "start": 22.992,
+   "end": 23.384,
+   "display": "things"
+  },
+  {
+   "w": "raised",
+   "start": 23.384,
+   "end": 23.8,
+   "display": "raised"
+  },
+  {
+   "w": "pay",
+   "start": 23.8,
+   "end": 24.053,
+   "display": "pay"
+  },
+  {
+   "w": "as",
+   "start": 24.053,
+   "end": 24.167,
+   "display": "as"
+  },
+  {
+   "w": "well",
+   "start": 24.167,
+   "end": 24.545,
+   "display": "well."
+  },
+  {
+   "w": "The",
+   "start": 24.962,
+   "end": 25.013,
+   "display": "The"
+  },
+  {
+   "w": "first",
+   "start": 25.025,
+   "end": 25.379,
+   "display": "first"
+  },
+  {
+   "w": "was",
+   "start": 25.379,
+   "end": 25.48,
+   "display": "was"
+  },
+  {
+   "w": "confidence",
+   "start": 25.48,
+   "end": 26.25,
+   "display": "confidence."
+  },
+  {
+   "w": "Workers",
+   "start": 26.679,
+   "end": 27.02,
+   "display": "Workers"
+  },
+  {
+   "w": "who",
+   "start": 27.02,
+   "end": 27.109,
+   "display": "who"
+  },
+  {
+   "w": "expected",
+   "start": 27.109,
+   "end": 27.55,
+   "display": "expected"
+  },
+  {
+   "w": "to",
+   "start": 27.55,
+   "end": 27.588,
+   "display": "to"
+  },
+  {
+   "w": "do",
+   "start": 27.588,
+   "end": 27.79,
+   "display": "do"
+  },
+  {
+   "w": "well",
+   "start": 27.803,
+   "end": 28.131,
+   "display": "well"
+  },
+  {
+   "w": "were",
+   "start": 28.144,
+   "end": 28.308,
+   "display": "were"
+  },
+  {
+   "w": "offered",
+   "start": 28.308,
+   "end": 28.725,
+   "display": "offered"
+  },
+  {
+   "w": "more",
+   "start": 28.725,
+   "end": 29.167,
+   "display": "more"
+  },
+  {
+   "w": "once",
+   "start": 29.167,
+   "end": 29.444,
+   "display": "once"
+  },
+  {
+   "w": "employers",
+   "start": 29.457,
+   "end": 29.962,
+   "display": "employers"
+  },
+  {
+   "w": "talked",
+   "start": 29.962,
+   "end": 30.265,
+   "display": "talked"
+  },
+  {
+   "w": "with",
+   "start": 30.265,
+   "end": 30.379,
+   "display": "with"
+  },
+  {
+   "w": "them",
+   "start": 30.391,
+   "end": 30.619,
+   "display": "them."
+  },
+  {
+   "w": "The",
+   "start": 31.048,
+   "end": 31.098,
+   "display": "The"
+  },
+  {
+   "w": "second",
+   "start": 31.099,
+   "end": 31.503,
+   "display": "second"
+  },
+  {
+   "w": "was",
+   "start": 31.591,
+   "end": 31.717,
+   "display": "was"
+  },
+  {
+   "w": "how",
+   "start": 31.717,
+   "end": 31.843,
+   "display": "how"
+  },
+  {
+   "w": "they",
+   "start": 31.843,
+   "end": 31.97,
+   "display": "they"
+  },
+  {
+   "w": "spoke",
+   "start": 31.982,
+   "end": 32.525,
+   "display": "spoke."
+  },
+  {
+   "w": "Explaining",
+   "start": 32.929,
+   "end": 33.422,
+   "display": "Explaining"
+  },
+  {
+   "w": "yourself",
+   "start": 33.422,
+   "end": 33.965,
+   "display": "yourself"
+  },
+  {
+   "w": "clearly",
+   "start": 34.179,
+   "end": 34.672,
+   "display": "clearly"
+  },
+  {
+   "w": "was",
+   "start": 34.684,
+   "end": 34.836,
+   "display": "was"
+  },
+  {
+   "w": "worth",
+   "start": 34.836,
+   "end": 35.101,
+   "display": "worth"
+  },
+  {
+   "w": "money",
+   "start": 35.114,
+   "end": 35.505,
+   "display": "money."
+  },
+  {
+   "w": "Here",
+   "start": 35.922,
+   "end": 36.023,
+   "display": "Here"
+  },
+  {
+   "w": "is",
+   "start": 36.035,
+   "end": 36.136,
+   "display": "is"
+  },
+  {
+   "w": "the",
+   "start": 36.149,
+   "end": 36.212,
+   "display": "the"
+  },
+  {
+   "w": "good",
+   "start": 36.212,
+   "end": 36.364,
+   "display": "good"
+  },
+  {
+   "w": "news",
+   "start": 36.376,
+   "end": 36.894,
+   "display": "news."
+  },
+  {
+   "w": "You",
+   "start": 37.298,
+   "end": 37.374,
+   "display": "You"
+  },
+  {
+   "w": "can",
+   "start": 37.374,
+   "end": 37.475,
+   "display": "can"
+  },
+  {
+   "w": "practise",
+   "start": 37.487,
+   "end": 37.967,
+   "display": "practise"
+  },
+  {
+   "w": "both",
+   "start": 37.98,
+   "end": 38.295,
+   "display": "both"
+  },
+  {
+   "w": "of",
+   "start": 38.295,
+   "end": 38.371,
+   "display": "of"
+  },
+  {
+   "w": "those",
+   "start": 38.384,
+   "end": 38.826,
+   "display": "those,"
+  },
+  {
+   "w": "starting",
+   "start": 38.99,
+   "end": 39.318,
+   "display": "starting"
+  },
+  {
+   "w": "today",
+   "start": 39.318,
+   "end": 39.785,
+   "display": "today."
+  },
+  {
+   "w": "Before",
+   "start": 40.215,
+   "end": 40.492,
+   "display": "Before"
+  },
+  {
+   "w": "your",
+   "start": 40.492,
+   "end": 40.581,
+   "display": "your"
+  },
+  {
+   "w": "next",
+   "start": 40.581,
+   "end": 40.795,
+   "display": "next"
+  },
+  {
+   "w": "pay",
+   "start": 40.795,
+   "end": 40.909,
+   "display": "pay"
+  },
+  {
+   "w": "talk",
+   "start": 40.922,
+   "end": 41.288,
+   "display": "talk,"
+  },
+  {
+   "w": "write",
+   "start": 41.755,
+   "end": 41.944,
+   "display": "write"
+  },
+  {
+   "w": "down",
+   "start": 41.957,
+   "end": 42.21,
+   "display": "down"
+  },
+  {
+   "w": "one",
+   "start": 42.222,
+   "end": 42.487,
+   "display": "one"
+  },
+  {
+   "w": "number",
+   "start": 42.487,
+   "end": 42.841,
+   "display": "number:"
+  },
+  {
+   "w": "the",
+   "start": 43.295,
+   "end": 43.384,
+   "display": "the"
+  },
+  {
+   "w": "pay",
+   "start": 43.384,
+   "end": 43.573,
+   "display": "pay"
+  },
+  {
+   "w": "you",
+   "start": 43.573,
+   "end": 43.674,
+   "display": "you"
+  },
+  {
+   "w": "are",
+   "start": 43.687,
+   "end": 43.775,
+   "display": "are"
+  },
+  {
+   "w": "asking",
+   "start": 43.775,
+   "end": 44.141,
+   "display": "asking"
+  },
+  {
+   "w": "for",
+   "start": 44.141,
+   "end": 44.545,
+   "display": "for."
+  },
+  {
+   "w": "Under",
+   "start": 44.95,
+   "end": 45.189,
+   "display": "Under"
+  },
+  {
+   "w": "it",
+   "start": 45.189,
+   "end": 45.341,
+   "display": "it,"
+  },
+  {
+   "w": "write",
+   "start": 45.859,
+   "end": 46.061,
+   "display": "write"
+  },
+  {
+   "w": "three",
+   "start": 46.073,
+   "end": 46.351,
+   "display": "three"
+  },
+  {
+   "w": "results",
+   "start": 46.351,
+   "end": 46.78,
+   "display": "results"
+  },
+  {
+   "w": "you",
+   "start": 46.78,
+   "end": 46.856,
+   "display": "you"
+  },
+  {
+   "w": "can",
+   "start": 46.856,
+   "end": 46.957,
+   "display": "can"
+  },
+  {
+   "w": "prove",
+   "start": 46.97,
+   "end": 47.475,
+   "display": "prove."
+  },
+  {
+   "w": "Money",
+   "start": 47.879,
+   "end": 48.081,
+   "display": "Money"
+  },
+  {
+   "w": "saved",
+   "start": 48.081,
+   "end": 48.611,
+   "display": "saved,"
+  },
+  {
+   "w": "problems",
+   "start": 48.687,
+   "end": 49.129,
+   "display": "problems"
+  },
+  {
+   "w": "fixed",
+   "start": 49.141,
+   "end": 49.672,
+   "display": "fixed,"
+  },
+  {
+   "w": "customers",
+   "start": 49.684,
+   "end": 50.177,
+   "display": "customers"
+  },
+  {
+   "w": "kept",
+   "start": 50.189,
+   "end": 50.581,
+   "display": "kept."
+  },
+  {
+   "w": "Then",
+   "start": 50.997,
+   "end": 51.111,
+   "display": "Then"
+  },
+  {
+   "w": "say",
+   "start": 51.111,
+   "end": 51.3,
+   "display": "say"
+  },
+  {
+   "w": "it",
+   "start": 51.3,
+   "end": 51.364,
+   "display": "it"
+  },
+  {
+   "w": "out",
+   "start": 51.364,
+   "end": 51.528,
+   "display": "out"
+  },
+  {
+   "w": "loud",
+   "start": 51.528,
+   "end": 51.831,
+   "display": "loud"
+  },
+  {
+   "w": "five",
+   "start": 51.843,
+   "end": 52.273,
+   "display": "five"
+  },
+  {
+   "w": "times",
+   "start": 52.273,
+   "end": 52.879,
+   "display": "times,"
+  },
+  {
+   "w": "until",
+   "start": 53.258,
+   "end": 53.447,
+   "display": "until"
+  },
+  {
+   "w": "it",
+   "start": 53.447,
+   "end": 53.523,
+   "display": "it"
+  },
+  {
+   "w": "sounds",
+   "start": 53.523,
+   "end": 53.838,
+   "display": "sounds"
+  },
+  {
+   "w": "like",
+   "start": 53.838,
+   "end": 54.002,
+   "display": "like"
+  },
+  {
+   "w": "you",
+   "start": 54.015,
+   "end": 54.381,
+   "display": "you"
+  },
+  {
+   "w": "and",
+   "start": 54.558,
+   "end": 54.697,
+   "display": "and"
+  },
+  {
+   "w": "not",
+   "start": 54.697,
+   "end": 54.912,
+   "display": "not"
+  },
+  {
+   "w": "like",
+   "start": 54.912,
+   "end": 55.025,
+   "display": "like"
+  },
+  {
+   "w": "a",
+   "start": 55.025,
+   "end": 55.063,
+   "display": "a"
+  },
+  {
+   "w": "script",
+   "start": 55.076,
+   "end": 55.581,
+   "display": "script."
+  },
+  {
+   "w": "A",
+   "start": 55.997,
+   "end": 56.048,
+   "display": "A"
+  },
+  {
+   "w": "first",
+   "start": 56.061,
+   "end": 56.338,
+   "display": "first"
+  },
+  {
+   "w": "impression",
+   "start": 56.338,
+   "end": 56.932,
+   "display": "impression"
+  },
+  {
+   "w": "opens",
+   "start": 57.083,
+   "end": 57.361,
+   "display": "opens"
+  },
+  {
+   "w": "the",
+   "start": 57.361,
+   "end": 57.437,
+   "display": "the"
+  },
+  {
+   "w": "door",
+   "start": 57.437,
+   "end": 57.828,
+   "display": "door."
+  },
+  {
+   "w": "Proof",
+   "start": 58.245,
+   "end": 58.535,
+   "display": "Proof"
+  },
+  {
+   "w": "keeps",
+   "start": 58.535,
+   "end": 58.8,
+   "display": "keeps"
+  },
+  {
+   "w": "you",
+   "start": 58.813,
+   "end": 58.901,
+   "display": "you"
+  },
+  {
+   "w": "in",
+   "start": 58.901,
+   "end": 58.952,
+   "display": "in"
+  },
+  {
+   "w": "the",
+   "start": 58.952,
+   "end": 59.002,
+   "display": "the"
+  },
+  {
+   "w": "room",
+   "start": 59.015,
+   "end": 59.293,
+   "display": "room."
+  },
+  {
+   "w": "Follow",
+   "start": 59.76,
+   "end": 60.013,
+   "display": "Follow"
+  },
+  {
+   "w": "for",
+   "start": 60.013,
+   "end": 60.114,
+   "display": "for"
+  },
+  {
+   "w": "the",
+   "start": 60.114,
+   "end": 60.177,
+   "display": "the"
+  },
+  {
+   "w": "money",
+   "start": 60.177,
+   "end": 60.505,
+   "display": "money"
+  },
+  {
+   "w": "rules",
+   "start": 60.505,
+   "end": 60.934,
+   "display": "rules"
+  },
+  {
+   "w": "nobody",
+   "start": 60.947,
+   "end": 61.3,
+   "display": "nobody"
+  },
+  {
+   "w": "taught",
+   "start": 61.3,
+   "end": 61.578,
+   "display": "taught"
+  },
+  {
+   "w": "you",
+   "start": 61.578,
+   "end": 61.818,
+   "display": "you."
+  }
+ ],
+ "beats": [
+  [
+   0.0,
+   5.063
+  ],
+  [
+   5.063,
+   14.217
+  ],
+  [
+   14.217,
+   18.573
+  ],
+  [
+   18.573,
+   22.525
+  ],
+  [
+   22.525,
+   26.679
+  ],
+  [
+   26.679,
+   31.048
+  ],
+  [
+   31.048,
+   35.922
+  ],
+  [
+   35.922,
+   40.215
+  ],
+  [
+   40.215,
+   44.95
+  ],
+  [
+   44.95,
+   50.997
+  ],
+  [
+   50.997,
+   55.997
+  ],
+  [
+   55.997,
+   62.418
+  ]
+ ],
+ "timing": "native",
+ "timing_coverage": 1.0
+}

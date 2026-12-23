@@ -1,0 +1,88 @@
+{
+  "title": "Same Work, Bigger Offer: What A Pay Experiment Found",
+  "hook_text": "SAME JOB, BIGGER OFFER",
+  "beats": [
+    {
+      "say": "Two people do the same job, equally well. One gets the bigger offer. Why?",
+      "callout": "SAME JOB",
+      "visual": "two neon mazes side by side solved at the same speed by a blue light and a gold light, then two coin stacks land and one is taller"
+    },
+    {
+      "say": "Most people believe better work means better pay. The truth is messier. Economists tested it with a maze. Employers set the pay.",
+      "callout": "",
+      "visual": "one big glowing neon maze seen from above, a light runs the correct path, a gold price tag swings in reading pay with a question mark"
+    },
+    {
+      "say": "Some workers were offered more, even though they were no better at mazes.",
+      "callout": "NO BETTER",
+      "visual": "two finished neon mazes with equal green ticks, three gold coins under one and six under the other"
+    },
+    {
+      "say": "So what were employers paying for? Partly, a first impression.",
+      "callout": "FIRST IMPRESSION",
+      "visual": "a dark blue door swings open and warm gold light spills across the floor around a small glowing orb"
+    },
+    {
+      "say": "But two other things raised pay as well. The first was confidence.",
+      "callout": "CONFIDENCE",
+      "visual": "a half circle neon dial with a white needle that swings from low up to high as the word confidence lands"
+    },
+    {
+      "say": "Workers who expected to do well were offered more once employers talked with them.",
+      "callout": "",
+      "visual": "a gold orb sends rings of light to a neon box marked boss while a coin stack grows between them"
+    },
+    {
+      "say": "The second was how they spoke. Explaining yourself clearly was worth money.",
+      "callout": "SPEAK CLEARLY",
+      "visual": "a tangled pink neon line untangles into one straight green line and a stack of coins lands under it"
+    },
+    {
+      "say": "Here is the good news. You can practise both of those, starting today.",
+      "callout": "PRACTISE BOTH",
+      "visual": "two large switches labelled confidence and clear speech slide on and glow green one after the other"
+    },
+    {
+      "say": "Before your next pay talk, write down one number: the pay you are asking for.",
+      "callout": "",
+      "visual": "a gold card marked my number drops in, then a pen of light draws a line beside a big dollar sign"
+    },
+    {
+      "say": "Under it, write three results you can prove. Money saved, problems fixed, customers kept.",
+      "callout": "",
+      "visual": "three bright cards stack under the gold card: money saved, problems fixed, customers kept"
+    },
+    {
+      "say": "Then say it out loud five times, until it sounds like you and not like a script.",
+      "callout": "FIVE TIMES",
+      "visual": "a gold orb pulses rings of sound while five numbered dots light up green one by one"
+    },
+    {
+      "say": "A first impression opens the door. Proof keeps you in the room. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "the door opens on gold light and three blocks marked proof stack in the doorway and hold it open"
+    }
+  ],
+  "caption": "Have you ever done the same work for less pay?\n\n#salary #negotiation #career #psychology #money",
+  "description": "Source: Mobius and Rosenblat, Why Beauty Matters, American Economic Review 96(1), 2006. A lab experiment, so real workplaces may differ. The first-impression effect in the paper came from physical appearance. Education, not advice.",
+  "hashtags": [
+    "#salary",
+    "#negotiation",
+    "#career",
+    "#psychology",
+    "#money"
+  ],
+  "first_comment": "Which result would you put first?",
+  "facts": [
+    {
+      "claim": "Employers set wages for workers who solved mazes; some workers were paid more though their maze skill was no better",
+      "basis": "Mobius and Rosenblat, AER 2006, abstract"
+    },
+    {
+      "claim": "Higher confidence raised wages, and oral skills raised wages when workers interacted with employers",
+      "basis": "same"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth"
+}

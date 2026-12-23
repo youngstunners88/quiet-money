@@ -24,7 +24,7 @@ SAFE_TOP, SAFE_BOTTOM = 210, 1480          # TikTok's top tabs and the caption/b
 MODES = {"word", "bubble", "none", "cta"}
 NEG = "No text, no letters, no numbers, no logos, no signage. Faces hidden, turned away or in silhouette."
 ZONE = {"word": "Keep the {pos} third calm and empty for a title.", "cta": "Keep the top third calm and empty.",
-        "bubble": "Keep the upper third empty for a speech bubble.", "none": ""}
+        "bubble": "Keep the upper third calm and empty, plain background only.", "none": ""}
 
 
 def load(p):
@@ -210,16 +210,16 @@ def bubble_slide(img, sl):
     for k, bb in enumerate(bubbles):
         (ax, ay), (tx, ty) = defaults[min(k, 1)]
         ax, ay = bb.get("at", (ax, ay)); tx, ty = bb.get("tail", (tx, ty))
-        lines = wrap(d, bb["text"].upper(), f, 800)
+        lines = wrap(d, bb["text"].upper(), f, 640 if d.textlength(bb["text"].upper(), font=f) > 760 else 800)
         lw = max(d.textlength(t, font=f) for t in lines)
         lh = 82 * len(lines)
-        bwid = int(lw) + 110
+        bwid, padv = (int(lw) + 110, 80) if len(lines) == 1 else (int(lw * 1.22) + 90, 130)   # an oval needs more room round two lines
         if k and "at" not in bb:
             x0, y0 = W - g - 50 - bwid, prev + 50          # answer line sits lower right, like a reply
         else:
             x0, y0 = int(ax * W), int(max(ay * H, SAFE_TOP))
         x0 = max(g + 40, min(x0, W - g - 40 - bwid))
-        box = [x0, y0, x0 + bwid, y0 + lh + 80]
+        box = [x0, y0, x0 + bwid, y0 + lh + padv]
         prev = box[3]
         cx, cy = (box[0] + box[2]) // 2, box[3] - 10
         tip = (int(tx * W), int(ty * H))

@@ -1,0 +1,121 @@
+{
+  "id": "space-pencil",
+  "slot": 312,
+  "date": "2026-12-23",
+  "pillar": "a famous myth about waste",
+  "look_pack": "blueprint-cyanotype",
+  "look": "glowing cyanotype blueprint come to life in three dimensions, luminous white lines on deep prussian blue, floating technical shapes, one bright gold accent",
+  "research": "channel/research/2026-12-23-carousel-batch6-space.md",
+  "hook_question": "Did NASA really waste millions on a pen?",
+  "caption_lines": [
+    "No. In 1965 it paid $128.89 each for mechanical pencils, and people were furious.",
+    "A private company reportedly put $1 million of its own into the space pen. NASA paid $2.39 for each one.",
+    "The best known money stories are often the ones nobody checked."
+  ],
+  "caption_tail": "",
+  "hashtags": [
+    "#space",
+    "#nasa",
+    "#mythbusting",
+    "#money"
+  ],
+  "slides": [
+    {
+      "subject": "one enormous mechanical pencil launching upward like a rocket, blazing gold flame at its base, blueprint clouds billowing",
+      "mode": "word",
+      "text": "$128.89",
+      "pos": "top",
+      "sub": "is what NASA paid for one mechanical pencil in 1965",
+      "variants": 2,
+      "pick": "b"
+    },
+    {
+      "subject": "two astronauts with mirrored visors floating inside a round spacecraft cabin, one of them holding up a small pencil",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "Just use a pencil!",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.6,
+            0.55
+          ]
+        },
+        {
+          "text": "We did.",
+          "at": [
+            0.5,
+            0.27
+          ],
+          "tail": [
+            0.7,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a perfect grid of mechanical pencils floating in space like a fleet of spaceships in formation, one glowing gold",
+      "mode": "word",
+      "text": "34 PENCILS",
+      "pos": "top",
+      "sub": "$4,382.50 in total. There was a public outcry."
+    },
+    {
+      "subject": "a snapped pencil tip exploding into a drifting cloud of glittering graphite dust inside a spacecraft cockpit, extreme macro",
+      "mode": "none"
+    },
+    {
+      "subject": "a gigantic pen in cutaway view like a cathedral of engineering, pressurised chambers and springs glowing, a tiny engineer standing beneath it",
+      "mode": "word",
+      "text": "$1 MILLION",
+      "pos": "top",
+      "sub": "reportedly spent on the space pen by a private company, not by NASA"
+    },
+    {
+      "subject": "an astronaut with a mirrored visor floating upside down outside a spacecraft, writing on a clipboard with a gold pen, planet earth below",
+      "mode": "bubble",
+      "bubbles": [
+        {
+          "text": "So what did NASA pay?",
+          "at": [
+            0.06,
+            0.11
+          ],
+          "tail": [
+            0.4,
+            0.55
+          ]
+        },
+        {
+          "text": "$2.39 a pen.",
+          "at": [
+            0.44,
+            0.27
+          ],
+          "tail": [
+            0.5,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "a huge crystal lens orbiting a planet made of crumpled paper, a gold light beam passing through the lens",
+      "mode": "word",
+      "text": "CHECK IT",
+      "pos": "top",
+      "sub": "The story everyone repeats is a myth. Look up the number before you share it."
+    },
+    {
+      "subject": "a gold pen drawing a glowing orbit line around planet earth, stars all around",
+      "mode": "cta",
+      "text": "FOLLOW",
+      "sub": "for the money rules nobody taught you",
+      "pos": "top"
+    }
+  ]
+}

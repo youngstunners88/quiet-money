@@ -9,7 +9,7 @@ from faceless.state import load_job
 
 R = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(R / "production/d22"))
-DRAWN = {2, 4, 7, 9}
+DRAWN = {2, 4, 7, 9, 14}
 KIND = {4: "licensed photo crop or drawn card"}
 slot = int(sys.argv[1])
 v = next(x for x in json.loads((R / "production/d22-plan.json").read_text())["videos"] if x["slot"] == slot)
