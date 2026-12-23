@@ -41,10 +41,10 @@ Package `com.ss.android.ugc.trill` (this phone; `com.zhiliaoapp.musically` is th
 ## Google Flow image
 App: Chrome, `com.android.chrome`. Job kind `flow_image`. `phone next --push` has already noted what is in Download.
 1. `open_url https://labs.google/fx/tools/flow`. If it asks for a sign-in, stop: `held --note "Flow sign-in needed"` (the owner signs in by hand).
-2. New project → image mode (**Images** / **Create image**). Aspect: `job.aspect`.
+2. Open today's project (a new one only if there is none yet today; never one per image) → image mode (**Images** / **Create image**). Aspect: `job.aspect`.
 3. Paste `job.prompt` into the prompt box, then tap **Generate**. Wait, taking a screenshot every 10 s, for up to 2 minutes.
 4. Pick the strongest result: on subject, no text or letters, no watermark, no distorted hands or faces. Open it → **Download** (the highest size offered).
-5. `python -m faceless phone pull ID`, then `phone done ID made`. Out of credits → `held --note "Flow credits used up"` and stop all Flow jobs for today.
+5. `python -m faceless phone pull ID`, then `phone done ID made`. Nano Banana 3 limit reached → pick Nano Banana 2.1 in the same project and carry on. Out of credits → `held --note "Flow credits used up"` and stop all Flow jobs for today.
 
 ## Fiverr inbox (read and draft)
 Package `com.fiverr.fiverr`. Job kind `fiverr_inbox`. Read-only.

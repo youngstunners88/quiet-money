@@ -12,6 +12,9 @@ the owner's Google sign-in. Two backends, `[flow_cloud] backend`:
 
 Local setup, once per machine: Node 18+ and `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright` (the repo has no package.json; Node also finds
 ~/node_modules), then `login`. Never open profile_dir in a normal Chrome window: it rewrites the cookies and signs the script out.
+One Flow project a day (owner, 2026-12-22): the first run of the day opens it, its address is kept beside profile_dir (outside the repo, shared by
+every checkout), and every later batch and run reopens it. `python -m faceless.flow_cloud project [ADDRESS]` shows or sets it.
+
     python -m faceless.flow_cloud plan PLAN.json [--keys s1b01,s1b02] [--limit 10]    # PLAN.json from tools/flow_stills_plan.py
     python -m faceless.flow_cloud stills NAME ROWS.json                             # one-off stills -> production/cache/flow-adhoc/NAME/
 
@@ -45,7 +48,7 @@ JOBS = STUDIO / "state" / "flow-jobs"
 ADHOC = STUDIO / "production" / "cache" / "flow-adhoc"
 PROVIDER = "tinyfish-flow"
 PROVIDER_LOCAL = "flow-local"
-FATAL = ("signed-out", "not-free", "settings not")
+FATAL = ("signed-out", "not-free", "settings not", "project")
 
 
 def cfg() -> dict:
@@ -74,6 +77,46 @@ def _local_target() -> dict:
             raise ProviderError("flow_cloud: FLOW_CDP must be a local address (http://127.0.0.1:9222)")
         return {"CDP": cdp, "FLOW_OWN_BROWSER": "1"}
     return {"FLOW_PROFILE_DIR": str(_profile_dir())}
+
+
+# ---------------------------------------------------------------- one Flow project a day
+
+def _projects_file() -> Path:
+    return Path(os.path.expanduser(str(cfg()["profile_dir"]))).parent / "flow-projects.json"
+
+
+def _account(target: dict) -> str:
+    """Which Google sign-in a browser holds: projects are not shared between accounts."""
+    if "FLOW_PROFILE_DIR" in target:
+        return "profile"
+    return "own-chrome" if target.get("FLOW_OWN_BROWSER") else "tinyfish"
+
+
+def _today() -> str:
+    return time.strftime("%Y-%m-%d")                                     # the owner's calendar day, not UTC: in Japan the UTC day turns over at 09:00
+
+
+def projects() -> dict:
+    """{account: address} opened today; "" = one was opened but Flow showed no address."""
+    try:
+        d = json.loads(_projects_file().read_text(encoding="utf-8"))
+        return dict(d["projects"]) if d.get("day") == _today() else {}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
+def set_project(account: str, url: str) -> None:
+    f = _projects_file()
+    f.parent.mkdir(parents=True, exist_ok=True)
+    write_atomic(f, json.dumps({"day": _today(), "projects": {**projects(), account: url}}, indent=1))
+
+
+def _with_project(target: dict) -> dict:
+    url = projects().get(_account(target))
+    if url == "":
+        raise ProviderError("flow_cloud: today's project has no known address, and a second one is not opened. Open it in that browser, then: "
+                            "python -m faceless.flow_cloud project ADDRESS")
+    return {**target, "FLOW_PROJECT": url} if url else target
 
 
 PLAYWRIGHT_FIX = "install it once where the repo can find it: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright (in the repo or your home folder)"
@@ -107,6 +150,7 @@ def status() -> dict:
             nxt = "run `python -m faceless.flow_cloud login` on the home host or the PC and sign in to Google once"
         return {"backend": "local", "cost_usd": 0.0, "browser": where, "driver": driver_note, "signed_in_once": ready, "next": nxt,
                 "warning": "never open the profile folder in a normal Chrome window: it rewrites the cookies and signs the script out until `login` is run again",
+                "project_today": projects().get("own-chrome" if os.environ.get("FLOW_CDP") else "profile"),
                 "stills_tried_today": int(ledger.used(PROVIDER_LOCAL, "stills")), "paused": safety.paused()}
     spent = ledger.used_usd(PROVIDER)
     per_still = c["usd_per_minute"] * 0.75                               # about 45 s of browser per still, setup included
@@ -142,15 +186,26 @@ def _env(target: dict) -> dict:
 def _drive(target: dict, rows: list[tuple[str, str]], out_dir: Path) -> list[dict]:
     rows_file = out_dir / "rows.json"
     rows_file.write_text(json.dumps([{"key": k, "prompt": p} for k, p in rows]))
-    proc = subprocess.run(["node", str(DRIVER), str(rows_file), str(out_dir)], env=_env(target), capture_output=True, text=True,
-                          timeout=120 + 200 * len(rows), cwd=STUDIO)
+    late = []
+    try:
+        printed = subprocess.run(["node", str(DRIVER), str(rows_file), str(out_dir)], env=_env(target), capture_output=True, text=True,
+                                 timeout=120 + 200 * len(rows), cwd=STUDIO).stdout
+    except subprocess.TimeoutExpired as e:                               # keep what it printed: today's project address may be in there
+        printed = e.stdout.decode(errors="replace") if isinstance(e.stdout, bytes) else e.stdout or ""
+        late = [{"fatal": "the browser script timed out"}]
     events = []
-    for line in proc.stdout.splitlines():
+    for line in printed.splitlines():
         try:
             events.append(json.loads(line))
         except json.JSONDecodeError:
             continue
-    return events
+    return events + late
+
+
+def _remember(account: str, events: list[dict]) -> None:
+    for ev in events:
+        if "project" in ev:
+            set_project(account, str(ev["project"]))
 
 
 def login() -> int:
@@ -165,14 +220,16 @@ def login() -> int:
 
 def _run_local(rows: list[tuple[str, str]], driver=None) -> tuple[list[dict], Path]:
     safety.guard("flow_cloud", 0.0)                                      # $0: no cap to check, but a pause still stops it
-    target = _local_target()
+    target = _with_project(_local_target())
     ok, note = driver_ready()
     if not ok:
         raise ProviderError(f"flow_cloud: no browser driver: {note}")
+    account = _account(target)
     tmp = Path(tempfile.mkdtemp(prefix="flow-local-"))
     t0 = time.monotonic()
     try:
         events = (driver or _drive)(target, rows, tmp)
+        _remember(account, events)
     finally:
         ledger.spend(PROVIDER_LOCAL, "stills", len(rows), usd=0.0, job=f"flow:{len(rows)} stills, {(time.monotonic() - t0) / 60:.1f} min, free")
     return events, tmp
@@ -196,11 +253,13 @@ def run(rows: list[tuple[str, str]], *, opener=None, driver=None, canceller=None
     safety.guard("flow_cloud", estimate)
     if not ledger.allow_usd(PROVIDER, estimate, float(c["daily_usd"])):
         raise ProviderError(f"flow_cloud: today's cap ${c['daily_usd']} is used")
+    today = _with_project({})
     tmp = Path(tempfile.mkdtemp(prefix="flow-cloud-"))
     t0 = time.monotonic()
     sess = (opener or _open)(c["profile_id"], key)
     try:
-        events = (driver or _drive)({"CDP": sess["cdp_url"]}, rows, tmp)
+        events = (driver or _drive)({"CDP": sess["cdp_url"], **today}, rows, tmp)
+        _remember("tinyfish", events)
     finally:
         (canceller or _cancel)(c["profile_id"], key, sess["session_id"])
         minutes = (time.monotonic() - t0) / 60
@@ -321,6 +380,15 @@ def main(argv: list[str]) -> int:
         return 0
     if argv[0] == "login":
         return login()
+    if argv[0] == "project":
+        account = _account(_local_target()) if cfg()["backend"] == "local" else "tinyfish"
+        if len(argv) > 1:
+            if not argv[1].startswith(("https://labs.google/", "https://flow.google.com/", "https://flow.google/")):
+                print("that is not a Flow address")
+                return 2
+            set_project(account, argv[1].split("?")[0].split("#")[0])
+        print(projects().get(account) or "no known project today")
+        return 0
     try:
         if argv[0] == "plan" and len(argv) > 1:
             keys, limit = flag("--keys"), flag("--limit")

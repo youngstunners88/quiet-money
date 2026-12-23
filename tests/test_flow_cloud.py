@@ -17,6 +17,7 @@ def desk(tmp_path, monkeypatch):
     monkeypatch.setitem(config.load(), "safety", {"daily_usd_ceiling": 3.0})
     monkeypatch.setattr(safety, "paused", lambda: None)
     monkeypatch.setattr(flow_cloud, "JOBS", tmp_path / "jobs")
+    monkeypatch.setattr(flow_cloud, "_projects_file", lambda: tmp_path / "flow-projects.json")   # never the owner's real one
     plan = tmp_path / "plan.json"
     beats = [{"beat": i, "prompt": f"scene {i}", "file": str(tmp_path / "flow" / f"beat{i:02d}.jpg")} for i in (1, 2, 3)]
     plan.write_text(json.dumps({"videos": [{"slot": 1, "beats": beats}]}))
@@ -164,3 +165,57 @@ def test_local_backend_still_stops_on_pause_and_sign_in(local, monkeypatch):
     monkeypatch.setattr(safety, "paused", lambda: "owner said stop")
     with pytest.raises(Exception, match="paused"):
         flow_cloud.run([("s1b01", "x")], driver=_fakes([])["driver"])
+
+
+URL = "https://labs.google/fx/tools/flow/project/0a1b2c3d-1111-2222"
+
+
+def _recording(seen, project):
+    fakes = _fakes([])
+
+    def driver(target, rows, out_dir):
+        seen.append(target.get("FLOW_PROJECT"))
+        return ([] if target.get("FLOW_PROJECT") else [{"project": project}]) + fakes["driver"](target, rows, out_dir)
+    return driver
+
+
+def test_one_flow_project_a_day_across_batches_and_runs(local, monkeypatch):
+    plan, _ = local
+    seen = []
+    assert flow_cloud.from_plan(str(plan), driver=_recording(seen, URL))["saved"] == ["s1b01", "s1b02", "s1b03"]
+    flow_cloud.run([("x", "one more")], driver=_recording(seen, URL))
+    assert seen == [None, URL, URL]                                      # opened once, then reopened by the next batch and the next run
+    monkeypatch.setattr(flow_cloud, "_today", lambda: "2099-01-01")
+    flow_cloud.run([("y", "a new day")], driver=_recording(seen, URL))
+    assert seen[-1] is None
+
+
+def test_a_project_without_an_address_never_leads_to_a_second_one(local, capsys):
+    plan, _ = local
+    seen = []
+    rep = flow_cloud.from_plan(str(plan), driver=_recording(seen, ""))
+    assert seen == [None] and rep["saved"] == ["s1b01", "s1b02"] and "second one is not opened" in rep["errors"][0]
+    assert flow_cloud.main(["project", "https://example.com/x"]) == 2
+    assert flow_cloud.main(["project", URL + "?a=1"]) == 0 and URL in capsys.readouterr().out
+    assert flow_cloud.from_plan(str(plan), driver=_recording(seen, ""))["saved"] == ["s1b03"] and seen[-1] == URL
+
+
+def test_accounts_do_not_share_a_project_and_a_lost_one_stops_the_job(desk):
+    _tmp, plan = desk
+    flow_cloud.set_project("profile", URL)
+    seen = []
+    kw = _fakes([])
+    flow_cloud.run([("k", "p")], **{**kw, "driver": _recording(seen, URL)})
+    assert seen == [None] and flow_cloud.projects() == {"profile": URL, "tinyfish": URL}
+    log = []
+    rep = flow_cloud.from_plan(str(plan), **_fakes(log, fatal="project did not open (today's Flow project)"))
+    assert len(rep["missing"]) == 3 and [e[0] for e in log] == ["open", "cancel"]
+
+
+def test_a_timeout_keeps_the_project_address(local, monkeypatch):
+    def slow(cmd, **kw):
+        raise flow_cloud.subprocess.TimeoutExpired(cmd, 1, output=json.dumps({"project": URL}).encode() + b"\n")
+    monkeypatch.setattr(flow_cloud.subprocess, "run", slow)
+    with pytest.raises(Exception, match="timed out"):
+        flow_cloud.run([("k", "p")])
+    assert flow_cloud.projects() == {"profile": URL}

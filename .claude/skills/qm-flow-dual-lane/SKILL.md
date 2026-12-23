@@ -3,7 +3,7 @@ name: qm-flow-dual-lane
 description: The standard way Quiet Money makes Flow stills - the desktop app's browser pane and the phone Flow app generating at the same time from one shared queue, layered on the nonstop rule, with TikTok posting slotted between phone batches. Load for every carousel or still batch, and when the owner says run Flow and the phone together, both lanes, pane and phone, non-stop images, or make the images.
 metadata:
   author: quiet-money
-  version: 1.0.0
+  version: 1.1.0
   code: tools/flow_queue.py, tools/flow_phone_lane.py, tools/flow_pane_receiver.py, tools/tt-carousel-post.py
   owner-order: 2026-12-09, "working on your flow pane and the phone flow simultaneously and layer it with the nonstop skill. I want this to be the way we do these images everytime"
 ---
@@ -12,6 +12,12 @@ metadata:
 
 Load with `quiet-money-non-stop` (~/open-device-mcp/nonstop). That rule says never sit idle; this skill says how for images.
 Format and look rules stay in `qm-carousel`.
+
+## Owner's rules (2026-12-22)
+- **One Flow project a day per Google account (owner, 2026-12-22).** Reopen today's project; open a new one only when there is none yet today. Never one per image, video or batch.
+- **Nano Banana 3 first; when Flow says its limit is reached, Nano Banana 2.1 for the rest of the day**, in the same project.
+- **Each video or carousel moves on alone**: stills done and checked, it renders (or is built) at once, and it is posted as soon as it is ready, while both
+  lanes make the next one. Never wait for the whole batch. For videos, `rolling.py PLAN next` (~/open-device-mcp/nonstop) prints each next step.
 
 ## Layers (all moving at once)
 | Layer | Who runs it | Never waits for |
@@ -25,9 +31,9 @@ Format and look rules stay in `qm-carousel`.
 ## Start
 1. `carousel.py lint` every spec, **proofread every slide line against the research brief** (2026-12-09: two nonsense subs
    passed lint), then `carousel.py plan specs/*.json -o .tmp/plan.json`.
-2. Phone: Flow app on a new project, Image, 9:16, x1; the model sheet must read **0 AI credits**.
+2. Phone: Flow app on today's project, Image, 9:16, x1; the model sheet must read **0 AI credits**.
    Start `python3 tools/flow_phone_lane.py .tmp/plan.json` in the background (it types the full prompt, 3 at a time).
-3. Pane: `flow.google.com`, New project, Image, 9:16, **x1** (it defaults to x2), must read **0 credits**.
+3. Pane: `flow.google.com`, today's project, Image, 9:16, **x1** (it defaults to x2), must read **0 credits**.
    Start `python3 tools/flow_pane_receiver.py .tmp/plan.json` in the background; it prints the port and token.
    Phone and pane may be signed in to different Google accounts; that is why they share files, not projects.
 
@@ -80,8 +86,9 @@ The same message or any captcha on the phone stops that lane too.
 disconnects, or the AI-generated switch is missing. Never tap Upgrade or Promote ("Spend ... get views").
 
 ## Phone traps (2026-12-09)
-- **Use a fresh Flow project on the phone after about 40 stills.** At ~60 tiles the app sat at 137% CPU, `adb input text`
-  dropped characters and a batch took 6+ minutes; in a new project the same batch took about 2 minutes.
+- **A long project slows the phone app; stay in it anyway** (owner, 2026-12-22: one project a day). On 2026-12-09, at ~60 tiles, the app sat at 137% CPU,
+  `adb input text` dropped characters and a batch took 6+ minutes instead of about 2. Close the app fully, reopen the same project (not yet measured), and
+  let the pane take more of the queue.
 - A prompt draft survives closing the sheet and Ctrl+A does nothing: `clear_field()` deletes with repeated DEL/FORWARD_DEL.
   Without it a failed retry appends to the damaged text and every later prompt is garbage.
 - The lane compares the whole field to the prompt, not just its tail, and retries 3 times before it stops.
