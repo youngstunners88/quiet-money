@@ -411,7 +411,7 @@ def render_pages(xlsx: Path, dpi: int = 230, first: int = 1, last: int = 8, work
     if not office or not ppm:
         return []
     tmp = workdir or Path(tempfile.mkdtemp(prefix="mock-"))
-    subprocess.run([office, "--headless", "--norestore", f"-env:UserInstallation=file://{tmp}/profile", "--convert-to", "pdf", "--outdir", str(tmp), str(xlsx)],
+    subprocess.run([office, "--headless", "--norestore", f"-env:UserInstallation={(tmp / 'profile').absolute().as_uri()}", "--convert-to", "pdf", "--outdir", str(tmp), str(xlsx)],
                    capture_output=True, timeout=240, check=False)
     pdf = tmp / (xlsx.stem + ".pdf")
     if not pdf.exists():

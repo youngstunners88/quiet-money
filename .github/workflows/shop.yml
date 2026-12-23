@@ -38,7 +38,7 @@ jobs:
       - run: pip install -r <(grep -vE "composio" requirements.txt)
       - name: Build the spreadsheets and PDFs, verify them against independent math
         run: python -m faceless products
-      - name: Build the Daily Planner PDFs (not in git: paid files never go in the public repo)
+      - name: "Build the Daily Planner PDFs (not in git: paid files never go in the public repo)"
         run: python -m faceless planner build
       - name: Build the listing packs (pictures, video, copy, checklist) and run the listing gauntlet
         run: python -m faceless listing build all
