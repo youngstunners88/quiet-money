@@ -47,7 +47,7 @@ metadata:
 - TikTok: Profile must read **@quiet.money28**. Create (540,2272) > gallery thumb (113,2250) > tick the round circles on the
   tiles in slide order (row 1 circles at y=413, x=305/667/1028; rows every ~638 px) > Next.
 - See references/photo-mode.md for the editor, sound, disclosure and AI-label taps measured on the first post.
-- Never repost an id that has `posted.json`. One phone driver at a time.
+- Never repost an id that has `posted.json`, except one second run picked by `faceless-tiktok-repost` (`--repost`). One phone driver at a time.
 
 ## Sound rule (owner, 2026-12-06)
 Owner: "dont search for music let tiktok make the selection. its got something to do with their sense of virality."

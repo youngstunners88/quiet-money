@@ -2,6 +2,7 @@
 """Post one carousel (production/carousel/<id>/slides/*.jpg + caption.txt) to TikTok photo mode from the owner's phone.
 
 usage: .venv/bin/python tools/tt-carousel-post.py ID [--stage-only]   fills the post and HOLDS before Post
+       add --repost for a second run chosen by tools/tt_repost.py (skill faceless-tiktok-repost); --from DIR when the slides live elsewhere
        .venv/bin/python tools/tt-carousel-post.py ID --confirm        after looking at <ID>_pre.png: taps Post
 (repo root, phone on adb; removes .tmp/POSTING itself, delete it by hand after a STOP)
 
@@ -95,12 +96,18 @@ def post(cid, od, n):
     tap(972, 2272, 5)
     if ACCOUNT not in "".join(t for t, x, y in nodes()):
         shot("account"); raise SystemExit(f"STOP: profile is not @{ACCOUNT}")
-    tap(540, 2272, 6); tap(113, 2250, 6); tap(860, 300, 3)
-    for x, y in TILES[:n]: tap(x, y, 1.2)
+    tap(540, 2272, 6); tap(113, 2250, 6)
+    banner = find(lambda s: s.startswith("Recap your"), tries=1)     # a promo strip pushes the grid down and sits where Select was
+    if not banner: tap(860, 300, 3)
+    for x, y in TILES[:n]: tap(x, y + (137 if banner else 0), 1.2)
+    if not find(lambda s: s == f"Next ({n})", tries=2):
+        sel = find(lambda s: s == "Select", tries=1)                 # a tap can open the slide's preview: its Select ring adds it
+        if sel: tap(1008, 170, 2)
+        need(f"Next ({n})", lambda s: s == f"Next ({n})", tries=2)
     shot(f"{cid}_sel"); tap(797, 2250, 8); shot(f"{cid}_editor"); tap(795, 2253, 7)
     tap(226, 598, 1.5); type_text(title); time.sleep(1); tap(500, 750, 1.5); type_text(desc); time.sleep(1.5)
     adb("input keyevent 4"); time.sleep(2)
-    mx, my = need('More options', lambda s: s == 'More options'); tap(mx, my, 3)
+    mx, my = need('More', lambda s: s in ('More options', 'More')); tap(mx, my, 3)
     def ai_on():
         r, g, b = Image.open(shot(f"{cid}_more")).convert("RGB").getpixel((880, 2016)); return r < 90 and g > 180 and b > 200
     if not ai_on():                                  # the switch can already be on from the last post: tap only when off
@@ -121,17 +128,19 @@ def confirm(cid, od, n):
     if find(lambda s: s == "Drafts", tries=1): raise SystemExit("STOP: still on the post page")
     rec = {"id": cid, "posted": time.strftime("%Y-%m-%dT%H:%M"), "account": ACCOUNT, "ai_label": True,
            "disclosure": "none (owner sound rule)", "sound": "TikTok auto"}
-    (od / "posted.json").write_text(json.dumps(rec) + "\n", encoding="utf-8")
+    (od / ("reposted.json" if "--repost" in sys.argv else "posted.json")).write_text(json.dumps(rec) + "\n", encoding="utf-8")
     print("POSTED", cid, n, "slides; check", SCR / f"{cid}_after.png")
 
 
 def main():
     cid = sys.argv[1]
     od = ROOT / "production" / "carousel" / cid
+    if "--from" in sys.argv: od = Path(sys.argv[sys.argv.index("--from") + 1]).resolve()
+    again = "--repost" in sys.argv
     slides = sorted((od / "slides").glob("*.jpg"))
     cap = (od / "caption.txt").read_text(encoding="utf-8").strip()
     if not 5 <= len(slides) <= 8: raise SystemExit(f"{cid}: {len(slides)} slides")
-    if (od / "posted.json").exists(): raise SystemExit(f"{cid}: already posted, never repost")
+    if (od / ("reposted.json" if again else "posted.json")).exists(): raise SystemExit(f"{cid}: already posted, never repost")
     tmp = ROOT / ".tmp"; tmp.mkdir(exist_ok=True)
     flag = tmp / "POSTING"                          # tools/flow_phone_lane.py waits while this exists
     if "--confirm" in sys.argv:
