@@ -1,0 +1,93 @@
+{
+  "title": "New Year's Eve Has A Business Model. You Don't Have To Join It",
+  "hook_text": "WHO PROFITS TONIGHT?",
+  "beats": [
+    {
+      "say": "Every New Year's Eve, somebody is making money off your worst decision of the year.",
+      "callout": "",
+      "visual": "a city street at midnight seen from very high up, confetti and fireworks, thousands of tiny people all moving the same direction"
+    },
+    {
+      "say": "Restaurants see alcohol orders jump around thirty percent on December thirty first.",
+      "callout": "UP ABOUT 30%",
+      "visual": "extreme close up of a long row of champagne glasses being filled under hard bar light, only hands and bottle"
+    },
+    {
+      "say": "The countdown, the outfits, the drinks packages. It is all sold so that you don't have to think.",
+      "callout": "THE SCRIPT",
+      "visual": "a velvet rope and a glowing club doorway, a long queue of silhouettes in rain, low angle"
+    },
+    {
+      "say": "Then January first arrives. Foggy head, lighter wallet, and the plan you made is already late.",
+      "callout": "JANUARY 1ST",
+      "visual": "a messy apartment at grey dawn, deflated balloons, an empty bottle on its side, one sneaker, extreme wide"
+    },
+    {
+      "say": "Here is the trick. The party sells you the feeling of a new start, without the start.",
+      "callout": "FEELING VS START",
+      "visual": "a single sparkler burning out in a dark hand, extreme macro, black background"
+    },
+    {
+      "say": "Researchers followed people who made a resolution and similar people who did not.",
+      "callout": "",
+      "visual": "a fork in a snowy path at blue hour, one set of footprints leaving the crowd's trampled route"
+    },
+    {
+      "say": "Six months later, forty six percent of the first group were still succeeding. Four percent of the second.",
+      "callout": "46% VS 4%",
+      "visual": "a lone runner on an empty bridge at dawn, city asleep behind, extreme wide"
+    },
+    {
+      "say": "They reported it themselves, so treat it as a guide, not a law. But the gap is huge.",
+      "callout": "",
+      "visual": "a paper notebook open on a windowsill with frost on the glass, soft morning light"
+    },
+    {
+      "say": "A second study found something useful. Goals to start something did better than goals to stop something.",
+      "callout": "START, DON'T STOP",
+      "visual": "hands lacing up worn boots beside a front door, hard side light"
+    },
+    {
+      "say": "So don't just say drink less. Say walk at seven, or save twenty dollars every Friday.",
+      "callout": "WALK AT 7",
+      "visual": "a kettle steaming in a quiet dark kitchen, a jar with a few coins beside it, single practical lamp"
+    },
+    {
+      "say": "Go if you want. Leave when you decided to. Spend what you decided to.",
+      "callout": "DECIDE FIRST",
+      "visual": "a person in a coat walking away from a glowing party window into a quiet snowy street, seen from behind"
+    },
+    {
+      "say": "The herd wakes up on January first. You can already be moving. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "sunrise over rooftops, one lit window, one small silhouette at it, wide shot"
+    }
+  ],
+  "caption": "What are you doing differently on January first?\n\n#newyear #money #habits #discipline #focus",
+  "description": "Alcohol orders rise about 30% on Dec 31 (Circana). Resolution research: Norcross 2002; Oscarsson 2020. Education, not financial or medical advice.",
+  "hashtags": [
+    "#newyear",
+    "#money",
+    "#habits",
+    "#discipline",
+    "#focus"
+  ],
+  "first_comment": "What is the one thing you will start before midnight?",
+  "facts": [
+    {
+      "claim": "Restaurant alcohol orders are typically about 30% higher on Dec 31",
+      "basis": "Circana, 2026-12-18"
+    },
+    {
+      "claim": "At six months, 46% of resolvers were still succeeding vs 4% of similar people with no resolution (self-reported)",
+      "basis": "Norcross et al., J Clin Psychol 2002"
+    },
+    {
+      "claim": "Goals framed as something to do: 58.9% success vs 47.1% for goals to avoid (self-reported, one year)",
+      "basis": "Oscarsson et al., PLOS One 2020"
+    }
+  ],
+  "source": "human",
+  "pillar": "psychology",
+  "look": "cinematic night photography, sodium light and cold blue hour, wet streets, film grain, one subject in the center third"
+}

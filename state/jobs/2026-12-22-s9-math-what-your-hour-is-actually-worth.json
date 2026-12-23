@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-22-s9-math-what-your-hour-is-actually-worth",
+  "pillar": "math",
+  "topic": "What Your Hour Is Actually Worth",
+  "day": "2026-12-22",
+  "slot": 9,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:22Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:22Z",
+      "seconds": 63.998,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T11:19:27Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T11:24:36Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T11:24:37Z",
+      "score": 93
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T11:24:37Z"
+    },
+    {
+      "from": "packaged",
+      "to": "held",
+      "ts": "2026-12-22T11:24:37Z"
+    },
+    {
+      "from": "held",
+      "to": "visualized",
+      "ts": "2026-12-22T11:56:25Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T12:00:47Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T12:00:47Z",
+      "score": 98
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T12:00:47Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s9-math-what-your-hour-is-actually-worth/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s9-math-what-your-hour-is-actually-worth/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 98,
+    "passed": true
+  },
+  "cost": {},
+  "notes": [
+    "held for review: visual_prompts"
+  ]
+}

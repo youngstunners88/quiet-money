@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s6-story-sun-wind-and-hydrogen-where-powe",
+  "pillar": "story",
+  "topic": "Sun, Wind And Hydrogen: Where Power Is Really Going",
+  "day": "2026-12-22",
+  "slot": 6,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:20Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:20Z",
+      "seconds": 65.272,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T12:20:17Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T12:24:15Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T12:24:15Z",
+      "score": 91
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T12:24:15Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s6-story-sun-wind-and-hydrogen-where-powe/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s6-story-sun-wind-and-hydrogen-where-powe/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 91,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

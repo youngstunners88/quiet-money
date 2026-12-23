@@ -5,7 +5,7 @@
     {
       "say": "You earn twenty dollars an hour. Except you really don't, and the math takes one minute.",
       "callout": "",
-      "visual": "",
+      "visual": "one big gold hour tile marked 20 dollars starts to leak",
       "scene": {
         "type": "stat",
         "value": "$20",
@@ -16,7 +16,7 @@
     {
       "say": "Say you work forty hours. That's eight hundred a week on paper.",
       "callout": "$800",
-      "visual": "",
+      "visual": "forty gold hour tiles drop into a grid as the pay counts to 800",
       "scene": {
         "type": "stat",
         "value": "40H",
@@ -29,8 +29,8 @@
     },
     {
       "say": "Now add the hours your job takes but never pays. Commuting, getting ready, answering messages.",
-      "callout": "UNPAID HOURS",
-      "visual": "",
+      "callout": "",
+      "visual": "grey empty clock tiles arrive one by one under the gold ones",
       "scene": {
         "type": "phrase",
         "lines": [
@@ -44,7 +44,7 @@
     {
       "say": "Call it ten more hours a week.",
       "callout": "+10 HOURS",
-      "visual": "",
+      "visual": "the tenth grey tile lands and the grid is fifty hours",
       "scene": {
         "type": "bars",
         "items": [
@@ -66,7 +66,7 @@
     {
       "say": "Then subtract what work costs you. Fuel, lunches, work clothes. Say eighty dollars.",
       "callout": "-$80",
-      "visual": "",
+      "visual": "gold drains out of four tiles as fuel, lunches and clothes are named",
       "scene": {
         "type": "stat",
         "value": "-$80",
@@ -77,12 +77,12 @@
     {
       "say": "Seven hundred and twenty dollars, divided by fifty hours.",
       "callout": "$720 / 50H",
-      "visual": "",
+      "visual": "the gold left over levels out evenly across all fifty tiles",
       "scene": {
         "type": "phrase",
         "lines": [
           "$720",
-          "\u00f7 50 HOURS"
+          "÷ 50 HOURS"
         ],
         "hl": [
           "50"
@@ -92,7 +92,7 @@
     {
       "say": "Your real number is fourteen dollars and forty cents.",
       "callout": "$14.40",
-      "visual": "",
+      "visual": "one tile zooms in, filled to 14 dollars 40 of its 20",
       "scene": {
         "type": "stat",
         "value": "$14.40",
@@ -103,7 +103,7 @@
     {
       "say": "Now price things in hours. A hundred and forty four dollar pair of shoes is ten hours of your life.",
       "callout": "10 HOURS",
-      "visual": "",
+      "visual": "a red shoe on a seesaw against ten stacked gold hour tiles",
       "scene": {
         "type": "versus",
         "left": {
@@ -119,7 +119,7 @@
     {
       "say": "Some things are worth every one of those ten hours. Others are not even close, and now you can tell.",
       "callout": "WORTH IT?",
-      "visual": "",
+      "visual": "the seesaw tips one way for worth it, then the other",
       "scene": {
         "type": "catch",
         "lines": [
@@ -129,8 +129,8 @@
     },
     {
       "say": "This idea comes from the book Your Money or Your Life. The numbers here are made up to show the math.",
-      "callout": "THE IDEA",
-      "visual": "",
+      "callout": "",
+      "visual": "the red book the idea comes from, then a note that the numbers are examples",
       "scene": {
         "type": "phrase",
         "lines": [
@@ -144,13 +144,13 @@
     },
     {
       "say": "Do yours tonight. Take your weekly pay, subtract what work costs you, then divide by every hour the job takes.",
-      "callout": "DO YOURS",
-      "visual": "",
+      "callout": "",
+      "visual": "a yellow note writes the sum line by line",
       "scene": {
         "type": "phrase",
         "lines": [
           "PAY - COSTS",
-          "\u00f7 ALL HOURS"
+          "÷ ALL HOURS"
         ],
         "hl": [
           "ALL"
@@ -160,7 +160,7 @@
     {
       "say": "Write the number somewhere you will see it. What did you get? Follow for the money rules nobody taught you.",
       "callout": "",
-      "visual": "",
+      "visual": "the note shows my real hour with a blank to fill in",
       "scene": {
         "type": "end",
         "text": "WHAT'S YOUR HOUR?"

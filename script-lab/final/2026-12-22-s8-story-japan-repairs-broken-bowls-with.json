@@ -1,0 +1,89 @@
+{
+  "title": "Japan Repairs Broken Bowls With Gold. Your Stuff Can Come Back Too",
+  "hook_text": "FIX IT WITH GOLD",
+  "beats": [
+    {
+      "say": "In Japan, a broken bowl can come back more beautiful than before, with seams of gold.",
+      "callout": "",
+      "visual": "extreme macro of a black ceramic bowl mended with shining gold seams, single window light"
+    },
+    {
+      "say": "It's called kintsugi. The crack is not hidden. It becomes the best part.",
+      "callout": "KINTSUGI",
+      "visual": "hands brushing gold powder along a lacquer seam, dust floating in a beam of light"
+    },
+    {
+      "say": "Most of us do the opposite. Something breaks, we bin it, and we buy the same thing again.",
+      "callout": "BIN AND BUY",
+      "visual": "a mountain of discarded kettles, toasters and phones under a grey sky, huge scale"
+    },
+    {
+      "say": "And many things are built so opening them feels impossible.",
+      "callout": "SEALED SHUT",
+      "visual": "a sealed gadget with a tiny unusual screw, extreme close, hard light"
+    },
+    {
+      "say": "In the European Union, a repair law now applies, giving buyers more right to repair certain goods.",
+      "callout": "EU REPAIR LAW",
+      "visual": "a workshop bench at night with an open washing machine drum and neatly laid tools"
+    },
+    {
+      "say": "It does not cover everything. Check what applies where you live.",
+      "callout": "CHECK LOCAL",
+      "visual": "a drawer of small spare parts sorted in tins, warm light"
+    },
+    {
+      "say": "Before replacing anything, run three checks. Is there a warranty? Is there a part? Is there a repairer?",
+      "callout": "3 CHECKS",
+      "visual": "three objects in a row: a folded paper, a small metal part, a screwdriver, on black"
+    },
+    {
+      "say": "Then compare the repair price with the new price, and how long each one buys you.",
+      "callout": "COMPARE",
+      "visual": "an old brass balance scale with a gear on one side and a boxed item on the other"
+    },
+    {
+      "say": "A thirty dollar fix that adds two years can beat a three hundred dollar replacement.",
+      "callout": "$30 VS $300",
+      "visual": "a mended jacket elbow with visible gold thread, macro, shallow focus"
+    },
+    {
+      "say": "Sometimes replacing wins. Unsafe wiring and swollen batteries go to a professional or a recycler.",
+      "callout": "SAFETY FIRST",
+      "visual": "a fire-safe metal box on a concrete floor, cool light"
+    },
+    {
+      "say": "The point is to decide on purpose, not to replace things out of reflex.",
+      "callout": "DECIDE",
+      "visual": "a hand hovering over a trash bin holding a cracked mug, then the mug on a shelf"
+    },
+    {
+      "say": "What could you fix this month? Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "the gold-seamed bowl full of steaming tea on a wooden table at dawn"
+    }
+  ],
+  "caption": "What did you throw out that could have been fixed?\n\n#repair #kintsugi #money #frugal #mindset",
+  "description": "Kintsugi: Japanese lacquer repair tradition. EU Directive 2024/1799 on repair of goods, to be applied from 31 July 2026. Not legal advice.",
+  "hashtags": [
+    "#repair",
+    "#kintsugi",
+    "#money",
+    "#frugal",
+    "#mindset"
+  ],
+  "first_comment": "What are you fixing next?",
+  "facts": [
+    {
+      "claim": "Kintsugi is a Japanese craft of mending broken pottery with lacquer dusted or mixed with gold",
+      "basis": "museum references. VERIFY one before render"
+    },
+    {
+      "claim": "EU Directive 2024/1799 on repair of goods: member states apply it from 31 July 2026",
+      "basis": "EUR-Lex. VERIFY before render"
+    }
+  ],
+  "source": "human",
+  "pillar": "story",
+  "look": "extreme macro still life, warm gold on deep black, lacquer textures, single window light"
+}

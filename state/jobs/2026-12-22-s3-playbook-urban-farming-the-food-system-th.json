@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s3-playbook-urban-farming-the-food-system-th",
+  "pillar": "playbook",
+  "topic": "Urban Farming: The Food System That Fits On A Balcony",
+  "day": "2026-12-22",
+  "slot": 3,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:19Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:19Z",
+      "seconds": 63.528,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T12:09:14Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T12:15:23Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T12:15:23Z",
+      "score": 96
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T12:15:23Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s3-playbook-urban-farming-the-food-system-th/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s3-playbook-urban-farming-the-food-system-th/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 96,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

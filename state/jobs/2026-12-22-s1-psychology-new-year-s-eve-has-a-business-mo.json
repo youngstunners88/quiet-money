@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-22-s1-psychology-new-year-s-eve-has-a-business-mo",
+  "pillar": "psychology",
+  "topic": "New Year's Eve Has A Business Model. You Don't Have To Join It",
+  "day": "2026-12-22",
+  "slot": 1,
+  "status": "packaged",
+  "history": [
+    {
+      "from": "planned",
+      "to": "scripted",
+      "ts": "2026-12-22T11:03:18Z"
+    },
+    {
+      "from": "scripted",
+      "to": "voiced",
+      "ts": "2026-12-22T11:03:18Z",
+      "seconds": 64.116,
+      "provider": "edge"
+    },
+    {
+      "from": "voiced",
+      "to": "visualized",
+      "ts": "2026-12-22T11:28:01Z"
+    },
+    {
+      "from": "visualized",
+      "to": "rendered",
+      "ts": "2026-12-22T11:32:50Z"
+    },
+    {
+      "from": "rendered",
+      "to": "gated",
+      "ts": "2026-12-22T11:32:50Z",
+      "score": 97
+    },
+    {
+      "from": "gated",
+      "to": "packaged",
+      "ts": "2026-12-22T11:32:50Z"
+    }
+  ],
+  "artifacts": {
+    "video": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s1-psychology-new-year-s-eve-has-a-business-mo/final.mp4",
+    "cover": "/home/kofibeatz/Documents/Quiet Money/carousel-1220/production/output/2026-12-22/2026-12-22-s1-psychology-new-year-s-eve-has-a-business-mo/cover.jpg"
+  },
+  "scores": {
+    "gauntlet": 97,
+    "passed": true
+  },
+  "cost": {},
+  "notes": []
+}

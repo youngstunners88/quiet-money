@@ -1,0 +1,100 @@
+{
+  "title": "Looksmaxxing: What The Pay Research Really Says About Looks",
+  "hook_text": "DO LOOKS PAY?",
+  "beats": [
+    {
+      "say": "This streamer built an audience on one idea: your face is your fortune. So is he right?",
+      "callout": "",
+      "visual": "licensed photograph of the streamer, slow crop towards his face, unaltered"
+    },
+    {
+      "say": "He is Braden Peters, known as Clavicular, the best known face of looksmaxxing, the push to maximise your appearance.",
+      "callout": "LOOKSMAXXING",
+      "visual": "second licensed photograph, cropped to him alone, unaltered"
+    },
+    {
+      "say": "Important context. He faces rape charges involving a seventeen year old, and has pleaded not guilty.",
+      "callout": "PLEADED NOT GUILTY",
+      "visual": "plain dark card: he faces criminal charges, he has pleaded not guilty"
+    },
+    {
+      "say": "The philosophy: looks are a score you can raise, and the score decides your life.",
+      "callout": "",
+      "visual": "licensed photograph again, close crop, the words a score with a question mark"
+    },
+    {
+      "say": "Part of that has evidence. Economists found people rated below average earned around five to ten percent less.",
+      "callout": "5 TO 10% LESS",
+      "visual": "two pay bars drawn to scale, the red band is five to ten percent"
+    },
+    {
+      "say": "Above average earned about five percent more. These were older surveys, but the pattern kept showing up.",
+      "callout": "ABOUT 5% MORE",
+      "visual": "licensed photograph, head and shoulders, the figure about five percent"
+    },
+    {
+      "say": "Now negotiation. In lab experiments, employers offered better looking workers more when bargaining.",
+      "callout": "IN BARGAINING",
+      "visual": "two people icons on stacks of offers and one stack grows"
+    },
+    {
+      "say": "But on plain analytical and typing tasks, that premium disappeared.",
+      "callout": "",
+      "visual": "the same two stacks become equal on analysis and typing tasks"
+    },
+    {
+      "say": "Another study found employers wrongly assumed attractive people were more skilled. Much of the edge was confidence and how they spoke.",
+      "callout": "CONFIDENCE TALKS",
+      "visual": "licensed photograph, wide to close, the words confidence talks"
+    },
+    {
+      "say": "That is the part you can train without surgery, needles or a mirror.",
+      "callout": "TRAINABLE",
+      "visual": "licensed photograph, cropped to him alone, the word trainable"
+    },
+    {
+      "say": "Before your next pay talk, write your number, your three results, and say them out loud five times.",
+      "callout": "",
+      "visual": "four cards: your number and three results, then five tally marks"
+    },
+    {
+      "say": "Looks can open a door. Proof keeps you in the room. Follow for the money rules nobody taught you.",
+      "callout": "",
+      "visual": "a door opens and three blocks marked proof hold it open"
+    }
+  ],
+  "caption": "Do you think looks changed a pay talk you were in?\n\nPhotos: Taryn Segal (tarynsegal.com), Free Art License 1.3, via Wikimedia Commons.\n\n#looksmaxxing #salary #negotiation #psychology #money",
+  "description": "Sources: AP; New York Times; Hamermesh and Biddle 1994; Mobius and Rosenblat 2006; Deryugina and Shurchkov. Charges against Braden Peters are allegations; he has pleaded not guilty. Not advice. Photos: Taryn Segal (tarynsegal.com), Free Art License 1.3, via Wikimedia Commons.",
+  "hashtags": [
+    "#looksmaxxing",
+    "#salary",
+    "#negotiation",
+    "#psychology",
+    "#money"
+  ],
+  "first_comment": "What would you practise before your next pay talk?",
+  "facts": [
+    {
+      "claim": "Braden Peters, 21, streams as Clavicular and is the best-known face of looksmaxxing",
+      "basis": "New York Times 2026-02-13; AP"
+    },
+    {
+      "claim": "On 21 Dec 2026 he pleaded not guilty to rape and alcohol charges involving a 17-year-old",
+      "basis": "AP 2026-12-21. VERIFY on render day"
+    },
+    {
+      "claim": "Below-average looks: about 5 to 10% lower pay; above-average about 5% higher (surveys from the 1970s and 1981)",
+      "basis": "Hamermesh and Biddle, NBER w4518"
+    },
+    {
+      "claim": "Employers wrongly rated attractive workers as more able, and confidence and speaking skill carried part of the premium (lab)",
+      "basis": "Mobius and Rosenblat, AER 2006"
+    },
+    {
+      "claim": "Premium appeared in a bargaining task and not in analytical or data-entry tasks (lab)",
+      "basis": "Deryugina and Shurchkov, JEBO"
+    }
+  ],
+  "source": "human",
+  "pillar": "myth"
+}
