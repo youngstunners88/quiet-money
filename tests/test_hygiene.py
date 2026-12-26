@@ -134,6 +134,15 @@ def test_workflows_use_least_privilege_and_open_triggers_see_no_secrets(wf: Path
 
 
 @pytest.mark.parametrize("wf", WORKFLOWS, ids=lambda p: p.name)
+def test_workflow_names_with_a_colon_are_quoted(wf: Path):
+    """An unquoted `name: Build (not in git: paid)` is invalid YAML, so GitHub never starts the workflow. That kept shop.yml dead from 20 October
+    to December 2026 without one red test."""
+    names = re.findall(r"^\s*(?:-\s+)?name:[ \t]+(\S.*)$", wf.read_text(encoding="utf-8"), re.M)
+    bad = [n for n in names if n[0] not in "\"'" and re.search(r":(\s|$)", n.split(" #")[0])]
+    assert not bad, f"{wf.name}: put quotes around {bad}"
+
+
+@pytest.mark.parametrize("wf", WORKFLOWS, ids=lambda p: p.name)
 def test_every_workflow_job_has_a_timeout_and_no_event_text_reaches_a_shell(wf: Path):
     """A hung job otherwise runs for six hours. And anything an outsider can type (inputs, titles, branch names) may only enter a step through `env:`,
     where the shell sees a variable, never inside a `run:` script where `${{ }}` is pasted in as code."""
