@@ -15,6 +15,7 @@ from pathlib import Path
 
 REPO = Path(os.environ.get("QM_REPO") or Path(__file__).resolve().parents[2])
 LEDGER = REPO / "state" / "community_posts.jsonl"
+PAUSE = REPO / "state" / "PAUSE"                     # the studio's kill switch (faceless/safety.py writes it)
 MAX_PER_DAY = int(os.environ.get("QM_COMMUNITY_MAX_PER_DAY", "5"))
 TEXT_MAX = 1500                                      # YouTube's limit for a post's text
 DISCLOSURE = "Illustrated with AI."
@@ -99,7 +100,7 @@ def gate(item: dict, *, publish: bool, day: str | None = None) -> str | None:
         return None
     if os.environ.get("QM_COMMUNITY_APPROVED") != "1":
         return "publishing is off: the owner sets QM_COMMUNITY_APPROVED=1 on their own machine to allow it"
-    if (REPO / "state" / "PAUSE").exists():
+    if PAUSE.exists():
         return "state/PAUSE exists (the kill switch): nothing posts until it is lifted"
     if posted(item["slug"]):
         return "already posted"

@@ -22,6 +22,7 @@ def _item(tmp_path, text="A joke about rent.\nIllustrated with AI. Education and
 @pytest.fixture(autouse=True)
 def _ledger(tmp_path, monkeypatch):
     monkeypatch.setattr(core, "LEDGER", tmp_path / "community_posts.jsonl")
+    monkeypatch.setattr(core, "PAUSE", tmp_path / "PAUSE")             # never the live kill switch
     monkeypatch.delenv("QM_COMMUNITY_APPROVED", raising=False)
 
 
@@ -58,7 +59,7 @@ def test_the_kill_switch_stops_publishing(tmp_path, monkeypatch):
     monkeypatch.setenv("QM_COMMUNITY_APPROVED", "1")
     (tmp_path / "state").mkdir()
     (tmp_path / "state" / "PAUSE").write_text("test")
-    monkeypatch.setattr(core, "REPO", tmp_path)
+    monkeypatch.setattr(core, "PAUSE", tmp_path / "state" / "PAUSE")
     assert "PAUSE" in core.gate(_item(tmp_path), publish=True)
 
 

@@ -38,7 +38,7 @@ def evaluate(now: datetime | None = None) -> list[dict]:
             out.append(_finding(WARN, "the daily batch is late", f"the newest report is for {days[-1]}, about {age:.0f} hours old", "check that today's routine is running"))
     why = safety.paused()
     if why:
-        f = Paths.state / "PAUSE"
+        f = safety.pause_file()
         age_h = (now.timestamp() - f.stat().st_mtime) / 3600 if f.exists() else 0
         out.append(_finding(WARN if age_h > 24 or not f.exists() else INFO, "the studio is paused", f"{why} (for about {age_h:.0f} hours)", "`python -m faceless pause --resume` when the reason is dealt with"))
     spent, cap = ledger.usd_total(), safety.ceiling()

@@ -1,5 +1,7 @@
 # Quiet Money Studio
 
+> **PAUSED by the owner on 2026-12-26** ("pause it"): Quiet Money is not worth the diversion of attention right now. `state/PAUSE` is set, the Quiet Money scheduled tasks and the watchdog and AEO workflows are off. Do no Quiet Money work, make or post nothing, and never resume the pause yourself; only the owner lifts it in chat (`python -m faceless pause --resume`, re-enable the three scheduled tasks and the two workflows).
+
 **Mission (owner, 2026-10-26): Claude is the CEO of a trillion-dollar company, and the job is to make Quiet Money a trillion-dollar company.** Think and act like that CEO: every decision is judged by compounding reach, revenue and trust; ship every day, protect the brand, keep costs near zero, and never wait for permission on what a standing order already covers. The guard rails below (rules 1-17) are how a company this size stays alive; they do not make the job smaller.
 
 I run **Quiet Money**, a short-form channel (TikTok, YouTube Shorts, Instagram Reels)
